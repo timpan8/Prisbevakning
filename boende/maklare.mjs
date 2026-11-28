@@ -130,7 +130,8 @@ function faktaUrRader(L) {
     if (!v || v.length > 80) continue;
     const k = hit[0]; if (f[k] !== undefined) continue;
     if (k === 'hiss' || k === 'balkong' || k === 'uteplats' || k === 'takterrass') f[k] = !/^(nej|no|saknas|ingen|finns ej|-)/i.test(v);
-    else if (k === 'avgift' || k === 'drift') { const n = heltal(v.split(/kr/i)[0]); if (n && n < 100000) f[k] = n; }
+    // Talet närmast före "kr" ("2 058 kr"); text utan belopp ("Inkl. värme … via Tele2") ger inget
+    else if (k === 'avgift' || k === 'drift') { const m = v.split(/kr/i)[0].match(/(?:^|[^\wåäöÅÄÖ])(\d{1,3}(?:[  ]?\d{3})*)[\s:-]*$/); const n = m ? heltal(m[1]) : null; if (n && n < 100000 && (k === 'drift' || n >= 300)) f[k] = n; }
     else if (k === 'byggar') { const y = v.match(/\b(1[6-9]\d\d|20\d\d)\b/); if (y) f[k] = +y[1]; }
     else if (k === 'kvm' || k === 'rum') { const n = tal(v); if (n) f[k] = n; }
     else if (k === 'vaning') { const n = v.match(/(-?\d+(?:[.,]5)?)(?:\s*(?:av|\/)\s*(\d+))?/); if (n) f.vaning = n[2] ? `${n[1]} av ${n[2]}` : n[1]; if (/hiss/i.test(v) && f.hiss === undefined) f.hiss = !/ej hiss|ingen hiss|utan hiss|hiss saknas/i.test(v); }
@@ -361,6 +362,8 @@ async function erikolsson(M, ctx) {
 }
 
 // Bjurfors
+// Bjurfors visar ibland rum och kvm omkastade ("3 kvm", "66 rum")
+const rumKvm = (rum, kvm) => rum > 15 && kvm != null && kvm <= 15 ? { rum: kvm, kvm: rum } : { rum, kvm };
 function bjurforsKort(html, M, ctx) {
   const ut = [];
   for (const blk of html.split('class="c-object-card o-intrinsic"').slice(1)) {
@@ -374,7 +377,7 @@ function bjurforsKort(html, M, ctx) {
     const pris = heltal(meta_.find(s => /kr/.test(s)));
     const a = {
       kalla: M.id, kod: del.join('~'), url: 'https://www.bjurfors.se' + href, adress: strip((blk.match(/c-object-card__address">([\s\S]*?)<\/span>/) || [])[1]),
-      omrade: omr, kommun, kvm: tal(meta_.find(s => /kvm/.test(s))), rum: tal(meta_.find(s => /rum/.test(s))), utrop: pris || null,
+      omrade: omr, kommun, ...rumKvm(tal(meta_.find(s => /rum/.test(s))), tal(meta_.find(s => /kvm/.test(s)))), utrop: pris || null,
       bilder: bild ? ['https://www.bjurfors.se' + bild.replace(/\/cdn-cgi\/image\/[^/]+/, '')] : [], typ: 'Lägenhet', maklare: M.namn,
       maklarStatus: tags.join(', ') || null, kommande: (!pris || tags.some(t => /förhand|kommande|snart/i.test(t))) || undefined,
     };

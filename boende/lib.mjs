@@ -125,6 +125,11 @@ export function liknar(a, val, db) {
 }
 
 export function bedom(a, inst, val = {}, db = { annonser: {} }) {
+  // Uppenbart omkastade eller orimliga värden från källan ("3 kvm, 66 rum" hos Bjurfors; avgift "2" ur "via Tele2")
+  if (a.rum > 15 && a.kvm != null && a.kvm <= 15) [a.rum, a.kvm] = [a.kvm, a.rum];
+  else if (a.rum > 15) delete a.rum;
+  if (a.kvm != null && a.kvm < 10) delete a.kvm;
+  if (a.avgift != null && a.avgift < 300) delete a.avgift;
   const G = inst._granskning?.[a.id];
   for (const [f, r] of Object.entries(G?.falt || {})) if (r && r.varde != null && ['kvm', 'rum', 'avgift', 'utrop', 'vaning'].includes(f)) a[f] = r.varde;
   const B = inst.bonus || {}, text = norm([a.beskrivning, a.unikText].filter(Boolean).join(' '));
