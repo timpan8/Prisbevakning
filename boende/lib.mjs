@@ -55,7 +55,9 @@ export async function sparaRa(poster) {
       for (const [f2, v] of Object.entries(o)) if (v !== undefined && v !== null && v !== '' && !(Array.isArray(v) && !v.length)) falt[f2] = v;
       ra[o.kod] = { forst: ra[o.kod]?.forst || nu, senast: nu, falt };
     }
-    await writeFile(f, JSON.stringify(Object.fromEntries(Object.entries(ra).sort(([a], [b]) => a.localeCompare(b))), null, 1) + '\n');
+    const text = JSON.stringify(Object.fromEntries(Object.entries(ra).sort(([a], [b]) => a.localeCompare(b))), null, 1) + '\n';
+    // Windows kan låsa filen kort (indexering, antivirus): försök igen några gånger
+    for (let i = 0; ; i++) try { await writeFile(f, text); break; } catch (e) { if (i >= 5) throw e; await new Promise(r => setTimeout(r, 500 * (i + 1))); }
   }
 }
 export async function lasRa(kalla) { return readJson(path.join(PATHS.ra, kalla + '.json'), {}); }
