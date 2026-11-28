@@ -1,8 +1,9 @@
 // Slår ihop AI-rutinens bostadsfynd (inbox/boende-*.json, från collector/hemnet.js) med data/boende.enc.json.
-// Körs av inkorgsjobbet (local/run.mjs). Räknar restid med SL för nya annonser, bedömer, arkiverar sålda och skriver
-// ut notiser (rader som börjar med NOTIS; inkorgsjobbet skickar dem via Homey).
+// Körs av inkorgsjobbet (local/run.mjs). Lägger in restid och annonstext från boende/berika.mjs cacher, bedömer, arkiverar
+// sålda och skriver ut notiser (rader som börjar med NOTIS; inkorgsjobbet skickar dem via Homey). Hämtar inget själv:
+// saknas restid eller text startas berika.mjs i bakgrunden, som lägger en tom boende-berika-*.json i inkorgen när den är klar.
 //
-//   PRIS_KOD=... node boende/merge.mjs fil.json [--no-notify] [--no-sl]
+//   PRIS_KOD=... node boende/merge.mjs fil.json [--no-notify] [--no-berika] [--sl=N] [--text=N] [--no-sl] [--no-text]
 //   PRIS_KOD=... node boende/merge.mjs --plan [hemnet|booli]   vad rutinen ska hämta i Chrome (JSON till hnKor/bKor)
 //   PRIS_KOD=... node boende/merge.mjs --dump        databasen och valen (för granskning)
 //
@@ -15,10 +16,10 @@
 //   "nyaKallor": [ { id, namn, url, hamtning: "webblasare", aktiv, not } ] }
 import { readFile } from 'node:fs/promises';
 import { loadSalda, saveSalda, sparaRa, lasGranskning, lasTaggar, dubblett, slaIhop } from './lib.mjs';
-import { jobb } from '../local/jobbstatus.mjs';
 import path from 'node:path';
 import { PATHS, loadAll, saveDb, writeJson, mergeAnnons, arkivera, bedomAlla, pickNotices, today, uteslutet, norm } from './lib.mjs';
-import { restid, meter } from './sl.mjs';
+import { meter } from './sl.mjs';
+import { tillampa, saknas, startaBerika } from './berika.mjs';
 
 const pass = process.env.PRIS_KOD;
 if (!pass) { console.error('PRIS_KOD saknas'); process.exit(2); }
@@ -137,63 +138,24 @@ for (const a of Object.values(db.annonser)) {
   else if (dagarSedan(a) > 21) { const s = arkivera(db, a.id, { status: 'borttagen' }); if (s) salda.push(s); }
 }
 
-// Restid med SL för annonser som saknar den, närmast först (högst 80 per körning, --sl=N ändrar, resten nästa gång)
-let slAntal = 0, slFel = 0;
-if (!process.argv.includes('--no-sl')) {
-  const HOME = (process.env.AUTOMATION_HOME || 'C:/Users/TimLi/Dev/Automation').replace(/\\/g, '/');
-  const { getJson } = await import('file:///' + HOME + '/lib/fetch.mjs');
-  const slMax = +(process.argv.find(x => x.startsWith('--sl='))?.slice(5)) || 80;
-  const avst = a => meter([a.lat, a.lon], [inst.mal.lat, inst.mal.lon]);
-  const slLista = Object.values(db.annonser).filter(a => !a.restid && a.lat != null).sort((x, y) => avst(x) - avst(y)).slice(0, slMax);
-  const slJobb = slLista.length ? jobb('boende-sl', `Boende: restider från SL (${path.basename(arg)})`, slLista.length) : null;
-  for (const a of slLista) {
-    slJobb?.steg(1, a.adress || a.omrade || '');
-    try { a.restid = { ...(await restid(a.lat, a.lon, inst, { getJson })), pos: `${a.lat},${a.lon}` }; slAntal++; }
-    catch (e) { slFel++; if (slFel >= 3) { out.push(`SL-restid avbruten: ${e.message}`); break; } }
-  }
-  slJobb?.klar(`${slAntal} restider${slFel ? `, ${slFel} fel` : ''}`);
-}
-
-// Booli saknar annonstext: hämta den från mäklarens egen annons (maklarUrl från Booli-sidan) via boende/maklare.mjs,
-// som följer robots.txt och håller takten. Högst 15 per körning, viktigast först; varje annons provas en gång.
-let texter = 0;
-if (!process.argv.includes('--no-text')) {
-  const textUrl = a => a.kalla === 'booli' ? a.maklarUrl : a.kalla === 'maklarhuset' ? a.url : null;
-  const textMax = +(process.argv.find(x => x.startsWith('--text='))?.slice(7)) || 30;
-  // Fastighetsbyrån förbjuder automatisk hämtning (robots.txt) – de länkarna hoppas över direkt
-  const kand = Object.values(db.annonser).filter(a => textUrl(a) && !/fastighetsbyran.com/.test(textUrl(a)) && !a.beskrivning && !a.textForsok && a.kategori !== 'ovriga')
-    .sort((x, y) => (y.kategori === 'huvud') - (x.kategori === 'huvud') || (y.poang || 0) - (x.poang || 0)).slice(0, textMax);
-  if (kand.length) {
-    const { lasText } = await import('./maklare.mjs');
-    const raText = [];
-    const tJobb = jobb('boende-text', 'Boende: annonstext från mäklarna', kand.length);
-    // En kö per mäklarsajt som körs samtidigt; inom en sajt en annons i taget (den snälla hämtningen håller takten per värd)
-    const perVard = {};
-    for (const a of kand) { const h = new URL(textUrl(a)).host.replace(/^connect-resolve\./, ''); (perVard[h] ||= []).push(a); }
-    const enAnnons = async a => {
-      a.textForsok = today();
-      // Högst 45 s per annons: en sajt som hänger eller väntar ut ett tak hoppas över (prövas igen nästa körning)
-      const url = textUrl(a), t = await Promise.race([lasText(url), new Promise(r => setTimeout(() => r({ fel: 'tog för lång tid' }), 45000))]).catch(e => ({ fel: e.message }));
-      if (t.fel === 'tog för lång tid') delete a.textForsok;
-      tJobb.steg(1, a.adress || '');
-      if (t.fel || !t.beskrivning) return;
-      a.beskrivning = t.beskrivning; a.textKalla = new URL(t.slutUrl || url).host.replace(/^www\./, ''); texter++;
-      raText.push({ kalla: a.kalla, kod: a.kod, maklarText: t });
-      for (const f of ['balkong', 'uteplats', 'takterrass', 'vattenutsikt', 'hiss']) if (t[f] && a[f] == null) a[f] = true;
-      for (const f of ['vaning', 'avgift', 'byggar', 'brf', 'energiklass']) if (t[f] != null && a[f] == null) a[f] = ['avgift', 'byggar'].includes(f) ? +t[f] : t[f];
-    };
-    await Promise.all(Object.values(perVard).map(async lista => { for (const a of lista) await enAnnons(a); }));
-    if (raText.length) await sparaRa(raText);
-    tJobb.klar(`${texter} med text`);
-    if (texter) out.push(`annonstext från mäklaren för ${texter} annonser`);
-  }
-}
+// Restid med SL och annonstext från mäklaren hämtas av boende/berika.mjs i en egen process och sparas i cacher;
+// här läggs bara det som redan finns där in (tar några sekunder). Saknas något startas berika i bakgrunden efteråt.
+const berika = tillampa(db, inst);
+const slAntal = berika.restider, texter = berika.texter;
+if (berika.ra.length) await sparaRa(berika.ra);
+if (texter) out.push(`annonstext från mäklaren för ${texter} annonser`);
 
 bedomAlla(db, inst, val);
 const notices = process.argv.includes('--no-notify') ? [] : pickNotices(db, inst, val, { salda });
 db.uppdaterad = new Date().toISOString(); db.installningar = { ...inst, _taggar: undefined, _granskning: undefined };
 await saveDb(db, pass);
 if (kallorAndrat) await writeJson(PATHS.kallor, kallor);
+// Det som fortfarande saknas hämtas i bakgrunden (--no-berika: inte alls; --sl=N, --text=N, --no-sl, --no-text skickas vidare)
+const kvar = saknas(db, inst);
+if (!process.argv.includes('--no-berika') && (kvar.sl || kvar.text)) {
+  startaBerika(process.argv.filter(x => /^--(sl=|text=|no-sl$|no-text$)/.test(x)));
+  out.push(`hämtar i bakgrunden: ${kvar.sl} lägen med SL, ${kvar.text} annonstexter`);
+}
 
 const A = Object.values(db.annonser);
 console.log(`Boende: ${nya} nya, ${uppdaterade} uppdaterade, ${dubbletter} dubbletter, ${bortfiltrerade} bortfiltrerade, ${salda.length} till arkivet, ${slAntal} restider`

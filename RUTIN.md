@@ -207,7 +207,8 @@ vattenutsikt, balkong, grill på balkongen, nära centrum, låg avgift, unikt bo
 tvåorna och ger notis). Allt i `boende/installningar.json`. Filtren, månadskostnaden (avgift + ränta efter avdrag + amortering),
 jämförelsen av kr/kvm med området och märket Kommande (inget pris än) sköts av sidan – inget för dig att göra.
 Datan är **krypterad** (`data/boende.enc.json`, samma kod som databasen) och syns bara bakom koden.
-Hemnet och Booli spärrar serveranrop, så du läser dem i Chrome; datorn räknar sedan restiden med SL och bedömer.
+Hemnet och Booli spärrar serveranrop, så du läser dem i Chrome; datorn bedömer, och restid med SL och annonstext från mäklarna
+hämtar den i bakgrunden efteråt (`boende/berika.mjs`, publiceras av inkorgsjobbet inom en kvart; du behöver inte vänta på det).
 Logga aldrig in, spara inga sökningar, kontakta aldrig mäklare, anmäl dig inte till visningar och fyll aldrig i något.
 Avbryt vid spärr eller captcha och skriv det i rapporten.
 1. **Plan:** `PRIS_KOD="..." node boende/merge.mjs --plan` (JSON: sökningen, kända annonser, vilka som ska kollas igen, filtret).
@@ -223,7 +224,7 @@ Avbryt vid spärr eller captcha och skriv det i rapporten.
    sedan `node boende/maklare.mjs --sok --plan plan-maklare.json > inbox\boende-maklare-ÅÅÅÅMMDD-HHMM.json` (Svensk Fast, Erik Olsson,
    Bjurfors, Skandiamäklarna, HusmanHagberg; ca 8 minuter, följer robots.txt). Ger bostäder som bara finns hos mäklaren än
    (kommande, snart till salu). Samma bostad som på Hemnet/Booli slås ihop. Annonstext för Booli-annonser hämtar datorn själv
-   från mäklarens sida när inkorgen slås ihop.
+   från mäklarens sida i bakgrunden efter sammanslagningen.
    **Fastighetsbyrån** (bara 08:15, titta – ingen genomsökning): öppna https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan
    i Chrome, välj Lägenhet och fliken **På gång**, och spara korten som syns (en sida, inga annonssidor) som `fb-pagang.json` med ett
    litet skript som läser länkarna med `objektID` (id, url, korttext, första bilden) – se `boende/kortlista.mjs` för formatet.
