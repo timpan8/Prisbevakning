@@ -1,5 +1,5 @@
 // Fliken Boende (laddas av index.html efter huvudskriptet och använder dess hjälpare: $, esc, kr, dm, EXT, PASS,
-// decrypt, encrypt, ghToken, REPO, stGal, stLeaflet, rsTid). Datan (data/boende.enc.json) skrivs av datorns inkorgsjobb
+// decrypt, encrypt, ghToken, REPO och ghSparaKrypterad från gemensam.js, stGal, stLeaflet, rsTid). Datan (data/boende.enc.json) skrivs av datorns inkorgsjobb
 // (boende/merge.mjs); gillningar och ogillningar sparas krypterat i data/boende-val.enc.json via GitHub, som arkivet.
 let BO = null, BOVAL = {};
 const BO_F = { rum: new Set(['3', '4', '5']), max: 40, pris: 0, kvm: 0, avgift: 0, manad: 0, station: 0, utanPris: 'alla', vaning: 'alla', sort: 'poang', visa: 'alla', mast: new Set(), fler: false, ogilla: null, markerad: null };
@@ -388,22 +388,7 @@ async function boKarta(lista) {
   passa(); requestAnimationFrame(passa); setTimeout(passa, 300);
 }
 
-async function boSparaVal(id, post) {
-  const t = ghToken(); if (!t) throw Object.assign(new Error('Ingen GitHub-nyckel'), { noToken: true });
-  const api = `https://api.github.com/repos/${REPO}/contents/${BO_VAL_FIL}`, head = { Authorization: 'Bearer ' + t, Accept: 'application/vnd.github+json' };
-  for (let i = 0; i < 3; i++) {
-    const r = await fetch(api + '?ref=main&t=' + Date.now(), { headers: head, cache: 'no-store' });
-    if (r.status === 401 || r.status === 403) throw new Error('GitHub-nyckeln saknar behörighet till ' + REPO + '.');
-    const cur = r.ok ? await r.json() : null;
-    const data = cur?.content ? await decrypt(JSON.parse(atob(cur.content.replace(/\n/g, ''))), PASS) || {} : {};
-    if (post) data[id] = post; else delete data[id];
-    const body = { message: 'Boende: gilla/ogilla från sidan', branch: 'main', content: btoa(JSON.stringify(await encrypt(data, PASS)) + '\n'), ...(cur?.sha ? { sha: cur.sha } : {}) };
-    const w = await fetch(api, { method: 'PUT', headers: { ...head, 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
-    if (w.ok) return data;
-    if (w.status !== 409 && w.status !== 422) throw new Error('GitHub svarade ' + w.status + '.');
-  }
-  throw new Error('Kunde inte spara, försök igen.');
-}
+const boSparaVal = (id, post) => ghSparaKrypterad(BO_VAL_FIL, 'Boende: gilla/ogilla från sidan', d => { if (post) d[id] = post; else delete d[id]; }, PASS);
 async function boSatt(id, post) {
   const was = BOVAL[id];
   if (post) BOVAL[id] = post; else delete BOVAL[id];

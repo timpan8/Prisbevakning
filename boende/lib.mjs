@@ -212,6 +212,28 @@ export function mergeAnnons(db, o) {
   return id;
 }
 
+// Samma bostad på en annan sajt (Hemnet, Booli, mäklaren): matchas på gata, husnummer, position, rum och kvm
+const nb = s => norm(s).replace(/[^a-z0-9]/g, '');
+export function dubblett(db, o) {
+  if (o.lat == null && !o.adress) return null;
+  // Samma gata (utan nummer och våning) krävs när båda har adress; olika gator räknas bara som samma bostad inom 15 m
+  const gata = s => norm(String(s || '').split(',')[0]).replace(/\s*\d.*$/, '').replace(/[^a-z]/g, '');
+  const nr = s => (norm(String(s || '').split(',')[0]).match(/\d+\s*[a-z]?\b/) || [''])[0].replace(/\s/g, '');
+  return Object.values(db.annonser).find(a => a.kalla !== o.kalla
+    // Olika husnummer på samma gata är olika bostäder
+    && !(a.adress && o.adress && nr(a.adress) && nr(o.adress) && nr(a.adress) !== nr(o.adress))
+    && ((a.lat != null && o.lat != null && meter([a.lat, a.lon], [+o.lat, +o.lon]) <= (a.adress && o.adress && gata(a.adress) !== gata(o.adress) ? 15 : 50)) || (a.adress && o.adress && nb(a.adress) === nb(o.adress)))
+    && (a.rum == null || o.rum == null || Math.abs(a.rum - o.rum) <= 0.5) && (a.kvm == null || o.kvm == null || Math.abs(a.kvm - o.kvm) <= 3)) || null;
+}
+export function slaIhop(a, o) {
+  a.ocksa = (a.ocksa || []).filter(x => !(x.kalla === o.kalla && x.kod === o.kod));
+  a.ocksa.push({ kalla: o.kalla, kod: o.kod, url: o.url, utrop: o.utrop ?? null });
+  for (const f of ['avgift', 'drift', 'byggar', 'brf', 'vaning', 'hiss', 'balkong', 'uteplats', 'biarea', 'visad']) if (a[f] == null && o[f] != null) a[f] = ['byggar', 'biarea', 'visad', 'avgift', 'drift'].includes(f) ? +o[f] : o[f];
+  if ((!a.bilder || a.bilder.length < 3) && o.bilder?.length) a.bilder = [...(a.bilder || []), ...o.bilder].slice(0, 8);
+  if (o.visningar?.length && !a.visningar?.length) a.visningar = o.visningar;
+  if (o.budgivning && a.status !== 'budgivning') { a.status = 'budgivning'; if (!a.priser.some(x => x.typ === 'budgivning')) a.priser.push({ datum: today(), typ: 'budgivning', pris: null }); }
+  a.sedd = today();
+}
 // Såld eller borttagen: flyttas till arkivet (kompakt) och sparas för alltid
 export function arkivera(db, id, { status = 'sald', slutpris = null, datum = null } = {}) {
   const a = db.annonser[id]; if (!a) return null;
