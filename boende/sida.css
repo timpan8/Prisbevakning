@@ -87,3 +87,6 @@
 .bo-dd-lista label.tom{color:var(--mute)}
 .bo-dd-lista .mute{margin-left:auto}
 .bo-dd-lista input{width:16px;height:16px;accent-color:var(--ink)}
+.bo-dolda{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:-4px 0 12px;font-size:13px;color:var(--mute)}
+.bo-dolda button[data-boaterstall]:not(.linkbtn){font:inherit;border:1px dashed var(--line);background:var(--surface);color:var(--ink);padding:3px 10px;border-radius:999px;cursor:pointer}
+.bo-dolda button[data-boaterstall]:not(.linkbtn):hover{border-style:solid}

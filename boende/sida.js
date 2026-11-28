@@ -137,13 +137,43 @@ const boKrKvm = a => a.avgift && a.kvm ? Math.round(a.avgift * 12 / a.kvm) : nul
 const boVal = a => BOVAL[a.id]?.val;
 const boNy = a => a.hittad && Date.now() - Date.parse(a.hittad) < 2 * 864e5;
 
+// Filtren som kan dölja en bostad: [id, namn på sidan, klarar filtret, är ändrat från grundläget, återställ].
+// Listan använder alla; raden "N dolda av filter" visar vilka ändrade filter som döljer bostäder.
+const BO_VILLKOR = [
+  ['visa', 'Visa', a => (BO_F.visa !== 'gillade' || boVal(a) === 'gilla') && (BO_F.visa !== 'nya' || boNy(a)), () => BO_F.visa !== 'alla', () => { BO_F.visa = 'alla'; }],
+  ['max', 'Restid', a => (a.restid?.solnaStrand ?? 99) <= BO_F.max, () => BO_F.max < 40, () => { BO_F.max = 40; }],
+  // Utan pris: det väntade priset (sålda och till salu i närheten) jämförs; utan vare sig pris eller väntat pris syns den
+  ['pris', 'Utropspris', a => { const p = a.utrop || boVantat(a)?.pris; return !BO_F.pris || p == null || p <= BO_F.pris; }, () => !!BO_F.pris, () => { BO_F.pris = 0; }],
+  ['kvm', 'Storlek', a => !BO_F.kvm || (a.kvm || 0) >= BO_F.kvm, () => !!BO_F.kvm, () => { BO_F.kvm = 0; }],
+  ['avgift', 'Avgift', a => !BO_F.avgift || (a.avgift != null && a.avgift <= BO_F.avgift), () => !!BO_F.avgift, () => { BO_F.avgift = 0; }],
+  ['manad', 'Kostnad per månad', a => !BO_F.manad || (boManadKand(a) ?? 1e9) <= BO_F.manad, () => !!BO_F.manad, () => { BO_F.manad = 0; }],
+  ['vaning', 'Våning', a => (BO_VANING[BO_F.vaning] || BO_VANING.alla)(a), () => BO_F.vaning !== 'alla', () => { BO_F.vaning = 'alla'; }],
+  ['utanPris', 'Utan pris', a => !!a.utrop || BO_F.utanPris === 'alla' || (BO_F.utanPris === 'budget' && !boOverBudget(a)), () => BO_F.utanPris !== 'alla', () => { BO_F.utanPris = 'alla'; }],
+  ['station', 'Gång till station', a => !BO_F.station || boStation(a) <= BO_F.station, () => !!BO_F.station, () => { BO_F.station = 0; }],
+  ['mast', 'Måste ha', a => BO_MAST.every(([k, , t]) => !BO_F.mast.has(k) || t(a)), () => BO_F.mast.size > 0, () => { BO_F.mast.clear(); }],
+];
+// Bostäder i de valda storlekarna och med det som "Måste ha" kräver (det man uttryckligen sökt efter) som andra
+// ändrade filter döljer. Per filter: hur många som skulle synas om bara det filtret återställdes (de som döljs av
+// flera filter räknas bara i totalen).
+function boDolda() {
+  const mast = BO_VILLKOR.find(v => v[0] === 'mast');
+  const A = Object.values(BO.d.annonser || {}).filter(a => (a.kategori === 'huvud' || a.kategori === 'tvaa') && BO_F.rum.has(boRum(a)) && boVal(a) !== 'ogilla' && mast[2](a));
+  const aktiva = BO_VILLKOR.filter(v => v !== mast && v[3]()), per = new Map(aktiva.map(v => [v, 0]));
+  let dolda = 0;
+  for (const a of A) {
+    const fel = aktiva.filter(v => !v[2](a));
+    if (!fel.length || !BO_VILLKOR.every(v => fel.includes(v) || v[2](a))) continue; // syns, eller döljs av något som inte går att ändra (t.ex. restid saknas)
+    dolda++; if (fel.length === 1) per.set(fel[0], per.get(fel[0]) + 1);
+  }
+  return { dolda, per: [...per].filter(([, n]) => n).sort((a, b) => b[1] - a[1]) };
+}
+function boDoldaRad() {
+  const { dolda, per } = boDolda(); if (!dolda) return '';
+  return `<p class="bo-dolda">${dolda} till${BO_F.mast.size ? ' med det du valt under Måste ha' : ''} döljs av dina filter: ${per.map(([v, n]) => `<button type="button" data-boaterstall="${v[0]}" title="Återställ ${esc(v[1])}">${esc(v[1])} <span class="mute">${n}</span></button>`).join('')}<button type="button" class="linkbtn" data-boaterstall="alla">Återställ alla filter</button></p>`;
+}
 function boLista() {
   const A = Object.values(BO.d.annonser || {});
-  const ok = a => (BO_F.visa !== 'gillade' || boVal(a) === 'gilla') && (BO_F.visa !== 'nya' || boNy(a))
-    && (a.restid?.solnaStrand ?? 99) <= BO_F.max && boVal(a) !== 'ogilla' && (!BO_F.pris || (a.utrop || 0) <= BO_F.pris) && (!BO_F.kvm || (a.kvm || 0) >= BO_F.kvm) && (!BO_F.avgift || (a.avgift != null && a.avgift <= BO_F.avgift))
-    && (!BO_F.manad || (boManadKand(a) ?? 1e9) <= BO_F.manad) && (BO_VANING[BO_F.vaning] || BO_VANING.alla)(a)
-    && (!!a.utrop || BO_F.utanPris === 'alla' || (BO_F.utanPris === 'budget' && !boOverBudget(a))) && (!BO_F.station || boStation(a) <= BO_F.station)
-    && BO_MAST.every(([k, , t]) => !BO_F.mast.has(k) || t(a));
+  const ok = a => boVal(a) !== 'ogilla' && BO_VILLKOR.every(v => v[2](a));
   // Pris och månadskostnad sorteras på väntat pris för bostäder utan pris; vid lika kommer den med riktigt pris först,
   // och de utan vare sig pris eller väntat pris sist
   const P = a => a.utrop || boVantat(a)?.pris || 1e12, U = (a, b) => !a.utrop - !b.utrop;
@@ -234,7 +264,7 @@ const BO_REGLAGE = [
   ['station', 'Gång till station', 200, 2000, 100, 2000, v => v >= 2000 ? 'alla' : `högst ${boM(v)}`],
   ['kvm', 'Storlek', 0, 100, 5, 0, v => v ? `minst ${v} kvm` : 'alla'],
   ['avgift', 'Avgift', 2000, 8000, 250, 8000, v => v >= 8000 ? 'alla' : `högst ${kr(v)}/mån`],
-  ['pris', 'Utropspris', 1500000, 4000000, 100000, 4000000, v => v >= 4000000 ? 'alla' : `högst ${(v / 1e6).toLocaleString('sv-SE')} mkr`],
+  ['pris', 'Utropspris', 1500000, 4000000, 100000, 4000000, v => v >= 4000000 ? 'alla' : `högst ${(v / 1e6).toLocaleString('sv-SE')} mkr${BO_F.utanPris !== 'dolj' ? ' (väntat pris för de utan pris)' : ''}`],
   ['manad', 'Kostnad per månad', 6000, 30000, 500, 30000, v => v >= 30000 ? 'alla' : `högst ${kr(v)}`],
 ];
 // BO_F har 0 för "ingen gräns" på kvm, avgift och pris; reglaget står då i sitt gränslösa läge
@@ -314,6 +344,7 @@ function renderBoende() {
     + `<div id="bo-karta" role="region" aria-label="Karta över bostäderna"></div>
       <p class="bo-forkl"><span><i style="background:#1b7a4c"></i>Hög poäng</span><span><i style="background:#4f8f6c"></i>Trea</span><span><i style="background:#8a9096"></i>Tvåa</span><span><i style="background:#34539e"></i>Gillad</span><span><i style="background:#e8742c"></i>Markerad</span><span><i style="background:#f0b15a;box-shadow:0 0 0 2px #1c1f22"></i>${esc(I.mal?.namn || 'Solna strand')}</span></p>`
     + `<section class="rs-sec"><div class="rs-h"><h2>${boRumRubrik()}</h2><span class="mal">${L.huvud.length} st · ${L.huvud.filter(a => boVal(a) === 'gilla').length} gillade</span></div>
+       ${boDoldaRad()}
        ${visa.length ? `<div class="st-grid">${visa.map(boKort).join('')}</div>` : '<div class="rs-empty">Inget passar filtret just nu.</div>'}
        ${L.huvud.length > 30 ? `<p class="rs-more"><button class="linkbtn" data-bofler>${BO_F.fler ? 'Visa färre' : `Visa alla (${L.huvud.length - 30} till)`}</button></p>` : ''}</section>`
     + (L.tvaor.length ? `<details class="rs-ov" id="bo-tvaor"${BO_F.tvaAlla ? ' open' : ''}><summary>Tvåor <span class="mute">(${L.tvaor.length} som klarar resten av kraven, ${L.tvaor.filter(a => a.bonus?.includes('stor2a')).length} stora med plats för arbetsplats)</span></summary><div class="st-grid">${(BO_F.tvaAlla ? L.tvaor : L.tvaor.slice(0, 40)).map(boKort).join('')}${!BO_F.tvaAlla && L.tvaor.length > 40 ? `<p class="rs-more"><button class="linkbtn" data-botvaalla>Visa alla tvåor (${L.tvaor.length - 40} till)</button></p>` : ''}</div></details>` : '')
@@ -395,6 +426,7 @@ document.addEventListener('click', e => {
   if ('boregrensa' in D) { Object.assign(BO_F, { max: 40, kvm: 0, avgift: 0, pris: 0, manad: 0, station: 0 }); renderBoende(); }
   else if (D.bomast) { BO_F.mast.has(D.bomast) ? BO_F.mast.delete(D.bomast) : BO_F.mast.add(D.bomast); renderBoende(); }
   else if ('bomastrensa' in D) { BO_F.mast.clear(); renderBoende(); }
+  else if (D.boaterstall) { for (const v of BO_VILLKOR) if (D.boaterstall === 'alla' || v[0] === D.boaterstall) v[4](); renderBoende(); }
   else if ('bofler' in D) { BO_F.fler = !BO_F.fler; renderBoende(); }
   else if (D.bogilla) { const a = A[D.bogilla]; boSatt(D.bogilla, boVal(a) === 'gilla' ? null : { val: 'gilla', datum: new Date().toISOString().slice(0, 10), snap: boSnap(a) }); }
   else if (D.boogilla) {
