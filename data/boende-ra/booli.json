@@ -31247,7 +31247,7 @@
  },
  "6357685": {
   "forst": "2026-11-28T16:46:51.601Z",
-  "senast": "2026-11-28T17:23:38.327Z",
+  "senast": "2026-11-28T20:00:05.564Z",
   "falt": {
    "kalla": "booli",
    "kod": "6357685",
@@ -31278,7 +31278,23 @@
    "typ": "Lägenhet",
    "nyproduktion": false,
    "maklare": "Mäklarhuset",
-   "maklarUrl": "https://www.maklarhuset.se/bostad/sverige/stockholm/bromma/tranebergsvagen/683168"
+   "maklarUrl": "https://www.maklarhuset.se/bostad/sverige/stockholm/bromma/tranebergsvagen/683168",
+   "maklarText": {
+    "url": "https://www.maklarhuset.se/bostad/sverige/stockholm/bromma/tranebergsvagen/683168",
+    "beskrivning": "- STOR SOLIG HÖRNBALKONG\n- GAVELLÄGE MED FÖNSTER I 3 VÄDERSTRECK\n- STAMBYTT BADRUM 2015 \n- TILLHÖRANDE FÖRRÅD\n- BOSTADSRÄTTSTILLÄGG INGÅR I AVGIFTEN\n\nVarmt välkomna till Tranebergsvägen 94 och denna trevliga gavel 2:a med magisk balkong i populära Traneberg! Bostaden har ljusa ytskikt och präglas av ett härligt ljusinsläpp tack vare fönster i tre väderstreck. Stort och lättmöblerat vardagsrum med plats för både soffgrupp och matbord. Via vardagsrummet når man bostadens trevliga hörnbalkong som bjuder på många soltimmar. Fräscht helkaklat och stambytt badrum med plats för tvättmaskin, rofyllt sovrum med bra förvaringsmöjligheter samt arbetsvänligt kök. \n\nLägenheten tillhör Brf Sulitelma 9, en välskött förening där flertalet stora renoveringar utförts. Som bostadsrättsinnehavare har man tillgång till gemensamma utrymmen som tvättstuga, cykelförråd, en gemensam trädgård med uteplats samt möjlighet att odla i pallkragar. Till lägenheten hör ett förråd. \n\nVidare bor ni här med ett svårslaget läge ett stenkast från vatten, badplatser, härliga promenadstråk. Kommunikationer i Alvik som tunnelbana, tvärbana och bussar ligger en kort promenad bort och tar er smidigt vidare ut i Stockholm. Vid Alviks torg finns både restauranger, caféer, gym och blomsterbutik, allt för den som uppskattar närhet till bra service\n\nVarmt välkommen att höra av er för mer information samt boka visning!\nMed vänliga hälsningar, Emma Andersson Hejll 073 506 21 58.",
+    "kallaText": "ld",
+    "rubrik": "Tranebergsvägen 94, Bromma",
+    "kvm": 46,
+    "avgift": 3546,
+    "rum": 2,
+    "vaning": "1 av 3",
+    "hiss": true,
+    "byggar": 1938,
+    "balkong": true,
+    "uteplats": true,
+    "langd": 1453,
+    "datum": "2026-11-28"
+   }
   }
  },
  "6357719": {
