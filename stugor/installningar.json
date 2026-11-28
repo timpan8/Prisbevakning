@@ -53,9 +53,10 @@
    "osmMaxMeter": 100
   },
   "bar": {
-   "namn": "Restaurang/bar nära",
+   "namn": "Centrum/restaurang nära",
    "poang": 1,
-   "maxMeter": 2500
+   "maxMeter": 2500,
+   "centrumMaxMeter": 4000
   },
   "avskilt": {
    "namn": "Avskilt",
@@ -87,6 +88,7 @@
   ]
  },
  "maxTimmar": 3,
+ "centrum": { "minInvanare": 2000, "not": "Närmaste centrum = närmaste tätort med minst så många invånare (stugor/orter.json)" },
  "restid": {
   "vagfaktor": 1.25,
   "kmh": 85,

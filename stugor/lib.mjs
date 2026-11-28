@@ -55,6 +55,21 @@ export function km(a, b) {
   const h = Math.sin(dLat / 2) ** 2 + Math.cos(a[0] * RAD) * Math.cos(b[0] * RAD) * Math.sin(dLon / 2) ** 2;
   return 6371 * 2 * Math.asin(Math.sqrt(h));
 }
+// Närmaste centrum: närmaste tätort med minst centrum.minInvanare invånare (stugor/orter.json, från Wikidata).
+// Fågelväg till tätortens mittpunkt, så "4 km" betyder ungefär 4–6 km på väg.
+let ORTER = null;
+export function centrum(lat, lon, inst) {
+  if (lat == null || lon == null) return null;
+  ORTER ||= JSON.parse(readFileSync(path.join(ROOT, 'stugor', 'orter.json'), 'utf8')).orter;
+  const min = inst.centrum?.minInvanare ?? 2000;
+  let best = null;
+  for (const [namn, la, lo, inv] of ORTER) {
+    if (inv < min || Math.abs(la - lat) > 0.6) continue;
+    const m = km([lat, lon], [la, lo]) * 1000;
+    if (!best || m < best.meter) best = { namn, meter: Math.round(m / 100) * 100, inv };
+  }
+  return best;
+}
 export function restider(lat, lon, inst) {
   if (lat == null || lon == null) return null;
   const R = inst.restid || {}, f = R.vagfaktor || 1.25, v = R.kmh || 85, out = {};
@@ -98,8 +113,9 @@ export function bedom(h, inst) {
   const osmVatten = (h.osmFalt || []).includes('vattenMeter') && h.vattenMeter != null;
   const maxVatten = osmVatten ? (B.sjotomt?.osmMaxMeter ?? 100) : (B.sjotomt?.maxMeter ?? 150);
   if ((h.sjotomt && !osmVatten) || (h.vattenMeter != null && h.vattenMeter <= maxVatten)) bonus.push('sjotomt');
+  h.centrum = centrum(h.lat, h.lon, inst) || undefined;
   const bar = [h.restaurangMeter, h.barMeter].filter(m => m != null);
-  if (bar.length && Math.min(...bar) <= (B.bar?.maxMeter ?? 2500)) bonus.push('bar');
+  if ((bar.length && Math.min(...bar) <= (B.bar?.maxMeter ?? 2500)) || (h.centrum && h.centrum.meter <= (B.bar?.centrumMaxMeter ?? 4000))) bonus.push('bar');
   if (h.avskilt || (h.grannarMeter != null && h.grannarMeter >= (B.avskilt?.minMeter ?? 200))) bonus.push('avskilt');
   if (h.baddar >= (inst.helstBaddar || 6)) bonus.push('baddar');
   if (h.sovrum >= (B.sovrum?.min ?? 4)) bonus.push('sovrum');

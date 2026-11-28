@@ -64,6 +64,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.6
+   },
+   "centrum": {
+    "namn": "Hyltebruk",
+    "meter": 13200,
+    "inv": 3929
    }
   },
   "novasol-s11661": {
@@ -128,6 +133,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.9
+   },
+   "centrum": {
+    "namn": "Bjärnum",
+    "meter": 5700,
+    "inv": 2762
    }
   },
   "novasol-s16253": {
@@ -195,6 +205,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.5
+   },
+   "centrum": {
+    "namn": "Hyltebruk",
+    "meter": 11100,
+    "inv": 3929
    }
   },
   "novasol-s45395": {
@@ -260,6 +275,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2.7
+   },
+   "centrum": {
+    "namn": "Årjäng",
+    "meter": 26500,
+    "inv": 3328
    }
   },
   "novasol-s87101": {
@@ -327,6 +347,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 2.5
+   },
+   "centrum": {
+    "namn": "Söderhamn",
+    "meter": 16200,
+    "inv": 12038
    }
   },
   "novasol-s12289": {
@@ -391,6 +416,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.8
+   },
+   "centrum": {
+    "namn": "Örkelljunga",
+    "meter": 5500,
+    "inv": 5507
    }
   },
   "novasol-s05177": {
@@ -458,6 +488,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 0.4
+   },
+   "centrum": {
+    "namn": "Mullsjö",
+    "meter": 8400,
+    "inv": 5858
    }
   },
   "novasol-s11800": {
@@ -526,6 +561,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 3.1
+   },
+   "centrum": {
+    "namn": "Ystad",
+    "meter": 8100,
+    "inv": 21259
    }
   },
   "novasol-s41125": {
@@ -596,6 +636,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3.3
+   },
+   "centrum": {
+    "namn": "Borgholm",
+    "meter": 3000,
+    "inv": 4280
    }
   },
   "novasol-s41104": {
@@ -665,6 +710,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3.3
+   },
+   "centrum": {
+    "namn": "Borgholm",
+    "meter": 2900,
+    "inv": 4280
    }
   },
   "novasol-s93100": {
@@ -736,6 +786,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 5
+   },
+   "centrum": {
+    "namn": "Kramfors",
+    "meter": 6600,
+    "inv": 6605
    }
   },
   "novasol-s50723": {
@@ -805,6 +860,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.8
+   },
+   "centrum": {
+    "namn": "Strömstad",
+    "meter": 2300,
+    "inv": 7836
    }
   },
   "novasol-s41367": {
@@ -875,6 +935,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3.3
+   },
+   "centrum": {
+    "namn": "Borgholm",
+    "meter": 3000,
+    "inv": 4280
    }
   },
   "novasol-s11579": {
@@ -910,9 +975,10 @@
    "bonus": [
     "bastu",
     "sjotomt",
+    "bar",
     "avskilt"
    ],
-   "poang": 5,
+   "poang": 6,
    "typ": "Semesterhus",
    "bubbelpool": true,
    "bubbelpoolText": "Badtunna : 6 människor",
@@ -941,6 +1007,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.2
+   },
+   "centrum": {
+    "namn": "Vinslöv",
+    "meter": 3500,
+    "inv": 4113
    }
   },
   "novasol-s41368": {
@@ -1011,6 +1082,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3.2
+   },
+   "centrum": {
+    "namn": "Borgholm",
+    "meter": 2300,
+    "inv": 4280
    }
   },
   "novasol-s98034": {
@@ -1081,6 +1157,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 9.7
+   },
+   "centrum": {
+    "namn": "Arvidsjaur",
+    "meter": 24200,
+    "inv": 4448
    }
   },
   "novasol-s20424": {
@@ -1146,6 +1227,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.4
+   },
+   "centrum": {
+    "namn": "Asarum",
+    "meter": 13800,
+    "inv": 3553
    }
   },
   "novasol-s30742": {
@@ -1210,6 +1296,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 0.6
+   },
+   "centrum": {
+    "namn": "Gränna",
+    "meter": 4800,
+    "inv": 2649
    }
   },
   "novasol-s73269": {
@@ -1276,6 +1367,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.9
+   },
+   "centrum": {
+    "namn": "Karlstad",
+    "meter": 11300,
+    "inv": 69615
    }
   },
   "novasol-s87041": {
@@ -1345,6 +1441,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 3.2
+   },
+   "centrum": {
+    "namn": "Bollnäs",
+    "meter": 24900,
+    "inv": 13918
    }
   },
   "novasol-s30071": {
@@ -1410,6 +1511,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 0.3
+   },
+   "centrum": {
+    "namn": "Jönköping",
+    "meter": 9500,
+    "inv": 103032
    }
   },
   "novasol-s11950": {
@@ -1478,6 +1584,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2.3
+   },
+   "centrum": {
+    "namn": "Ljungbyhed",
+    "meter": 2900,
+    "inv": 2167
    }
   },
   "novasol-s12270": {
@@ -1543,6 +1654,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.5
+   },
+   "centrum": {
+    "namn": "Höör",
+    "meter": 300,
+    "inv": 14004
    }
   },
   "novasol-s07650": {
@@ -1613,6 +1729,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 0.8
+   },
+   "centrum": {
+    "namn": "Tranemo",
+    "meter": 16300,
+    "inv": 3455
    }
   },
   "novasol-s30525": {
@@ -1679,6 +1800,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1
+   },
+   "centrum": {
+    "namn": "Sävsjö",
+    "meter": 20100,
+    "inv": 5581
    }
   },
   "novasol-s30505": {
@@ -1712,9 +1838,10 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
+    "bar",
     "baddar"
    ],
-   "poang": 1,
+   "poang": 2,
    "typ": "Semesterhus",
    "bubbelpool": true,
    "bubbelpoolText": "Utomhus spabad stående vatten",
@@ -1747,6 +1874,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 0.3
+   },
+   "centrum": {
+    "namn": "Habo",
+    "meter": 3700,
+    "inv": 9499
    }
   },
   "novasol-s41401": {
@@ -1815,6 +1947,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3.4
+   },
+   "centrum": {
+    "namn": "Borgholm",
+    "meter": 16900,
+    "inv": 4280
    }
   },
   "novasol-s50900": {
@@ -1884,6 +2021,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.7
+   },
+   "centrum": {
+    "namn": "Fjärås kyrkby",
+    "meter": 12400,
+    "inv": 2810
    }
   },
   "novasol-s73623": {
@@ -1952,6 +2094,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 4.1
+   },
+   "centrum": {
+    "namn": "Hagfors",
+    "meter": 18500,
+    "inv": 4731
    }
   },
   "novasol-s40509": {
@@ -2018,6 +2165,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3.5
+   },
+   "centrum": {
+    "namn": "Borgholm",
+    "meter": 23200,
+    "inv": 4280
    }
   },
   "novasol-s50631": {
@@ -2087,6 +2239,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.5
+   },
+   "centrum": {
+    "namn": "Lysekil",
+    "meter": 4400,
+    "inv": 7340
    }
   },
   "novasol-s25499": {
@@ -2154,6 +2311,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.3
+   },
+   "centrum": {
+    "namn": "Ljungby",
+    "meter": 14200,
+    "inv": 16076
    }
   },
   "novasol-s50628": {
@@ -2222,6 +2384,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Lysekil",
+    "meter": 7000,
+    "inv": 7340
    }
   },
   "novasol-s67058": {
@@ -2288,6 +2455,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.2
+   },
+   "centrum": {
+    "namn": "Abborrberget",
+    "meter": 8900,
+    "inv": 3146
    }
   },
   "novasol-s25045": {
@@ -2358,6 +2530,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1
+   },
+   "centrum": {
+    "namn": "Ljungby",
+    "meter": 16600,
+    "inv": 16076
    }
   },
   "novasol-s13062": {
@@ -2425,6 +2602,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2.2
+   },
+   "centrum": {
+    "namn": "Höganäs",
+    "meter": 2300,
+    "inv": 16274
    }
   },
   "novasol-s12701": {
@@ -2491,6 +2673,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.7
+   },
+   "centrum": {
+    "namn": "Bjärnum",
+    "meter": 7600,
+    "inv": 2762
    }
   },
   "novasol-s60384": {
@@ -2559,6 +2746,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2
+   },
+   "centrum": {
+    "namn": "Finspång",
+    "meter": 20100,
+    "inv": 13186
    }
   },
   "novasol-s30313": {
@@ -2594,9 +2786,10 @@
    ],
    "kravOk": false,
    "bonus": [
+    "bar",
     "baddar"
    ],
-   "poang": 1,
+   "poang": 2,
    "typ": "Semesterhus",
    "bubbelpool": null,
    "bubbelpoolText": null,
@@ -2625,6 +2818,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 0.2
+   },
+   "centrum": {
+    "namn": "Bankeryd",
+    "meter": 2200,
+    "inv": 8997
    }
   },
   "novasol-s13318": {
@@ -2692,6 +2890,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.7
+   },
+   "centrum": {
+    "namn": "Bjärnum",
+    "meter": 6600,
+    "inv": 2762
    }
   },
   "novasol-s16400": {
@@ -2759,6 +2962,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.1
+   },
+   "centrum": {
+    "namn": "Tvååker",
+    "meter": 17200,
+    "inv": 3265
    }
   },
   "novasol-s30073": {
@@ -2828,6 +3036,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.2
+   },
+   "centrum": {
+    "namn": "Boxholm",
+    "meter": 10500,
+    "inv": 3391
    }
   },
   "novasol-s05025": {
@@ -2863,11 +3076,12 @@
    "bonus": [
     "bastu",
     "sjotomt",
+    "bar",
     "avskilt",
     "baddar",
     "sovrum"
    ],
-   "poang": 7,
+   "poang": 8,
    "typ": "Semesterhus",
    "bubbelpool": true,
    "bubbelpoolText": "Utomhus spabad : 6 människor",
@@ -2896,6 +3110,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.1
+   },
+   "centrum": {
+    "namn": "Tranås",
+    "meter": 3800,
+    "inv": 14611
    }
   },
   "novasol-s54410": {
@@ -2966,6 +3185,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.9
+   },
+   "centrum": {
+    "namn": "Skärhamn",
+    "meter": 1600,
+    "inv": 3725
    }
   },
   "novasol-s35518": {
@@ -3032,6 +3256,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.1
+   },
+   "centrum": {
+    "namn": "Nybro",
+    "meter": 14700,
+    "inv": 13584
    }
   },
   "novasol-s35781": {
@@ -3094,6 +3323,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.7
+   },
+   "centrum": {
+    "namn": "Smedby",
+    "meter": 8100,
+    "inv": 3742
    }
   },
   "novasol-s67145": {
@@ -3162,6 +3396,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.2
+   },
+   "centrum": {
+    "namn": "Abborrberget",
+    "meter": 9000,
+    "inv": 3146
    }
   },
   "novasol-s35602": {
@@ -3232,6 +3471,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.6
+   },
+   "centrum": {
+    "namn": "Mönsterås",
+    "meter": 6900,
+    "inv": 5127
    }
   },
   "novasol-s50897": {
@@ -3299,6 +3543,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.7
+   },
+   "centrum": {
+    "namn": "Fjärås kyrkby",
+    "meter": 12600,
+    "inv": 2810
    }
   },
   "novasol-s50218": {
@@ -3366,6 +3615,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.7
+   },
+   "centrum": {
+    "namn": "Viskafors",
+    "meter": 4800,
+    "inv": 2787
    }
   },
   "novasol-s25403": {
@@ -3433,6 +3687,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.1
+   },
+   "centrum": {
+    "namn": "Tingsryd",
+    "meter": 5500,
+    "inv": 3164
    }
   },
   "novasol-s50732": {
@@ -3466,10 +3725,11 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
+    "bar",
     "baddar",
     "sovrum"
    ],
-   "poang": 2,
+   "poang": 3,
    "typ": "Semesterhus",
    "bubbelpool": true,
    "bubbelpoolText": "Utomhus spabad : 4 människor",
@@ -3498,6 +3758,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.7
+   },
+   "centrum": {
+    "namn": "Gottskär",
+    "meter": 1900,
+    "inv": 3541
    }
   },
   "novasol-s70403": {
@@ -3566,6 +3831,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.1
+   },
+   "centrum": {
+    "namn": "Resarö",
+    "meter": 11200,
+    "inv": 3239
    }
   },
   "novasol-s35233": {
@@ -3633,6 +3903,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.6
+   },
+   "centrum": {
+    "namn": "Hultsfred",
+    "meter": 1400,
+    "inv": 5614
    }
   },
   "novasol-s60292": {
@@ -3699,6 +3974,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.7
+   },
+   "centrum": {
+    "namn": "Söderköping",
+    "meter": 13900,
+    "inv": 7617
    }
   },
   "novasol-s41120": {
@@ -3769,6 +4049,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3.3
+   },
+   "centrum": {
+    "namn": "Borgholm",
+    "meter": 3000,
+    "inv": 4280
    }
   },
   "novasol-s50415": {
@@ -3839,6 +4124,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1
+   },
+   "centrum": {
+    "namn": "Veddige",
+    "meter": 15400,
+    "inv": 2284
    }
   },
   "novasol-s50463": {
@@ -3904,6 +4194,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.9
+   },
+   "centrum": {
+    "namn": "Skene",
+    "meter": 5900,
+    "inv": 3831
    }
   },
   "novasol-s30501": {
@@ -3970,6 +4265,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.1
+   },
+   "centrum": {
+    "namn": "Boxholm",
+    "meter": 7800,
+    "inv": 3391
    }
   },
   "novasol-s12024": {
@@ -4035,6 +4335,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2.2
+   },
+   "centrum": {
+    "namn": "Bårslöv",
+    "meter": 300,
+    "inv": 2774
    }
   },
   "novasol-s50528": {
@@ -4101,6 +4406,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.1
+   },
+   "centrum": {
+    "namn": "Trollhättan",
+    "meter": 7900,
+    "inv": 50069
    }
   },
   "novasol-s05711": {
@@ -4167,6 +4477,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2
+   },
+   "centrum": {
+    "namn": "Tingsryd",
+    "meter": 22700,
+    "inv": 3164
    }
   },
   "novasol-s16448": {
@@ -4233,6 +4548,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.8
+   },
+   "centrum": {
+    "namn": "Varberg",
+    "meter": 3800,
+    "inv": 38575
    }
   },
   "novasol-s41105": {
@@ -4303,6 +4623,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3.3
+   },
+   "centrum": {
+    "namn": "Borgholm",
+    "meter": 2900,
+    "inv": 4280
    }
   },
   "novasol-s12207": {
@@ -4369,6 +4694,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2.5
+   },
+   "centrum": {
+    "namn": "Furulund",
+    "meter": 900,
+    "inv": 4633
    }
   },
   "novasol-s30736": {
@@ -4436,6 +4766,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 0.4
+   },
+   "centrum": {
+    "namn": "Vaggeryd",
+    "meter": 13400,
+    "inv": 5761
    }
   },
   "novasol-s73624": {
@@ -4502,6 +4837,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 3.1
+   },
+   "centrum": {
+    "namn": "Årjäng",
+    "meter": 10300,
+    "inv": 3328
    }
   },
   "novasol-s54345": {
@@ -4573,6 +4913,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.1
+   },
+   "centrum": {
+    "namn": "Svenljunga",
+    "meter": 700,
+    "inv": 3717
    }
   },
   "novasol-s30522": {
@@ -4637,6 +4982,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.3
+   },
+   "centrum": {
+    "namn": "Gislaved",
+    "meter": 9400,
+    "inv": 10029
    }
   },
   "novasol-s73605": {
@@ -4701,6 +5051,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2.6
+   },
+   "centrum": {
+    "namn": "Säffle",
+    "meter": 12500,
+    "inv": 8823
    }
   },
   "novasol-s87005": {
@@ -4771,6 +5126,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 3.5
+   },
+   "centrum": {
+    "namn": "Ljusdal",
+    "meter": 14300,
+    "inv": 7125
    }
   },
   "novasol-s57229": {
@@ -4836,6 +5196,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.8
+   },
+   "centrum": {
+    "namn": "Mellerud",
+    "meter": 13700,
+    "inv": 3974
    }
   },
   "novasol-s50921": {
@@ -4901,6 +5266,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2
+   },
+   "centrum": {
+    "namn": "Mariestad",
+    "meter": 15300,
+    "inv": 16750
    }
   },
   "novasol-s20402": {
@@ -4966,6 +5336,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.8
+   },
+   "centrum": {
+    "namn": "Ronneby",
+    "meter": 10200,
+    "inv": 12636
    }
   },
   "novasol-s95047": {
@@ -5035,6 +5410,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 8
+   },
+   "centrum": {
+    "namn": "Lycksele",
+    "meter": 4100,
+    "inv": 8580
    }
   },
   "novasol-s84225": {
@@ -5104,6 +5484,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 4.9
+   },
+   "centrum": {
+    "namn": "Malung",
+    "meter": 47300,
+    "inv": 4873
    }
   },
   "novasol-s90005": {
@@ -5171,6 +5556,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 6.1
+   },
+   "centrum": {
+    "namn": "Sveg",
+    "meter": 57400,
+    "inv": 2448
    }
   },
   "novasol-s50424": {
@@ -5217,9 +5607,10 @@
    "kravOk": true,
    "bonus": [
     "bastu",
+    "bar",
     "baddar"
    ],
-   "poang": 3,
+   "poang": 4,
    "stadning": {
     "typ": "sjalv",
     "kr": 1900,
@@ -5240,6 +5631,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.9
+   },
+   "centrum": {
+    "namn": "Svanesund",
+    "meter": 1200,
+    "inv": 2014
    }
   },
   "novasol-s84230": {
@@ -5310,6 +5706,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 4.9
+   },
+   "centrum": {
+    "namn": "Malung",
+    "meter": 47300,
+    "inv": 4873
    }
   },
   "novasol-s50912": {
@@ -5375,6 +5776,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.3
+   },
+   "centrum": {
+    "namn": "Skene",
+    "meter": 27700,
+    "inv": 3831
    }
   },
   "novasol-s41959": {
@@ -5446,6 +5852,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 4
+   },
+   "centrum": {
+    "namn": "Oskarshamn",
+    "meter": 39800,
+    "inv": 18817
    }
   },
   "novasol-s44963": {
@@ -5514,6 +5925,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.2
+   },
+   "centrum": {
+    "namn": "Abborrberget",
+    "meter": 8900,
+    "inv": 3146
    }
   },
   "airbnb-7097522": {
@@ -5570,6 +5986,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Skövde",
+    "meter": 9500,
+    "inv": 40422
    }
   },
   "airbnb-628917768398779469": {
@@ -5626,6 +6047,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.3
+   },
+   "centrum": {
+    "namn": "Tibro",
+    "meter": 8600,
+    "inv": 8588
    }
   },
   "airbnb-974604376275229559": {
@@ -5662,9 +6088,10 @@
    ],
    "kravOk": false,
    "bonus": [
-    "bastu"
+    "bastu",
+    "bar"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 0.6,
     "Göteborg": 4.9,
@@ -5684,6 +6111,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.6
+   },
+   "centrum": {
+    "namn": "Västerhaninge",
+    "meter": 3400,
+    "inv": 31941
    }
   },
   "airbnb-873874300794761563": {
@@ -5742,6 +6174,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.3
+   },
+   "centrum": {
+    "namn": "Oskarshamn",
+    "meter": 5500,
+    "inv": 18817
    }
   },
   "airbnb-1001116033083744589": {
@@ -5801,6 +6238,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2.4
+   },
+   "centrum": {
+    "namn": "Bengtsfors",
+    "meter": 11100,
+    "inv": 3102
    }
   },
   "airbnb-620869569409711700": {
@@ -5860,6 +6302,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2
+   },
+   "centrum": {
+    "namn": "Tingsryd",
+    "meter": 20400,
+    "inv": 3164
    }
   },
   "airbnb-1610001624322625426": {
@@ -5917,6 +6364,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 2.4
+   },
+   "centrum": {
+    "namn": "Ockelbo",
+    "meter": 12500,
+    "inv": 2901
    }
   },
   "airbnb-16869623": {
@@ -5974,6 +6426,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2
+   },
+   "centrum": {
+    "namn": "Åseda",
+    "meter": 29300,
+    "inv": 2713
    }
   },
   "airbnb-1158020053485721474": {
@@ -6008,8 +6465,10 @@
     "bara 2 sängar"
    ],
    "kravOk": false,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 3.9,
     "Göteborg": 1.9,
@@ -6030,6 +6489,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.2
+   },
+   "centrum": {
+    "namn": "Skultorp",
+    "meter": 3700,
+    "inv": 3895
    }
   },
   "airbnb-1598796510829450473": {
@@ -6064,8 +6528,10 @@
     "bara 3 sängar"
    ],
    "kravOk": false,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 5.4,
     "Göteborg": 2.8,
@@ -6086,6 +6552,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.2
+   },
+   "centrum": {
+    "namn": "Vinslöv",
+    "meter": 2900,
+    "inv": 4113
    }
   },
   "airbnb-1109980194462841161": {
@@ -6143,6 +6614,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Alvesta",
+    "meter": 17000,
+    "inv": 9172
    }
   },
   "airbnb-1641864315515276837": {
@@ -6200,6 +6676,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 2.1
+   },
+   "centrum": {
+    "namn": "Vingåker",
+    "meter": 9700,
+    "inv": 4514
    }
   },
   "airbnb-1718167550650977215": {
@@ -6256,6 +6737,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Norrtälje",
+    "meter": 17500,
+    "inv": 23606
    }
   },
   "airbnb-1260695785786556001": {
@@ -6312,6 +6798,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.2
+   },
+   "centrum": {
+    "namn": "Ljungby",
+    "meter": 11900,
+    "inv": 16076
    }
   },
   "airbnb-1394625896108717286": {
@@ -6368,6 +6859,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.6
+   },
+   "centrum": {
+    "namn": "Mörrum",
+    "meter": 6000,
+    "inv": 3913
    }
   },
   "airbnb-551829824705919402": {
@@ -6425,6 +6921,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.7
+   },
+   "centrum": {
+    "namn": "Åkersberga",
+    "meter": 9400,
+    "inv": 37714
    }
   },
   "airbnb-647847932186229730": {
@@ -6483,6 +6984,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3
+   },
+   "centrum": {
+    "namn": "Borgholm",
+    "meter": 12200,
+    "inv": 4280
    }
   },
   "airbnb-1782630528369228245": {
@@ -6539,6 +7045,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3
+   },
+   "centrum": {
+    "namn": "Ljungbyholm",
+    "meter": 25700,
+    "inv": 2008
    }
   },
   "airbnb-1167178912853026081": {
@@ -6571,8 +7082,10 @@
    },
    "kravMiss": [],
    "kravOk": true,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 3.6,
     "Göteborg": 1.6,
@@ -6593,6 +7106,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 0.4
+   },
+   "centrum": {
+    "namn": "Mullsjö",
+    "meter": 500,
+    "inv": 5858
    }
   },
   "airbnb-1115890340060452344": {
@@ -6650,6 +7168,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.6
+   },
+   "centrum": {
+    "namn": "Södertälje",
+    "meter": 4500,
+    "inv": 78377
    }
   },
   "airbnb-1775567658285313471": {
@@ -6706,6 +7229,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.3
+   },
+   "centrum": {
+    "namn": "Smålandsstenar",
+    "meter": 23900,
+    "inv": 4504
    }
   },
   "airbnb-1428259166805043594": {
@@ -6763,6 +7291,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.9
+   },
+   "centrum": {
+    "namn": "Örkelljunga",
+    "meter": 12800,
+    "inv": 5507
    }
   },
   "airbnb-36940493": {
@@ -6819,6 +7352,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.9
+   },
+   "centrum": {
+    "namn": "Töreboda",
+    "meter": 20600,
+    "inv": 4731
    }
   },
   "airbnb-743946349368576817": {
@@ -6873,6 +7411,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.7
+   },
+   "centrum": {
+    "namn": "Oskarström",
+    "meter": 21600,
+    "inv": 4116
    }
   },
   "airbnb-978226113591754255": {
@@ -6931,6 +7474,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 0.6
+   },
+   "centrum": {
+    "namn": "Gränna",
+    "meter": 8700,
+    "inv": 2649
    }
   },
   "airbnb-1768208488753324765": {
@@ -6989,6 +7537,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.6
+   },
+   "centrum": {
+    "namn": "Älvängen",
+    "meter": 5200,
+    "inv": 6634
    }
   },
   "airbnb-1676022388951996647": {
@@ -7036,6 +7589,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2.5
+   },
+   "centrum": {
+    "namn": "Hofterup",
+    "meter": 6100,
+    "inv": 4067
    }
   },
   "airbnb-1627527286490162607": {
@@ -7092,6 +7650,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 2.4
+   },
+   "centrum": {
+    "namn": "Borlänge",
+    "meter": 7000,
+    "inv": 44299
    }
   },
   "airbnb-973077403596936280": {
@@ -7149,6 +7712,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 2.1
+   },
+   "centrum": {
+    "namn": "Katrineholm",
+    "meter": 13300,
+    "inv": 23953
    }
   },
   "airbnb-978253468989166000": {
@@ -7209,6 +7777,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3.5
+   },
+   "centrum": {
+    "namn": "Borgholm",
+    "meter": 18300,
+    "inv": 4280
    }
   },
   "airbnb-47151964": {
@@ -7268,6 +7841,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.9
+   },
+   "centrum": {
+    "namn": "Åseda",
+    "meter": 26500,
+    "inv": 2713
    }
   },
   "airbnb-39188613": {
@@ -7324,6 +7902,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.6
+   },
+   "centrum": {
+    "namn": "Borensberg",
+    "meter": 9700,
+    "inv": 3119
    }
   },
   "airbnb-1189280486087798895": {
@@ -7382,6 +7965,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.3
+   },
+   "centrum": {
+    "namn": "Oskarshamn",
+    "meter": 12900,
+    "inv": 18817
    }
   },
   "airbnb-1691402341631020197": {
@@ -7438,6 +8026,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.6
+   },
+   "centrum": {
+    "namn": "Valdemarsvik",
+    "meter": 11900,
+    "inv": 2655
    }
   },
   "airbnb-1718264088391121627": {
@@ -7471,9 +8064,10 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
+    "bar",
     "baddar"
    ],
-   "poang": 1,
+   "poang": 2,
    "vagTimmar": {
     "Stockholm": 1.3,
     "Göteborg": 3.8,
@@ -7494,6 +8088,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.3
+   },
+   "centrum": {
+    "namn": "Oxelösund",
+    "meter": 4000,
+    "inv": 11485
    }
   },
   "airbnb-641772525760517377": {
@@ -7552,6 +8151,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.1
+   },
+   "centrum": {
+    "namn": "Henån",
+    "meter": 8700,
+    "inv": 2394
    }
   },
   "airbnb-1529276187308795639": {
@@ -7608,6 +8212,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.6
+   },
+   "centrum": {
+    "namn": "Tibro",
+    "meter": 13200,
+    "inv": 8588
    }
   },
   "airbnb-1234154013909061136": {
@@ -7665,6 +8274,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.6
+   },
+   "centrum": {
+    "namn": "Karlsborg",
+    "meter": 15200,
+    "inv": 3876
    }
   },
   "airbnb-762776685487135329": {
@@ -7721,6 +8335,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.7
+   },
+   "centrum": {
+    "namn": "Kristinehamn",
+    "meter": 9800,
+    "inv": 18358
    }
   },
   "airbnb-1577023417235857864": {
@@ -7778,6 +8397,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.5
+   },
+   "centrum": {
+    "namn": "Västervik",
+    "meter": 19100,
+    "inv": 21615
    }
   },
   "airbnb-1183126768824066080": {
@@ -7832,6 +8456,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.5
+   },
+   "centrum": {
+    "namn": "Kristinehamn",
+    "meter": 14100,
+    "inv": 18358
    }
   },
   "airbnb-1672594543381345980": {
@@ -7864,8 +8493,10 @@
    },
    "kravMiss": [],
    "kravOk": true,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 0.7,
     "Göteborg": 5.4,
@@ -7886,6 +8517,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.7
+   },
+   "centrum": {
+    "namn": "Vaxholm",
+    "meter": 2800,
+    "inv": 6025
    }
   },
   "airbnb-930901512607872678": {
@@ -7945,6 +8581,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.9
+   },
+   "centrum": {
+    "namn": "Gånghester",
+    "meter": 5600,
+    "inv": 2558
    }
   },
   "airbnb-873910221289552455": {
@@ -8002,6 +8643,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.3
+   },
+   "centrum": {
+    "namn": "Boxholm",
+    "meter": 5600,
+    "inv": 3391
    }
   },
   "airbnb-1795580869988404917": {
@@ -8061,6 +8707,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3.5
+   },
+   "centrum": {
+    "namn": "Borgholm",
+    "meter": 14300,
+    "inv": 4280
    }
   },
   "airbnb-973902314035047595": {
@@ -8118,6 +8769,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.3
+   },
+   "centrum": {
+    "namn": "Arnö",
+    "meter": 4200,
+    "inv": 4804
    }
   },
   "airbnb-1441247599495273701": {
@@ -8152,9 +8808,10 @@
    "kravOk": true,
    "bonus": [
     "bastu",
+    "bar",
     "baddar"
    ],
-   "poang": 3,
+   "poang": 4,
    "vagTimmar": {
     "Stockholm": 1.6,
     "Göteborg": 3.9,
@@ -8175,6 +8832,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.6
+   },
+   "centrum": {
+    "namn": "Köping",
+    "meter": 2600,
+    "inv": 18605
    }
   },
   "airbnb-50447296": {
@@ -8231,6 +8893,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.3
+   },
+   "centrum": {
+    "namn": "Skövde",
+    "meter": 11800,
+    "inv": 40422
    }
   },
   "airbnb-1692711167242759269": {
@@ -8288,6 +8955,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 4.8
+   },
+   "centrum": {
+    "namn": "Kopparmora",
+    "meter": 17700,
+    "inv": 2366
    }
   },
   "airbnb-48875486": {
@@ -8346,6 +9018,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.5
+   },
+   "centrum": {
+    "namn": "Olofström",
+    "meter": 8000,
+    "inv": 7628
    }
   },
   "airbnb-1531586203017182202": {
@@ -8394,7 +9071,12 @@
     "text": "Städavgift ingår i totalpriset"
    },
    "maxGaster": 6,
-   "bubbelpoolKollad": "2026-11-27"
+   "bubbelpoolKollad": "2026-11-27",
+   "centrum": {
+    "namn": "Kopparmora",
+    "meter": 16600,
+    "inv": 2366
+   }
   },
   "airbnb-1678806314369982480": {
    "id": "airbnb-1678806314369982480",
@@ -8450,6 +9132,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2.7
+   },
+   "centrum": {
+    "namn": "Strömstad",
+    "meter": 18100,
+    "inv": 7836
    }
   },
   "airbnb-1750638509995546408": {
@@ -8507,6 +9194,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 0.6
+   },
+   "centrum": {
+    "namn": "Gränna",
+    "meter": 10000,
+    "inv": 2649
    }
   },
   "airbnb-861530974032518655": {
@@ -8565,6 +9257,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.1
+   },
+   "centrum": {
+    "namn": "Laxå",
+    "meter": 18500,
+    "inv": 3161
    }
   },
   "airbnb-979368984689812867": {
@@ -8623,6 +9320,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.2
+   },
+   "centrum": {
+    "namn": "Abborrberget",
+    "meter": 7900,
+    "inv": 3146
    }
   },
   "airbnb-807996906380907850": {
@@ -8680,6 +9382,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.9
+   },
+   "centrum": {
+    "namn": "Karlstad",
+    "meter": 11300,
+    "inv": 69615
    }
   },
   "airbnb-42018612": {
@@ -8736,6 +9443,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 2.6
+   },
+   "centrum": {
+    "namn": "Falun",
+    "meter": 6000,
+    "inv": 39939
    }
   },
   "airbnb-1564312783181761312": {
@@ -8771,8 +9483,10 @@
     "bara 1 säng"
    ],
    "kravOk": false,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 5.3,
     "Göteborg": 0.6,
@@ -8793,6 +9507,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.6
+   },
+   "centrum": {
+    "namn": "Åsa",
+    "meter": 1700,
+    "inv": 6102
    }
   },
   "airbnb-1669629720515200327": {
@@ -8850,6 +9569,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 2
+   },
+   "centrum": {
+    "namn": "Norberg",
+    "meter": 6100,
+    "inv": 4387
    }
   },
   "airbnb-1054850566806394236": {
@@ -8907,6 +9631,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Norrtälje",
+    "meter": 18300,
+    "inv": 23606
    }
   },
   "airbnb-1238907785759651945": {
@@ -8966,6 +9695,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.3
+   },
+   "centrum": {
+    "namn": "Emmaboda",
+    "meter": 7400,
+    "inv": 4788
    }
   },
   "airbnb-1674599895020450363": {
@@ -9022,6 +9756,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2
+   },
+   "centrum": {
+    "namn": "Örkelljunga",
+    "meter": 9400,
+    "inv": 5507
    }
   },
   "airbnb-1809559312993867586": {
@@ -9078,6 +9817,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.6
+   },
+   "centrum": {
+    "namn": "Älvängen",
+    "meter": 5100,
+    "inv": 6634
    }
   },
   "airbnb-1657041027871994786": {
@@ -9125,6 +9869,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3.1
+   },
+   "centrum": {
+    "namn": "Jämjö",
+    "meter": 6000,
+    "inv": 2674
    }
   },
   "airbnb-890629336864423761": {
@@ -9181,6 +9930,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.3
+   },
+   "centrum": {
+    "namn": "Vänersborg",
+    "meter": 11700,
+    "inv": 24731
    }
   },
   "airbnb-51115204": {
@@ -9216,9 +9970,10 @@
    ],
    "kravOk": false,
    "bonus": [
+    "bar",
     "baddar"
    ],
-   "poang": 1,
+   "poang": 2,
    "vagTimmar": {
     "Stockholm": 0.7,
     "Göteborg": 4.6,
@@ -9239,6 +9994,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.7
+   },
+   "centrum": {
+    "namn": "Pershagen",
+    "meter": 3300,
+    "inv": 2242
    }
   },
   "airbnb-34765370": {
@@ -9275,9 +10035,10 @@
    "kravOk": false,
    "bonus": [
     "bastu",
+    "bar",
     "baddar"
    ],
-   "poang": 3,
+   "poang": 4,
    "vagTimmar": {
     "Stockholm": 5.4,
     "Göteborg": 2.7,
@@ -9298,6 +10059,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.2
+   },
+   "centrum": {
+    "namn": "Vinslöv",
+    "meter": 3500,
+    "inv": 4113
    }
   },
   "airbnb-1617457260950152759": {
@@ -9354,6 +10120,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3
+   },
+   "centrum": {
+    "namn": "Ljungbyholm",
+    "meter": 27000,
+    "inv": 2008
    }
   },
   "airbnb-1689169959648002234": {
@@ -9412,6 +10183,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3
+   },
+   "centrum": {
+    "namn": "Borgholm",
+    "meter": 14200,
+    "inv": 4280
    }
   },
   "airbnb-1702880839230288836": {
@@ -9469,6 +10245,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.7
+   },
+   "centrum": {
+    "namn": "Rimbo",
+    "meter": 10000,
+    "inv": 5346
    }
   },
   "airbnb-782635278803886004": {
@@ -9525,6 +10306,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1
+   },
+   "centrum": {
+    "namn": "Norrtälje",
+    "meter": 11200,
+    "inv": 23606
    }
   },
   "airbnb-22128475": {
@@ -9582,6 +10368,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 0.3
+   },
+   "centrum": {
+    "namn": "Jönköping",
+    "meter": 9500,
+    "inv": 103032
    }
   },
   "airbnb-1809539124067959999": {
@@ -9638,6 +10429,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.6
+   },
+   "centrum": {
+    "namn": "Ösmo",
+    "meter": 5100,
+    "inv": 3988
    }
   },
   "airbnb-18048288": {
@@ -9694,6 +10490,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.9
+   },
+   "centrum": {
+    "namn": "Sjuntorp",
+    "meter": 17900,
+    "inv": 2218
    }
   },
   "airbnb-33121129": {
@@ -9752,6 +10553,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.6
+   },
+   "centrum": {
+    "namn": "Kristinehamn",
+    "meter": 12500,
+    "inv": 18358
    }
   },
   "airbnb-1327739980515844100": {
@@ -9808,6 +10614,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.1
+   },
+   "centrum": {
+    "namn": "Norrtälje",
+    "meter": 13200,
+    "inv": 23606
    }
   },
   "airbnb-664485311209341916": {
@@ -9843,9 +10654,10 @@
    "kravOk": true,
    "bonus": [
     "bastu",
+    "bar",
     "baddar"
    ],
-   "poang": 3,
+   "poang": 4,
    "vagTimmar": {
     "Stockholm": 1.4,
     "Göteborg": 4.2,
@@ -9865,6 +10677,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Kvicksund",
+    "meter": 200,
+    "inv": 2282
    }
   },
   "airbnb-1731029949252754934": {
@@ -9899,9 +10716,10 @@
    "kravOk": true,
    "bonus": [
     "bastu",
+    "bar",
     "baddar"
    ],
-   "poang": 3,
+   "poang": 4,
    "vagTimmar": {
     "Stockholm": 4.6,
     "Göteborg": 2.9,
@@ -9922,6 +10740,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2.9
+   },
+   "centrum": {
+    "namn": "Årjäng",
+    "meter": 3900,
+    "inv": 3328
    }
   },
   "airbnb-53945395": {
@@ -9976,6 +10799,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.8
+   },
+   "centrum": {
+    "namn": "Rättarboda",
+    "meter": 4300,
+    "inv": 2433
    }
   },
   "airbnb-1704158792835665953": {
@@ -10009,9 +10837,10 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
+    "bar",
     "baddar"
    ],
-   "poang": 1,
+   "poang": 2,
    "vagTimmar": {
     "Stockholm": 4.5,
     "Göteborg": 0.5,
@@ -10032,6 +10861,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.5
+   },
+   "centrum": {
+    "namn": "Bollebygd",
+    "meter": 1900,
+    "inv": 4670
    }
   },
   "airbnb-18852942": {
@@ -10090,6 +10924,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.1
+   },
+   "centrum": {
+    "namn": "Gnosjö",
+    "meter": 9300,
+    "inv": 4251
    }
   },
   "airbnb-1499054379470847474": {
@@ -10147,6 +10986,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 2.2
+   },
+   "centrum": {
+    "namn": "Fagersta",
+    "meter": 11100,
+    "inv": 11771
    }
   },
   "airbnb-36660306": {
@@ -10204,6 +11048,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2
+   },
+   "centrum": {
+    "namn": "Örkelljunga",
+    "meter": 9800,
+    "inv": 5507
    }
   },
   "airbnb-1689121563249546450": {
@@ -10260,6 +11109,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.2
+   },
+   "centrum": {
+    "namn": "Vimmerby",
+    "meter": 20400,
+    "inv": 8176
    }
   },
   "airbnb-1073744348782321251": {
@@ -10316,6 +11170,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1
+   },
+   "centrum": {
+    "namn": "Tvååker",
+    "meter": 4800,
+    "inv": 3265
    }
   },
   "airbnb-16707234": {
@@ -10350,9 +11209,10 @@
    "kravOk": true,
    "bonus": [
     "bastu",
+    "bar",
     "baddar"
    ],
-   "poang": 3,
+   "poang": 4,
    "vagTimmar": {
     "Stockholm": 4.9,
     "Göteborg": 0.4,
@@ -10373,6 +11233,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.4
+   },
+   "centrum": {
+    "namn": "Floda",
+    "meter": 2600,
+    "inv": 8021
    }
   },
   "airbnb-1073601887207911481": {
@@ -10429,6 +11294,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1
+   },
+   "centrum": {
+    "namn": "Tvååker",
+    "meter": 4900,
+    "inv": 3265
    }
   },
   "airbnb-1731453532223598736": {
@@ -10488,6 +11358,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.8
+   },
+   "centrum": {
+    "namn": "Fritsla",
+    "meter": 4600,
+    "inv": 2346
    }
   },
   "airbnb-1188807179686541264": {
@@ -10544,6 +11419,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.9
+   },
+   "centrum": {
+    "namn": "Tvååker",
+    "meter": 4400,
+    "inv": 3265
    }
   },
   "airbnb-796906874771354284": {
@@ -10577,9 +11457,10 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
-    "bastu"
+    "bastu",
+    "bar"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 3.3,
     "Göteborg": 2.1,
@@ -10600,6 +11481,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.6
+   },
+   "centrum": {
+    "namn": "Mariestad",
+    "meter": 700,
+    "inv": 16750
    }
   },
   "airbnb-1337759293163642860": {
@@ -10656,6 +11542,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.1
+   },
+   "centrum": {
+    "namn": "Veddige",
+    "meter": 14000,
+    "inv": 2284
    }
   },
   "airbnb-50751682": {
@@ -10713,6 +11604,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Ljungby",
+    "meter": 16500,
+    "inv": 16076
    }
   },
   "airbnb-1636821847676302356": {
@@ -10747,8 +11643,10 @@
     "bara 3 sängar"
    ],
    "kravOk": false,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 4.3,
     "Göteborg": 4,
@@ -10769,6 +11667,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.4
+   },
+   "centrum": {
+    "namn": "Blomstermåla",
+    "meter": 1500,
+    "inv": 2249
    }
   },
   "airbnb-1720249330181952297": {
@@ -10825,6 +11728,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.8
+   },
+   "centrum": {
+    "namn": "Rimbo",
+    "meter": 4300,
+    "inv": 5346
    }
   },
   "airbnb-44087375": {
@@ -10858,9 +11766,10 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
+    "bar",
     "baddar"
    ],
-   "poang": 1,
+   "poang": 2,
    "vagTimmar": {
     "Stockholm": 5.8,
     "Göteborg": 1.5,
@@ -10881,6 +11790,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.5
+   },
+   "centrum": {
+    "namn": "Lysekil",
+    "meter": 2900,
+    "inv": 7340
    }
   },
   "airbnb-798276785912191707": {
@@ -10937,6 +11851,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.1
+   },
+   "centrum": {
+    "namn": "Gnesta",
+    "meter": 7600,
+    "inv": 6472
    }
   },
   "airbnb-1435447450818961433": {
@@ -10993,6 +11912,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.6
+   },
+   "centrum": {
+    "namn": "Tanumshede",
+    "meter": 8700,
+    "inv": 2012
    }
   },
   "airbnb-1382406508959444067": {
@@ -11049,6 +11973,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.9
+   },
+   "centrum": {
+    "namn": "Munka-Ljungby",
+    "meter": 7100,
+    "inv": 3687
    }
   },
   "airbnb-26273797": {
@@ -11108,6 +12037,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.7
+   },
+   "centrum": {
+    "namn": "Köping",
+    "meter": 4500,
+    "inv": 18605
    }
   },
   "airbnb-1494803812281744533": {
@@ -11164,6 +12098,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.1
+   },
+   "centrum": {
+    "namn": "Lysekil",
+    "meter": 8600,
+    "inv": 7340
    }
   },
   "airbnb-1399784255415576557": {
@@ -11220,6 +12159,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.5
+   },
+   "centrum": {
+    "namn": "Olofström",
+    "meter": 7700,
+    "inv": 7628
    }
   },
   "airbnb-15954455": {
@@ -11278,6 +12222,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.9
+   },
+   "centrum": {
+    "namn": "Nättraby",
+    "meter": 4600,
+    "inv": 3338
    }
   },
   "airbnb-691748659062082392": {
@@ -11337,6 +12286,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.2
+   },
+   "centrum": {
+    "namn": "Skrea",
+    "meter": 5700,
+    "inv": 2129
    }
   },
   "airbnb-1196900987492321580": {
@@ -11393,6 +12347,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.3
+   },
+   "centrum": {
+    "namn": "Arnö",
+    "meter": 4500,
+    "inv": 4804
    }
   },
   "airbnb-47445979": {
@@ -11426,10 +12385,11 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
+    "bar",
     "baddar",
     "sovrum"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 5.3,
     "Göteborg": 2.4,
@@ -11450,6 +12410,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.1
+   },
+   "centrum": {
+    "namn": "Perstorp",
+    "meter": 3000,
+    "inv": 5972
    }
   },
   "airbnb-15108336": {
@@ -11506,6 +12471,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.4
+   },
+   "centrum": {
+    "namn": "Lerum",
+    "meter": 7400,
+    "inv": 28789
    }
   },
   "airbnb-1341410323263941086": {
@@ -11562,6 +12532,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.9
+   },
+   "centrum": {
+    "namn": "Osby",
+    "meter": 7800,
+    "inv": 7754
    }
   },
   "airbnb-725113911983067876": {
@@ -11595,9 +12570,10 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
+    "bar",
     "baddar"
    ],
-   "poang": 1,
+   "poang": 2,
    "vagTimmar": {
     "Stockholm": 0.4,
     "Göteborg": 5,
@@ -11618,6 +12594,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.4
+   },
+   "centrum": {
+    "namn": "Vendelsö",
+    "meter": 2400,
+    "inv": 3740
    }
   },
   "airbnb-1278874097744116601": {
@@ -11674,6 +12655,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.2
+   },
+   "centrum": {
+    "namn": "Tvååker",
+    "meter": 17700,
+    "inv": 3265
    }
   },
   "airbnb-950835964677360749": {
@@ -11731,6 +12717,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.7
+   },
+   "centrum": {
+    "namn": "Kopparmora",
+    "meter": 4900,
+    "inv": 2366
    }
   },
   "airbnb-20228599": {
@@ -11787,6 +12778,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Ljungby",
+    "meter": 24600,
+    "inv": 16076
    }
   },
   "airbnb-37041321": {
@@ -11844,6 +12840,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.7
+   },
+   "centrum": {
+    "namn": "Åkersberga",
+    "meter": 9500,
+    "inv": 37714
    }
   },
   "airbnb-45159802": {
@@ -11878,8 +12879,10 @@
     "bara 1 säng"
    ],
    "kravOk": false,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 5.1,
     "Göteborg": 0.3,
@@ -11900,6 +12903,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.3
+   },
+   "centrum": {
+    "namn": "Askim",
+    "meter": 2800,
+    "inv": 10177
    }
   },
   "airbnb-1607368942338148709": {
@@ -11959,6 +12967,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 4.1
+   },
+   "centrum": {
+    "namn": "Lerberget",
+    "meter": 72100,
+    "inv": 2753
    }
   },
   "airbnb-1175384141295235231": {
@@ -12015,6 +13028,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1
+   },
+   "centrum": {
+    "namn": "Veddige",
+    "meter": 9000,
+    "inv": 2284
    }
   },
   "airbnb-1217384601257028300": {
@@ -12049,9 +13067,10 @@
    "kravOk": true,
    "bonus": [
     "bastu",
+    "bar",
     "baddar"
    ],
-   "poang": 3,
+   "poang": 4,
    "vagTimmar": {
     "Stockholm": 4.8,
     "Göteborg": 1.8,
@@ -12072,6 +13091,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.8
+   },
+   "centrum": {
+    "namn": "Mellerud",
+    "meter": 3900,
+    "inv": 3974
    }
   },
   "airbnb-1338512412786512659": {
@@ -12128,6 +13152,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.5
+   },
+   "centrum": {
+    "namn": "Arnö",
+    "meter": 17800,
+    "inv": 4804
    }
   },
   "airbnb-1736776010086930658": {
@@ -12185,6 +13214,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.5
+   },
+   "centrum": {
+    "namn": "Tanumshede",
+    "meter": 9700,
+    "inv": 2012
    }
   },
   "airbnb-23136717": {
@@ -12242,6 +13276,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 0.6
+   },
+   "centrum": {
+    "namn": "Mullsjö",
+    "meter": 11000,
+    "inv": 5858
    }
   },
   "airbnb-1322299349333906504": {
@@ -12275,9 +13314,10 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
+    "bar",
     "baddar"
    ],
-   "poang": 1,
+   "poang": 2,
    "vagTimmar": {
     "Stockholm": 5.5,
     "Göteborg": 4,
@@ -12298,6 +13338,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.8
+   },
+   "centrum": {
+    "namn": "Karlskrona",
+    "meter": 1500,
+    "inv": 36423
    }
   },
   "airbnb-1195577588920279275": {
@@ -12355,6 +13400,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3.1
+   },
+   "centrum": {
+    "namn": "Kristinehamn",
+    "meter": 9100,
+    "inv": 18358
    }
   },
   "airbnb-1673405405702245946": {
@@ -12411,6 +13461,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.6
+   },
+   "centrum": {
+    "namn": "Floda",
+    "meter": 5200,
+    "inv": 8021
    }
   },
   "airbnb-1413849212942965913": {
@@ -12444,9 +13499,10 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
+    "bar",
     "baddar"
    ],
-   "poang": 1,
+   "poang": 2,
    "vagTimmar": {
     "Stockholm": 2.2,
     "Göteborg": 2.9,
@@ -12467,6 +13523,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Ekängen",
+    "meter": 300,
+    "inv": 2906
    }
   },
   "airbnb-1692201949691498004": {
@@ -12523,6 +13584,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.5
+   },
+   "centrum": {
+    "namn": "Ljungby",
+    "meter": 18700,
+    "inv": 16076
    }
   },
   "airbnb-1632799509752480520": {
@@ -12581,6 +13647,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 3.1
+   },
+   "centrum": {
+    "namn": "Karlstad",
+    "meter": 5200,
+    "inv": 69615
    }
   },
   "airbnb-13248054": {
@@ -12615,8 +13686,10 @@
     "bara 3 sängar"
    ],
    "kravOk": false,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 5.6,
     "Göteborg": 0.8,
@@ -12637,6 +13710,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.8
+   },
+   "centrum": {
+    "namn": "Svanesund",
+    "meter": 700,
+    "inv": 2014
    }
   },
   "airbnb-901463890794829169": {
@@ -12691,6 +13769,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.9
+   },
+   "centrum": {
+    "namn": "Färjestaden",
+    "meter": 6200,
+    "inv": 6674
    }
   },
   "airbnb-577134305097471344": {
@@ -12748,6 +13831,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.6
+   },
+   "centrum": {
+    "namn": "Karlsborg",
+    "meter": 15200,
+    "inv": 3876
    }
   },
   "airbnb-544123902532983591": {
@@ -12804,6 +13892,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.3
+   },
+   "centrum": {
+    "namn": "Fittja",
+    "meter": 5500,
+    "inv": 2195
    }
   },
   "airbnb-43727980": {
@@ -12860,6 +13953,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.9
+   },
+   "centrum": {
+    "namn": "Rimbo",
+    "meter": 8500,
+    "inv": 5346
    }
   },
   "airbnb-1359521601502624927": {
@@ -12893,10 +13991,11 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
+    "bar",
     "baddar",
     "sovrum"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 4.8,
     "Göteborg": 0.2,
@@ -12917,6 +14016,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.2
+   },
+   "centrum": {
+    "namn": "Mölnlycke",
+    "meter": 1600,
+    "inv": 25172
    }
   },
   "airbnb-1120424450511511838": {
@@ -12972,6 +14076,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Hallstavik",
+    "meter": 13600,
+    "inv": 4598
    }
   },
   "airbnb-1153005124502249158": {
@@ -13028,6 +14137,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Tanumshede",
+    "meter": 13400,
+    "inv": 2012
    }
   },
   "airbnb-606516074557058211": {
@@ -13085,6 +14199,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Ljungby",
+    "meter": 15900,
+    "inv": 16076
    }
   },
   "airbnb-1163513596176309997": {
@@ -13141,6 +14260,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.6
+   },
+   "centrum": {
+    "namn": "Hallstavik",
+    "meter": 9100,
+    "inv": 4598
    }
   },
   "airbnb-1391817202577689166": {
@@ -13188,6 +14312,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.6
+   },
+   "centrum": {
+    "namn": "Höör",
+    "meter": 6000,
+    "inv": 14004
    }
   },
   "airbnb-1074493320608254847": {
@@ -13233,6 +14362,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.8
+   },
+   "centrum": {
+    "namn": "Åhus",
+    "meter": 18800,
+    "inv": 10877
    }
   },
   "airbnb-1447515865265079457": {
@@ -13280,6 +14414,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 2.5
+   },
+   "centrum": {
+    "namn": "Söderhamn",
+    "meter": 16000,
+    "inv": 12038
    }
   },
   "airbnb-43638121": {
@@ -13339,6 +14478,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3.1
+   },
+   "centrum": {
+    "namn": "Borgholm",
+    "meter": 5500,
+    "inv": 4280
    }
   },
   "airbnb-1827446364330064649": {
@@ -13372,9 +14516,10 @@
    "kravOk": true,
    "bonus": [
     "bastu",
+    "bar",
     "baddar"
    ],
-   "poang": 3,
+   "poang": 4,
    "vagTimmar": {
     "Stockholm": 5.1,
     "Göteborg": 0.3,
@@ -13395,6 +14540,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.3
+   },
+   "centrum": {
+    "namn": "Andalen",
+    "meter": 1000,
+    "inv": 2188
    }
   },
   "airbnb-1176092746112877979": {
@@ -13451,6 +14601,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.9
+   },
+   "centrum": {
+    "namn": "Båstad",
+    "meter": 8300,
+    "inv": 7073
    }
   },
   "airbnb-1781192043978642530": {
@@ -13506,6 +14661,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.3
+   },
+   "centrum": {
+    "namn": "Ljungby",
+    "meter": 18900,
+    "inv": 16076
    }
   },
   "airbnb-34293667": {
@@ -13560,6 +14720,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2.2
+   },
+   "centrum": {
+    "namn": "Jonstorp",
+    "meter": 5500,
+    "inv": 2203
    }
   },
   "airbnb-38144740": {
@@ -13618,6 +14783,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 0.9
+   },
+   "centrum": {
+    "namn": "Ulricehamn",
+    "meter": 13700,
+    "inv": 11794
    }
   },
   "airbnb-1184745775830792139": {
@@ -13663,6 +14833,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 2.5
+   },
+   "centrum": {
+    "namn": "Söderhamn",
+    "meter": 16100,
+    "inv": 12038
    }
   },
   "airbnb-1023180717698313002": {
@@ -13720,6 +14895,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.8
+   },
+   "centrum": {
+    "namn": "Alingsås",
+    "meter": 10000,
+    "inv": 27895
    }
   },
   "airbnb-1740429086390120848": {
@@ -13776,6 +14956,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.9
+   },
+   "centrum": {
+    "namn": "Skärhamn",
+    "meter": 7600,
+    "inv": 3725
    }
   },
   "airbnb-914375140537654174": {
@@ -13812,9 +14997,10 @@
    ],
    "kravOk": false,
    "bonus": [
-    "bastu"
+    "bastu",
+    "bar"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 1.5,
     "Göteborg": 4,
@@ -13834,6 +15020,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.5
+   },
+   "centrum": {
+    "namn": "Kungsör",
+    "meter": 1700,
+    "inv": 6108
    }
   },
   "airbnb-622395908894180394": {
@@ -13869,9 +15060,10 @@
    "kravOk": true,
    "bonus": [
     "bastu",
+    "bar",
     "baddar"
    ],
-   "poang": 3,
+   "poang": 4,
    "vagTimmar": {
     "Stockholm": 5.2,
     "Göteborg": 0.5,
@@ -13891,6 +15083,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.5
+   },
+   "centrum": {
+    "namn": "Vallda",
+    "meter": 1200,
+    "inv": 3981
    }
   },
   "airbnb-1637542642967096824": {
@@ -13937,6 +15134,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 3.3
+   },
+   "centrum": {
+    "namn": "Årjäng",
+    "meter": 21500,
+    "inv": 3328
    }
   },
   "airbnb-37287070": {
@@ -13993,6 +15195,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2
+   },
+   "centrum": {
+    "namn": "Förslöv",
+    "meter": 5000,
+    "inv": 2484
    }
   },
   "airbnb-1689307343237845394": {
@@ -14049,6 +15256,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.3
+   },
+   "centrum": {
+    "namn": "Oskarshamn",
+    "meter": 5800,
+    "inv": 18817
    }
   },
   "airbnb-1795636225869779550": {
@@ -14106,6 +15318,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 4
+   },
+   "centrum": {
+    "namn": "Lerberget",
+    "meter": 47500,
+    "inv": 2753
    }
   },
   "airbnb-1690333045443019994": {
@@ -14140,8 +15357,10 @@
     "bara 3 sängar"
    ],
    "kravOk": false,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 1.4,
     "Göteborg": 5.9,
@@ -14162,6 +15381,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Hallstavik",
+    "meter": 2200,
+    "inv": 4598
    }
   },
   "airbnb-676635861585446210": {
@@ -14219,6 +15443,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Ljungby",
+    "meter": 16300,
+    "inv": 16076
    }
   },
   "airbnb-1435623671820988220": {
@@ -14275,6 +15504,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.9
+   },
+   "centrum": {
+    "namn": "Örkelljunga",
+    "meter": 8000,
+    "inv": 5507
    }
   },
   "airbnb-1041341168632710404": {
@@ -14331,6 +15565,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.6
+   },
+   "centrum": {
+    "namn": "Linghem",
+    "meter": 11400,
+    "inv": 3155
    }
   },
   "airbnb-973831769597989156": {
@@ -14387,6 +15626,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 2
+   },
+   "centrum": {
+    "namn": "Sandviken",
+    "meter": 6300,
+    "inv": 24827
    }
   },
   "airbnb-1234614695620221886": {
@@ -14420,10 +15664,11 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
+    "bar",
     "baddar",
     "sovrum"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 5.5,
     "Göteborg": 1.2,
@@ -14444,6 +15689,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.2
+   },
+   "centrum": {
+    "namn": "Skrea",
+    "meter": 2100,
+    "inv": 2129
    }
   },
   "airbnb-1216626066521353127": {
@@ -14501,6 +15751,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.2
+   },
+   "centrum": {
+    "namn": "Skärhamn",
+    "meter": 11000,
+    "inv": 3725
    }
   },
   "airbnb-14719628": {
@@ -14559,6 +15814,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1
+   },
+   "centrum": {
+    "namn": "Veddige",
+    "meter": 8900,
+    "inv": 2284
    }
   },
   "airbnb-1800176363817200845": {
@@ -14614,6 +15874,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.5
+   },
+   "centrum": {
+    "namn": "Hyltebruk",
+    "meter": 22300,
+    "inv": 3929
    }
   },
   "airbnb-706329284578779342": {
@@ -14672,6 +15937,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2.1
+   },
+   "centrum": {
+    "namn": "Strömstad",
+    "meter": 37000,
+    "inv": 7836
    }
   },
   "airbnb-599768169399025189": {
@@ -14705,9 +15975,10 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
+    "bar",
     "baddar"
    ],
-   "poang": 1,
+   "poang": 2,
    "vagTimmar": {
     "Stockholm": 0.5,
     "Göteborg": 5.2,
@@ -14728,6 +15999,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.5
+   },
+   "centrum": {
+    "namn": "Strömma",
+    "meter": 3900,
+    "inv": 2737
    }
   },
   "airbnb-1713082485499071491": {
@@ -14784,6 +16060,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.2
+   },
+   "centrum": {
+    "namn": "Ljungbyhed",
+    "meter": 4100,
+    "inv": 2167
    }
   },
   "airbnb-16928439": {
@@ -14840,6 +16121,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.6
+   },
+   "centrum": {
+    "namn": "Krokek",
+    "meter": 20600,
+    "inv": 5125
    }
   },
   "airbnb-906208214355550463": {
@@ -14874,8 +16160,10 @@
     "ingen bubbelpool"
    ],
    "kravOk": false,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 5.8,
     "Göteborg": 1.5,
@@ -14896,6 +16184,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.5
+   },
+   "centrum": {
+    "namn": "Kungshamn",
+    "meter": 2100,
+    "inv": 4866
    }
   },
   "airbnb-37197384": {
@@ -14954,6 +16247,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 0.8
+   },
+   "centrum": {
+    "namn": "Falköping",
+    "meter": 8900,
+    "inv": 17924
    }
   },
   "airbnb-1367247223899761879": {
@@ -15010,6 +16308,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.9
+   },
+   "centrum": {
+    "namn": "Varberg",
+    "meter": 5100,
+    "inv": 38575
    }
   },
   "airbnb-1197180609181038716": {
@@ -15044,9 +16347,10 @@
    "kravOk": true,
    "bonus": [
     "bastu",
+    "bar",
     "baddar"
    ],
-   "poang": 3,
+   "poang": 4,
    "vagTimmar": {
     "Stockholm": 2.1,
     "Göteborg": 3.4,
@@ -15067,6 +16371,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 2.1
+   },
+   "centrum": {
+    "namn": "Lillån",
+    "meter": 2500,
+    "inv": 2050
    }
   },
   "airbnb-846441218514007716": {
@@ -15123,6 +16432,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 0.6
+   },
+   "centrum": {
+    "namn": "Gränna",
+    "meter": 7400,
+    "inv": 2649
    }
   },
   "airbnb-1632547464925535975": {
@@ -15170,6 +16484,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 3
+   },
+   "centrum": {
+    "namn": "Årjäng",
+    "meter": 48700,
+    "inv": 3328
    }
   },
   "airbnb-1681801071513594611": {
@@ -15227,6 +16546,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.6
+   },
+   "centrum": {
+    "namn": "Götene",
+    "meter": 6300,
+    "inv": 5153
    }
   },
   "airbnb-288418": {
@@ -15262,9 +16586,10 @@
    "kravOk": true,
    "bonus": [
     "bastu",
+    "bar",
     "baddar"
    ],
-   "poang": 3,
+   "poang": 4,
    "vagTimmar": {
     "Stockholm": 3.7,
     "Göteborg": 1.7,
@@ -15284,6 +16609,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 0.4
+   },
+   "centrum": {
+    "namn": "Mullsjö",
+    "meter": 2200,
+    "inv": 5858
    }
   },
   "airbnb-43637766": {
@@ -15342,6 +16672,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3.7
+   },
+   "centrum": {
+    "namn": "Oskarshamn",
+    "meter": 35900,
+    "inv": 18817
    }
   },
   "airbnb-838149610998718183": {
@@ -15398,6 +16733,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1
+   },
+   "centrum": {
+    "namn": "Ljungby",
+    "meter": 19200,
+    "inv": 16076
    }
   },
   "airbnb-974612573196634314": {
@@ -15455,6 +16795,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.8
+   },
+   "centrum": {
+    "namn": "Bjärnum",
+    "meter": 7600,
+    "inv": 2762
    }
   },
   "airbnb-38223072": {
@@ -15513,6 +16858,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.3
+   },
+   "centrum": {
+    "namn": "Oskarshamn",
+    "meter": 6400,
+    "inv": 18817
    }
   },
   "airbnb-986858128528704770": {
@@ -15570,6 +16920,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.9
+   },
+   "centrum": {
+    "namn": "Munka-Ljungby",
+    "meter": 7000,
+    "inv": 3687
    }
   },
   "airbnb-1739799674652110940": {
@@ -15626,6 +16981,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Lysekil",
+    "meter": 6800,
+    "inv": 7340
    }
   },
   "airbnb-54222049": {
@@ -15682,6 +17042,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.5
+   },
+   "centrum": {
+    "namn": "Kristianstad",
+    "meter": 5300,
+    "inv": 41198
    }
   },
   "airbnb-834068419958578065": {
@@ -15740,6 +17105,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.4
+   },
+   "centrum": {
+    "namn": "Mörrum",
+    "meter": 6800,
+    "inv": 3913
    }
   },
   "airbnb-1305777569584026626": {
@@ -15773,9 +17143,10 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
+    "bar",
     "baddar"
    ],
-   "poang": 1,
+   "poang": 2,
    "vagTimmar": {
     "Stockholm": 5,
     "Göteborg": 0.2,
@@ -15796,6 +17167,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.2
+   },
+   "centrum": {
+    "namn": "Askim",
+    "meter": 2700,
+    "inv": 10177
    }
   },
   "airbnb-1193285126242243179": {
@@ -15853,6 +17229,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.3
+   },
+   "centrum": {
+    "namn": "Arnö",
+    "meter": 4200,
+    "inv": 4804
    }
   },
   "airbnb-579683070557596182": {
@@ -15911,6 +17292,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.5
+   },
+   "centrum": {
+    "namn": "Kristinehamn",
+    "meter": 23300,
+    "inv": 18358
    }
   },
   "airbnb-1745950683098873551": {
@@ -15946,9 +17332,10 @@
    ],
    "kravOk": false,
    "bonus": [
+    "bar",
     "baddar"
    ],
-   "poang": 1,
+   "poang": 2,
    "vagTimmar": {
     "Stockholm": 0.4,
     "Göteborg": 5.1,
@@ -15969,6 +17356,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.4
+   },
+   "centrum": {
+    "namn": "Odenslunda",
+    "meter": 1400,
+    "inv": 2203
    }
   },
   "airbnb-7442092": {
@@ -16003,8 +17395,10 @@
     "bara 2 sängar"
    ],
    "kravOk": false,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 0.3,
     "Göteborg": 5,
@@ -16025,6 +17419,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.3
+   },
+   "centrum": {
+    "namn": "Kummelnäs",
+    "meter": 2300,
+    "inv": 4869
    }
   },
   "airbnb-1604497306687099696": {
@@ -16079,6 +17478,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2
+   },
+   "centrum": {
+    "namn": "Hovmantorp",
+    "meter": 9700,
+    "inv": 3208
    }
   },
   "airbnb-1735015562016471103": {
@@ -16137,6 +17541,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 3.1
+   },
+   "centrum": {
+    "namn": "Filipstad",
+    "meter": 10600,
+    "inv": 5970
    }
   },
   "airbnb-21379092": {
@@ -16196,6 +17605,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.4
+   },
+   "centrum": {
+    "namn": "Landvetter",
+    "meter": 9200,
+    "inv": 9999
    }
   },
   "airbnb-1747645268778112083": {
@@ -16251,6 +17665,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2.2
+   },
+   "centrum": {
+    "namn": "Strömstad",
+    "meter": 22600,
+    "inv": 7836
    }
   },
   "airbnb-1275383794390439532": {
@@ -16310,6 +17729,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.3
+   },
+   "centrum": {
+    "namn": "Boxholm",
+    "meter": 5700,
+    "inv": 3391
    }
   },
   "airbnb-46573276": {
@@ -16369,6 +17793,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.3
+   },
+   "centrum": {
+    "namn": "Askim",
+    "meter": 4900,
+    "inv": 10177
    }
   },
   "airbnb-49152668": {
@@ -16426,6 +17855,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 0.6
+   },
+   "centrum": {
+    "namn": "Tranemo",
+    "meter": 22300,
+    "inv": 3455
    }
   },
   "airbnb-42614951": {
@@ -16483,6 +17917,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.3
+   },
+   "centrum": {
+    "namn": "Oxelösund",
+    "meter": 7400,
+    "inv": 11485
    }
   },
   "airbnb-1530601772936812170": {
@@ -16538,6 +17977,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2.8
+   },
+   "centrum": {
+    "namn": "Säffle",
+    "meter": 21500,
+    "inv": 8823
    }
   },
   "airbnb-1790685718902922131": {
@@ -16575,9 +18019,10 @@
    "kravOk": false,
    "bonus": [
     "bastu",
+    "bar",
     "baddar"
    ],
-   "poang": 3,
+   "poang": 4,
    "vagTimmar": {
     "Stockholm": 5.1,
     "Göteborg": 4.5,
@@ -16597,6 +18042,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3.2
+   },
+   "centrum": {
+    "namn": "Borgholm",
+    "meter": 700,
+    "inv": 4280
    }
   },
   "airbnb-680313950687358630": {
@@ -16644,6 +18094,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Ljungby",
+    "meter": 16400,
+    "inv": 16076
    }
   },
   "airbnb-1638473181227534626": {
@@ -16681,9 +18136,10 @@
    "kravOk": false,
    "bonus": [
     "bastu",
+    "bar",
     "baddar"
    ],
-   "poang": 3,
+   "poang": 4,
    "vagTimmar": {
     "Stockholm": 2,
     "Göteborg": 3.4,
@@ -16703,6 +18159,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.8
+   },
+   "centrum": {
+    "namn": "Söderköping",
+    "meter": 800,
+    "inv": 7617
    }
   },
   "airbnb-988410208729591434": {
@@ -16759,6 +18220,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.3
+   },
+   "centrum": {
+    "namn": "Tullinge",
+    "meter": 4700,
+    "inv": 5635
    }
   },
   "airbnb-1741256215919285390": {
@@ -16794,8 +18260,10 @@
     "för långt bort (≈ 3.2 h bil)"
    ],
    "kravOk": false,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 5.1,
     "Göteborg": 4.4,
@@ -16816,6 +18284,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3.2
+   },
+   "centrum": {
+    "namn": "Borgholm",
+    "meter": 800,
+    "inv": 4280
    }
   },
   "airbnb-1713337308321046436": {
@@ -16851,8 +18324,10 @@
     "bara 3 sängar"
    ],
    "kravOk": false,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 5.4,
     "Göteborg": 1.1,
@@ -16864,6 +18339,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.1
+   },
+   "centrum": {
+    "namn": "Falkenberg",
+    "meter": 1100,
+    "inv": 29671
    }
   },
   "airbnb-13839768": {
@@ -16897,9 +18377,10 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
+    "bar",
     "baddar"
    ],
-   "poang": 1,
+   "poang": 2,
    "vagTimmar": {
     "Stockholm": 4.9,
     "Göteborg": 0.2,
@@ -16920,6 +18401,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.2
+   },
+   "centrum": {
+    "namn": "Östra Balltorp",
+    "meter": 2700,
+    "inv": 2641
    }
   },
   "airbnb-928766823053974803": {
@@ -16977,6 +18463,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 0.2
+   },
+   "centrum": {
+    "namn": "Tenhult",
+    "meter": 7600,
+    "inv": 3053
    }
   },
   "airbnb-27416328": {
@@ -17012,9 +18503,10 @@
    ],
    "kravOk": false,
    "bonus": [
-    "bastu"
+    "bastu",
+    "bar"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 3.9,
     "Göteborg": 1.2,
@@ -17035,6 +18527,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 0.7
+   },
+   "centrum": {
+    "namn": "Ulricehamn",
+    "meter": 3200,
+    "inv": 11794
    }
   },
   "airbnb-47717157": {
@@ -17070,9 +18567,10 @@
    ],
    "kravOk": false,
    "bonus": [
+    "bar",
     "baddar"
    ],
-   "poang": 1,
+   "poang": 2,
    "vagTimmar": {
     "Stockholm": 5.3,
     "Göteborg": 2.4,
@@ -17093,6 +18591,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.1
+   },
+   "centrum": {
+    "namn": "Perstorp",
+    "meter": 3000,
+    "inv": 5972
    }
   },
   "airbnb-676071471722434038": {
@@ -17131,9 +18634,10 @@
    "kravOk": false,
    "bonus": [
     "bastu",
-    "sjotomt"
+    "sjotomt",
+    "bar"
    ],
-   "poang": 4,
+   "poang": 5,
    "vagTimmar": {
     "Stockholm": 4.6,
     "Göteborg": 0.3,
@@ -17153,6 +18657,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.3
+   },
+   "centrum": {
+    "namn": "Landvetter",
+    "meter": 4000,
+    "inv": 9999
    }
   },
   "airbnb-1279697717568176150": {
@@ -17210,6 +18719,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.4
+   },
+   "centrum": {
+    "namn": "Olofström",
+    "meter": 12300,
+    "inv": 7628
    }
   },
   "airbnb-1172432853185925995": {
@@ -17244,8 +18758,10 @@
     "bara 2 sängar"
    ],
    "kravOk": false,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 1.4,
     "Göteborg": 4.9,
@@ -17266,6 +18782,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Heby",
+    "meter": 1800,
+    "inv": 2962
    }
   },
   "airbnb-1701011597630249234": {
@@ -17324,6 +18845,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2
+   },
+   "centrum": {
+    "namn": "Strömstad",
+    "meter": 28400,
+    "inv": 7836
    }
   },
   "airbnb-1157319950837726858": {
@@ -17368,6 +18894,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.6
+   },
+   "centrum": {
+    "namn": "Höör",
+    "meter": 4300,
+    "inv": 14004
    }
   },
   "airbnb-886972977934879134": {
@@ -17424,6 +18955,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.8
+   },
+   "centrum": {
+    "namn": "Svärtinge",
+    "meter": 5200,
+    "inv": 4772
    }
   },
   "airbnb-977822654975248180": {
@@ -17482,6 +19018,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.7
+   },
+   "centrum": {
+    "namn": "Höviksnäs",
+    "meter": 4100,
+    "inv": 3469
    }
   },
   "airbnb-1748345468306555746": {
@@ -17516,9 +19057,10 @@
    "kravOk": true,
    "bonus": [
     "bastu",
+    "bar",
     "baddar"
    ],
-   "poang": 3,
+   "poang": 4,
    "vagTimmar": {
     "Stockholm": 1.3,
     "Göteborg": 4.4,
@@ -17539,6 +19081,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.3
+   },
+   "centrum": {
+    "namn": "Tillberga",
+    "meter": 3800,
+    "inv": 2191
    }
   },
   "airbnb-781630010028171338": {
@@ -17597,6 +19144,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2.4
+   },
+   "centrum": {
+    "namn": "Billesholm",
+    "meter": 6400,
+    "inv": 2910
    }
   },
   "airbnb-32044643": {
@@ -17632,9 +19184,10 @@
    ],
    "kravOk": false,
    "bonus": [
+    "bar",
     "baddar"
    ],
-   "poang": 1,
+   "poang": 2,
    "vagTimmar": {
     "Stockholm": 3.5,
     "Göteborg": 3.3,
@@ -17655,6 +19208,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 3.3
+   },
+   "centrum": {
+    "namn": "Skoghall",
+    "meter": 4000,
+    "inv": 14610
    }
   },
   "airbnb-1546934461884176038": {
@@ -17711,6 +19269,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.5
+   },
+   "centrum": {
+    "namn": "Tyringe",
+    "meter": 12000,
+    "inv": 4752
    }
   },
   "airbnb-942679261793843920": {
@@ -17745,9 +19308,10 @@
    "kravOk": true,
    "bonus": [
     "bastu",
+    "bar",
     "baddar"
    ],
-   "poang": 3,
+   "poang": 4,
    "vagTimmar": {
     "Stockholm": 2.2,
     "Göteborg": 2.9,
@@ -17768,6 +19332,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Tallboda",
+    "meter": 2300,
+    "inv": 3258
    }
   },
   "airbnb-43206063": {
@@ -17825,6 +19394,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.9
+   },
+   "centrum": {
+    "namn": "Skärhamn",
+    "meter": 4300,
+    "inv": 3725
    }
   },
   "airbnb-51306371": {
@@ -17864,9 +19438,10 @@
    "bonus": [
     "bastu",
     "sjotomt",
+    "bar",
     "baddar"
    ],
-   "poang": 5,
+   "poang": 6,
    "vagTimmar": {
     "Stockholm": 3.9,
     "Göteborg": 1.8,
@@ -17886,6 +19461,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.2
+   },
+   "centrum": {
+    "namn": "Skultorp",
+    "meter": 3100,
+    "inv": 3895
    }
   },
   "airbnb-1286075573137186006": {
@@ -17944,6 +19524,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1
+   },
+   "centrum": {
+    "namn": "Norrtälje",
+    "meter": 11200,
+    "inv": 23606
    }
   },
   "airbnb-634860223246486832": {
@@ -18001,6 +19586,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.5
+   },
+   "centrum": {
+    "namn": "Hyltebruk",
+    "meter": 17600,
+    "inv": 3929
    }
   },
   "airbnb-1466141643731170624": {
@@ -18058,6 +19648,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2
+   },
+   "centrum": {
+    "namn": "Örkelljunga",
+    "meter": 7900,
+    "inv": 5507
    }
   },
   "airbnb-1497732416442487732": {
@@ -18114,6 +19709,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.1
+   },
+   "centrum": {
+    "namn": "Sunnersta",
+    "meter": 4600,
+    "inv": 2917
    }
   },
   "airbnb-1292646235879105997": {
@@ -18170,6 +19770,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3
+   },
+   "centrum": {
+    "namn": "Karlskrona",
+    "meter": 4300,
+    "inv": 36423
    }
   },
   "airbnb-48521826": {
@@ -18203,9 +19808,10 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
+    "bar",
     "baddar"
    ],
-   "poang": 1,
+   "poang": 2,
    "vagTimmar": {
     "Stockholm": 5.3,
     "Göteborg": 2.4,
@@ -18226,6 +19832,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.1
+   },
+   "centrum": {
+    "namn": "Perstorp",
+    "meter": 3000,
+    "inv": 5972
    }
   },
   "airbnb-43021483": {
@@ -18262,9 +19873,10 @@
    ],
    "kravOk": false,
    "bonus": [
-    "bastu"
+    "bastu",
+    "bar"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 5.8,
     "Göteborg": 2.9,
@@ -18276,6 +19888,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.6
+   },
+   "centrum": {
+    "namn": "Höör",
+    "meter": 3300,
+    "inv": 14004
    }
   },
   "airbnb-1495029753990148113": {
@@ -18332,6 +19949,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.6
+   },
+   "centrum": {
+    "namn": "Åseda",
+    "meter": 8100,
+    "inv": 2713
    }
   },
   "airbnb-1321806601130028897": {
@@ -18367,10 +19989,11 @@
    "kravOk": true,
    "bonus": [
     "sjotomt",
+    "bar",
     "baddar",
     "sovrum"
    ],
-   "poang": 4,
+   "poang": 5,
    "vagTimmar": {
     "Stockholm": 1.1,
     "Göteborg": 4.8,
@@ -18391,6 +20014,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.1
+   },
+   "centrum": {
+    "namn": "Stallarholmen",
+    "meter": 2100,
+    "inv": 2141
    }
   },
   "airbnb-1814654250478137527": {
@@ -18446,6 +20074,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.8
+   },
+   "centrum": {
+    "namn": "Örkelljunga",
+    "meter": 10000,
+    "inv": 5507
    }
   },
   "airbnb-53826165": {
@@ -18503,6 +20136,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.1
+   },
+   "centrum": {
+    "namn": "Skene",
+    "meter": 11500,
+    "inv": 3831
    }
   },
   "airbnb-33867747": {
@@ -18560,6 +20198,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.5
+   },
+   "centrum": {
+    "namn": "Höör",
+    "meter": 9300,
+    "inv": 14004
    }
   },
   "airbnb-1598739405240581914": {
@@ -18618,6 +20261,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.4
+   },
+   "centrum": {
+    "namn": "Emmaboda",
+    "meter": 12900,
+    "inv": 4788
    }
   },
   "airbnb-1155886926598727927": {
@@ -18674,6 +20322,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 0.8
+   },
+   "centrum": {
+    "namn": "Gnosjö",
+    "meter": 10100,
+    "inv": 4251
    }
   },
   "airbnb-1292740901169978894": {
@@ -18730,6 +20383,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3
+   },
+   "centrum": {
+    "namn": "Karlskrona",
+    "meter": 4200,
+    "inv": 36423
    }
   },
   "airbnb-53373462": {
@@ -18788,6 +20446,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.9
+   },
+   "centrum": {
+    "namn": "Gånghester",
+    "meter": 10100,
+    "inv": 2558
    }
   },
   "airbnb-1292626294848530092": {
@@ -18844,6 +20507,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3
+   },
+   "centrum": {
+    "namn": "Karlskrona",
+    "meter": 4300,
+    "inv": 36423
    }
   },
   "airbnb-593079500200102161": {
@@ -18900,6 +20568,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 2.4
+   },
+   "centrum": {
+    "namn": "Vingåker",
+    "meter": 11500,
+    "inv": 4514
    }
   },
   "airbnb-1292698664748138069": {
@@ -18957,6 +20630,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3
+   },
+   "centrum": {
+    "namn": "Karlskrona",
+    "meter": 4300,
+    "inv": 36423
    }
   },
   "airbnb-28192509": {
@@ -18992,9 +20670,10 @@
    ],
    "kravOk": false,
    "bonus": [
-    "bastu"
+    "bastu",
+    "bar"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 1.8,
     "Göteborg": 6,
@@ -19015,6 +20694,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.8
+   },
+   "centrum": {
+    "namn": "Gävle",
+    "meter": 400,
+    "inv": 86533
    }
   },
   "airbnb-1793541288250791445": {
@@ -19048,8 +20732,10 @@
     "bara 2 sängar"
    ],
    "kravOk": false,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 0.5,
     "Göteborg": 5.2,
@@ -19070,6 +20756,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.5
+   },
+   "centrum": {
+    "namn": "Gustavsberg",
+    "meter": 2500,
+    "inv": 25034
    }
   },
   "airbnb-1601448296960195757": {
@@ -19105,9 +20796,10 @@
    ],
    "kravOk": false,
    "bonus": [
-    "bastu"
+    "bastu",
+    "bar"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 5.5,
     "Göteborg": 2.1,
@@ -19128,6 +20820,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2.1
+   },
+   "centrum": {
+    "namn": "Jonstorp",
+    "meter": 3300,
+    "inv": 2203
    }
   },
   "airbnb-916600534503670191": {
@@ -19162,10 +20859,11 @@
    "kravOk": true,
    "bonus": [
     "bastu",
+    "bar",
     "baddar",
     "sovrum"
    ],
-   "poang": 4,
+   "poang": 5,
    "vagTimmar": {
     "Stockholm": 5.2,
     "Göteborg": 0.9,
@@ -19186,6 +20884,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.9
+   },
+   "centrum": {
+    "namn": "Herrestad",
+    "meter": 3300,
+    "inv": 2583
    }
   },
   "airbnb-930434846210924696": {
@@ -19240,6 +20943,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.7
+   },
+   "centrum": {
+    "namn": "Laholm",
+    "meter": 10500,
+    "inv": 6861
    }
   },
   "airbnb-1454191101576790562": {
@@ -19300,6 +21008,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 3.2
+   },
+   "centrum": {
+    "namn": "Hallstavik",
+    "meter": 55900,
+    "inv": 4598
    }
   },
   "airbnb-34365431": {
@@ -19336,9 +21049,10 @@
    ],
    "kravOk": false,
    "bonus": [
-    "bastu"
+    "bastu",
+    "bar"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 5.4,
     "Göteborg": 0.8,
@@ -19358,6 +21072,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.8
+   },
+   "centrum": {
+    "namn": "Svanesund",
+    "meter": 2800,
+    "inv": 2014
    }
   },
   "airbnb-1005586139652205091": {
@@ -19391,10 +21110,11 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
+    "bar",
     "baddar",
     "sovrum"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 5.9,
     "Göteborg": 1.6,
@@ -19415,6 +21135,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.6
+   },
+   "centrum": {
+    "namn": "Kungshamn",
+    "meter": 1200,
+    "inv": 4866
    }
   },
   "airbnb-1389252292713734273": {
@@ -19473,6 +21198,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Skogstorp",
+    "meter": 6000,
+    "inv": 2860
    }
   },
   "airbnb-1474753012265315993": {
@@ -19529,6 +21259,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Tranås",
+    "meter": 19700,
+    "inv": 14611
    }
   },
   "airbnb-624978556396662375": {
@@ -19564,10 +21299,11 @@
    ],
    "kravOk": false,
    "bonus": [
+    "bar",
     "baddar",
     "sovrum"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 3.6,
     "Göteborg": 3.2,
@@ -19588,6 +21324,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 3.2
+   },
+   "centrum": {
+    "namn": "Kil",
+    "meter": 2000,
+    "inv": 8381
    }
   },
   "airbnb-1675997175154327698": {
@@ -19623,9 +21364,10 @@
    ],
    "kravOk": false,
    "bonus": [
-    "bastu"
+    "bastu",
+    "bar"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 5.4,
     "Göteborg": 2.7,
@@ -19646,6 +21388,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.2
+   },
+   "centrum": {
+    "namn": "Hässleholm",
+    "meter": 2900,
+    "inv": 19760
    }
   },
   "airbnb-1629160545148092093": {
@@ -19702,6 +21449,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.3
+   },
+   "centrum": {
+    "namn": "Vinslöv",
+    "meter": 6800,
+    "inv": 4113
    }
   },
   "airbnb-906947800195348568": {
@@ -19735,10 +21487,11 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
+    "bar",
     "baddar",
     "sovrum"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 4.7,
     "Göteborg": 0.3,
@@ -19759,6 +21512,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.3
+   },
+   "centrum": {
+    "namn": "Landvetter",
+    "meter": 1300,
+    "inv": 9999
    }
   },
   "airbnb-1662942761969822715": {
@@ -19816,6 +21574,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.7
+   },
+   "centrum": {
+    "namn": "Stenungsund",
+    "meter": 8200,
+    "inv": 14381
    }
   },
   "airbnb-1489625868027504669": {
@@ -19872,6 +21635,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.7
+   },
+   "centrum": {
+    "namn": "Sandared",
+    "meter": 8300,
+    "inv": 3640
    }
   },
   "airbnb-639846288992916561": {
@@ -19928,6 +21696,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.6
+   },
+   "centrum": {
+    "namn": "Strömma",
+    "meter": 4800,
+    "inv": 2737
    }
   },
   "airbnb-1822902477004488267": {
@@ -19983,6 +21756,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2
+   },
+   "centrum": {
+    "namn": "Mariestad",
+    "meter": 15300,
+    "inv": 16750
    }
   },
   "airbnb-683241979045430699": {
@@ -20040,6 +21818,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.1
+   },
+   "centrum": {
+    "namn": "Norrtälje",
+    "meter": 20300,
+    "inv": 23606
    }
   },
   "airbnb-694201288242604035": {
@@ -20097,6 +21880,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.1
+   },
+   "centrum": {
+    "namn": "Jälla",
+    "meter": 18600,
+    "inv": 3116
    }
   },
   "airbnb-1078103112171307716": {
@@ -20155,6 +21943,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.7
+   },
+   "centrum": {
+    "namn": "Töreboda",
+    "meter": 15300,
+    "inv": 4731
    }
   },
   "booking-740749": {
@@ -20209,6 +22002,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.5
+   },
+   "centrum": {
+    "namn": "Fyllinge",
+    "meter": 7000,
+    "inv": 2927
    }
   },
   "booking-5817228": {
@@ -20264,6 +22062,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.2
+   },
+   "centrum": {
+    "namn": "Vänersborg",
+    "meter": 5500,
+    "inv": 24731
    }
   },
   "booking-1916224": {
@@ -20295,9 +22098,10 @@
    ],
    "kravOk": false,
    "bonus": [
+    "bar",
     "baddar"
    ],
-   "poang": 1,
+   "poang": 2,
    "vagTimmar": {
     "Stockholm": 2.8,
     "Göteborg": 3.2,
@@ -20318,6 +22122,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.6
+   },
+   "centrum": {
+    "namn": "Kisa",
+    "meter": 1400,
+    "inv": 3746
    }
   },
   "booking-16818232": {
@@ -20370,6 +22179,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3
+   },
+   "centrum": {
+    "namn": "Borgholm",
+    "meter": 14300,
+    "inv": 4280
    }
   },
   "booking-5910883": {
@@ -20425,6 +22239,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 2.6
+   },
+   "centrum": {
+    "namn": "Smedjebacken",
+    "meter": 18400,
+    "inv": 5190
    }
   },
   "booking-13690852": {
@@ -20455,8 +22274,10 @@
     "bara 2 sängar"
    ],
    "kravOk": false,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 5.4,
     "Göteborg": 2.3,
@@ -20477,6 +22298,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.2
+   },
+   "centrum": {
+    "namn": "Ljungbyhed",
+    "meter": 3300,
+    "inv": 2167
    }
   },
   "booking-10924428": {
@@ -20529,6 +22355,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Ljungby",
+    "meter": 16400,
+    "inv": 16076
    }
   },
   "booking-9053270": {
@@ -20581,6 +22412,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.6
+   },
+   "centrum": {
+    "namn": "Hyltebruk",
+    "meter": 13200,
+    "inv": 3929
    }
   },
   "booking-1947158": {
@@ -20631,6 +22467,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2.1
+   },
+   "centrum": {
+    "namn": "Åmål",
+    "meter": 11900,
+    "inv": 8954
    }
   },
   "booking-17673524": {
@@ -20683,6 +22524,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.6
+   },
+   "centrum": {
+    "namn": "Älmhult",
+    "meter": 10800,
+    "inv": 11053
    }
   },
   "booking-12249330": {
@@ -20712,10 +22558,11 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
+    "bar",
     "baddar",
     "sovrum"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 5.8,
     "Göteborg": 3.2,
@@ -20736,6 +22583,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.6
+   },
+   "centrum": {
+    "namn": "Bromölla",
+    "meter": 600,
+    "inv": 7905
    }
   },
   "booking-7534680": {
@@ -20789,6 +22641,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1
+   },
+   "centrum": {
+    "namn": "Trosa",
+    "meter": 7900,
+    "inv": 7540
    }
   },
   "booking-11504932": {
@@ -20842,6 +22699,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2
+   },
+   "centrum": {
+    "namn": "Söderköping",
+    "meter": 8500,
+    "inv": 7617
    }
   },
   "booking-1017126": {
@@ -20874,9 +22736,10 @@
    ],
    "kravOk": false,
    "bonus": [
-    "bastu"
+    "bastu",
+    "bar"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 4.1,
     "Göteborg": 1.6,
@@ -20897,6 +22760,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.6
+   },
+   "centrum": {
+    "namn": "Lidköping",
+    "meter": 1800,
+    "inv": 23585
    }
   },
   "booking-6188179": {
@@ -20949,6 +22817,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.1
+   },
+   "centrum": {
+    "namn": "Olofström",
+    "meter": 19800,
+    "inv": 7628
    }
   },
   "booking-12084337": {
@@ -20981,9 +22854,10 @@
    ],
    "kravOk": false,
    "bonus": [
-    "bastu"
+    "bastu",
+    "bar"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 0.6,
     "Göteborg": 4.9,
@@ -21003,6 +22877,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.6
+   },
+   "centrum": {
+    "namn": "Västerhaninge",
+    "meter": 3400,
+    "inv": 31941
    }
   },
   "booking-4448197": {
@@ -21057,6 +22936,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.2
+   },
+   "centrum": {
+    "namn": "Vimmerby",
+    "meter": 20400,
+    "inv": 8176
    }
   },
   "booking-13903436": {
@@ -21088,9 +22972,10 @@
    "kravOk": true,
    "bonus": [
     "bastu",
+    "bar",
     "baddar"
    ],
-   "poang": 3,
+   "poang": 4,
    "vagTimmar": {
     "Stockholm": 5.2,
     "Göteborg": 0.5,
@@ -21110,6 +22995,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.5
+   },
+   "centrum": {
+    "namn": "Vallda",
+    "meter": 1200,
+    "inv": 3981
    }
   },
   "booking-9851077": {
@@ -21164,6 +23054,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.1
+   },
+   "centrum": {
+    "namn": "Laxå",
+    "meter": 18500,
+    "inv": 3161
    }
   },
   "booking-8543759": {
@@ -21216,6 +23111,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.9
+   },
+   "centrum": {
+    "namn": "Bjärnum",
+    "meter": 5700,
+    "inv": 2762
    }
   },
   "booking-10924337": {
@@ -21269,6 +23169,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Ljungby",
+    "meter": 16500,
+    "inv": 16076
    }
   },
   "booking-6598931": {
@@ -21322,6 +23227,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.9
+   },
+   "centrum": {
+    "namn": "Rimbo",
+    "meter": 8500,
+    "inv": 5346
    }
   },
   "booking-2619684": {
@@ -21354,9 +23264,10 @@
    "kravOk": false,
    "bonus": [
     "bastu",
+    "bar",
     "baddar"
    ],
-   "poang": 3,
+   "poang": 4,
    "vagTimmar": {
     "Stockholm": 5.3,
     "Göteborg": 0.8,
@@ -21377,6 +23288,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.8
+   },
+   "centrum": {
+    "namn": "Ljungskile",
+    "meter": 1500,
+    "inv": 4026
    }
   },
   "booking-16552039": {
@@ -21432,6 +23348,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.6
+   },
+   "centrum": {
+    "namn": "Karlsborg",
+    "meter": 15200,
+    "inv": 3876
    }
   },
   "booking-13239508": {
@@ -21485,6 +23406,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2
+   },
+   "centrum": {
+    "namn": "Åmål",
+    "meter": 19800,
+    "inv": 8954
    }
   },
   "booking-840284": {
@@ -21538,6 +23464,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2.7
+   },
+   "centrum": {
+    "namn": "Årjäng",
+    "meter": 26500,
+    "inv": 3328
    }
   },
   "booking-1328482": {
@@ -21593,6 +23524,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.4
+   },
+   "centrum": {
+    "namn": "Valdemarsvik",
+    "meter": 22900,
+    "inv": 2655
    }
   },
   "booking-1711219": {
@@ -21646,6 +23582,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Tanumshede",
+    "meter": 15100,
+    "inv": 2012
    }
   },
   "booking-428089": {
@@ -21677,9 +23618,10 @@
    ],
    "kravOk": false,
    "bonus": [
-    "bastu"
+    "bastu",
+    "bar"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 5.4,
     "Göteborg": 0.9,
@@ -21700,6 +23642,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.9
+   },
+   "centrum": {
+    "namn": "Varberg",
+    "meter": 1900,
+    "inv": 38575
    }
   },
   "booking-12114358": {
@@ -21732,9 +23679,10 @@
    ],
    "kravOk": false,
    "bonus": [
-    "bastu"
+    "bastu",
+    "bar"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 5.3,
     "Göteborg": 1.5,
@@ -21755,6 +23703,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.5
+   },
+   "centrum": {
+    "namn": "Frösakull",
+    "meter": 1500,
+    "inv": 2693
    }
   },
   "booking-13953552": {
@@ -21807,6 +23760,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.6
+   },
+   "centrum": {
+    "namn": "Mörrum",
+    "meter": 6000,
+    "inv": 3913
    }
   },
   "booking-537898": {
@@ -21862,6 +23820,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.6
+   },
+   "centrum": {
+    "namn": "Tanumshede",
+    "meter": 6600,
+    "inv": 2012
    }
   },
   "booking-1067327": {
@@ -21890,8 +23853,10 @@
    },
    "kravMiss": [],
    "kravOk": true,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 2.7,
     "Göteborg": 2.8,
@@ -21912,6 +23877,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.3
+   },
+   "centrum": {
+    "namn": "Motala",
+    "meter": 1500,
+    "inv": 31367
    }
   },
   "booking-14522985": {
@@ -21956,6 +23926,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 3.3
+   },
+   "centrum": {
+    "namn": "Årjäng",
+    "meter": 22200,
+    "inv": 3328
    }
   },
   "booking-16628747": {
@@ -22002,6 +23977,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 2.5
+   },
+   "centrum": {
+    "namn": "Söderhamn",
+    "meter": 16200,
+    "inv": 12038
    }
   },
   "booking-13767601": {
@@ -22054,6 +24034,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.4
+   },
+   "centrum": {
+    "namn": "Bromölla",
+    "meter": 13300,
+    "inv": 7905
    }
   },
   "booking-16987251": {
@@ -22086,8 +24071,10 @@
     "för långt bort (≈ 3.2 h bil)"
    ],
    "kravOk": false,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 5.1,
     "Göteborg": 4.4,
@@ -22108,6 +24095,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3.2
+   },
+   "centrum": {
+    "namn": "Borgholm",
+    "meter": 800,
+    "inv": 4280
    }
   },
   "booking-7632066": {
@@ -22137,9 +24129,10 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
+    "bar",
     "baddar"
    ],
-   "poang": 1,
+   "poang": 2,
    "vagTimmar": {
     "Stockholm": 5.2,
     "Göteborg": 1,
@@ -22160,6 +24153,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1
+   },
+   "centrum": {
+    "namn": "Uddevalla",
+    "meter": 300,
+    "inv": 35639
    }
   },
   "booking-16717241": {
@@ -22190,8 +24188,10 @@
     "bara 3 sängar"
    ],
    "kravOk": false,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 5.4,
     "Göteborg": 2.1,
@@ -22210,6 +24210,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2.1
+   },
+   "centrum": {
+    "namn": "Helsingborg",
+    "meter": 1700,
+    "inv": 116029
    }
   },
   "booking-17622979": {
@@ -22264,6 +24269,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.5
+   },
+   "centrum": {
+    "namn": "Nödinge",
+    "meter": 5500,
+    "inv": 6106
    }
   },
   "booking-14996959": {
@@ -22316,6 +24326,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.8
+   },
+   "centrum": {
+    "namn": "Örkelljunga",
+    "meter": 5500,
+    "inv": 5507
    }
   },
   "booking-14579069": {
@@ -22347,9 +24362,10 @@
    ],
    "kravOk": false,
    "bonus": [
-    "bastu"
+    "bastu",
+    "bar"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 4.3,
     "Göteborg": 2.3,
@@ -22370,6 +24386,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.1
+   },
+   "centrum": {
+    "namn": "Ljungby",
+    "meter": 500,
+    "inv": 16076
    }
   },
   "booking-16791352": {
@@ -22425,6 +24446,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.6
+   },
+   "centrum": {
+    "namn": "Karlsborg",
+    "meter": 15100,
+    "inv": 3876
    }
   },
   "booking-14551628": {
@@ -22457,9 +24483,10 @@
    ],
    "kravOk": false,
    "bonus": [
-    "bastu"
+    "bastu",
+    "bar"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 4.3,
     "Göteborg": 2.3,
@@ -22480,6 +24507,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.1
+   },
+   "centrum": {
+    "namn": "Ljungby",
+    "meter": 500,
+    "inv": 16076
    }
   },
   "booking-314084": {
@@ -22533,6 +24565,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.6
+   },
+   "centrum": {
+    "namn": "Skultuna",
+    "meter": 12300,
+    "inv": 3226
    }
   },
   "booking-8513015": {
@@ -22562,9 +24599,10 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
+    "bar",
     "baddar"
    ],
-   "poang": 1,
+   "poang": 2,
    "vagTimmar": {
     "Stockholm": 5.9,
     "Göteborg": 3.3,
@@ -22585,6 +24623,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.7
+   },
+   "centrum": {
+    "namn": "Sölvesborg",
+    "meter": 1500,
+    "inv": 8744
    }
   },
   "booking-8451823": {
@@ -22641,6 +24684,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 4.9
+   },
+   "centrum": {
+    "namn": "Västervik",
+    "meter": 101600,
+    "inv": 21615
    }
   },
   "booking-10758015": {
@@ -22670,10 +24718,11 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
+    "bar",
     "baddar",
     "sovrum"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 5,
     "Göteborg": 0.2,
@@ -22694,6 +24743,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.2
+   },
+   "centrum": {
+    "namn": "Nordöstra Göteborg",
+    "meter": 1500,
+    "inv": 48217
    }
   },
   "booking-9850492": {
@@ -22746,6 +24800,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.4
+   },
+   "centrum": {
+    "namn": "Kristianstad",
+    "meter": 4700,
+    "inv": 41198
    }
   },
   "booking-15798129": {
@@ -22776,8 +24835,10 @@
     "bara 3 sängar"
    ],
    "kravOk": false,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 4.8,
     "Göteborg": 0.3,
@@ -22798,6 +24859,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.3
+   },
+   "centrum": {
+    "namn": "Mölnlycke",
+    "meter": 1300,
+    "inv": 25172
    }
   },
   "booking-17554564": {
@@ -22851,6 +24917,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.9
+   },
+   "centrum": {
+    "namn": "Stenungsund",
+    "meter": 5200,
+    "inv": 14381
    }
   },
   "booking-15071227": {
@@ -22895,7 +24966,12 @@
     "text": "Framgår inte av annonsen"
    },
    "maxGaster": 5,
-   "bubbelpoolKollad": "2026-11-27"
+   "bubbelpoolKollad": "2026-11-27",
+   "centrum": {
+    "namn": "Strömma",
+    "meter": 16600,
+    "inv": 2737
+   }
   },
   "booking-283682": {
    "id": "booking-283682",
@@ -22950,6 +25026,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.1
+   },
+   "centrum": {
+    "namn": "Herrestad",
+    "meter": 8400,
+    "inv": 2583
    }
   },
   "booking-16765887": {
@@ -22981,9 +25062,10 @@
    ],
    "kravOk": false,
    "bonus": [
+    "bar",
     "baddar"
    ],
-   "poang": 1,
+   "poang": 2,
    "vagTimmar": {
     "Stockholm": 5.1,
     "Göteborg": 0.3,
@@ -23004,6 +25086,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.3
+   },
+   "centrum": {
+    "namn": "Kungälv",
+    "meter": 2800,
+    "inv": 28912
    }
   },
   "booking-16616051": {
@@ -23033,10 +25120,11 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
+    "bar",
     "baddar",
     "sovrum"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 3.5,
     "Göteborg": 2.9,
@@ -23057,6 +25145,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2.9
+   },
+   "centrum": {
+    "namn": "Vålberg",
+    "meter": 2200,
+    "inv": 2764
    }
   },
   "booking-12283782": {
@@ -23110,6 +25203,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.3
+   },
+   "centrum": {
+    "namn": "Vinslöv",
+    "meter": 6500,
+    "inv": 4113
    }
   },
   "booking-839729": {
@@ -23143,10 +25241,11 @@
    "kravOk": false,
    "bonus": [
     "bastu",
+    "bar",
     "baddar",
     "sovrum"
    ],
-   "poang": 4,
+   "poang": 5,
    "vagTimmar": {
     "Stockholm": 5.2,
     "Göteborg": 4.5,
@@ -23166,6 +25265,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3.3
+   },
+   "centrum": {
+    "namn": "Borgholm",
+    "meter": 2900,
+    "inv": 4280
    }
   },
   "booking-446887": {
@@ -23219,6 +25323,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1
+   },
+   "centrum": {
+    "namn": "Skillingaryd",
+    "meter": 18000,
+    "inv": 4261
    }
   },
   "booking-14742866": {
@@ -23271,6 +25380,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.5
+   },
+   "centrum": {
+    "namn": "Hindås",
+    "meter": 4900,
+    "inv": 3073
    }
   },
   "booking-5217116": {
@@ -23303,9 +25417,10 @@
    "kravOk": false,
    "bonus": [
     "bastu",
+    "bar",
     "baddar"
    ],
-   "poang": 3,
+   "poang": 4,
    "vagTimmar": {
     "Stockholm": 5.4,
     "Göteborg": 2.7,
@@ -23326,6 +25441,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.2
+   },
+   "centrum": {
+    "namn": "Vinslöv",
+    "meter": 3500,
+    "inv": 4113
    }
   },
   "booking-11376573": {
@@ -23356,8 +25476,10 @@
     "bara 2 sängar"
    ],
    "kravOk": false,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 0.7,
     "Göteborg": 4.6,
@@ -23378,6 +25500,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.7
+   },
+   "centrum": {
+    "namn": "Pershagen",
+    "meter": 3300,
+    "inv": 2242
    }
   },
   "booking-10330388": {
@@ -23431,6 +25558,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Frösakull",
+    "meter": 7600,
+    "inv": 2693
    }
   },
   "booking-2001329": {
@@ -23486,6 +25618,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1
+   },
+   "centrum": {
+    "namn": "Norrtälje",
+    "meter": 8900,
+    "inv": 23606
    }
   },
   "booking-11875446": {
@@ -23516,9 +25653,10 @@
    "kravOk": true,
    "bonus": [
     "bastu",
+    "bar",
     "baddar"
    ],
-   "poang": 3,
+   "poang": 4,
    "vagTimmar": {
     "Stockholm": 5.8,
     "Göteborg": 1.5,
@@ -23539,6 +25677,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.5
+   },
+   "centrum": {
+    "namn": "Lysekil",
+    "meter": 2900,
+    "inv": 7340
    }
   },
   "booking-8008663": {
@@ -23591,6 +25734,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 2.4
+   },
+   "centrum": {
+    "namn": "Hofors",
+    "meter": 13200,
+    "inv": 6037
    }
   },
   "booking-11471465": {
@@ -23622,9 +25770,10 @@
    ],
    "kravOk": false,
    "bonus": [
+    "bar",
     "sovrum"
    ],
-   "poang": 1,
+   "poang": 2,
    "vagTimmar": {
     "Stockholm": 3.4,
     "Göteborg": 3.8,
@@ -23636,6 +25785,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 3.3
+   },
+   "centrum": {
+    "namn": "Filipstad",
+    "meter": 1200,
+    "inv": 5970
    }
   },
   "booking-13407469": {
@@ -23666,8 +25820,10 @@
     "bara 3 sängar"
    ],
    "kravOk": false,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 5.5,
     "Göteborg": 4,
@@ -23688,6 +25844,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.9
+   },
+   "centrum": {
+    "namn": "Karlskrona",
+    "meter": 2000,
+    "inv": 36423
    }
   },
   "booking-1741235": {
@@ -23740,6 +25901,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1
+   },
+   "centrum": {
+    "namn": "Falköping",
+    "meter": 8700,
+    "inv": 17924
    }
   },
   "booking-10333140": {
@@ -23770,8 +25936,10 @@
     "bara 2 sängar"
    ],
    "kravOk": false,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 4.6,
     "Göteborg": 2.6,
@@ -23792,6 +25960,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Bergsnäs",
+    "meter": 100,
+    "inv": 2300
    }
   },
   "booking-12082891": {
@@ -23823,9 +25996,10 @@
    "kravOk": true,
    "bonus": [
     "bastu",
+    "bar",
     "baddar"
    ],
-   "poang": 3,
+   "poang": 4,
    "vagTimmar": {
     "Stockholm": 1.4,
     "Göteborg": 4.2,
@@ -23845,6 +26019,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Kvicksund",
+    "meter": 200,
+    "inv": 2282
    }
   },
   "booking-411364": {
@@ -23898,6 +26077,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.7
+   },
+   "centrum": {
+    "namn": "Strömstad",
+    "meter": 4600,
+    "inv": 7836
    }
   },
   "booking-7757848": {
@@ -23952,6 +26136,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.5
+   },
+   "centrum": {
+    "namn": "Skara",
+    "meter": 9800,
+    "inv": 11475
    }
   },
   "booking-16766743": {
@@ -23982,10 +26171,11 @@
    "kravOk": true,
    "bonus": [
     "bastu",
+    "bar",
     "baddar",
     "sovrum"
    ],
-   "poang": 4,
+   "poang": 5,
    "vagTimmar": {
     "Stockholm": 4.9,
     "Göteborg": 2.1,
@@ -24006,6 +26196,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.7
+   },
+   "centrum": {
+    "namn": "Örkelljunga",
+    "meter": 2800,
+    "inv": 5507
    }
   },
   "booking-12504856": {
@@ -24058,6 +26253,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.9
+   },
+   "centrum": {
+    "namn": "Förslöv",
+    "meter": 4900,
+    "inv": 2484
    }
   },
   "booking-10453078": {
@@ -24111,6 +26311,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.2
+   },
+   "centrum": {
+    "namn": "Perstorp",
+    "meter": 5000,
+    "inv": 5972
    }
   },
   "booking-4589121": {
@@ -24142,10 +26347,11 @@
    "kravOk": true,
    "bonus": [
     "bastu",
+    "bar",
     "baddar",
     "sovrum"
    ],
-   "poang": 4,
+   "poang": 5,
    "vagTimmar": {
     "Stockholm": 3.6,
     "Göteborg": 3.2,
@@ -24165,6 +26371,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.6
+   },
+   "centrum": {
+    "namn": "Hultsfred",
+    "meter": 1400,
+    "inv": 5614
    }
   },
   "booking-12629813": {
@@ -24217,6 +26428,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 2
+   },
+   "centrum": {
+    "namn": "Sandviken",
+    "meter": 6300,
+    "inv": 24827
    }
   },
   "booking-17617456": {
@@ -24270,6 +26486,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.5
+   },
+   "centrum": {
+    "namn": "Hyltebruk",
+    "meter": 22300,
+    "inv": 3929
    }
   },
   "booking-12855825": {
@@ -24300,8 +26521,10 @@
     "bara 3 sängar"
    ],
    "kravOk": false,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 0.3,
     "Göteborg": 5,
@@ -24322,6 +26545,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.3
+   },
+   "centrum": {
+    "namn": "Tureberg",
+    "meter": 2400,
+    "inv": 5894
    }
   },
   "booking-14889977": {
@@ -24374,6 +26602,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.2
+   },
+   "centrum": {
+    "namn": "Vara",
+    "meter": 4700,
+    "inv": 4432
    }
   },
   "booking-9154646": {
@@ -24427,6 +26660,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1
+   },
+   "centrum": {
+    "namn": "Veddige",
+    "meter": 15400,
+    "inv": 2284
    }
   },
   "booking-9082761": {
@@ -24481,6 +26719,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.5
+   },
+   "centrum": {
+    "namn": "Olofström",
+    "meter": 8000,
+    "inv": 7628
    }
   },
   "booking-12867941": {
@@ -24512,9 +26755,10 @@
    ],
    "kravOk": false,
    "bonus": [
+    "bar",
     "baddar"
    ],
-   "poang": 1,
+   "poang": 2,
    "vagTimmar": {
     "Stockholm": 5.4,
     "Göteborg": 2.1,
@@ -24535,6 +26779,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 2.1
+   },
+   "centrum": {
+    "namn": "Helsingborg",
+    "meter": 2900,
+    "inv": 116029
    }
   },
   "booking-355656": {
@@ -24589,6 +26838,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 6
+   },
+   "centrum": {
+    "namn": "Västervik",
+    "meter": 156500,
+    "inv": 21615
    }
   },
   "booking-16790526": {
@@ -24644,6 +26898,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.6
+   },
+   "centrum": {
+    "namn": "Karlsborg",
+    "meter": 15100,
+    "inv": 3876
    }
   },
   "booking-1417770": {
@@ -24685,7 +26944,12 @@
     "text": "Svar i F&S: Ja det finns bokningsbar bastu , slutstädning ingår."
    },
    "maxGaster": 5,
-   "bubbelpoolKollad": "2026-11-27"
+   "bubbelpoolKollad": "2026-11-27",
+   "centrum": {
+    "namn": "Styrsö",
+    "meter": 4700,
+    "inv": 2862
+   }
   },
   "booking-8380415": {
    "id": "booking-8380415",
@@ -24737,6 +27001,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 0.7
+   },
+   "centrum": {
+    "namn": "Skillingaryd",
+    "meter": 8400,
+    "inv": 4261
    }
   },
   "booking-6028442": {
@@ -24766,9 +27035,10 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
+    "bar",
     "baddar"
    ],
-   "poang": 1,
+   "poang": 2,
    "vagTimmar": {
     "Stockholm": 2.5,
     "Göteborg": 5.4,
@@ -24789,6 +27059,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 2.5
+   },
+   "centrum": {
+    "namn": "Borlänge",
+    "meter": 2600,
+    "inv": 44299
    }
   },
   "booking-13616214": {
@@ -24818,10 +27093,11 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
+    "bar",
     "baddar",
     "sovrum"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 0.3,
     "Göteborg": 4.9,
@@ -24842,6 +27118,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.3
+   },
+   "centrum": {
+    "namn": "Fisksätra",
+    "meter": 600,
+    "inv": 7897
    }
   },
   "booking-16913477": {
@@ -24872,10 +27153,11 @@
    "kravOk": true,
    "bonus": [
     "bastu",
+    "bar",
     "baddar",
     "sovrum"
    ],
-   "poang": 4,
+   "poang": 5,
    "vagTimmar": {
     "Stockholm": 2.2,
     "Göteborg": 2.9,
@@ -24896,6 +27178,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.3
+   },
+   "centrum": {
+    "namn": "Ljungsbro",
+    "meter": 2600,
+    "inv": 7215
    }
   },
   "booking-17516142": {
@@ -24927,8 +27214,10 @@
     "bara 1 säng"
    ],
    "kravOk": false,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 2.7,
     "Göteborg": 2.3,
@@ -24949,6 +27238,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 0.7
+   },
+   "centrum": {
+    "namn": "Ödeshög",
+    "meter": 100,
+    "inv": 2646
    }
   },
   "booking-17483111": {
@@ -25004,6 +27298,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.7
+   },
+   "centrum": {
+    "namn": "Kopparmora",
+    "meter": 7200,
+    "inv": 2366
    }
   },
   "booking-17209386": {
@@ -25033,10 +27332,11 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
+    "bar",
     "baddar",
     "sovrum"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 1.8,
     "Göteborg": 6,
@@ -25057,6 +27357,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.8
+   },
+   "centrum": {
+    "namn": "Gävle",
+    "meter": 1600,
+    "inv": 86533
    }
   },
   "booking-12294234": {
@@ -25110,6 +27415,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1.1
+   },
+   "centrum": {
+    "namn": "Jälla",
+    "meter": 18600,
+    "inv": 3116
    }
   },
   "booking-9389210": {
@@ -25140,8 +27450,10 @@
     "bara 3 sängar"
    ],
    "kravOk": false,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 2.7,
     "Göteborg": 2.7,
@@ -25162,6 +27474,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.1
+   },
+   "centrum": {
+    "namn": "Vadstena",
+    "meter": 1100,
+    "inv": 5802
    }
   },
   "booking-15855302": {
@@ -25191,10 +27508,11 @@
    "kravMiss": [],
    "kravOk": true,
    "bonus": [
+    "bar",
     "baddar",
     "sovrum"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 0.2,
     "Göteborg": 4.7,
@@ -25215,6 +27533,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.2
+   },
+   "centrum": {
+    "namn": "Stockholm",
+    "meter": 2600,
+    "inv": 1652895
    }
   },
   "booking-14013371": {
@@ -25267,6 +27590,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Alvesta",
+    "meter": 10100,
+    "inv": 9172
    }
   },
   "booking-17121682": {
@@ -25308,6 +27636,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.8
+   },
+   "centrum": {
+    "namn": "Tollarp",
+    "meter": 19400,
+    "inv": 3385
    }
   },
   "booking-14863274": {
@@ -25360,6 +27693,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.8
+   },
+   "centrum": {
+    "namn": "Nykvarn",
+    "meter": 7100,
+    "inv": 8508
    }
   },
   "booking-15215312": {
@@ -25390,8 +27728,10 @@
     "bara 3 sängar"
    ],
    "kravOk": false,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 5.3,
     "Göteborg": 2.3,
@@ -25412,6 +27752,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.1
+   },
+   "centrum": {
+    "namn": "Ljungbyhed",
+    "meter": 3900,
+    "inv": 2167
    }
   },
   "booking-11718866": {
@@ -25466,6 +27811,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.3
+   },
+   "centrum": {
+    "namn": "Ljungby",
+    "meter": 18900,
+    "inv": 16076
    }
   },
   "booking-10189445": {
@@ -25519,6 +27869,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.5
+   },
+   "centrum": {
+    "namn": "Tanumshede",
+    "meter": 8400,
+    "inv": 2012
    }
   },
   "booking-15906731": {
@@ -25571,6 +27926,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 3
+   },
+   "centrum": {
+    "namn": "Årjäng",
+    "meter": 5100,
+    "inv": 3328
    }
   },
   "booking-13516054": {
@@ -25626,6 +27986,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 1
+   },
+   "centrum": {
+    "namn": "Norrtälje",
+    "meter": 11300,
+    "inv": 23606
    }
   },
   "booking-838575": {
@@ -25678,6 +28043,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2
+   },
+   "centrum": {
+    "namn": "Tingsryd",
+    "meter": 22700,
+    "inv": 3164
    }
   },
   "booking-13397712": {
@@ -25732,6 +28102,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.6
+   },
+   "centrum": {
+    "namn": "Karlsborg",
+    "meter": 15100,
+    "inv": 3876
    }
   },
   "booking-15645347": {
@@ -25785,6 +28160,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.4
+   },
+   "centrum": {
+    "namn": "Emmaboda",
+    "meter": 12900,
+    "inv": 4788
    }
   },
   "booking-2059516": {
@@ -25838,6 +28218,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 0.3
+   },
+   "centrum": {
+    "namn": "Jönköping",
+    "meter": 9500,
+    "inv": 103032
    }
   },
   "booking-9086879": {
@@ -25891,6 +28276,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.9
+   },
+   "centrum": {
+    "namn": "Karlstad",
+    "meter": 11300,
+    "inv": 69615
    }
   },
   "booking-9945285": {
@@ -25944,6 +28334,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.9
+   },
+   "centrum": {
+    "namn": "Skene",
+    "meter": 5900,
+    "inv": 3831
    }
   },
   "booking-13722357": {
@@ -25996,6 +28391,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1.7
+   },
+   "centrum": {
+    "namn": "Laholm",
+    "meter": 10500,
+    "inv": 6861
    }
   },
   "booking-4171773": {
@@ -26048,6 +28448,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.8
+   },
+   "centrum": {
+    "namn": "Lindsdal",
+    "meter": 8800,
+    "inv": 6061
    }
   },
   "booking-17227809": {
@@ -26080,9 +28485,10 @@
    ],
    "kravOk": false,
    "bonus": [
-    "bastu"
+    "bastu",
+    "bar"
    ],
-   "poang": 2,
+   "poang": 3,
    "vagTimmar": {
     "Stockholm": 4.2,
     "Göteborg": 4.1,
@@ -26102,6 +28508,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.6
+   },
+   "centrum": {
+    "namn": "Mönsterås",
+    "meter": 3600,
+    "inv": 5127
    }
   },
   "booking-14644027": {
@@ -26132,8 +28543,10 @@
     "bara 2 sängar"
    ],
    "kravOk": false,
-   "bonus": [],
-   "poang": 0,
+   "bonus": [
+    "bar"
+   ],
+   "poang": 1,
    "vagTimmar": {
     "Stockholm": 5.5,
     "Göteborg": 1,
@@ -26154,6 +28567,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 1
+   },
+   "centrum": {
+    "namn": "Henån",
+    "meter": 3900,
+    "inv": 2394
    }
   },
   "booking-12221153": {
@@ -26197,6 +28615,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 3.2
+   },
+   "centrum": {
+    "namn": "Årjäng",
+    "meter": 30800,
+    "inv": 3328
    }
   },
   "booking-17231643": {
@@ -26250,6 +28673,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 3.1
+   },
+   "centrum": {
+    "namn": "Årjäng",
+    "meter": 10300,
+    "inv": 3328
    }
   },
   "booking-16384882": {
@@ -26302,6 +28730,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 3
+   },
+   "centrum": {
+    "namn": "Årjäng",
+    "meter": 5100,
+    "inv": 3328
    }
   },
   "booking-8987055": {
@@ -26354,6 +28787,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2.1
+   },
+   "centrum": {
+    "namn": "Laxå",
+    "meter": 18500,
+    "inv": 3161
    }
   },
   "booking-17695666": {
@@ -26406,6 +28844,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 2
+   },
+   "centrum": {
+    "namn": "Mariestad",
+    "meter": 15300,
+    "inv": 16750
    }
   },
   "booking-9175429": {
@@ -26437,9 +28880,10 @@
    "kravOk": true,
    "bonus": [
     "bastu",
+    "bar",
     "baddar"
    ],
-   "poang": 3,
+   "poang": 4,
    "vagTimmar": {
     "Stockholm": 5.7,
     "Göteborg": 0.9,
@@ -26459,6 +28903,11 @@
    "narmast": {
     "stad": "Göteborg",
     "timmar": 0.9
+   },
+   "centrum": {
+    "namn": "Svanesund",
+    "meter": 1200,
+    "inv": 2014
    }
   },
   "booking-11929921": {
@@ -26489,9 +28938,10 @@
    "kravOk": true,
    "bonus": [
     "bastu",
+    "bar",
     "baddar"
    ],
-   "poang": 3,
+   "poang": 4,
    "vagTimmar": {
     "Stockholm": 0.5,
     "Göteborg": 5.1,
@@ -26512,6 +28962,11 @@
    "narmast": {
     "stad": "Stockholm",
     "timmar": 0.5
+   },
+   "centrum": {
+    "namn": "Fågelvikshöjden",
+    "meter": 3700,
+    "inv": 2333
    }
   },
   "booking-12715030": {
@@ -26564,6 +29019,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.3
+   },
+   "centrum": {
+    "namn": "Gislaved",
+    "meter": 9400,
+    "inv": 10029
    }
   },
   "booking-10924540": {
@@ -26618,6 +29078,11 @@
    "narmast": {
     "stad": "Jönköping",
     "timmar": 1.4
+   },
+   "centrum": {
+    "namn": "Ljungby",
+    "meter": 16800,
+    "inv": 16076
    }
   }
  },
@@ -99114,9 +101579,10 @@
     "osmMaxMeter": 100
    },
    "bar": {
-    "namn": "Restaurang/bar nära",
+    "namn": "Centrum/restaurang nära",
     "poang": 1,
-    "maxMeter": 2500
+    "maxMeter": 2500,
+    "centrumMaxMeter": 4000
    },
    "avskilt": {
     "namn": "Avskilt",
@@ -99148,6 +101614,10 @@
    ]
   },
   "maxTimmar": 3,
+  "centrum": {
+   "minInvanare": 2000,
+   "not": "Närmaste centrum = närmaste tätort med minst så många invånare (stugor/orter.json)"
+  },
   "restid": {
    "vagfaktor": 1.25,
    "kmh": 85,
