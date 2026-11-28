@@ -257,13 +257,14 @@ export function arkivera(db, id, { status = 'sald', slutpris = null, datum = nul
 export function pickNotices(db, inst, val, { salda = [] } = {}) {
   db.notiserade ||= {};
   const out = [], B = inst.bonus || {};
-  const rad = a => `${a.rum ?? '?'} rok ${a.kvm ? a.kvm + ' kvm' : ''}, ${a.omrade || a.adress}: ${kr(a.utrop)}${a.avgift ? `, avgift ${kr(a.avgift)}` : ''}${a.restid?.solnaStrand != null ? `, ${a.restid.solnaStrand} min till ${inst.mal?.namn}` : ''}`;
+  const rad = a => `${a.rum ?? '?'} rok ${a.kvm ? a.kvm + ' kvm' : ''}, ${a.omrade || a.adress}: ${a.utrop ? kr(a.utrop) : 'pris ej satt'}${a.avgift ? `, avgift ${kr(a.avgift)}` : ''}${a.restid?.solnaStrand != null ? `, ${a.restid.solnaStrand} min till ${inst.mal?.namn}` : ''}`;
   const bon = a => (a.bonus || []).filter(b => !['restid'].includes(b)).map(b => (B[b]?.namn || b).toLowerCase()).join(', ');
   const nya = [];
   for (const a of Object.values(db.annonser)) {
     const n = db.notiserade[a.id], gillad = val[a.id]?.val === 'gilla', ogillad = val[a.id]?.val === 'ogilla';
     if (ogillad) continue;
-    if (!n && (a.kategori === 'huvud' || a.bonus?.includes('stor2a')) && (a.poang >= (inst.notisPoang ?? 6) || a.liknar?.length)) {
+    // Ny matchning först när restiden är räknad (boende/berika.mjs gör det i bakgrunden; notisen kommer med nästa körning)
+    if (!n && a.restid && (a.kategori === 'huvud' || a.bonus?.includes('stor2a')) && (a.poang >= (inst.notisPoang ?? 6) || a.liknar?.length)) {
       nya.push(a); db.notiserade[a.id] = { pris: a.utrop, visning: a.visningar?.[0] || null };
       continue;
     }
