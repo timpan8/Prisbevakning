@@ -7,7 +7,9 @@ Rutinen "Prisbevakning – inköpslistan" körs 08:15 och 20:15. Priserna från 
 Gemensamt: skriv på svenska. Köp aldrig något, kontakta aldrig säljare, ändra inget hos butiker och ändra inte
 Todoist-uppgifternas innehåll.
 
-**Arbetsmapp:** `C:\Users\TimLi\Dev\Prisbevakning`. Börja med `git pull --rebase --autostash`.
+**Arbetsmapp:** `C:\Users\TimLi\Dev\Prisbevakning`. Börja med `node tools/pull.mjs` (inte `git pull` direkt: lokala ändringar under `data/`
+är provkörningar och tas bort först, så att de inte krockar med jobbens nyare versioner). Avslutas det med fel: skriv det i
+rapporten och lös inte konflikten själv.
 **Koden** till databasen läses ur Tims krypterade hemlighet och ska aldrig skrivas ut. Sätt den direkt i kommandot, t.ex.
 `PRIS_KOD="$(pwsh -NoProfile -File C:/Users/TimLi/Dev/Automation/get-secret.ps1 PRIS_KOD)" node tools/update.mjs --dump`
 (i PowerShell: `$env:PRIS_KOD = pwsh -NoProfile -File C:\Users\TimLi\Dev\Automation\get-secret.ps1 PRIS_KOD`).
