@@ -1251,7 +1251,7 @@ $('v-resor').addEventListener('click', e => {
 // Stugor: datorns jobb (stugor/run.mjs, Novasol) och AI-rutinen (andra sajter via inkorgen) skriver data/stugor.json
 // (okrypterat, bara offentliga annonser). Ett kort per hus med bilder och husets helgpriser (fre–sön, totalt för hela huset).
 let STUGOR = null;
-const ST = { man: 'alla', stad: 'alla', krav: new Set(), sort: 'pris', antal: 24, oppna: new Set(), vy: 'lista', nedSist: true, gillade: false, minSovrum: 0, minSangar: 0, maxPris: null, maxCentrum: 0 };
+const ST = { man: 'alla', stad: 'alla', krav: new Set(), sort: 'pris', antal: 24, oppna: new Set(), vy: 'lista', nedSist: true, gillade: false, minSovrum: 0, minSangar: 0, maxPris: null, maxCentrum: 0, helg: 'alla' };
 const ST_STEG = 24; let ST_REST = [], ST_OBS = null, ST_MAP = null, ST_ROST = {};
 // Nedröstningar: delas via ntfy.sh (stugor/installningar.json, roster.ntfy); datorn sparar dem i data/stugor-roster.json
 const stNtfy = () => stSet().roster?.ntfy;
@@ -1299,7 +1299,9 @@ const stMax = () => Math.min(ST.maxPris ?? Infinity, stSet().max ?? 8000);
 const stPrisMin = () => { const p = (STUGOR.d.erbjudanden || []).filter(o => !o.borta).map(o => o.pris); return p.length ? Math.max(500, Math.floor(Math.min(...p) / 500) * 500) : 1000; };
 // Husets aktiva helgpriser inom maxpriset (och vald månad)
 const stErb = (h, alla) => (STUGOR.d.erbjudanden || []).filter(o => o.hus === h.id && !o.borta && o.pris <= stMax()
-  && (alla || ST.man === 'alla' || o.helg.slice(0, 7) === ST.man));
+  && (alla || ((ST.man === 'alla' || o.helg.slice(0, 7) === ST.man) && (ST.helg === 'alla' || o.helg === ST.helg))));
+// ISO-veckonummer för ett datum ÅÅÅÅ-MM-DD
+const stVecka = d => { const x = new Date(d + "T00:00:00Z"); x.setUTCDate(x.getUTCDate() + 4 - (x.getUTCDay() || 7)); return Math.ceil(((x - Date.UTC(x.getUTCFullYear(), 0, 1)) / 864e5 + 1) / 7); };
 const stOk = h => h.kravOk && (!ST.gillade || stUpp(h).length > 0) && (!ST.minSovrum || (h.sovrum ?? 0) >= ST.minSovrum) && (!ST.minSangar || (h.sangar ?? 0) >= ST.minSangar) && (!ST.maxCentrum || (h.centrum?.meter ?? 1e9) <= ST.maxCentrum * 1000) && (ST.stad === 'alla' || (h.restider?.[ST.stad] ?? 99) <= (stSet().maxTimmar ?? 3)) && [...ST.krav].every(b => h.bonus?.includes(b));
 function stLista() {
   return Object.values(STUGOR.d.hus || {}).filter(stOk).map(h => {
@@ -1365,15 +1367,18 @@ function stKort(x, best) {
       <div class="st-pr"><b class="num${mal ? ' good' : ''}">${kr(min.pris)}</b><span>fre ${dm(min.helg)}–sön ${dm(min.avresa)}</span><span title="Delat på ${P} personer">≈ ${kr(min.pris / P)}/pers</span></div></div>
       <div class="st-fakta">${stFakta(h)}</div>
       ${upp.length || ner.length ? `<div class="st-rost">${upp.length ? `<span class="st-namn-upp">👍 ${esc(upp.join(', '))}</span>` : ''}${ner.length ? `<span class="st-namn-ner">👎 ${esc(ner.join(', '))}</span>` : ''}</div>` : ''}
-      ${best ? `<div class="st-not">Billigaste helgen bland ${e.length} lediga${ST.man !== 'alla' ? ' i ' + MONTHS[+ST.man.slice(5) - 1] : ''}. Grönt = under ${kr(S.mal)}.</div>` : ''}
+      ${best ? `<div class="st-not">Billigaste helgen bland ${e.length} lediga${ST.helg !== 'alla' ? ` vecka ${stVecka(ST.helg)}` : ST.man !== 'alla' ? ' i ' + MONTHS[+ST.man.slice(5) - 1] : ''}. Grönt = under ${kr(S.mal)}.</div>` : ''}
       ${stHelger(h, e)}${h.not ? `<div class="st-not">${esc(h.not)}</div>` : ''}</div></article>`;
 }
 function stFilter() {
   const S = stSet(), akt = (STUGOR.d.erbjudanden || []).filter(o => !o.borta);
   const ms = [...new Set(akt.map(o => o.helg.slice(0, 7)))].sort();
   if (!ms.includes(ST.man)) ST.man = 'alla';
+  const hs = ST.man === 'alla' ? [] : [...new Set(akt.filter(o => o.helg.slice(0, 7) === ST.man).map(o => o.helg))].sort();
+  if (!hs.includes(ST.helg)) ST.helg = 'alla';
   const seg = (key, lbl, vals, namn) => `<div><span>${lbl}</span><div class="seg" role="group" aria-label="${lbl}">${vals.map(v => `<button type="button" data-sf="${key}" data-val="${esc(v)}" aria-pressed="${ST[key] === v}">${namn(v)}</button>`).join('')}</div></div>`;
   return `<div class="rs-filt">${seg('man', 'Helg', ['alla', ...ms], v => v === 'alla' ? 'Alla' : rsMan(v))}
+    ${hs.length ? seg('helg', 'Vecka', ['alla', ...hs], v => v === 'alla' ? 'Hela månaden' : `v. ${stVecka(v)} <span class="mute">fre ${dm(v)}</span>`) : ''}
     ${seg('stad', `Inom ${S.maxTimmar ?? 3} h från`, ['alla', ...Object.keys(S.utgangspunkter || {})], v => v === 'alla' ? 'Alla' : v)}
     <div><label for="st-sovrum">Sovrum</label><select id="st-sovrum" class="st-sel-f">${[0, 1, 2, 3, 4].map(n => `<option value="${n}"${ST.minSovrum === n ? ' selected' : ''}>${n ? `minst ${n}` : 'Alla'}</option>`).join('')}</select></div>
     <div><label for="st-sangar">Sängar</label><select id="st-sangar" class="st-sel-f">${[0, 4, 5, 6, 8].map(n => `<option value="${n}"${ST.minSangar === n ? ' selected' : ''}>${n ? `minst ${n}` : 'Alla'}</option>`).join('')}</select></div>
@@ -1581,7 +1586,7 @@ $('v-stugor').addEventListener('click', e => {
   if (e.target.closest('button[data-stnedsist]')) { ST.nedSist = !ST.nedSist; ST.antal = ST_STEG; renderStugor(); return; }
   const b = e.target.closest('button[data-sf], button[data-sk], button[data-sthelg]'); if (!b) return;
   if (!b.dataset.sthelg) ST.antal = ST_STEG; // nytt filter: börja om från toppen av listan
-  if (b.dataset.sf) ST[b.dataset.sf] = b.dataset.val;
+  if (b.dataset.sf) { ST[b.dataset.sf] = b.dataset.val; if (b.dataset.sf === 'man') ST.helg = 'alla'; }
   else if (b.dataset.sk) ST.krav.has(b.dataset.sk) ? ST.krav.delete(b.dataset.sk) : ST.krav.add(b.dataset.sk);
   else if (b.dataset.sthelg) ST.oppna.has(b.dataset.sthelg) ? ST.oppna.delete(b.dataset.sthelg) : ST.oppna.add(b.dataset.sthelg);
   renderStugor();
