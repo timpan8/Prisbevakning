@@ -1,7 +1,7 @@
 {
  "OBJ11993_1641635511": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "adress": "Jämtlandsgatan 100, 3tr",
    "omrade": "Vällingby Centrum",
@@ -38,7 +38,7 @@
  },
  "OBJ11993_1896999292": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ11993_1896999292",
@@ -67,7 +67,7 @@
  },
  "OBJ11993_1900720824": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ11993_1900720824",
@@ -100,7 +100,7 @@
  },
  "OBJ11993_1997216194": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ11993_1997216194",
@@ -142,7 +142,7 @@
  },
  "OBJ11993_2010058527": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ11993_2010058527",
@@ -183,7 +183,7 @@
  },
  "OBJ11993_2049756675": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ11993_2049756675",
@@ -222,7 +222,7 @@
  },
  "OBJ11993_2051765090": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ11993_2051765090",
@@ -263,7 +263,7 @@
  },
  "OBJ11993_2060499144": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ11993_2060499144",
@@ -301,9 +301,48 @@
    "detaljHamtad": "2026-11-29"
   }
  },
+ "OBJ11993_2062974511": {
+  "forst": "2026-11-30T08:15:05.174Z",
+  "senast": "2026-11-30T08:15:05.174Z",
+  "falt": {
+   "kalla": "husmanhagberg",
+   "kod": "OBJ11993_2062974511",
+   "url": "https://www.husmanhagberg.se/objekt/annons/OBJ11993_2062974511",
+   "adress": "Fyrspannsgatan 172 (1605)",
+   "omrade": "Hässelby Strand",
+   "kommun": "Stockholm",
+   "lat": 59.360744,
+   "lon": 17.83278,
+   "rum": 2,
+   "kvm": 34,
+   "avgift": 2959,
+   "utrop": 1695000,
+   "vaning": "6",
+   "hiss": true,
+   "balkong": true,
+   "byggar": 2016,
+   "brf": "Brf Mälarutsikten",
+   "bilder": [
+    "https://media.husmanhagberg.se/images/M11993/MED051F49197941424D940CFEC0F684B1ED-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M11993/MEDB37F3183FB2D4D6B82C1D494A1030701-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M11993/MEDF103E0517C334C27A5E6A68052156F4B-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M11993/MEDDEEF4BDBC8374EFA9B0AD77F569DBD7C-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M11993/MED5D619B43BE744EDCA19C658BEF1A4707-940x1410.jpg",
+    "https://media.husmanhagberg.se/images/M11993/MED79D94E2F18F74F7FBDE28DDC13ACDFCA-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M11993/MED8AB5FAE2821A47768CFE1E00ECC3442E-940x1410.jpg",
+    "https://media.husmanhagberg.se/images/M11993/MED8FB1CE67E6EB4E00B6639E71B88179B0-1410x940.jpg"
+   ],
+   "typ": "Bostadsrätt",
+   "upplatelse": "Bostadsrätt",
+   "maklare": "HusmanHagberg",
+   "maklarStatus": "TakenIn",
+   "kommande": true,
+   "detaljHamtad": "2026-11-30"
+  }
+ },
  "OBJ15403_1575477731": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "adress": "Kungsklippan 12, 4 tr",
    "kommun": "Stockholm",
@@ -335,7 +374,7 @@
  },
  "OBJ15403_1698323698": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ15403_1698323698",
@@ -375,7 +414,7 @@
  },
  "OBJ15403_1771381424": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "adress": "Pontonjärgatan 43, 6 tr",
    "omrade": "Kungsholmen Norr Mälarstrand",
@@ -413,7 +452,7 @@
  },
  "OBJ15403_1937350734": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ15403_1937350734",
@@ -451,7 +490,7 @@
  },
  "OBJ15403_1939252190": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ15403_1939252190",
@@ -489,7 +528,7 @@
  },
  "OBJ15403_1958876580": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ15403_1958876580",
@@ -528,7 +567,7 @@
  },
  "OBJ15403_1968851092": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ15403_1968851092",
@@ -568,7 +607,7 @@
  },
  "OBJ15403_1971434433": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ15403_1971434433",
@@ -607,7 +646,7 @@
  },
  "OBJ15403_2049564706": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ15403_2049564706",
@@ -645,9 +684,49 @@
    "detaljHamtad": "2026-11-29"
   }
  },
+ "OBJ15967_2109395777": {
+  "forst": "2026-11-30T08:15:05.174Z",
+  "senast": "2026-11-30T08:15:05.174Z",
+  "falt": {
+   "kalla": "husmanhagberg",
+   "kod": "OBJ15967_2109395777",
+   "url": "https://www.husmanhagberg.se/objekt/annons/OBJ15967_2109395777",
+   "adress": "Gribbylunds Torg 3A",
+   "omrade": "Gribbylund",
+   "kommun": "Täby",
+   "lat": 59.462685,
+   "lon": 18.089321,
+   "rum": 2,
+   "kvm": 53.7,
+   "avgift": 5106,
+   "utrop": 1899000,
+   "vaning": "1",
+   "hiss": true,
+   "balkong": true,
+   "brf": "Brf Fållbänken 1",
+   "bilder": [
+    "https://media.husmanhagberg.se/images/M15967/MED65B25CDB0DAE405280AF60F14B66BBF6-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M15967/MED8C29420A10784952B4104784CA40CC9C-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M15967/MED07E354EFBCFC4ABFBEE905CBE6522E9D-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M15967/MED1B839C5500B24A59AE1A42826C2B6201-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M15967/MEDBB1399D3C15148E680D23717A254721A-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M15967/MEDCF9D432011D14697874A0848175E9FC1-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M15967/MED53B425B3108745A895722C5D6087E1FA-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M15967/MED8ECE5A26AAB441CF8D51F17F657E6148-1410x940.jpg"
+   ],
+   "beskrivning": "Bo komfortabelt med alla bekvämligheter i en modern 2:a!\n\nDrömmer du om en ljus och välplanerad tvårummare i idylliska Gribbylund? Denna fantastiska bostadsrätt på 53,7 kvadratmeter erbjuder en perfekt blandning av komfort och stil till ett mycket attraktivt pris. Hallen välkomnar dig med gott om plats för förvaring och imponerande rymd. Ett elegant badrum med alla moderna bekvämligheter och ett harmoniskt sovrum med generöst ljusinsläpp skapar en oas av ro.\r\n\r\nHjärtat av lägenheten är det öppna köket i anslutning till det generösa vardagsrummet, perfekt för sociala stunder. Den rymliga balkongen i soligt läge blir snart en favoritplats för avkoppling.\r\n\r\nGribbylund lockar med närheten till Rönningesjön, där bad, skridskoåkning och vackra promenader alltid väntar. Denna 2:a på första våningen erbjuder ett drömhem och en fantastisk livsstil i en lugn och trivsam miljö – och det till ett pris som gör det oemotståndligt!",
+   "rubrik": "Bo komfortabelt med alla bekvämligheter i en modern 2:a!",
+   "typ": "Lägenhet",
+   "upplatelse": "Bostadsrätt",
+   "maklare": "HusmanHagberg",
+   "maklarStatus": "TakenIn",
+   "kommande": true,
+   "detaljHamtad": "2026-11-30"
+  }
+ },
  "OBJ19207_1858227576": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ19207_1858227576",
@@ -687,7 +766,7 @@
  },
  "OBJ19207_1860672728": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ19207_1860672728",
@@ -724,7 +803,7 @@
  },
  "OBJ19207_1879516684": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ19207_1879516684",
@@ -764,7 +843,7 @@
  },
  "OBJ19207_1884888917": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ19207_1884888917",
@@ -804,7 +883,7 @@
  },
  "OBJ19207_1893840523": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ19207_1893840523",
@@ -844,7 +923,7 @@
  },
  "OBJ19207_1931025678": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ19207_1931025678",
@@ -884,7 +963,7 @@
  },
  "OBJ19207_1989174426": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ19207_1989174426",
@@ -922,9 +1001,50 @@
    "detaljHamtad": "2026-11-29"
   }
  },
+ "OBJ19207_2080556052": {
+  "forst": "2026-11-30T08:15:05.174Z",
+  "senast": "2026-11-30T08:15:05.174Z",
+  "falt": {
+   "kalla": "husmanhagberg",
+   "kod": "OBJ19207_2080556052",
+   "url": "https://www.husmanhagberg.se/objekt/annons/OBJ19207_2080556052",
+   "adress": "Åmänningevägen 54, 2tr",
+   "omrade": "Årsta",
+   "kommun": "Stockholm",
+   "lat": 59.29679,
+   "lon": 18.042917,
+   "rum": 2,
+   "kvm": 50,
+   "avgift": 4366,
+   "utrop": 2700000,
+   "vaning": "2",
+   "hiss": false,
+   "balkong": true,
+   "byggar": 1946,
+   "brf": "Brf Åmänningen 2",
+   "bilder": [
+    "https://media.husmanhagberg.se/images/M19207/MED6FB45525B333435294A70F82BAADA2E5-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M19207/MED9CEF975244C046C8B92B692A43D8E77D-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M19207/MED60FEF69D7D46429FA3448A98B039290C-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M19207/MED874E34618A35411596FE44B3B9807997-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M19207/MED5P2K99C39D66HDK84Y-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M19207/MED0C6B3F91F9544233B1EA4A88B6D8869F-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M19207/MED451D9DD51BF84A73B0651A1FEF61093D-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M19207/MED41FC2AED6EAF4E989591902CF83D06AF-1410x940.jpg"
+   ],
+   "beskrivning": "Charmig tvåa med härlig balkong i ett solsäkert läge!",
+   "rubrik": "Charmig tvåa med härlig balkong i ett solsäkert läge!",
+   "typ": "Lägenhet",
+   "upplatelse": "Bostadsrätt",
+   "maklare": "HusmanHagberg",
+   "maklarStatus": "TakenIn",
+   "kommande": true,
+   "detaljHamtad": "2026-11-30"
+  }
+ },
  "OBJ19465_1704550366": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ19465_1704550366",
@@ -964,7 +1084,7 @@
  },
  "OBJ19465_1818125359": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "adress": "Sorögatan 23, 5 tr",
    "omrade": "Kista",
@@ -1004,7 +1124,7 @@
  },
  "OBJ19465_1937911462": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ19465_1937911462",
@@ -1043,7 +1163,7 @@
  },
  "OBJ19465_1943831333": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "adress": "Borgarfjordsgatan 21B",
    "omrade": "Kista",
@@ -1083,7 +1203,7 @@
  },
  "OBJ19465_1948518693": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "adress": "Helsingörsgatan 6",
    "omrade": "Kista",
@@ -1122,7 +1242,7 @@
  },
  "OBJ19465_1971604681": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "adress": "Helsingforsgatan 21, 1tr",
    "omrade": "Akalla",
@@ -1162,7 +1282,7 @@
  },
  "OBJ19465_1996699508": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ19465_1996699508",
@@ -1197,7 +1317,7 @@
  },
  "OBJ19465_2008363457": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ19465_2008363457",
@@ -1237,7 +1357,7 @@
  },
  "OBJ19465_2008721983": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ19465_2008721983",
@@ -1277,7 +1397,7 @@
  },
  "OBJ19465_2011665455": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ19465_2011665455",
@@ -1316,7 +1436,7 @@
  },
  "OBJ19465_2021021388": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ19465_2021021388",
@@ -1356,7 +1476,7 @@
  },
  "OBJ19465_2035278770": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ19465_2035278770",
@@ -1389,9 +1509,49 @@
    "detaljHamtad": "2026-11-29"
   }
  },
+ "OBJ19465_2071004026": {
+  "forst": "2026-11-30T08:15:05.174Z",
+  "senast": "2026-11-30T08:15:05.174Z",
+  "falt": {
+   "kalla": "husmanhagberg",
+   "kod": "OBJ19465_2071004026",
+   "url": "https://www.husmanhagberg.se/objekt/annons/OBJ19465_2071004026",
+   "adress": "Helsingörsgatan 12",
+   "omrade": "Kista",
+   "kommun": "Stockholm",
+   "lat": 59.401424,
+   "lon": 17.941772,
+   "rum": 3,
+   "kvm": 81.5,
+   "avgift": 7455,
+   "utrop": 2195000,
+   "vaning": "3",
+   "hiss": true,
+   "balkong": true,
+   "byggar": 1978,
+   "brf": "HSB:s Brf Drejö i Stockholm",
+   "bilder": [
+    "https://media.husmanhagberg.se/images/M19465/MED65B407B0386E467894981B53E7DE94D3-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M19465/MEDEFC7DF894F5C4E2E98060B87932D70BF-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M19465/MED2228FD6D959841C4AAD192EDC75C4593-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M19465/MED38E6D971259A49A6B05DC3592F696784-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M19465/MED928DB58C89304FD4A0CF7401ADD347B7-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M19465/MEDFFB748F9DA7343F59DB93CC86E64D74E-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M19465/MEDEAF74EE00764417CADB367A97FF6220C-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M19465/MEDA45DE765A3A249A4A9255E56EA487E4D-1410x940.jpg"
+   ],
+   "beskrivning": "Genomgående fräscha golv och vitmålade väggar i hela bostaden! Fullutrustat kök med diskmaskin och stor kyl + frys, samt matplats för stora festmåltider! Matplatsen går även att göra om till ett sovrum. Ljust badrum med helkaklat badrum. 2 bra sovrum som rymmer dubbelsäng och garderober. Mysig lägenhet som är belägen på barnvänliga Helsingörsgatan mitt i torget. Populärt läge med promenadavstånd till tunnelbanan samt gallerian.\r\n\r\n- I avgiften ingår värme, vatten, kabel-tv och internet.\r\n \r\nBelägen i solid HSB-förening med låg belåningsgrad och flertalet lokaler som ger föreningen goda intäkter. Gott om garageplatser finns i föreningens nyrenoverade garage. Närhet till förskolor, skolor och populära parken Gläntan med stor lekplats. Föreningen installerade nya 3-glasfönster 2021. \r\n\r\nPå bara ett par sekunders promenadavstånd når du Kista Galleria där hittar du lite mer av allt. 180 butiker och restauranger, Filmstaden Kista, och O´Learys Bowling & Gokart. Utöver detta finns ett gediget serviceutbud. Här hittar du även kistas bussterminal, en knutpunkt för bussar som går till många olika områden i nordvästra Storstockholm. Vill du känna citylivets puls tar det dig ca 17 minuter med tunnelbanans blåa linje.\r\n\r\nVarmt välkomna till Helsingörsgatan 12 önskar David Chamaon, din lokala mäklare i Kista!",
+   "typ": "Lägenhet",
+   "upplatelse": "Bostadsrätt",
+   "maklare": "HusmanHagberg",
+   "maklarStatus": "TakenIn",
+   "kommande": true,
+   "detaljHamtad": "2026-11-30"
+  }
+ },
  "OBJ19465_2077274008": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "adress": "Helsingörsgatan 6",
    "omrade": "Kista",
@@ -1429,9 +1589,82 @@
    "url": "https://www.husmanhagberg.se/objekt/annons/OBJ19465_2077274008"
   }
  },
+ "OBJ19465_2091554821": {
+  "forst": "2026-11-30T08:15:05.174Z",
+  "senast": "2026-11-30T08:15:05.174Z",
+  "falt": {
+   "kalla": "husmanhagberg",
+   "kod": "OBJ19465_2091554821",
+   "url": "https://www.husmanhagberg.se/objekt/annons/OBJ19465_2091554821",
+   "adress": "Helsingörsgatan 32, 4 tr",
+   "omrade": "Kista",
+   "kommun": "Stockholm",
+   "lat": 59.400677,
+   "lon": 17.939545,
+   "rum": 5,
+   "kvm": 100,
+   "avgift": 10024,
+   "utrop": 2795000,
+   "vaning": "4",
+   "hiss": true,
+   "balkong": true,
+   "byggar": 1978,
+   "brf": "HSB:s Brf Drejö i Stockholm",
+   "bilder": [
+    "https://media.husmanhagberg.se/images/M19465/MED5PFGWWN2VT7GK6WR53-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M19465/MED5PFGWTQ2VT7GK6W854-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M19465/MED5PFGWX52VT7GK6WX3R-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M19465/MED5PFGWTG2VT7GK6W62Z-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M19465/MED5PFGWXT2VT7GK6X77B-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M19465/MED5PFGWWX2VT7GK6WW7W-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M19465/MED5PFGWXK2VT7GK6X34Q-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M19465/MED5PFGWVF2VT7GK6WH9Q-1410x940.jpg"
+   ],
+   "beskrivning": "- Uthyrningsdel\r\n- Totalrenoverad 2021\r\n- Inglasad balkong i bästa sydväst-läge \r\n- Högt upp i huset med en fri utsikt över Järvafältet och Ärvinge från den inglasade balkong. \r\n\r\nI avgiften ingår Värme, vatten, kabel-TV och internet!\r\n\r\nHär finner du en lägenheten som präglas av genomgående parkettgolv och målade väggar. Här tas du emot av en totalrenoverad bostad med kök från kvalitetsmärket Epoq i gråkulör och en stor matsal! Köket är utrustat med spis, fläkt, ugn och Micro från Siemens, kyl och frys från Samsung och diskmaskin från Bosch. Helkaklat badrum utrustat med toalett, handfat, kommod, spegelskåp, dusch, duschvägg och golvvärme. Vardagsrummet erbjuder stora fönsterpartier som fyller lägenheten med fint dagsljus, från vardagsrummet nås den inglasade balkongen i bästa sydväst-läge. Vidare finns 4 sovrum varav ett finns i uthyrningsdelen. Med en uthyrningsdel till godo kan du få ner månadskostnaderna och bo väldigt billigt. \r\n\r\nBelägen i solid HSB-förening med låg belåningsgrad och flertalet lokaler som ger föreningen goda intäkter. Gott om garageplatser finns i föreningens nyrenoverade garage. Närhet till förskolor, skolor och populära parken Gläntan med stor lekplats. Föreningen installerade nya 3-glasfönster 2021. \r\n\r\nPå bara ett par minuters promenadavstånd når du Kista Galleria där hittar du lite mer av allt. 180 butiker och restauranger, Filmstaden Kista, och O´Learys Bowling & Gokart. Utöver detta finns ett gediget serviceutbud. Här hittar du även kistas bussterminal, en knutpunkt för bussar som går till många olika områden i nordvästra Storstockholm. Vill du känna citylivets puls tar det dig ca 17 minuter med tunnelbanans blåa linje.\r\n\r\nVarmt välkomna till Helsingörsgatan 32 önskar Abbe Karakus, din lokala mäklare i Kista!",
+   "typ": "Lägenhet",
+   "upplatelse": "Bostadsrätt",
+   "maklare": "HusmanHagberg",
+   "maklarStatus": "TakenIn",
+   "kommande": true,
+   "detaljHamtad": "2026-11-30"
+  }
+ },
+ "OBJ19465_2098617735": {
+  "forst": "2026-11-30T08:15:05.174Z",
+  "senast": "2026-11-30T08:15:05.174Z",
+  "falt": {
+   "kalla": "husmanhagberg",
+   "kod": "OBJ19465_2098617735",
+   "url": "https://www.husmanhagberg.se/objekt/annons/OBJ19465_2098617735",
+   "adress": "Köpenhamnsgatan",
+   "omrade": "Kista",
+   "kommun": "Stockholm",
+   "lat": 59.402714,
+   "lon": 17.938873,
+   "rum": 2,
+   "kvm": 45,
+   "avgift": 4434,
+   "utrop": 1695000,
+   "hiss": true,
+   "byggar": 1977,
+   "brf": "HSB Brf Brandsö i Stockholm",
+   "bilder": [
+    "https://media.husmanhagberg.se/images/M19465/MEDCB74A1D58F4746DAB65CD27941E7BB43-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M19465/MED38784ECD1F674EF699B9530710D15917-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M19465/MED5Q8F2CC2VT7PRV681X-1410x940.jpg"
+   ],
+   "beskrivning": "- Föreningen äger marken\r\n- Stabil HSB-förening\r\n\r\nAvgift som inkluderar värme, vatten, kabel-tv och internet genom fiber. \r\n\r\nLägenheten består av en välkomnande hall med goda avhängningsmöjligheter i form av garderober och hatthylla, stort vardagsrum som erbjuder stora fönsterpartier som fyller lägenheten med fint dagsljus och öppen planlösning mellan kök och vardagsrum. Köket är fullt utrustad med kyl/frys, Micro, ugn, spis och fläkt. Vidare finns ett stort sovrum med plats för sängar i de flesta storlekar. I sovrummet finns garderober med skjutdörrar men räcker inte det har du även en rymlig klädkammare i anslutning till sovrummet. Helkaklat badrum utrustat med golvvärme, toalett, handfat, kommod, spegel, vädringsfönster, tvättmaskin och dusch. \r\n\r\nSolid HSB-förening med låg belåningsgrad om 3700 kr/kvm! Föreningen har en solid ekonomi och flertalet hyreslokaler som inbringar goda intäkter. Föreningen har ett gemensamt upphandlat elavtal som gör att du sparar flera hundralappar varje månad.\r\n\r\nPå bara ett par minuters promenadavstånd når du Kista Galleria där hittar du lite mer av allt. 180 butiker och restauranger, Filmstaden Kista, och O´Learys Bowling & Gokart. Utöver detta finns ett gediget serviceutbud. Här hittar du även kistas bussterminal, en knutpunkt för bussar som går till många olika områden i nordvästra Storstockholm. Vill du känna citylivets puls tar det dig ca 17 minuter med tunnelbanans blåa linje.\r\n\r\nVarmt välkomna till Köpenhamnsgatan önskar Abbe Karakus, din lokala mäklare i Kista!",
+   "typ": "Lägenhet",
+   "upplatelse": "Bostadsrätt",
+   "maklare": "HusmanHagberg",
+   "maklarStatus": "TakenIn",
+   "kommande": true,
+   "detaljHamtad": "2026-11-30"
+  }
+ },
  "OBJ19465_2107384082": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "adress": "Borgarfjordsgatan 21B, 6 tr",
    "omrade": "Kista",
@@ -1466,7 +1699,7 @@
  },
  "OBJ19465_2140424766": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "adress": "Borgarfjordsgatan 21B, 13 tr",
    "omrade": "Kista",
@@ -1506,7 +1739,7 @@
  },
  "OBJ22851_1772633901": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "adress": "Forskningsringen 90B",
    "omrade": "Ursvik",
@@ -1545,7 +1778,7 @@
  },
  "OBJ22851_1783892097": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "adress": "Forskargränd 6",
    "omrade": "Ursvik",
@@ -1583,7 +1816,7 @@
  },
  "OBJ22851_1849962509": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ22851_1849962509",
@@ -1614,7 +1847,7 @@
  },
  "OBJ22851_1905881466": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "adress": "Ursviks allé 35",
    "omrade": "Ursvik",
@@ -1653,7 +1886,7 @@
  },
  "OBJ22851_1910451227": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "adress": "Ursviks allé 29",
    "omrade": "Ursvik",
@@ -1690,7 +1923,7 @@
  },
  "OBJ22851_1920037804": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ22851_1920037804",
@@ -1730,7 +1963,7 @@
  },
  "OBJ22851_1956211619": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ22851_1956211619",
@@ -1769,7 +2002,7 @@
  },
  "OBJ22851_2036548190": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ22851_2036548190",
@@ -1807,7 +2040,7 @@
  },
  "OBJ22851_2044723235": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ22851_2044723235",
@@ -1844,9 +2077,155 @@
    "detaljHamtad": "2026-11-29"
   }
  },
+ "OBJ22851_2083269688": {
+  "forst": "2026-11-30T08:15:05.174Z",
+  "senast": "2026-11-30T08:15:05.174Z",
+  "falt": {
+   "kalla": "husmanhagberg",
+   "kod": "OBJ22851_2083269688",
+   "url": "https://www.husmanhagberg.se/objekt/annons/OBJ22851_2083269688",
+   "adress": "Mjölnerbacken 32",
+   "kommun": "Sundbyberg",
+   "lat": 59.378000133,
+   "lon": 17.9350236018,
+   "rum": 3,
+   "kvm": 64,
+   "avgift": 3250,
+   "vaning": "0",
+   "hiss": true,
+   "balkong": true,
+   "byggar": 1985,
+   "brf": "Brf Mjölner 3",
+   "bilder": [
+    "https://media.husmanhagberg.se/images/M22851/MED84E6532BDAFB4B688D7226530229A941-1410x940.jpg"
+   ],
+   "typ": "Bostadsrätt",
+   "upplatelse": "Bostadsrätt",
+   "maklare": "HusmanHagberg",
+   "maklarStatus": "TakenIn",
+   "kommande": true,
+   "detaljHamtad": "2026-11-30"
+  }
+ },
+ "OBJ22851_2091981739": {
+  "forst": "2026-11-30T08:15:05.174Z",
+  "senast": "2026-11-30T08:15:05.174Z",
+  "falt": {
+   "kalla": "husmanhagberg",
+   "kod": "OBJ22851_2091981739",
+   "url": "https://www.husmanhagberg.se/objekt/annons/OBJ22851_2091981739",
+   "adress": "Brännarvägen 7",
+   "omrade": "Ursvik",
+   "kommun": "Sundbyberg",
+   "lat": 59.3517491843,
+   "lon": 17.9834810149,
+   "rum": 2,
+   "kvm": 55,
+   "avgift": 3581,
+   "vaning": "2",
+   "hiss": true,
+   "balkong": true,
+   "byggar": 2017,
+   "brf": "Brf ursvik 6",
+   "bilder": [
+    "https://media.husmanhagberg.se/images/M22851/MED5NGWRM233659ZH7L58-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22851/MED5NGWRM233659ZH7M5Z-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22851/MED5NGWRM233659ZH7P5H-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22851/MED5NGWRM233659ZH7R5T-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22851/MED5NGWRM233659ZH7S5D-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22851/MED5NGWRM233659ZH7D5E-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22851/MED5NGWRM233659ZH7F55-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22851/MED5NGWRM233659ZH7G5J-1410x940.jpg"
+   ],
+   "typ": "Lägenhet",
+   "upplatelse": "Bostadsrätt",
+   "maklare": "HusmanHagberg",
+   "maklarStatus": "TakenIn",
+   "kommande": true,
+   "detaljHamtad": "2026-11-30"
+  }
+ },
+ "OBJ22851_2094843792": {
+  "forst": "2026-11-30T08:15:05.174Z",
+  "senast": "2026-11-30T08:15:05.174Z",
+  "falt": {
+   "kalla": "husmanhagberg",
+   "kod": "OBJ22851_2094843792",
+   "url": "https://www.husmanhagberg.se/objekt/annons/OBJ22851_2094843792",
+   "adress": "Skrivargatan 28",
+   "omrade": "Ursvik",
+   "kommun": "Sundbyberg",
+   "lat": 59.3834,
+   "lon": 17.944649,
+   "rum": 4,
+   "kvm": 91,
+   "avgift": 6464,
+   "vaning": "2",
+   "hiss": true,
+   "balkong": true,
+   "byggar": 2014,
+   "brf": "Brf Kaffestugan",
+   "bilder": [
+    "https://media.husmanhagberg.se/images/M22851/MED6B643951837A4E46BAC62269ADA65E1A-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22851/MEDB9360EAF9AC2432CAE232B3CEBF1E498-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22851/MED4964485E38B7497790DE34F395663CAD-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22851/MED069F4CA2E0554CEDA86306DCD21807F1-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22851/MEDE1D876A30E794654B7F31E1585AA11EF-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22851/MEDA03B16FCD2B24553A3B10F8FE25EF019-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22851/MED060E2681B22D438E8AD6676C21D06672-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22851/MED9F684EBEC47049B5A5AD882AD325AFEF-1410x940.jpg"
+   ],
+   "typ": "Bostadsrätt",
+   "upplatelse": "Bostadsrätt",
+   "maklare": "HusmanHagberg",
+   "maklarStatus": "TakenIn",
+   "kommande": true,
+   "detaljHamtad": "2026-11-30"
+  }
+ },
+ "OBJ22851_2111556842": {
+  "forst": "2026-11-30T08:15:05.174Z",
+  "senast": "2026-11-30T08:15:05.174Z",
+  "falt": {
+   "kalla": "husmanhagberg",
+   "kod": "OBJ22851_2111556842",
+   "url": "https://www.husmanhagberg.se/objekt/annons/OBJ22851_2111556842",
+   "adress": "Forskningsringen 85A",
+   "omrade": "Ursvik",
+   "kommun": "Sundbyberg",
+   "lat": 59.381584,
+   "lon": 17.951813,
+   "rum": 2,
+   "kvm": 54,
+   "avgift": 4850,
+   "utrop": 2800000,
+   "vaning": "4",
+   "hiss": true,
+   "balkong": true,
+   "brf": "Brf Omnia",
+   "bilder": [
+    "https://media.husmanhagberg.se/images/M22851/MEDF06199012B2642F3AAE9C3E007817BF7-940x1410.jpg",
+    "https://media.husmanhagberg.se/images/M22851/MED94E3998006064EBE936293A4C7B54096-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22851/MED89D2FCD7C007436B89E500C2EBECCEC0-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22851/MED6C3E0FC282BD47B284339D018505EC3B-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22851/MED6DE68360BBFA499FABA750331E924B0B-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22851/MED696F874199DF4EF78088D8B857878F33-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22851/MEDCE55F89F5187464ABE3376608EF55409-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22851/MED5DBE763907B147AFA0E2507FB37EA8B1-1410x940.jpg"
+   ],
+   "beskrivning": "Fantastisk gaveltvåa med stor balkong i söder!\n\n\r\nACCEPTERAT PRIS 2 800 000 kr. Kontakta ansvarig mäklare för privatvisning!\r\n\r\nVälkommen till denna perfekt planerade tvåa högt upp i huset.\r\nMed sitt höga gavelläge får du en underbar utsikt och slipper insyn! \r\n\r\nStort helkaklat badrum med tvättmaskin och torktumlare, wc och dusch. Kök med alla bekvämligheter man kan önska såsom kyl, frys och diskmaskin. Inbyggd micro, varmluftsugn och induktionshäll. Rymligt sovrum och en stor walk in closet!\r\n\r\n- Gavellägenhet\r\n- Högt upp i huset!\r\n- Stor möblerbar balkong på 8 kvm ï bästa solläge\r\n- Stort badrum med tvättmaskin och torktumlare!\r\n- Garage i huset!\r\n- Källarförråd hör till lägenheten\r\n- Stabil förening med god ekonomi\r\n- Grönområden och motionsspår ett stenkast bort\r\n- Familjevänligt område med förskolor, skolor och lekplatser inom promenadavstånd\r\n- Tvärbanan planerad till 2025 \r\n\r\nPlacerad i naturnära Ursvik som med sin utveckling blivit ett mycket eftertraktat område. Den trygga småstadsmiljön med blandad bebyggelse erbjuder närhet till sjöar och grönområden. I kombination med ett smidigt pendelavstånd till innerstan gör detta Ursvik till en plats med det bästa av två världar, närhet till både natur och innerstan! I området finns närbutik, gym, restauranger, skolor och förskolor. Tar du dig till andra sidan Enköpingsvägen hittar du även Willys. Här finns även apotek, Systembolaget, Stora Coop, Hornbach och gym!\r\n\r\nUrsvik är även känt för sitt härliga motionsområde. Här finns en mängd löp/promenadspår på upp till 15 km i varierad terräng i naturreservatet bland ko-och hästhagar. På vintern är elljusspåren fulla av längdskidåkare. Det finns även mountainbike spår. På sommaren fylls de stora gräsytorna av picknickfiltar mellan grill och lekplatser. På närliggande idrottsplats och aktivitetshus erbjuds en mängd olika aktiviteter för barn i alla åldrar. Helt enkelt en dröm för den aktiva familjen!\r\n\r\n2025 färdigställs nya Ursviks Torg som ligger inom kort gångavstånd. Där kommer det byggas restauranger, livsmedelsbutik samt nya tvärbanan som ansluter dig till grön och blå tunnelbana samt pendeltåget.  \r\nSe visionsbilder och mer info här: https://ursvik.se/om-ursvik/ursviks-vastra-delar/\r\n\r\nDenna bostad måste ses!\r\nKontakta ansvarig mäklare för mer information:\r\n\r\nJohanna Markbäck Zeilon \r\n0707260812",
+   "rubrik": "Fantastisk gaveltvåa med stor balkong i söder!",
+   "typ": "Lägenhet",
+   "upplatelse": "Bostadsrätt",
+   "maklare": "HusmanHagberg",
+   "maklarStatus": "TakenIn",
+   "kommande": true,
+   "detaljHamtad": "2026-11-30"
+  }
+ },
  "OBJ22924_1828488919": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ22924_1828488919",
@@ -1884,7 +2263,7 @@
  },
  "OBJ22924_1946675227": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ22924_1946675227",
@@ -1918,9 +2297,48 @@
    "detaljHamtad": "2026-11-28"
   }
  },
+ "OBJ22924_2087419230": {
+  "forst": "2026-11-30T08:15:05.174Z",
+  "senast": "2026-11-30T08:15:05.174Z",
+  "falt": {
+   "kalla": "husmanhagberg",
+   "kod": "OBJ22924_2087419230",
+   "url": "https://www.husmanhagberg.se/objekt/annons/OBJ22924_2087419230",
+   "adress": "Sikvägen 38, 7 tr",
+   "omrade": "Tyresö Centrum",
+   "kommun": "Tyresö",
+   "lat": 59.24685,
+   "lon": 18.236383,
+   "rum": 2,
+   "kvm": 60.5,
+   "avgift": 4355,
+   "vaning": "7",
+   "hiss": true,
+   "balkong": true,
+   "brf": "Brf Gäddan",
+   "bilder": [
+    "https://media.husmanhagberg.se/images/M22924/MED68299D848A2445B592D98DAD96845D33-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22924/MED59316C37286A4E0DBBC0278F8137F714-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22924/MED4003C4F8BCC0461FA45200F2DBE1500B-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22924/MED9282A4AF44F24CBD94195F17E07D6659-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22924/MEDF61DA3DF62B3415592D496FAF6AA5C90-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22924/MEDEEB2CDDA6A5B4572811F6FB22BD22262-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22924/MED8B73307B840542958FF77554F826A407-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M22924/MED483F27E049104ABBBC228C669D5C2692-1410x940.jpg"
+   ],
+   "beskrivning": "Mycket fint renoverad 2:a, belägen högst upp i huset, med balkong i öppet västerläge!\n\nVälkommen till denna mycket fint renoverad 2:a, belägen högst upp i huset, med balkong i öppet västerläge!\r\n\r\nHär bort du på ett av föreningens bästa lägen och kan njuta av eftermiddags-/kvällssolen på balkongen.\r\n\r\nLägenheten har ett nytt elegant kök, rymligt vardagsrum, helkaklat badrum och stort sovrum med gott om plats för dubbelsäng och skjutdörrsgarderob med gott om förvaringsutrymme.\r\n\r\nKontakta mäklaren för mer information och visning!",
+   "rubrik": "Mycket fint renoverad 2:a, belägen högst upp i huset, med balkong i öppet västerläge!",
+   "typ": "Lägenhet",
+   "upplatelse": "Bostadsrätt",
+   "maklare": "HusmanHagberg",
+   "maklarStatus": "TakenIn",
+   "kommande": true,
+   "detaljHamtad": "2026-11-30"
+  }
+ },
  "OBJ25178_2050710723": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ25178_2050710723",
@@ -1961,7 +2379,7 @@
  },
  "OBJ25420_1870162436": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ25420_1870162436",
@@ -2000,7 +2418,7 @@
  },
  "OBJ25420_1954903803": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ25420_1954903803",
@@ -2040,7 +2458,7 @@
  },
  "OBJ25420_1955324648": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ25420_1955324648",
@@ -2080,7 +2498,7 @@
  },
  "OBJ25420_1960177946": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ25420_1960177946",
@@ -2116,7 +2534,7 @@
  },
  "OBJ25420_1969050667": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ25420_1969050667",
@@ -2156,7 +2574,7 @@
  },
  "OBJ25420_1969881413": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ25420_1969881413",
@@ -2194,7 +2612,7 @@
  },
  "OBJ25420_1970920271": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ25420_1970920271",
@@ -2234,7 +2652,7 @@
  },
  "OBJ25420_1981693018": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ25420_1981693018",
@@ -2273,7 +2691,7 @@
  },
  "OBJ27374_1970584806": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ27374_1970584806",
@@ -2308,7 +2726,7 @@
  },
  "OBJ27374_2001748654": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ27374_2001748654",
@@ -2344,7 +2762,7 @@
  },
  "OBJ27374_2024970476": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ27374_2024970476",
@@ -2380,9 +2798,49 @@
    "detaljHamtad": "2026-11-29"
   }
  },
+ "OBJ27724_2091118939": {
+  "forst": "2026-11-30T08:15:05.174Z",
+  "senast": "2026-11-30T08:15:05.174Z",
+  "falt": {
+   "kalla": "husmanhagberg",
+   "kod": "OBJ27724_2091118939",
+   "url": "https://www.husmanhagberg.se/objekt/annons/OBJ27724_2091118939",
+   "adress": "Sandfjärdsgatan 124",
+   "omrade": "Årsta",
+   "kommun": "Stockholm",
+   "lat": 59.292034,
+   "lon": 18.053549,
+   "rum": 3.5,
+   "kvm": 75.5,
+   "avgift": 5561,
+   "vaning": "4",
+   "hiss": true,
+   "balkong": true,
+   "byggar": 1960,
+   "brf": "Brf Mysslingen",
+   "bilder": [
+    "https://media.husmanhagberg.se/images/M27724/MEDCA077EBA56624EFCBAFC35C94F15A131-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M27724/MED5CD144013332441397DA49BE56795A66-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M27724/MEDA8DBF9AEEDBC413C8F8356222DCDC234-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M27724/MED0B30BA3811A3411EA6AA1FA5268E2617-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M27724/MED5P2K9GT39D66HDKF80-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M27724/MEDBE9B75399FC444A8A99A73AA3492985B-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M27724/MEDD2058DD8AE904B7384B052B7123EFB1F-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M27724/MED7CFD1462E4064291A71EC4F0BACDE382-1410x940.jpg"
+   ],
+   "beskrivning": "Välplanerad 3,5:a - Möjlig 4:a - Inglasad balkong!",
+   "rubrik": "Välplanerad 3,5:a - Möjlig 4:a - Inglasad balkong!",
+   "typ": "Lägenhet",
+   "upplatelse": "Bostadsrätt",
+   "maklare": "HusmanHagberg",
+   "maklarStatus": "TakenIn",
+   "kommande": true,
+   "detaljHamtad": "2026-11-30"
+  }
+ },
  "OBJ28089_1698508675": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "adress": "Jakobsdalsvägen 14, vån 2",
    "omrade": "Örnsberg/Aspudden",
@@ -2421,7 +2879,7 @@
  },
  "OBJ28089_1794221982": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "adress": "Ekholmsvägen 250A",
    "omrade": "Skärholmen",
@@ -2460,7 +2918,7 @@
  },
  "OBJ28089_1832707415": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "adress": "Spannarpsgränd 4",
    "omrade": "Östbergahöjden",
@@ -2496,7 +2954,7 @@
  },
  "OBJ28089_1886215556": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ28089_1886215556",
@@ -2537,7 +2995,7 @@
  },
  "OBJ28089_1942067118": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ28089_1942067118",
@@ -2578,7 +3036,7 @@
  },
  "OBJ28089_1953342548": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ28089_1953342548",
@@ -2619,7 +3077,7 @@
  },
  "OBJ28089_1985891851": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ28089_1985891851",
@@ -2660,7 +3118,7 @@
  },
  "OBJ28089_2051626055": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ28089_2051626055",
@@ -2698,9 +3156,49 @@
    "detaljHamtad": "2026-11-29"
   }
  },
+ "OBJ28089_2055782338": {
+  "forst": "2026-11-30T08:15:05.174Z",
+  "senast": "2026-11-30T08:15:05.174Z",
+  "falt": {
+   "kalla": "husmanhagberg",
+   "kod": "OBJ28089_2055782338",
+   "url": "https://www.husmanhagberg.se/objekt/annons/OBJ28089_2055782338",
+   "adress": "Sigfridsvägen 19",
+   "omrade": "Aspudden",
+   "kommun": "Stockholm",
+   "lat": 59.307755,
+   "lon": 18.00298,
+   "rum": 3,
+   "kvm": 64,
+   "avgift": 3836,
+   "vaning": "2",
+   "hiss": false,
+   "balkong": true,
+   "byggar": 1948,
+   "brf": "Brf Snöskatan 1",
+   "bilder": [
+    "https://media.husmanhagberg.se/images/M28089/MEDBF51BE5B576A46789043675DA71D2A92-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M28089/MED2E224963BDA547F19386787C77E59BC4-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M28089/MED281A2F202D11425E9145416F54883CCC-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M28089/MED1EBC8CEFE7834534B9D07D2E1C9F5AEC-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M28089/MED1BBCD48A27E24754B5BCD1E123E7B9A1-940x1410.jpg",
+    "https://media.husmanhagberg.se/images/M28089/MED3DB8329810B542109E3562F60BD9A86F-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M28089/MED30CA2466A71A4CC4852A02BDE642DC0F-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M28089/MEDEB791255AE51487C8A34A1371C816EEB-1410x940.jpg"
+   ],
+   "beskrivning": "Skuldfri förening som äger marken! Härlig 3a med magisk utsikt över takåsar och trädtoppar.\n\n- Skuldfri brf!\r\n- Äger marken\r\n- Härlig utsikt över takåsar och trädtoppar\r\n- Fönster mot två väderstreck med milsvid utsikt\r\n- I god skick, bara att flytta in! \r\n\r\nNu har du chansen att förvärva denna trivsamma och genomtänkta bostad på ett av områdets mest eftertraktade lägen. Här möts du av en inbjudande hall med gott om förvaring tack vare platsbyggda garderober och praktisk hatthylla.\r\n\r\nLägenheten erbjuder två generösa sovrum som rymmer både dubbelsäng, skrivbord och annan möblering – perfekt för både familj och hemarbete. Det helkaklade badrummet är utrustat med allt du behöver för en smidig vardag.\r\n\r\nDet stilrena, renoverade köket är dubbelsidigt med gott om arbetsytor och förvaring, samt plats för matgrupp för 4–6 personer. Vardagsrummet är luftigt och lättmöblerat med stora fönster i två väderstreck som skänker ett härligt ljusinsläpp och en luftig känsla. Från vardagsrummet nås den underbara balkongen – en riktig oas med vidsträckt utsikt över takåsar och grönska, där du kan njuta av lugnet och solen i full frihet.\r\n\r\nBRF Snöskatan är en välskött och skuldfri bostadsrättsförening med äganderätt till marken (ingen tomträtt). Föreningen präglas av en trivsam gemenskap, något som märks både under de välbesökta gemensamma städdagarna och i den aktiva kommunikationen via Boappa. Här bor man i en lugn och välorganiserad miljö med tillgång till fina gemensamhetsutrymmen som tvättstuga, cykelförråd, barnvagnsrum, hobbyrum samt ett övernattningsrum som kan bokas för gäster.\r\n\r\nVälkomna hem!",
+   "rubrik": "Skuldfri förening som äger marken! Härlig 3a med magisk utsikt över takåsar och trädtoppar.",
+   "typ": "Lägenhet",
+   "upplatelse": "Bostadsrätt",
+   "maklare": "HusmanHagberg",
+   "maklarStatus": "TakenIn",
+   "kommande": true,
+   "detaljHamtad": "2026-11-30"
+  }
+ },
  "OBJ28089_2085807634": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "adress": "Ekholmsvägen 303",
    "omrade": "Skärholmen",
@@ -2741,7 +3239,7 @@
  },
  "OBJ28089_2087735060": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ28089_2087735060",
@@ -2781,7 +3279,7 @@
  },
  "OBJ29323_1945712094": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ29323_1945712094",
@@ -2821,7 +3319,7 @@
  },
  "OBJ29323_2033583819": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ29323_2033583819",
@@ -2861,7 +3359,7 @@
  },
  "OBJ29323_2037393044": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ29323_2037393044",
@@ -2902,7 +3400,7 @@
  },
  "OBJ29323_2045389536": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ29323_2045389536",
@@ -2939,9 +3437,210 @@
    "detaljHamtad": "2026-11-29"
   }
  },
+ "OBJ29323_2069721639": {
+  "forst": "2026-11-30T08:15:05.174Z",
+  "senast": "2026-11-30T08:15:05.174Z",
+  "falt": {
+   "kalla": "husmanhagberg",
+   "kod": "OBJ29323_2069721639",
+   "url": "https://www.husmanhagberg.se/objekt/annons/OBJ29323_2069721639",
+   "adress": "Forellgränd 23",
+   "omrade": "Viksjö",
+   "kommun": "Järfälla",
+   "lat": 59.408382,
+   "lon": 17.791151,
+   "rum": 4,
+   "kvm": 86,
+   "avgift": 4499,
+   "hiss": false,
+   "balkong": true,
+   "uteplats": true,
+   "byggar": 1980,
+   "brf": "Brf Glädjen i Viksjö",
+   "bilder": [
+    "https://media.husmanhagberg.se/images/M29323/MED5Q5F5TB3CF9BTGQX6Z-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED5Q5F5S53CF9BTGQL97-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED5Q5F5NQ3CF9BTGPW5J-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED5Q5F5SH3CF9BTGQQ48-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED5Q5F5SB3CF9BTGQN88-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED5Q5F5T63CF9BTGQV08-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED5Q5K7833CF92J5RW1E-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED5Q5K7833CF92J5RX17-1410x940.jpg"
+   ],
+   "beskrivning": "2-plansradhus med 2 uteplatser och balkong i soligt läge i Viksjö\n\n+ Låg månadsavgift!\r\n+ Renoverat badrum\r\n+ Förening med god ekonomi A+ & låg belåningsgrad på endast 2 811kr/kvm\r\n+ Möjlighet till parkeringsplats med elbilsladdning omgående\r\n+ Två externa förråd\r\n+ Två uteplatser & balkong i soligt läge\r\n+ Två lekplatser i området\r\n+ Inga lagfart eller pantbrevskostnader\r\n+ Närhet till skolor och kommunikationer\r\n\r\nHjärtligt välkomna hem till detta hemtrevliga radhus som nu väntar på sina nya ägare! Här möts ni av ett trivsamt 2-plansradhus beläget i ett pittoreskt och lugnt läge i Viksjö, med närhet till grönområden, skolor, shopping och ja, helt enkelt det mesta och lite till. Bostaden erbjuder ett välplanerat och ljust boende om 4 rum och kök fördelat på 86 välgenomtänkta kvadratmetrar, perfekt för familjen som söker ett bekvämt boende med både funktion och trivsel.\r\n\r\nNär ni tar det första klivet in genom entrédörren välkomnas ni av en inbjudande hall som leder er vidare till bostadens samtliga rum på entréplanet. Intill hallen finner ni ett välhållet kök med tillhörande matplats för ca 4–6 personer, en trevlig plats för såväl vardagens måltider som mysiga middagar med familj och vänner. Vid hallens inre passage finner ni en praktisk gäst-WC och vidare in öppnar det rymliga vardagsrummet upp sig, där det finns gott om plats för både soffgrupp och umgänge. Härifrån når ni även bostadens härliga baksida, en perfekt plats att njuta av lugna stunder, umgås med nära och kära eller bara koppla av under årets varmare dagar. På bostadens framsida finner ni dessutom en uteplats, den perfekta platsen för morgonkaffet medan dagen sakta tar fart.\r\n\r\nEn trappa upp kommer ni till familjens privata avdelning, där ni finner bostadens tre sovrum samlade på samma våningsplan. Här erbjuds även ett modernt och renoverat badrum som bidrar till en bekväm vardag för hela familjen. Sovrummen erbjuder flera möjligheter att anpassa efter era behov, oavsett om ni önskar barnrum, gästrum eller ett hemmakontor. Från ett av sovrummen når ni dessutom direkt ut till bostadens härliga balkong, där ni kan njuta av en fin vy över baksidan och skapa en egen liten oas för avkoppling.\r\n\r\nHär bor ni i ett trivsamt radhus med ett genomtänkt upplägg, flera uteplatser och närhet till det som förenklar vardagen. Ett hem att trivas i, växa i och skapa många fina minnen i – varmt välkomna att upptäcka ert nästa boende!\r\n\r\nHär bor ni lugnt och barnvänligt område med närhet till flertalet populära förskolor/skolor samt gångavstånd till Viksjö Centrum med all tänkbar service såsom restauranger, mataffär, apotek, systembolag, vårdcentral med mera. I närheten finns flera busslinjer att välja på om man vill ta sig till Jakobsberg och Barkarby. Runt hörnet finns härliga grönområden, löparspår, utegym, aktivitetslekpark samt skidbacke. Mälaren med strövområden, badplats och båtklubb finns inom räckhåll.\r\n\r\nFör mer information om bostaden - kontakta ansvarig mäklare för mer information, Jason Millado - Din lokala mäklare i Viksjö",
+   "rubrik": "2-plansradhus med 2 uteplatser och balkong i soligt läge i Viksjö",
+   "typ": "Radhus",
+   "upplatelse": "Bostadsrätt",
+   "maklare": "HusmanHagberg",
+   "maklarStatus": "TakenIn",
+   "kommande": true,
+   "detaljHamtad": "2026-11-30"
+  }
+ },
+ "OBJ29323_2075440686": {
+  "forst": "2026-11-30T08:15:05.174Z",
+  "senast": "2026-11-30T08:15:05.174Z",
+  "falt": {
+   "kalla": "husmanhagberg",
+   "kod": "OBJ29323_2075440686",
+   "url": "https://www.husmanhagberg.se/objekt/annons/OBJ29323_2075440686",
+   "adress": "Vallvägen 48",
+   "omrade": "Jakobsberg",
+   "kommun": "Järfälla",
+   "lat": 59.431717,
+   "lon": 17.81769,
+   "rum": 5,
+   "kvm": 100,
+   "avgift": 6244,
+   "utrop": 3790000,
+   "hiss": false,
+   "uteplats": true,
+   "byggar": 1999,
+   "brf": "Vallvägen",
+   "bilder": [
+    "https://media.husmanhagberg.se/images/M29323/MED79ED8ECD817447FBB488770EE4B7AD54-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED826E1279923140F6A6102F8D6C1EDECE-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED3A6144953BDB485AB5EEBBBC0F096A93-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED7BB687AF80A645ED9835AB24FBA6503B-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED065B0B94CB3641A390EEDC8EF49558B0-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED58684F5961644B33A0E8BF8131E0388D-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED992881E3523C47DD9C40BE9D2E8D1D18-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED49E33C648AE34B67BE39E8D228D68FDE-1410x940.jpg"
+   ],
+   "beskrivning": "Äntligen en 5:a till salu! Trygg BR-form, stor gräsmatta och tomt, uppfart vid huset\n\nNu är det dags för detta fina hus med fantastisk tomt och soldränkta trädgård att byta ägare. Huset är beläget på en återvändsgata som är eftertraktad pga dess lugna och lummiga läge. Baksidan och dess stora altan och gräsmatta är perfekt placerat i området. Här parkerar du bilen på din egen uppfart, som faktiskt rymmer två st bilar, efter en lång arbetsdag och känner lugnet infinna sig. Väl hemma är det rimligt att tro att middagen grillas på baksidan och sen serveras på altanen. Efter middagen slår du dig ner i loungesoffan och njuter av kvällen medan du har full uppsikt över barnen som leker på gräsmattan. Baksidan är perfekt om du har barn eller hund och gräsmattan erbjuder odlingsmöjligheter till den med gröna fingrar, eller för den som bara vill bjuda över vännerna eller grannarna på en grill- och kubb-kväll.\r\n\r\nInvändigt erbjuds kök, vardagsrum, badrum och tvättstuga på nedre plan, och 3 rymliga sovrum (med möjlighet till 4) och ett nyrenoverat badrum på övre plan. Här finns även vind med förvaringsmöjlighet. Gott om förvaring utvändigt finns i förråd på uppfarten. På framsidan finns en yta där det finns plats för cafébord där du kan njuta av morgonkaffet.\r\n\r\nVallvägens och Hagvägens gemytliga parhus inbjuder till ett liv i stillhet med lugnet som omringar dig. Här bor du tryggt i ett lugnt och barnvänligt område, men har även närhet till buss och Jakobsberg centrum med pendeltåg. Dessutom finns naturen ett stenkast från bostaden med fina löp- och promenadstråk, med en 15 minuters promenad är du framme vid Mälarens glittrande vatten. På cykelsadeln når du med enkelhet bad, klippor, skidbacke, padelhall, simhall m.m.",
+   "rubrik": "Äntligen en 5:a till salu! Trygg BR-form, stor gräsmatta och tomt, uppfart vid huset",
+   "typ": "Kedjehus",
+   "upplatelse": "Bostadsrätt",
+   "maklare": "HusmanHagberg",
+   "maklarStatus": "TakenIn",
+   "kommande": true,
+   "detaljHamtad": "2026-11-30"
+  }
+ },
+ "OBJ29323_2086484501": {
+  "forst": "2026-11-30T08:15:05.174Z",
+  "senast": "2026-11-30T08:15:05.174Z",
+  "falt": {
+   "kalla": "husmanhagberg",
+   "kod": "OBJ29323_2086484501",
+   "url": "https://www.husmanhagberg.se/objekt/annons/OBJ29323_2086484501",
+   "adress": "Axvägen 69",
+   "omrade": "Viksjö",
+   "kommun": "Järfälla",
+   "lat": 59.413277,
+   "lon": 17.805183,
+   "rum": 5,
+   "kvm": 124,
+   "avgift": 10719,
+   "utrop": 2490000,
+   "vaning": "3",
+   "hiss": false,
+   "balkong": true,
+   "byggar": 1968,
+   "brf": "HSB Brf Boken i Järfälla",
+   "bilder": [
+    "https://media.husmanhagberg.se/images/M29323/MED282E8533464B4756857878C164AAE5DD-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MEDB0B42724958E49A0816E73494A661624-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED074B494DA52B480FA27DB8CFE1401F54-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MEDF4902DEB7B4A4946AFA4458CDCAA6110-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MEDBBD81C6147344B3D92C4E900B23F26E6-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED79D3EE7D6C9F4F9B9890001B8B9E2073-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED7F66ABFD60854E34A85B43D29783C5E6-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MEDF43FBD92FDAF49B5A021C68BB452EAB4-1410x940.jpg"
+   ],
+   "beskrivning": "Uthyrningsdel och bara 2trappor! Stor 5:a för den större familjen\n\nKontakta mäklare för privat visning, vi jobbar hela sommaren!\r\n\r\nFILM finns att se! Välplanerad 5:a med uthyrningsdel, bara 2 tr upp! Ett hemtrevligt hem med tilltalande planlösning och i stort sett öppen planlösning mellan kök och vardagsrum. Lägenheten är genomgående (fönster i två väderstreck) och upplevs väldigt ljus och luftig och med plats för alla nära och kära. Lägenheten är fint renoverad med ett genomgående golv och många rum har spotlights med dimmer i taket. Både wc och båda badrummen är renoverade i föreningens stambyte. Köket är rymligt och stilrent inrett. Intill köket finns en separat tvättstuga - en dröm för barnfamiljen som vill kunna stänga dörren om tvätthögen. Samtliga sovrum är av bra storlek. Även om lägenheten är väldisponerad är verkligen balkongen det bästa! Balkongen är stor och har ett soldränkt läge med morgon- och förmiddagssol och en bit in på eftermiddagen. Här finns det gott om utrymme för odling. Uthyrningsdelen har en separat ingång, badrum med dusch och rum av bra storlek. Uthyrningsdelen har även en separat ingång så här blir man inte störd av den som bor där. Externt förråd finns på samma våningsplan som bostaden.\r\n\r\nBostaden är belägen ett stenkast till Viksjö centrum med ICA-butik, Systembolag, Apotek, Restauranger, Konditori och annan Service/kultur. I området finns en förskola, belägen i ett av föreningens hus. Någon minuts promenad till Viksjöskolan samt andra förskolor inom gångavstånd. Två huslängor bort finns ett stort parkområde, här finns utegym, grodparken med pulkabackar, lekplats, skatepark m.m\r\n\r\n- Uthyrningsdel med separat ingång och badrum med dusch\r\n- Totalt 3 wc, varav 2st badrum\r\n- Högst upp!\r\n- Stor soldränkt balkong\r\n- Lekplats utanför huset\r\n- Gångavstånd till Viksjö C\r\n- Gym några minuter från bostaden\r\n- I avgiften ingår både varmvatten, kallvatten, värme, bredband, tv, ip-telefoni, bostadsrättstillägg och nätavgiften på elen. (bra att tänka på i kontakt med bank och i jämförelse med andra bostäder/föreningar då det ingår ovanligt mycket i denna avgift)\r\n- Föreningen har både bytt fönster och stammar!",
+   "rubrik": "Uthyrningsdel och bara 2trappor! Stor 5:a för den större familjen",
+   "typ": "Lägenhet",
+   "upplatelse": "Bostadsrätt",
+   "maklare": "HusmanHagberg",
+   "maklarStatus": "TakenIn",
+   "kommande": true,
+   "detaljHamtad": "2026-11-30"
+  }
+ },
+ "OBJ29323_2096830925": {
+  "forst": "2026-11-30T08:15:05.174Z",
+  "senast": "2026-11-30T08:15:05.174Z",
+  "falt": {
+   "kalla": "husmanhagberg",
+   "kod": "OBJ29323_2096830925",
+   "url": "https://www.husmanhagberg.se/objekt/annons/OBJ29323_2096830925",
+   "adress": "Månadsvägen 28",
+   "omrade": "Jakobsberg",
+   "kommun": "Järfälla",
+   "lat": 59.422783,
+   "lon": 17.820358,
+   "rum": 3,
+   "kvm": 64,
+   "avgift": 5704,
+   "vaning": "2",
+   "hiss": false,
+   "balkong": true,
+   "byggar": 1961,
+   "brf": "HSB Brf Västerby i Järfälla",
+   "bilder": [
+    "https://media.husmanhagberg.se/images/M29323/MED5NSGMW93CF9QTKQ379-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED5NSBDWP3CF9Q9SNF09-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED5NSBDWP3CF9Q9SPM0Z-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED5NSBDWP3CF9Q9SNL04-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED5NSBDWP3CF9Q9SNM0K-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED5NSBDWP3CF9Q9SNQ0A-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED5NSBDWP3CF9Q9SPN03-1410x940.jpg"
+   ],
+   "beskrivning": "Välplanerad gavel 3:a med balkong!\n\n+ Gavelläge\r\n+ Stambytt badrum\r\n+ Gratis parkering  utanför bostaden\r\n+ Ca 7 min till Jakobsberg C och pendeltåget\r\n\r\nVarmt välkommen till denna ljusa och luftiga gavellägenhet med en välplanerad planlösning och trivsam boendemiljö. Gavelläget ger ett generöst ljusinsläpp från flera håll, vilket skapar en öppen och inbjudande känsla genom hela bostaden. \r\n\r\nDet rymliga vardagsrummet är lättmöblerat och erbjuder gott om plats för både soffgrupp och matplats. Här har en vägg satts upp som skapar ett separat kontorsrum eller sovdel – perfekt för den som arbetar hemifrån eller önskar extra flexibilitet. \r\n\r\nDet välhållna köket har goda arbetsytor, bra förvaringsmöjligheter och en funktionell utformning som passar såväl vardag som helg. Lägenheten disponeras över två rymliga sovrum med plats för säng, garderober och kompletterande möblering. Det stambytta badrummet är fräscht och praktiskt utformat. \r\n\r\nFrån bostaden nås även en balkong i soligt läge, en härlig plats för avkoppling under årets varmare månader. \r\n\r\nHär bor du i ett omtyckt område med närhet till pendeltåg och Jakobsberg centrum, vilket ger utmärkta kommunikationer samt nära till service, butiker, restauranger och annan vardagsbekvämlighet. En välskött och lättillgänglig bostad med attraktivt läge – varmt välkommen att uppleva den på plats.",
+   "rubrik": "Välplanerad gavel 3:a med balkong!",
+   "typ": "Lägenhet",
+   "upplatelse": "Bostadsrätt",
+   "maklare": "HusmanHagberg",
+   "maklarStatus": "TakenIn",
+   "kommande": true,
+   "detaljHamtad": "2026-11-30"
+  }
+ },
+ "OBJ29323_2099290808": {
+  "forst": "2026-11-30T08:15:05.174Z",
+  "senast": "2026-11-30T08:15:05.174Z",
+  "falt": {
+   "kalla": "husmanhagberg",
+   "kod": "OBJ29323_2099290808",
+   "url": "https://www.husmanhagberg.se/objekt/annons/OBJ29323_2099290808",
+   "adress": "Mäldgränd 1",
+   "omrade": "Jakobsberg - Söderdalen",
+   "kommun": "Järfälla",
+   "lat": 59.416138,
+   "lon": 17.831394,
+   "rum": 2,
+   "kvm": 47,
+   "avgift": 4161,
+   "utrop": 1895000,
+   "vaning": "2",
+   "hiss": true,
+   "balkong": true,
+   "byggar": 2021,
+   "brf": "Parklinden i Söderdalen",
+   "bilder": [
+    "https://media.husmanhagberg.se/images/M29323/MEDCF55932853FF453CB0DB4C883A64477F-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED105F23F7FA4A4F26AA03730F782144F3-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED6C11822A1E8E406CAF9FAE4A73EBBB75-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED8FD2A05A8DC04C90B5B01D03DE0FEA91-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED1B338F4AC1C048FD89FCEC16654CC7FA-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MEDAB3422F3765343A6A10F6DA52D1FE071-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED304E9DF246994339B3474111157A8605-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M29323/MED0979613D71F0447991604FED5939FE2E-1410x940.jpg"
+   ],
+   "beskrivning": "Stilren 2:a med stor balkong i populära och nya Söderdalen!\n\nVälkommen till denna lägenhet i Söderdalen vid Jakobsbergs C - modern och väldisponerad 2:a på 47 kvm med rymlig balkong i trendiga Söderdalen. Bostaden erbjuder stilrena materialval med välutrustat kök med matplats i öppen planlösning med vardagsrummet, rymligt sovrum med praktisk skjutgarderob, helkaklat WC-/duschrum med tvättmaskin och vägghängd förvaring ovanför. Ett stenkast från bostaden finns nybyggda Lillängsparken, grillplatser och grönområden. I Söderdalen finns även flera restauranger och caféer och i takt med att området färdigställs kommer utbudet att växa. \r\n\r\nPå Mäldgränd 1 bor du nära aktiviteter och med goda kommunikationer så som bussar som tar dig snabbt runt i närområdet och på promenadavstånd finns pendeltåg med ca 20 min in till city, Jakobsberg centrum och Jakobsbergs sportfält med sim-, idrotts-, tennis- och padelhall som ligger på andra sidan av Järfällavägen. Ett kort avstånd med bil från Söderdalen, finns Barkarby Handelsplats med Stockholm Quality Outlet, IKEA, ICA Maxi och 90 olika butiker, samt grönområden som Järvafältet och Mälaren!\r\n\r\nVarmt välkommen på visning!",
+   "rubrik": "Stilren 2:a med stor balkong i populära och nya Söderdalen!",
+   "typ": "Lägenhet",
+   "upplatelse": "Bostadsrätt",
+   "maklare": "HusmanHagberg",
+   "maklarStatus": "TakenIn",
+   "kommande": true,
+   "detaljHamtad": "2026-11-30"
+  }
+ },
  "OBJ30479_1795102914": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "adress": "Ekehjelmstorget 2",
    "omrade": "Södermalm - Mariatorget",
@@ -2972,7 +3671,7 @@
  },
  "OBJ30479_1877154184": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ30479_1877154184",
@@ -3011,7 +3710,7 @@
  },
  "OBJ30479_1982996868": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ30479_1982996868",
@@ -3047,9 +3746,196 @@
    "detaljHamtad": "2026-11-29"
   }
  },
+ "OBJ30479_2061598063": {
+  "forst": "2026-11-30T08:15:05.174Z",
+  "senast": "2026-11-30T08:15:05.174Z",
+  "falt": {
+   "kalla": "husmanhagberg",
+   "kod": "OBJ30479_2061598063",
+   "url": "https://www.husmanhagberg.se/objekt/annons/OBJ30479_2061598063",
+   "adress": "Åsögatan 106",
+   "omrade": "Södermalm - Katarina",
+   "kommun": "Stockholm",
+   "lat": 59.312653,
+   "lon": 18.07265,
+   "rum": 2,
+   "kvm": 55,
+   "avgift": 3150,
+   "vaning": "3",
+   "hiss": true,
+   "brf": "Brf Åsöterrassen",
+   "bilder": [
+    "https://media.husmanhagberg.se/images/M30479/MEDBEF1790875D84078A7BF541277A0B52E-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M30479/MED6FB8E155C44B4E0B9F9C2DC852FD2276-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M30479/MED3C6CDBB558D9440884580E83AEE90144-1410x940.jpg"
+   ],
+   "typ": "Lägenhet",
+   "upplatelse": "Bostadsrätt",
+   "maklare": "HusmanHagberg",
+   "maklarStatus": "TakenIn",
+   "kommande": true,
+   "detaljHamtad": "2026-11-30"
+  }
+ },
+ "OBJ30479_2068003060": {
+  "forst": "2026-11-30T08:15:05.174Z",
+  "senast": "2026-11-30T08:15:05.174Z",
+  "falt": {
+   "kalla": "husmanhagberg",
+   "kod": "OBJ30479_2068003060",
+   "url": "https://www.husmanhagberg.se/objekt/annons/OBJ30479_2068003060",
+   "adress": "Ringvägen 114",
+   "omrade": "Södermalm - Skanstull",
+   "kommun": "Stockholm",
+   "lat": 59.3079916134,
+   "lon": 18.0802100092,
+   "rum": 2,
+   "kvm": 40,
+   "avgift": 2118,
+   "vaning": "3",
+   "hiss": true,
+   "balkong": true,
+   "byggar": 1930,
+   "brf": "HSB Brf Östgöten nr 207 i Stockholm",
+   "bilder": [
+    "https://media.husmanhagberg.se/images/M30479/MED5Q55T7C3DVKNZ9D77W-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M30479/MED5Q55T7G3DVKNZ9D863-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M30479/MED5Q55T7M3DVKNZ9DC7Z-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M30479/MED5Q55T823DVKNZ9DH8P-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M30479/MED5Q55T8C3DVKNZ9DK15-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M30479/MED5Q55T853DVKNZ9DJ4T-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M30479/MED5Q55T8N3DVKNZ9DR51-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M30479/MED5Q55T8L3DVKNZ9DN4P-1410x940.jpg"
+   ],
+   "beskrivning": "Snart till salu! Charmig och välplanerad 2 rok med balkong mot den lugn innergården! Bostaden är belägen i attraktiva kvarter kring Skanstull och Blecktornsparken, med grönskande omgivningar och tunnelbanan ett stenkast bort. Här erbjuds ett socialt vardagsrum i öppen anslutning till det renoverade köket, ett rymligt sovrum med plats för större säng samt mycket goda förvaringsmöjligheter. Det fina trägolvet bidrar med karaktär och lyfter fram lägenhetens charmiga 30-talsdetaljer. Lägg därtill en mycket välskött förening med låg månadsavgift. \r\nEn bostad som passar lika bra för singeln som för paret. Kontakta ansvarig mäklare för mer info!",
+   "typ": "Lägenhet",
+   "upplatelse": "Bostadsrätt",
+   "maklare": "HusmanHagberg",
+   "maklarStatus": "TakenIn",
+   "kommande": true,
+   "detaljHamtad": "2026-11-30"
+  }
+ },
+ "OBJ30479_2098822703": {
+  "forst": "2026-11-30T08:15:05.174Z",
+  "senast": "2026-11-30T08:15:05.174Z",
+  "falt": {
+   "kalla": "husmanhagberg",
+   "kod": "OBJ30479_2098822703",
+   "url": "https://www.husmanhagberg.se/objekt/annons/OBJ30479_2098822703",
+   "adress": "Fatburstrappan 18",
+   "omrade": "Södermalm - Södra Station",
+   "kommun": "Stockholm",
+   "lat": 59.315025,
+   "lon": 18.069859,
+   "rum": 3,
+   "kvm": 69.5,
+   "avgift": 5802,
+   "vaning": "11",
+   "hiss": true,
+   "byggar": 1997,
+   "brf": "Brf Söder Torn",
+   "bilder": [
+    "https://media.husmanhagberg.se/images/M30479/MED2382E74948F148B1A175DBE5BEF73D3E-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M30479/MED4352E395CB604002A1FE8CE1CD6D9166-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M30479/MED9AC4F58D27C04712BC4A4B0C31AFDF65-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M30479/MED5DBF57C809154162A311A451AB3513BA-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M30479/MED0898BFDBC9A9494AB5D0AAF09301AC36-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M30479/MED2ABE8D6503524B1082A149961B2C19FC-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M30479/MED04756D80DAEB4C4883A04B87627FB2AE-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M30479/MED3C387E080A454E12925FCB48D439CBCB-1410x940.jpg"
+   ],
+   "typ": "Lägenhet",
+   "upplatelse": "Bostadsrätt",
+   "maklare": "HusmanHagberg",
+   "maklarStatus": "TakenIn",
+   "kommande": true,
+   "detaljHamtad": "2026-11-30"
+  }
+ },
+ "OBJ30479_2102477703": {
+  "forst": "2026-11-30T08:15:05.174Z",
+  "senast": "2026-11-30T08:15:05.174Z",
+  "falt": {
+   "kalla": "husmanhagberg",
+   "kod": "OBJ30479_2102477703",
+   "url": "https://www.husmanhagberg.se/objekt/annons/OBJ30479_2102477703",
+   "adress": "Wollmar yxkullsgatan 3",
+   "omrade": "Södermalm - Mariatorget",
+   "kommun": "Stockholm",
+   "lat": 59.31695,
+   "lon": 18.064657,
+   "rum": 2,
+   "kvm": 41,
+   "avgift": 3283,
+   "vaning": "0.5",
+   "hiss": true,
+   "uteplats": true,
+   "brf": "Brf S:t Göran 1",
+   "bilder": [
+    "https://media.husmanhagberg.se/images/M30479/MED5Q4B9JZ3DVKR6J5X9X-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M30479/MED5Q4B9KF3DVKR6J6B8P-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M30479/MED5Q4B9JV3DVKR6J5T9X-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M30479/MED5Q4B9K33DVKR6J5Z5P-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M30479/MED5Q4B9JX3DVKR6J5V45-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M30479/MED5Q4B9K53DVKR6J621W-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M30479/MED5Q4B9KD3DVKR6J6822-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M30479/MED5Q4B9K63DVKR6J6366-1410x940.jpg"
+   ],
+   "beskrivning": "Charmig 2a med en fin uteplats mot lugn gård!\n\nHjärtligt välkomna till denna hemtrevliga och välplanerade lägenhet, belägen en halv trappa upp i huset med ett lugnt och rofyllt gårdsläge. Här erbjuds ett bekvämt boende med en inbjudande atmosfär, smart disponerade ytor och en mycket uppskattad uteplats som blir en naturlig förlängning av bostaden under årets varmare månader. Redan när ni kliver in genom dörren möts ni av en välkomnande hall med plats för avhängning av ytterkläder och förvaring av skor. Härifrån leds ni vidare in i bostaden och det trivsamma vardagsrummet, som erbjuder gott om utrymme för en bekväm soffgrupp med tillhörande bord, matplats samt övrigt möblemang efter behov. Rummet blir en naturlig samlingspunkt för såväl avkopplande hemmakvällar som trevliga middagar i goda vänners lag.\r\n\r\nKöket är praktiskt utformat med goda arbetsytor och bra förvaringsmöjligheter. Här finns spis och ugn samt diskmaskin, vilket skapar goda förutsättningar för en smidig vardag och matlagning med både enkelhet och glädje. Det separata sovrummet erbjuder en rofylld plats för vila och återhämtning, med utrymme för säng och sängbord. Bostadens badrum är helkaklat och utrustat med duschhörna, handfat, spegelskåp, wc och handdukstork. En av bostadens verkliga höjdpunkter är den mycket trivsamma uteplatsen som nås direkt från vardagsrummet. Här kan ni njuta av morgonkaffet i lugn och ro, bjuda in till härliga sommarmiddagar eller bara koppla av utomhus under ljumma sommarkvällar. Uteplatsen blir ett extra rum under sommarhalvåret och bidrar till bostadens hemtrevliga karaktär. I lägenheten återfinns fina sekelskiftesdetaljer såsom vackert brädgolv, djupa fönsternischer och högt i tak.\r\n\r\nSammantaget erbjuds här ett trivsamt boende med genomtänkt funktion, lugnt gårdsläge och en härlig uteplats, en bostad att verkligen känna sig hemma i!\r\n\r\nHär bor ni i en trygg förening som äger sin mark och har en låg belåning på 7 923 kr/kvm samt generösa lokalintäkter på 2 190 246kr/år enligt årsredovisning 2025. I föreningen finns det tre gemensamma tvättstugor, ett cykelrum, två barnvagnsrum samt ett gemensamt soprum för hushållssopor och grovsopor. En grön och fin innergård med utemöbler, grillmöjligheter, gräsmatta, planteringar och cykelställ finns att tillgå för medlemmarna.\r\n\r\nPå eftertraktade Wollmar Yxkullsgatan bor du i hjärtat av Södermalm, där klassisk innerstadscharm möter ett levande och trendigt stadsliv. Wollmar Yxkullsgatan erbjuder ett attraktivt läge med närhet till Mariatorgets charmiga kvarter, välrenommerade restauranger, mysiga caféer och ett rikt utbud av småbutiker. Här finns en härlig blandning av pulserande stadsliv och lugna promenadstråk, med grönskande parker och vackra stadsmiljöer inom bekvämt räckhåll. Med goda kommunikationer och närhet till både Mariatorget och Södra Station tar ni er enkelt vidare genom staden. Ett utmärkt läge för dig som uppskattar det bästa av Södermalm, en personlig stadsdel med karaktär, atmosfär och ett brett utbud av restauranger, kultur och nöjen, allt med Stockholms innerstad precis utanför dörren.\r\n\r\nVarmt välkommen på visning!",
+   "rubrik": "Charmig 2a med en fin uteplats mot lugn gård!",
+   "typ": "Lägenhet",
+   "upplatelse": "Bostadsrätt",
+   "maklare": "HusmanHagberg",
+   "maklarStatus": "TakenIn",
+   "kommande": true,
+   "detaljHamtad": "2026-11-30"
+  }
+ },
+ "OBJ31416_2061836648": {
+  "forst": "2026-11-30T08:15:05.174Z",
+  "senast": "2026-11-30T08:15:05.174Z",
+  "falt": {
+   "kalla": "husmanhagberg",
+   "kod": "OBJ31416_2061836648",
+   "url": "https://www.husmanhagberg.se/objekt/annons/OBJ31416_2061836648",
+   "adress": "Ormingeringen 62A",
+   "omrade": "Västra Orminge",
+   "kommun": "Nacka",
+   "lat": 59.330853,
+   "lon": 18.252916,
+   "rum": 2,
+   "kvm": 46.7,
+   "avgift": 4214,
+   "utrop": 2175000,
+   "vaning": "0",
+   "hiss": true,
+   "uteplats": true,
+   "byggar": 2016,
+   "brf": "Brf Ormingeringen 62",
+   "bilder": [
+    "https://media.husmanhagberg.se/images/M31416/MED8192430038EF49169B1C8D48D1F06B1A-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M31416/MEDEBFCE9F68D2D4AA1B4526F59EFFEEFB6-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M31416/MED5P6TR7N3G42HV9P417-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M31416/MED5P6TR7M3G42HV9P370-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M31416/MEDD7931781D81E4AB5A99020E0815F95CB-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M31416/MED5P75DBX3G42D3N3576-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M31416/MED5P6TR7P3G42HV9P76R-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M31416/MED5P6TR7N3G42HV9P561-1410x940.jpg"
+   ],
+   "beskrivning": "Kvadratsmart tvåa med generös takhöjd och rymlig uteplats i söderläge\n\nVälkommen till denna yteffektiva tvårumslägenhet på populära Ormingeringen 62A. Här erbjuds du ett modernt hem med generös takhöjd om 2,75 meter och en insynsskyddad, rymlig uteplats i härligt söderläge! \r\n\r\nDen kvadratsmarta planlösningen ger optimalt utnyttjande av ytan, perfekt för både par och singelhushåll. Lägenheten har genomgående vitlaserade parkettgolv och ljusa väggar i hall, sovrum, kök och vardagsrum, samt ett helkaklat och rymligt badrum. Extra plus för det ljusa och luftiga köket med modern utrustning och gott om förvaring och arbetsyta. \r\n\r\nMed närhet till både natur och stadsliv är det här ett hem som har allt. Slussen når du på 30 minuter med buss, och till Orminge Centrum tar det mindre än tio minuter att promenera. För den som önskar sol och bad finns både Glasbrukssjön och Myrsjön nära, och likaså Skarpnäs naturreservat, som är perfekt för de som tycker om att vandra och motionera.\r\n\r\nDet här är ett hem att trivas i! Kontakta mäklaren för visning redan i dag!",
+   "rubrik": "Kvadratsmart tvåa med generös takhöjd och rymlig uteplats i söderläge",
+   "typ": "Lägenhet",
+   "upplatelse": "Bostadsrätt",
+   "maklare": "HusmanHagberg",
+   "maklarStatus": "TakenIn",
+   "kommande": true,
+   "detaljHamtad": "2026-11-30"
+  }
+ },
  "OBJ5NT26K739T7PCFJ5BG": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ5NT26K739T7PCFJ5BG",
@@ -3057,8 +3943,8 @@
    "adress": "Kungssätravägen 18",
    "omrade": "Sätra - Skärholmen",
    "kommun": "Stockholm",
-   "lat": 59.28654,
-   "lon": 17.922857,
+   "lat": 59.28664,
+   "lon": 17.922957,
    "rum": 2,
    "kvm": 40,
    "avgift": 3759,
@@ -3089,7 +3975,7 @@
  },
  "OBJ5NW5W2539T78MQ8JBT": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "adress": "Ekholmsvägen 301",
    "omrade": "Skärholmen",
@@ -3129,7 +4015,7 @@
  },
  "OBJ5PLJMT439T7XTLRZBA": {
   "forst": "2026-11-29T07:30:05.215Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ5PLJMT439T7XTLRZBA",
@@ -3137,8 +4023,8 @@
    "adress": "Kungssätravägen 18",
    "omrade": "Sätra - Skärholmen",
    "kommun": "Stockholm",
-   "lat": 59.28654,
-   "lon": 17.922857,
+   "lat": 59.28674,
+   "lon": 17.923057,
    "rum": 2,
    "kvm": 40,
    "avgift": 3854,
@@ -3170,7 +4056,7 @@
  },
  "OBJ5PTJTJL2VT73KJHTBD": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "adress": "Surtsögatan 4, 5 tr",
    "omrade": "Kista Gård",
@@ -3206,7 +4092,7 @@
  },
  "OBJ5PTJZPX39D63KLJQBA": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "adress": "Bränningevägen 42",
    "omrade": "Årsta",
@@ -3246,7 +4132,7 @@
  },
  "OBJ5PTL2D82VT73KVCKBW": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "adress": "Borgarfjordsgatan 21A,Våning 11",
    "omrade": "Kista",
@@ -3285,7 +4171,7 @@
  },
  "OBJ5Q6NPX539T75L7QDBE": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "kalla": "husmanhagberg",
    "kod": "OBJ5Q6NPX539T75L7QDBE",
@@ -3324,9 +4210,49 @@
    "detaljHamtad": "2026-11-28"
   }
  },
+ "OBJ5Q889QT39D6LDDPGBZ": {
+  "forst": "2026-11-30T08:15:05.174Z",
+  "senast": "2026-11-30T08:15:05.174Z",
+  "falt": {
+   "kalla": "husmanhagberg",
+   "kod": "OBJ5Q889QT39D6LDDPGBZ",
+   "url": "https://www.husmanhagberg.se/objekt/annons/OBJ5Q889QT39D6LDDPGBZ",
+   "adress": "Årstavägen 4",
+   "omrade": "Årsta",
+   "kommun": "Stockholm",
+   "lat": 59.29361,
+   "lon": 18.059086,
+   "rum": 2,
+   "kvm": 50,
+   "avgift": 4016,
+   "vaning": "2",
+   "hiss": true,
+   "balkong": true,
+   "byggar": 2018,
+   "brf": "BRF Lindes Terrass",
+   "bilder": [
+    "https://media.husmanhagberg.se/images/M27724/MED5Q9HLSD39D67SDDP0W-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M27724/MED5Q9HLSF39D67SDF38C-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M27724/MED5Q9HLSD39D67SDDT7Y-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M27724/MED5Q9HLSR39D67SDFG1R-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M27724/MED5Q9HLSG39D67SDF49H-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M27724/MED5Q9JHLM39D67SLZR98-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M27724/MED5Q9HLSK39D67SDF87P-1410x940.jpg",
+    "https://media.husmanhagberg.se/images/M27724/MED5Q9HLSS39D67SDFH7J-1410x940.jpg"
+   ],
+   "beskrivning": "Stilren och modern 2:a med inglasad balkong i söderläge!\n\nVarmt välkommen till denna stilrena och moderna tvåa om 50 välplanerade kvm, där smakfull interiör, generös takhöjd och sociala ytor skapar ett hem att trivas i! Den delvis öppna planlösningen mellan kök och vardagsrum erbjuder gott om plats för soffgrupp, matbord och ytterligare möblemang. Fönster och helglasad balkongdörr ger ett härligt ljusinsläpp och en luftiga känsla. Den inglasade balkongen med ett fördelaktigt söderläge blir en naturlig förlängning av bostaden och bjuder in till trivsamma stunder från tidig vår till långt in på hösten.\r\n\r\nKöket erbjuder goda arbetsytor, bra förvaring och full maskinell utrustning med bland annat integrerad diskmaskin. Vidare finns ett rymligt sovrum med plats för dubbelsäng och ytterligare möblemang samt praktisk förvaring bakom skjutdörrar från golv till tak. Det helkaklade badrummet är väl tilltaget med dusch, wc, tvättmaskin och plats för klädvård. Hallen är välkomnande och erbjuder plats för avhängning. I hallen har man också ingång till en stor klädkammare med utmärkta förvaringsmöjligheter. På Årstavägen 4 erbjuds en bekväm tillvaro med modern standard och hiss i huset!\r\n\r\nHär blir du en del av välskötta Brf Lindes Terrass, en förening som äger marken och erbjuder en privat innergård samt garage i huset. Föreningen är belägen i attraktiva Årstastråket, där modern bebyggelse möter Årstas charmiga småstadskänsla. Med närhet till Årsta torg, tvärbanan vid Linde och Årstavikens fina promenadstråk kombineras stadens bekvämligheter med grönska och rekreation. Globenområdet och Södermalm nås dessutom smidigt med cykel – ett läge som förenar stadspuls och ett lugnare tempo!",
+   "rubrik": "Stilren och modern 2:a med inglasad balkong i söderläge!",
+   "typ": "Lägenhet",
+   "upplatelse": "Bostadsrätt",
+   "maklare": "HusmanHagberg",
+   "maklarStatus": "TakenIn",
+   "kommande": true,
+   "detaljHamtad": "2026-11-30"
+  }
+ },
  "OBJ5Q8NN3Z2VT7TNZ75B8": {
   "forst": "2026-11-28T16:46:51.621Z",
-  "senast": "2026-11-29T07:30:05.215Z",
+  "senast": "2026-11-30T08:15:05.174Z",
   "falt": {
    "adress": "Helsingörsgatan 8, 3 tr",
    "omrade": "Kista",
