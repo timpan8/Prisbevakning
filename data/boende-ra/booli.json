@@ -115199,7 +115199,7 @@
  },
  "6367161": {
   "forst": "2026-12-02T19:45:05.367Z",
-  "senast": "2026-12-02T19:45:05.367Z",
+  "senast": "2026-12-02T21:15:06.432Z",
   "falt": {
    "kalla": "booli",
    "kod": "6367161",
@@ -115235,7 +115235,21 @@
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://www.maklarhuset.se/bostad/sverige/stockholm/spanga/holmingegrand/684702",
    "bostadId": "3928663",
-   "detaljHamtad": "2026-12-02"
+   "detaljHamtad": "2026-12-02",
+   "maklarText": {
+    "url": "https://www.maklarhuset.se/bostad/sverige/stockholm/spanga/holmingegrand/684702",
+    "beskrivning": "* Vid intresse hör av er för visning* \n\nPå populära Holmingegränd erbjuds denna rymliga och välplanerade fyrarummare (som i dag disponeras som en trerummare) med generösa ytor för hela familjen. Lägenheten präglas av ett fint ljusinsläpp och en varm, ombonad känsla som gör det lätt att trivas.\n\nBostaden har ett stort vardagsrum med gott om plats för både soffgrupp och umgänge, samt ett praktiskt kök med plats för matbord och trevliga middagar. Här finns i dag 2 rymliga sovrum men som lätt kan återställas till 3 sovrum.\n\nDen inglasade balkongen blir ett extra rum större delen av året, perfekt för avkoppling. Lägenheten är stambytt och erbjuder både helkaklat badrum, separat gästtoalett samt en egen tvättstuga, även den med kakel och klinker, ett bekvämt och ovanligt plus.\n\nHär bor du i ett mysigt område där historia möter modern vardag. Spånga kyrka är en av områdets verkliga pärlor med anor från 1100-talet, fylld av runstenar, kalkmålningar och anrika kulturmiljöer. Den utgör en unik historisk länk mellan det gamla och det nya Spånga och bidrar till områdets karaktär och identitet.\n\nSpånga som helhet är en trivsam del av västra Stockholm där stadens puls möter mer öppna, gröna miljöer. Området erbjuder en blandning av bostadshus, villakvarter och naturområden, vilket ger både lugn och närhet till aktivitet. Tack vare goda kommunikationer via tunnelbana, pendeltåg, bussar och närhet till större trafikleder tar du dig enkelt till innerstaden och övriga delar av Stockholm.\n\nHär finns ett rikt utbud av service, affärer, restauranger, förskolor och skolor — samtidigt som du har naturen runt knuten för promenader, cykelturer och rekreation i det fria.\n\nEn ljus, mysig och funktionell bostad med det lilla extra – varmt välkommen på visning!",
+    "kallaText": "ld",
+    "rubrik": "Holmingegränd 7, Spånga",
+    "kvm": 95.5,
+    "avgift": 9552,
+    "rum": 4,
+    "hiss": true,
+    "byggar": 1967,
+    "balkong": true,
+    "langd": 1762,
+    "datum": "2026-12-02"
+   }
   }
  },
  "6367169": {
