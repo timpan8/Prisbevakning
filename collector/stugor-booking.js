@@ -180,6 +180,9 @@
     const m = (hl + ' ' + besk).match(/(\d+) sovrum/), sg = hl.match(/(\d+) sängar?/);
     const o = { kalla: 'booking', kod, bubbelpoolKollad: isoDag(new Date()), bastu: /bastu|sauna/i.test(besk + ' ' + pop) };
     if (m) o.sovrum = +m[1]; if (sg) o.sangar = +sg[1];
+    // Max antal vuxna för hela boendet (RTOccupancy.maxPersons) = bäddar; barn räknas inte (kompisgäng)
+    const occ = t.replace(/\\"/g, '"').match(/"RTOccupancy","maxPersons":(\d+)/);
+    if (occ && +occ[1] > 0) { o.maxGaster = +occ[1]; o.baddar = +occ[1]; }
     const meningar = besk.split(/(?<=[.!?])\s+/);
     const spa = meningar.find(x => /badtunna|bubbelpool|jacuzzi|spabad|hot tub|utomhusbubbel/i.test(x)) || meningar.find(x => /bubbelbad/i.test(x))
       || (/bubbel|badtunna|jacuzzi|spabad/i.test(pop) ? pop.match(/[^|]*(bubbel|badtunna|jacuzzi|spabad)[^|]*/i)?.[0] : null);
