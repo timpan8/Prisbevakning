@@ -20,7 +20,7 @@ export function novasolUrl(kod, helg, natter, gaster) {
 // Bilderna på annonssidan heter efter vad de visar (s50914_outdoor_01.jpg, _pool_, _living_, _bedroom_, _sauna_ …).
 // Väljer upp till 6: första bilden, sedan badtunna/pool, bastu, vardagsrum, sovrum, utsida – och aldrig Novasols platshållare
 // (placeholder_floorplan), som annars blir enda bilden för vissa hus.
-const NV_ONSKAN = [/pool|spa|jacuzzi|hottub|whirl/i, /sauna/i, /living/i, /bedroom|sleep/i, /outdoor|view|surround|garden|terrace|lake|sea/i];
+const NV_ONSKAN = [/pool|spa|jacuzzi|hottub|whirl/i, /sauna/i, /living/i, /_bed|bedroom|sleep/i, /outdoor|view|surround|garden|terrace|lake|sea/i];
 export function valjNovasolBilder(urls, n = 6) {
   const fil = u => u.split('/').pop();
   const sedda = new Set(), lista = [];
