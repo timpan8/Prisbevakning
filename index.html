@@ -1303,11 +1303,31 @@ const stErb = (h, alla) => (STUGOR.d.erbjudanden || []).filter(o => o.hus === h.
 // ISO-veckonummer för ett datum ÅÅÅÅ-MM-DD
 const stVecka = d => { const x = new Date(d + "T00:00:00Z"); x.setUTCDate(x.getUTCDate() + 4 - (x.getUTCDay() || 7)); return Math.ceil(((x - Date.UTC(x.getUTCFullYear(), 0, 1)) / 864e5 + 1) / 7); };
 const stOk = h => h.kravOk && (!ST.gillade || stUpp(h).length > 0) && (!ST.minSovrum || (h.sovrum ?? 0) >= ST.minSovrum) && (!ST.minSangar || (h.sangar ?? 0) >= ST.minSangar) && (!ST.maxCentrum || (h.centrum?.meter ?? 1e9) <= ST.maxCentrum * 1000) && (ST.stad === 'alla' || (h.restider?.[ST.stad] ?? 99) <= (stSet().maxTimmar ?? 3)) && [...ST.krav].every(b => h.bonus?.includes(b));
+// "Som de gillade": vilka egenskaper de gillade stugorna har gemensamt (andel av dem som har egenskapen = vikt),
+// och hur många av dem en stuga har. Prisläget räknas också: inom de gillades prisspann.
+const ST_VATTEN = /sjö|hav|strand|lake|sea|vatten|vik\b|udde|brygga|skärgård|archipelago|waterfront|beach/i;
+const ST_DRAG = {
+  bastu: h => h.bastu === true,
+  sovrum3: h => (h.sovrum ?? 0) >= 3,
+  baddar7: h => (h.baddar ?? 0) >= 7,
+  sangar5: h => (h.sangar ?? 0) >= 5,
+  vatten: h => h.bonus?.includes('sjotomt') || (h.vattenMeter != null && h.vattenMeter <= 300) || ST_VATTEN.test(h.namn || ''),
+  betyg: h => (h.betyg ?? 0) >= 4.8,
+};
+function stLiktProfil() {
+  const gill = Object.values(STUGOR.d.hus || {}).filter(h => stUpp(h).length && !stNer(h).length);
+  if (!gill.length) return null;
+  const vikt = Object.fromEntries(Object.entries(ST_DRAG).map(([k, f]) => [k, gill.filter(f).length / gill.length]));
+  const pr = gill.map(h => Math.min(...stErb(h, true).map(o => o.pris), Infinity)).filter(isFinite);
+  return { vikt, lo: pr.length ? Math.min(...pr) * 0.85 : 0, hi: pr.length ? Math.max(...pr) * 1.1 : Infinity, n: gill.length };
+}
+const stLikt = (h, P, pris) => !P ? 0 : Object.entries(ST_DRAG).reduce((s, [k, f]) => s + (f(h) ? P.vikt[k] : 0), 0) + (pris >= P.lo && pris <= P.hi ? 0.5 : 0);
 function stLista() {
+  const P = ST.sort === 'likt' ? stLiktProfil() : null;
   return Object.values(STUGOR.d.hus || {}).filter(stOk).map(h => {
     const e = stErb(h).sort((a, b) => a.pris - b.pris);
-    return e.length ? { h, e, min: e[0] } : null;
-  }).filter(Boolean).sort((a, b) => (ST.nedSist ? (stNer(a.h).length > 0) - (stNer(b.h).length > 0) : 0) || (stUpp(b.h).length - stUpp(a.h).length) || (ST.sort === 'poang' ? (b.h.poang - a.h.poang || a.min.pris - b.min.pris) : (a.min.pris - b.min.pris || b.h.poang - a.h.poang)));
+    return e.length ? { h, e, min: e[0], likt: P ? stLikt(h, P, e[0].pris) : 0 } : null;
+  }).filter(Boolean).sort((a, b) => (ST.nedSist ? (stNer(a.h).length > 0) - (stNer(b.h).length > 0) : 0) || (stUpp(b.h).length - stUpp(a.h).length) || (ST.sort === 'likt' ? (b.likt - a.likt || a.min.pris - b.min.pris) : ST.sort === 'poang' ? (b.h.poang - a.h.poang || a.min.pris - b.min.pris) : (a.min.pris - b.min.pris || b.h.poang - a.h.poang)));
 }
 function stGal(h, url) {
   const bs = (h.bilder || []).slice(0, 6), alt = esc(`${h.typ || 'Boende'} i ${h.ort || h.namn}`);
@@ -1385,7 +1405,7 @@ function stFilter() {
     <div><label for="st-centrum">Centrum</label><select id="st-centrum" class="st-sel-f">${[0, 2, 5, 10, 20].map(n => `<option value="${n}"${ST.maxCentrum === n ? ' selected' : ''}>${n ? `inom ${n} km` : 'Alla'}</option>`).join('')}</select></div>
     <div class="st-pris"><label for="st-maxpris">Maxpris <b id="st-maxpris-v">${kr(stMax())}</b></label><input type="range" id="st-maxpris" min="${stPrisMin()}" max="${S.max ?? 8000}" step="250" value="${stMax()}" aria-valuetext="${kr(stMax())}"><div class="sk"><span>${kr(stPrisMin())}</span><span>${kr(S.max ?? 8000)}</span></div></div>
     <div><span>Måste ha</span><div class="st-chk">${Object.entries(ST_BONUS).map(([k, n]) => `<button type="button" data-sk="${k}" aria-pressed="${ST.krav.has(k)}">${n}</button>`).join('')}</div></div>
-    ${seg('sort', 'Sortera', ['pris', 'poang'], v => v === 'pris' ? 'Billigast' : 'Mest bonus')}
+    ${seg('sort', 'Sortera', ['pris', 'poang', 'likt'], v => v === 'pris' ? 'Billigast' : v === 'poang' ? 'Mest bonus' : '👍 Som de gillade')}
     <div class="st-chk"><button type="button" data-stgillade aria-pressed="${ST.gillade}">👍 Bara gillade</button><button type="button" data-stnedsist aria-pressed="${ST.nedSist}">👎 Nedröstade sist</button></div>
     ${seg('vy', 'Visa', ['lista', 'karta'], v => v === 'lista' ? 'Lista' : 'Karta')}</div>`;
 }
@@ -1418,7 +1438,7 @@ function renderStugor() {
         <p class="hint">${kand.length ? 'Flest bonuspoäng bland stugorna under målpriset, sedan billigast.' : `Inget under ${kr(S.mal)} med valda filter.`}</p>${stKort(best, true)}</section>`
       : `<section class="rs-sec"><div class="rs-empty">${Object.keys(STUGOR.d.hus || {}).length ? 'Ingen stuga passar filtret.' : 'Inga stugor hämtade än.'} Datorn och AI-rutinen letar varje morgon och skickar notis när en stuga hamnar under ${kr(S.mal)}.</div></section>`)
     + (ST.vy === 'karta' && L.length ? `<section class="rs-sec"><div class="rs-h"><h2>Karta</h2><span class="mal">${L.length} stugor · pris för billigaste helgen, grönt = under målet · tryck på en stuga för detaljer</span></div><div id="st-kplats"></div></section>`
-    : visa.length ? `<section class="rs-sec"><div class="rs-h"><h2>Alla stugor</h2><span class="mal">${ST.sort === 'pris' ? 'billigaste helgen först' : 'flest bonuspoäng först'}</span></div><div class="st-grid">${visa.map(x => stKort(x)).join('')}</div>
+    : visa.length ? `<section class="rs-sec"><div class="rs-h"><h2>Alla stugor</h2><span class="mal">${ST.sort === 'pris' ? 'billigaste helgen först' : ST.sort === 'poang' ? 'flest bonuspoäng först' : 'mest lika de gillade först (bastu, sovrum, bäddar, vatten, betyg, pris)'}</span></div><div class="st-grid">${visa.map(x => stKort(x)).join('')}</div>
         <div class="st-mer" id="st-mer"${rest.length > ST.antal ? '' : ' hidden'}>Laddar fler stugor …</div></section>` : '')
     + stOvriga() + stFot();
   stBevaka();
