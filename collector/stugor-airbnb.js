@@ -8,6 +8,11 @@
 //   await abStugor()                                alla fredagar från i morgon och 6 månader fram, 5 sidor (á 18) per helg
 //   await abStugor({ helger: ['2026-12-04'], sidor: 5 })   bara vissa helger (fredagens datum)
 //   await abStugor({ helger: ['2027-01-15'], sidor: 15, rutor: stugRutor(3, 3) })   djupsökning: 9 kartrutor, alla sidor
+//   await abDjup()                                  djupsökning (rullande): var tredje helg, 4 kartrutor, alla sidor,
+//                                                   bara hus med minst 3 sovrum, och läser upp till 60 nya annonser
+//                                                   (bastu, sängar, privat/delad badtunna). Varje helg söks var 3:e dag,
+//                                                   så att priserna inte hinner bli gamla (webbprisDagar = 4). ~15–20 min.
+//   stugRullande(3)                                 helgerna som djupsökningen tar i dag
 //   stugHelger({ manader: 6 })                      listan med fredagar som används som standard
 //   stugOmgangar(3)                                 standardhelgerna delade i 3 omgångar (för flera flikar), t.ex.
 //                                                   await abStugor({ helger: stugOmgangar(2)[0], del: 1 })
@@ -48,6 +53,13 @@
     return out.filter(x => x.length);
   };
 
+  // Var n:e helg, rullande per dag: helg med veckonummer v tas när (v + dagnummer) % n === 0, så varje helg
+  // kommer med var n:e dag oavsett vilken dag listan börjar
+  W.stugRullande = function (n = 3, helger = W.stugHelger(), dag = isoDag(new Date())) {
+    const dnr = iso => Math.round(Date.parse(iso + 'T12:00:00Z') / 864e5);
+    return helger.filter(h => (Math.floor(dnr(h) / 7) + dnr(dag)) % n === 0);
+  };
+
   // Restid som stugor/lib.mjs: fågelväg × 1,25 / 85 km/h till närmaste av Stockholm, Göteborg, Jönköping
   const UTG = [[59.3293, 18.0686], [57.7089, 11.9746], [57.7826, 14.1618]];
   function timmar(lat, lon) {
@@ -70,9 +82,10 @@
       out.push([+(s + i * dy).toFixed(3), +(v + j * dx).toFixed(3), +(s + (i + 1) * dy).toFixed(3), +(v + (j + 1) * dx).toFixed(3)]);
     return out;
   };
-  function sokUrl(helg, sida, ruta = HELA) {
+  function sokUrl(helg, sida, ruta = HELA, minSovrum = null) {
     const p = new URLSearchParams({ checkin: helg, checkout: plusDagar(helg, 2), adults: '4', 'room_types[]': 'Entire home/apt', 'amenities[]': '25',
       ne_lat: String(ruta[2]), ne_lng: String(ruta[3]), sw_lat: String(ruta[0]), sw_lng: String(ruta[1]), search_by_map: 'true', price_max: '4000' });
+    if (minSovrum) p.set('min_bedrooms', String(minSovrum));
     if (sida > 0) p.set('cursor', btoa(JSON.stringify({ section_offset: 0, items_offset: sida * 18, version: 1 })));
     return 'https://www.airbnb.se/s/Sverige/homes?' + p.toString();
   }
@@ -118,15 +131,39 @@
     return { sidor: res.paginationInfo?.pageCursors?.length || 1, antal: res.searchResults.length, erbjudanden };
   };
 
+  // Annonssidan: sovrum/sängar ur rubriken, gäster, bastu och badtunna (privat eller delad) ur bekvämligheterna.
+  // Ger null om sidan saknar data (för snabb hämtning ger ett tomt skal – vänta och försök igen).
+  W.abDetalj = function (html, kod) {
+    const m = String(html).match(/<script[^>]*id="data-deferred-state-0"[^>]*>([\s\S]*?)<\/script>/); if (!m) return null;
+    const j = m[1].replace(/\\"/g, '"');
+    const am = [...j.matchAll(/"available":(true|false),"title":"([^"]*)","icon":"([A-Z_0-9]*)"/g)].map(x => ({ ok: x[1] === 'true', t: x[2], i: x[3] }));
+    if (am.length < 5) return null;
+    const ugc = (j.match(/"localizedStringWithTranslationPreference":"([^"]*\d+ sovrum[^"]*)"/) || j.match(/"localizedStringWithTranslationPreference":"([^"]*\d+ sängar?[^"]*)"/) || [])[1] || '';
+    const sovrum = num((ugc.match(/(\d+) sovrum/) || [])[1]), sangar = num((ugc.match(/(\d+) säng/) || [])[1]);
+    const gaster = num((j.match(/Upp till (\d+) övernattande gäster/) || [])[1]);
+    const spa = am.filter(a => a.ok && (a.i === 'SYSTEM_JACUZZI' || /bubbelpool|badtunna|jacuzzi|spabad|hot tub/i.test(a.t)));
+    const privat = spa.filter(a => !/delad/i.test(a.t)), delad = spa.filter(a => /delad/i.test(a.t));
+    const o = { kalla: 'airbnb', kod, bastu: am.some(a => a.ok && (a.i === 'SYSTEM_SAUNA' || /bastu/i.test(a.t))), bubbelpoolKollad: isoDag(new Date()) };
+    if (sovrum) o.sovrum = sovrum; if (sangar) o.sangar = sangar;
+    if (gaster) { o.maxGaster = gaster; o.baddar = gaster; }
+    if (privat.length) { o.bubbelpool = true; o.bubbelpoolText = privat[0].t.slice(0, 80); }
+    else if (delad.length) { o.bubbelpool = false; o.bubbelpoolText = delad[0].t.slice(0, 80); }
+    return o;
+  };
+  // Vilka annonser som lästs och när – sparas i sajtens localStorage så att samma hus inte läses om på 30 dagar
+  const KOLL = 'stugKollade';
+  const kollade = () => { try { return JSON.parse(localStorage.getItem(KOLL) || '{}'); } catch (e) { return {}; } };
+  const kollat = (kod) => { try { const k = kollade(); k[kod] = isoDag(new Date()); localStorage.setItem(KOLL, JSON.stringify(k)); } catch (e) {} };
+
   function spara(res, del) {
     const n = new Date(), ts = `${n.getFullYear()}${pad(n.getMonth() + 1)}${pad(n.getDate())}-${pad(n.getHours())}${pad(n.getMinutes())}`;
     const blob = new Blob([JSON.stringify(res, null, 1)], { type: 'application/json' });
     const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob); a.download = `stugor-airbnb-${ts}${del ? '-del' + del : ''}.json`;
+    a.href = URL.createObjectURL(blob); a.download = `stugor-airbnb-${ts}${del ? '-' + (typeof del === 'number' ? 'del' + del : del) : ''}.json`;
     document.body.appendChild(a); a.click(); a.remove();
   }
 
-  W.abStugor = async function ({ helger = W.stugHelger(), sidor = 5, rutor = [HELA], del = null, download = true, maxFel = 3 } = {}) {
+  W.abStugor = async function ({ helger = W.stugHelger(), sidor = 5, rutor = [HELA], minSovrum = null, kontroll = 0, del = null, download = true, maxFel = 3 } = {}) {
     if (typeof location !== 'undefined' && !/airbnb\./.test(location.hostname)) throw new Error('Kör skriptet på en sida på www.airbnb.se');
     W.__stStopp = false;
     const st = W.__st = { kalla: 'airbnb', startad: new Date().toISOString(), helger: helger.length, klaraHelger: 0, helg: null, sida: 0,
@@ -142,7 +179,7 @@
         st.sida = s + 1;
         let p = null;
         try {
-          const r = await fetch(sokUrl(helg, s, ruta), { credentials: 'include' });
+          const r = await fetch(sokUrl(helg, s, ruta, minSovrum), { credentials: 'include' });
           st.hamtningar++;
           if (r.ok) p = W.abParse(await r.text(), helg);
         } catch (e) { p = null; }
@@ -162,12 +199,38 @@
       if (!avbrott) st.klaraHelger++;
     }
     const erbjudanden = [...basta.values()];
-    const res = { kalla: 'airbnb', hamtad: new Date().toISOString(), helger, sidorPerHelg: sidor, avbrott, erbjudanden };
+    // Kontroll i annonsen: hus som inte lästs på 30 dagar, flest sovrum och billigast först, högst `kontroll` st
+    const husInfo = [];
+    if (kontroll > 0 && !avbrott) {
+      st.fas = 'kontroll';
+      const k = kollade(), grans = plusDagar(isoDag(new Date()), -30), billigast = new Map();
+      for (const o of erbjudanden) { const g = billigast.get(o.kod); if (!g || o.pris < g.pris) billigast.set(o.kod, o); }
+      const ko = [...billigast.values()].filter(o => !k[o.kod] || k[o.kod] < grans)
+        .sort((a, b) => (b.sovrum || 0) - (a.sovrum || 0) || a.pris - b.pris).slice(0, kontroll).map(o => o.kod);
+      st.kvar = ko.length; fel = 0;
+      for (let i = 0; i < ko.length; i++) {
+        if (W.__stStopp) { avbrott = 'stoppad under kontrollen'; break; }
+        let d = null, borta = false;
+        try {
+          const r = await fetch('/rooms/' + ko[i] + '?adults=4', { credentials: 'include' }); st.hamtningar++;
+          if (r.status === 404 || r.status === 410) borta = true; else if (r.ok) d = W.abDetalj(await r.text(), ko[i]);
+        } catch (e) {}
+        if (borta) { st.kvar--; continue; }
+        if (!d) { fel++; st.fel++; if (fel >= 4) { avbrott = 'kontrollen avbruten: ingen annonsdata 4 gånger i rad'; break; } await pause(15000, 25000); i--; continue; }
+        fel = 0; husInfo.push(d); kollat(ko[i]); st.kollade = husInfo.length; st.kvar = ko.length - i - 1;
+        await pause(4000, 6000);
+      }
+    }
+    const res = { kalla: 'airbnb', hamtad: new Date().toISOString(), helger, sidorPerHelg: sidor, minSovrum, avbrott, erbjudanden };
+    if (husInfo.length) res.husInfo = husInfo;
     st.status = avbrott ? 'avbruten: ' + avbrott : 'klar';
     if (download && erbjudanden.length) spara(res, del);
     const perHelg = {};
     for (const o of erbjudanden) perHelg[o.helg] = (perHelg[o.helg] || 0) + 1;
-    return { antal: erbjudanden.length, helger: st.klaraHelger + '/' + helger.length, hamtningar: st.hamtningar, avbrott, perHelg,
+    return { antal: erbjudanden.length, kontrollerade: husInfo.length, helger: st.klaraHelger + '/' + helger.length, hamtningar: st.hamtningar, avbrott, perHelg,
       billigast: erbjudanden.slice().sort((a, b) => a.pris - b.pris).slice(0, 5).map(o => `${o.helg} ${o.pris} kr ${o.namn} (${o.ort})`) };
   };
+
+  // Rullande djupsökning: var tredje helg, 2×2 kartrutor, alla sidor, minst 3 sovrum, och läser upp till 60 annonser
+  W.abDjup = (o = {}) => W.abStugor({ helger: W.stugRullande(3), sidor: 15, rutor: W.stugRutor(2, 2), minSovrum: 3, kontroll: 60, del: 'djup', ...o });
 })();

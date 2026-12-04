@@ -171,6 +171,11 @@ Avbryt en sajt vid spärr, captcha eller inloggning. Boka, logga in, kontakta v�
 Skripten hämtar bara sökresultatsidor från sajten själv i lugn takt, bokar och loggar inte in, och sparar en fil i Hämtade filer.
 - **Airbnb** (~15 min): öppna `https://www.airbnb.se/`, klistra in hela `collector/stugor-airbnb.js` och kör
   `await abStugor()` (5 sidor á 18 per helg). Filen heter `stugor-airbnb-ÅÅÅÅMMDD-HHMM.json`.
+  Kör sedan i samma flik **`await abDjup()`** (~15–20 min): rullande djupsökning på hus med minst 3 sovrum, var tredje
+  helg (`stugRullande(3)` visar dagens), 4 kartrutor och alla sidor, och läser upp till 60 annonser som inte lästs på
+  30 dagar (bastu, sängar, privat eller delad badtunna). Varje helg söks på så vis var 3:e dag, så de priserna hålls
+  färska och försvinner inte efter 4 dagar. Filen heter `stugor-airbnb-ÅÅÅÅMMDD-HHMM-djup.json` och har `husInfo`.
+  Hoppa inte över den – missas en morgon faller en tredjedel av de priserna bort tills deras helg söks igen.
 - **Booking** (~35 min i en flik): öppna `https://www.booking.com/`, klistra in `collector/stugor-booking.js` och kör
   `await bkStugor()`. Går fortare i 2–3 flikar samtidigt: i flik N kör `await bkStugor({ helger: stugOmgangar(3)[N-1], del: N })`
   (filerna får `-delN` i namnet). Booking-filen har `kallorLasta` för de helger som lästes klart.
