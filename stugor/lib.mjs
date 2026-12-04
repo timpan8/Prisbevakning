@@ -70,6 +70,21 @@ export function centrum(lat, lon, inst) {
   }
   return best;
 }
+// Utanför Sverige: Airbnbs sökruta går in i Norge och Danmark. Landet i orten ("Sarpsborg, Norge") gäller först;
+// saknas det (Airbnb utan land) används en grov gränslinje mot Norge och Danmark. Booking och Novasol söker bara i Sverige.
+const UTLAND = /\b(Norge|Danmark|Norway|Denmark|Finland|Tyskland|Germany)\b/i;
+const NORGE = [[58.95, 11.05], [59.05, 11.2], [59.1, 11.43], [59.3, 11.65], [59.5, 11.62], [59.8, 11.9], [60.0, 12.2], [60.2, 12.45], [60.5, 12.55], [61.0, 12.65], [61.6, 12.3]];
+export function utomlands(h) {
+  if (UTLAND.test(h.ort || '')) return true;
+  if (h.kalla !== 'airbnb' || h.lat == null || /Sverige|Sweden/i.test(h.ort || '')) return false;
+  const { lat, lon } = h;
+  if ((lat < 56.15 && lon < 12.67) || (lat < 57.4 && lon < 11.6)) return true; // Själland, Jylland, Læsø
+  for (let i = 0; i < NORGE.length - 1; i++) {
+    const [a, b] = NORGE[i], [c, d] = NORGE[i + 1];
+    if (lat >= a && lat <= c) return lon < b + (d - b) * (lat - a) / (c - a);
+  }
+  return false;
+}
 export function restider(lat, lon, inst) {
   if (lat == null || lon == null) return null;
   const R = inst.restid || {}, f = R.vagfaktor || 1.25, v = R.kmh || 85, out = {};
@@ -104,6 +119,7 @@ export function bedom(h, inst) {
   if (h.baddar != null && h.baddar < (inst.minBaddar || 4)) miss.push(`bara ${h.baddar} bäddar`);
   if (h.sangar == null && h.not) { const n = sangarUrText(h.not); if (n != null) h.sangar = n; }
   if (h.sangar != null && h.sangar < (inst.minSangar || 4)) miss.push(`bara ${h.sangar} ${h.sangar === 1 ? 'säng' : 'sängar'}`);
+  if (utomlands(h)) miss.push('inte i Sverige');
   if (ingenVag) miss.push('för långt bort (ingen bilväg)');
   else if (h.narmast && h.narmast.timmar > (inst.maxTimmar || 3)) miss.push(`för långt bort (≈ ${h.narmast.timmar} h${h.restidVag ? ' bil' : ''})`);
   h.kravMiss = miss; h.kravOk = !miss.length;
