@@ -1,0 +1,34 @@
+// Listan med hus som ska kontrolleras i annonsen (abKontroll på Airbnb, bkKontroll på Booking).
+// Ordning: gillade (👍) först, sedan hus som klarar kraven och aldrig kontrollerats eller saknar utvalda bilder,
+// sedan de äldst kontrollerade. Hus som kontrollerats de senaste `--dagar` dagarna hoppas över (gillade: 7 dagar).
+//
+//   node stugor/kontrollista.mjs                 { airbnb: [kod, ...], booking: [{ kod, url }, ...] } högst 60 per sajt
+//   node stugor/kontrollista.mjs --max 400 --dagar 0   allt som visas på sidan, oavsett när det kontrollerades
+//   node stugor/kontrollista.mjs --gillade       bara de gillade
+import { readFileSync, existsSync } from 'node:fs';
+
+const arg = (n, d) => { const i = process.argv.indexOf(n); return i > 0 ? +process.argv[i + 1] : d; };
+const max = arg('--max', 60), dagar = arg('--dagar', 30), bara = process.argv.includes('--gillade');
+const db = JSON.parse(readFileSync(new URL('../data/stugor.json', import.meta.url), 'utf8'));
+const rf = new URL('../data/stugor-roster.json', import.meta.url);
+const roster = existsSync(rf) ? JSON.parse(readFileSync(rf, 'utf8')).roster || [] : [];
+const rost = {};
+for (const v of roster.slice().sort((a, b) => a.t - b.t)) (rost[v.hus] ||= {})[v.namn] = v.rost;
+const gillad = id => Object.values(rost[id] || {}).includes(1);
+
+const idag = new Date().toISOString().slice(0, 10);
+const alder = d => d ? Math.round((Date.parse(idag) - Date.parse(d)) / 864e5) : 1e9;
+const aktiva = new Set(db.erbjudanden.filter(o => !o.borta).map(o => o.hus));
+const prio = h => gillad(h.id) ? 0 : !h.bubbelpoolKollad || !h.bilderValda ? 1 : 2;
+const lista = Object.values(db.hus)
+  .filter(h => ['airbnb', 'booking'].includes(h.kalla) && h.kod)
+  .filter(h => bara ? gillad(h.id) : gillad(h.id) || (h.kravOk && aktiva.has(h.id)))
+  .filter(h => alder(h.bubbelpoolKollad) > (gillad(h.id) ? Math.min(dagar, 7) : dagar) || !h.bilderValda)
+  .sort((a, b) => prio(a) - prio(b) || alder(b.bubbelpoolKollad) - alder(a.bubbelpoolKollad));
+
+const out = { airbnb: [], booking: [] };
+for (const h of lista) {
+  if (h.kalla === 'airbnb' && out.airbnb.length < max) out.airbnb.push(String(h.kod));
+  if (h.kalla === 'booking' && out.booking.length < max && h.url) out.booking.push({ kod: String(h.kod), url: h.url });
+}
+console.log(JSON.stringify(out));

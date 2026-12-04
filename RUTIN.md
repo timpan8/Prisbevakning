@@ -176,6 +176,16 @@ Skripten hämtar bara sökresultatsidor från sajten själv i lugn takt, bokar o
   30 dagar (bastu, sängar, privat eller delad badtunna). Varje helg söks på så vis var 3:e dag, så de priserna hålls
   färska och försvinner inte efter 4 dagar. Filen heter `stugor-airbnb-ÅÅÅÅMMDD-HHMM-djup.json` och har `husInfo`.
   Hoppa inte över den – missas en morgon faller en tredjedel av de priserna bort tills deras helg söks igen.
+- **Kontroll av annonserna** (~5–10 min, efter sökningarna): kör `node stugor/kontrollista.mjs` i repot. Det ger
+  `{ airbnb: [koder], booking: [{ kod, url }] }` – de gillade (👍) varje vecka, sedan hus som visas på sidan och inte
+  kontrollerats på 30 dagar eller saknar utvalda bilder (högst 60 per sajt). Kör `await abKontroll([...airbnb])` i
+  Airbnb-fliken och `await bkKontroll([...booking])` i Booking-fliken (samma skript som ovan). De läser annonsen och
+  sparar `stugor-airbnb-…-kontroll.json` / `stugor-booking-…-kontroll.json` med `husInfo`: sovrum, sängar, max antal
+  gäster (= bäddar), bastu (även om den bara står i texten), privat eller delad badtunna, och 6 utvalda bilder (omslag,
+  badtunna, bastu, vardagsrum, sovrum, utsida). Sökningarna skriver sedan inte över det som lästs i annonsen.
+  **Titta själv på de gillade:** öppna annonserna för de gillade husen som kontrollen ändrade något på (resultatet visar
+  `ingenPrivatBadtunna`; jämför också med sidan) och läs beskrivningen och bilderna – stämmer sovrum, sängar, gäster,
+  badtunna (privat, ute) och bastu? Rätta i en egen fil med `husInfo` och skriv vad som ändrades i rapporten.
 - **Booking** (~35 min i en flik): öppna `https://www.booking.com/`, klistra in `collector/stugor-booking.js` och kör
   `await bkStugor()`. Går fortare i 2–3 flikar samtidigt: i flik N kör `await bkStugor({ helger: stugOmgangar(3)[N-1], del: N })`
   (filerna får `-delN` i namnet). Booking-filen har `kallorLasta` för de helger som lästes klart.

@@ -14,7 +14,9 @@
 //   "borta": ["<erbjudandets id>"],
 //   "nyaKallor": [ { id, namn, url, hamtning: "webblasare", aktiv, not } ],
 //   "husInfo": [ { kalla, kod, ...fält } ]   uppdaterar fakta för hus som redan finns, utan pris. Fälten som husen ovan plus
-//     stadning { typ: "ingar"|"extra"|"sjalv"|"okand", kr, text }, maxGaster, sangar, bubbelpoolKollad.
+//     stadning { typ: "ingar"|"extra"|"sjalv"|"okand", kr, text }, maxGaster, sangar, bubbelpoolKollad (datum: fakta lästa i
+//     annonsen – sökningar skriver sedan inte över bubbelpool, bastu, sovrum, sängar, bäddar), bilderValda (datum: bilderna
+//     är utvalda ur annonsen – sökningar byter dem inte).
 //     bubbelpool: false gör att huset inte längre klarar kraven. }
 // Skriver ut nya notiser (rader som börjar med NOTIS); inkorgsjobbet skickar dem via Homey.
 import { readFile } from 'node:fs/promises';
@@ -50,7 +52,7 @@ mergeHus(db, Object.values(hus), inst);
 
 // Husfakta utan pris: bara befintliga hus, och räknas inte som att huset setts i en sökning
 const INFOF = [...new Set([...HUSF, 'stadning', 'maxGaster', 'baddar', 'sovrum', 'sangar', 'bubbelpool', 'bubbelpoolText',
-  'bubbelpoolKollad', 'bastu', 'lat', 'lon', 'bilder'])];
+  'bubbelpoolKollad', 'bilderValda', 'bubbelpoolInne', 'bubbelpoolCitat', 'bastuText', 'bastu', 'lat', 'lon', 'bilder'])];
 const STADTYP = ['ingar', 'extra', 'sjalv', 'okand'];
 const info = [];
 for (const o of inp.husInfo || []) {

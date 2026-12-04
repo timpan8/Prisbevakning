@@ -131,6 +131,27 @@
     return { sidor: res.paginationInfo?.pageCursors?.length || 1, antal: res.searchResults.length, erbjudanden };
   };
 
+
+  // Väljer upp till 6 bilder som snabbt visar det viktiga: omslaget, badtunnan/bubbelpoolen, bastun, vardagsrummet,
+  // ett sovrum och utsidan/utsikten – i den ordningen, och fyller sedan på i annonsens ordning (planritningar sist).
+  // bilder: [{ url, text }] där text är taggar/bildtext.
+  const BILD_ONSKAN = [/badtunna|bubbel|jacuzzi|spabad|spa\b|hot.?tub|wellness|pool/i, /bastu|sauna/i,
+    /living|vardagsrum|sittgrupp|sittområde|lounge/i, /bedroom|säng|sovrum/i,
+    /exterior|backyard|trädgård|utanför|byggnaden|natur|utsikt|view|lake|sjö|strand|beach|water|fasad/i];
+  const BILD_SIST = /planlösning|floor.?plan|karta|map\b|tjänstedjur/i;
+  W.stugValjBilder = function (bilder, n = 6) {
+    const lista = bilder.filter((b, i) => b.url && bilder.findIndex(x => x.url === b.url) === i);
+    if (!lista.length) return [];
+    const valda = [lista[0]];
+    for (const re of BILD_ONSKAN) {
+      const b = lista.find(x => !valda.includes(x) && re.test(x.text || '') && !BILD_SIST.test(x.text || ''));
+      if (b && valda.length < n) valda.push(b);
+    }
+    for (const b of lista) if (valda.length < n && !valda.includes(b) && !BILD_SIST.test(b.text || '')) valda.push(b);
+    for (const b of lista) if (valda.length < n && !valda.includes(b)) valda.push(b);
+    return valda.map(b => b.url);
+  };
+
   // Annonssidan: sovrum/sängar ur rubriken, gäster, bastu och badtunna (privat eller delad) ur bekvämligheterna.
   // Ger null om sidan saknar data (för snabb hämtning ger ett tomt skal – vänta och försök igen).
   W.abDetalj = function (html, kod) {
@@ -143,12 +164,54 @@
     const gaster = num((j.match(/Upp till (\d+) övernattande gäster/) || [])[1]);
     const spa = am.filter(a => a.ok && (a.i === 'SYSTEM_JACUZZI' || /bubbelpool|badtunna|jacuzzi|spabad|hot tub/i.test(a.t)));
     const privat = spa.filter(a => !/delad/i.test(a.t)), delad = spa.filter(a => /delad/i.test(a.t));
-    const o = { kalla: 'airbnb', kod, bastu: am.some(a => a.ok && (a.i === 'SYSTEM_SAUNA' || /bastu/i.test(a.t))), bubbelpoolKollad: isoDag(new Date()) };
+    // Bastu: bland bekvämligheterna eller i annonstexten ("bastutunna ute", "egen bastu") – inte de som saknas (available:false)
+    const text = j.replace(/"available":false,"title":"[^"]*","icon":"[A-Z_0-9]*"/g, '');
+    const bastuAm = am.some(a => a.ok && (a.i === 'SYSTEM_SAUNA' || /bastu/i.test(a.t)));
+    const bastuTxt = (text.match(/[^."\\]{0,60}(bastu|sauna)[^."\\]{0,60}/i) || [])[0];
+    const o = { kalla: 'airbnb', kod, bastu: bastuAm || !!bastuTxt, bubbelpoolKollad: isoDag(new Date()) };
+    if (!bastuAm && bastuTxt) o.bastuText = 'Står i annonstexten: ' + bastuTxt.trim().slice(0, 120);
     if (sovrum) o.sovrum = sovrum; if (sangar) o.sangar = sangar;
     if (gaster) { o.maxGaster = gaster; o.baddar = gaster; }
     if (privat.length) { o.bubbelpool = true; o.bubbelpoolText = privat[0].t.slice(0, 80); }
     else if (delad.length) { o.bubbelpool = false; o.bubbelpoolText = delad[0].t.slice(0, 80); }
+    // Bilder med Airbnbs taggar (Exterior, Living_room, Bedroom, Pool …) i annonsens ordning
+    const u = String(html).replace(/\\"/g, '"').split(String.fromCharCode(92) + 'u002F').join('/');
+    const bm = new Map();
+    for (const x of u.matchAll(/"__typename":"ImageEntity"[^{}]*?"uri":"(https:[^"]+)"[^]*?"tags":(null|\[[^\]]*\])/g)) {
+      const tg = x[2] === 'null' ? [] : [...x[2].matchAll(/"name":"([^"]+)"/g)].map(y => y[1]);
+      if (!bm.has(x[1]) || tg.length > bm.get(x[1]).length) bm.set(x[1], tg);
+    }
+    const ordning = [...new Set([...u.matchAll(/https:\/\/a0\.muscache\.com\/im\/pictures\/(?:hosting|miso|prohost-api)\/[^"?\s\\]+/g)].map(x => x[0]))];
+    const bilder = ordning.map(url => ({ url, text: (bm.get(url) || []).join(' ') }));
+    if (bilder.length >= 3) { o.bilder = W.stugValjBilder(bilder).map(x => x + '?im_w=720'); o.bilderValda = o.bubbelpoolKollad; }
     return o;
+  };
+
+  // Kontroll av utvalda hus (t.ex. de gillade): läser annonsen för varje kod och sparar husInfo med fakta och bilder.
+  // koder: ['873910221289552455', ...] (från node stugor/kontrollista.mjs). Fil: stugor-airbnb-ÅÅÅÅMMDD-HHMM-kontroll.json
+  W.abKontroll = async function (koder, { download = true } = {}) {
+    if (typeof location !== 'undefined' && !/airbnb\./.test(location.hostname)) throw new Error('Kör skriptet på en sida på www.airbnb.se');
+    W.__stStopp = false;
+    const st = W.__st = { kalla: 'airbnb', fas: 'kontroll', startad: new Date().toISOString(), kvar: koder.length, kollade: 0, fel: 0, borta: [], status: 'kör' };
+    const husInfo = []; let fel = 0, avbrott = null;
+    for (let i = 0; i < koder.length; i++) {
+      if (W.__stStopp) { avbrott = 'stoppad'; break; }
+      let d = null, borta = false;
+      try {
+        const r = await fetch('/rooms/' + koder[i] + '?adults=4', { credentials: 'include' });
+        if (r.status === 404 || r.status === 410) borta = true; else if (r.ok) d = W.abDetalj(await r.text(), koder[i]);
+      } catch (e) {}
+      if (borta) { st.borta.push(koder[i]); st.kvar--; continue; }
+      if (!d) { fel++; st.fel++; if (fel >= 4) { avbrott = 'ingen annonsdata 4 gånger i rad – spärr?'; break; } await pause(15000, 25000); i--; continue; }
+      fel = 0; husInfo.push(d); kollat(koder[i]); st.kollade = husInfo.length; st.kvar = koder.length - i - 1;
+      await pause(4000, 6000);
+    }
+    const res = { kalla: 'airbnb', hamtad: new Date().toISOString(), avbrott, erbjudanden: [], husInfo, bortaAnnonser: st.borta };
+    st.status = avbrott ? 'avbruten: ' + avbrott : 'klar';
+    W.__kontroll = res;
+    if (download && husInfo.length) spara(res, 'kontroll');
+    return { kollade: husInfo.length, av: koder.length, borta: st.borta, avbrott,
+      ingenPrivatBadtunna: husInfo.filter(h => h.bubbelpool !== true).map(h => h.kod + ': ' + h.bubbelpoolText) };
   };
   // Vilka annonser som lästs och när – sparas i sajtens localStorage så att samma hus inte läses om på 30 dagar
   const KOLL = 'stugKollade';
