@@ -152,6 +152,31 @@
     return valda.map(b => b.url);
   };
 
+  // Badtunna/bastu som kostar extra ("vildmarksbad och bastu kan hyras för 1000:-"): kostnad/avgift/hyra/belopp inom ca 70
+  // tecken från ordet, i samma mening, och inte "ingår"/"gratis", Bookings faktalistor (husdjur, handdukar, parkering)
+  // eller Airbnbs sidrubrik ("… – Hus att hyra i X").
+  // { bubbelpool?: text, bastu?: text }
+  W.stugExtra = function (text) {
+    const BS = String.fromCharCode(92);
+    const T = String(text).split(BS + 'u003c').join('<').split(BS + 'n').join(' . ').replace(/<[^>]+>/g, ' . ').replace(/\s+/g, ' ');
+    const ORD = /badtunna|badtunnan|vildmarksbad|bubbelpool|jacuzzi|spabad|hot ?tub|bastu|bastun|sauna/gi;
+    const KOST = /kostnad(?!sfri)|avgift|tillägg|mot betalning|\bhyra\b|hyras|\d+\s*(kr|:-|sek|kronor)\b/i;
+    const INTE = /ingår|inkluder|utan extra|gratis|kostnadsfri|husdjur|handduk|parkering|husregler|faciliteter|i betyg|poäng|wifi|debiteras|böter|ersätt|skadegör|nedskräp|nedsmuts|städavgift|deposition|förorena|tömning|att hyra (i|på|vid|nära)\b|"\w+":"/i; // sidrubriken "… – Hus att hyra i X" och JSON
+    const ut = {};
+    for (const m of T.matchAll(ORD)) {
+      let a = Math.max(0, m.index - 70), b = Math.min(T.length, m.index + m[0].length + 70);
+      const s = T.slice(a, b), i = m.index - a;
+      const start = Math.max(s.lastIndexOf('. ', i), s.lastIndexOf('! ', i), s.lastIndexOf('? ', i)) + 1;
+      const slutR = s.slice(i).search(/[.!?] /), mening = s.slice(start, slutR < 0 ? s.length : i + slutR + 1).trim();
+      if (!KOST.test(mening) || INTE.test(mening)) continue;
+      const k = /bastu|sauna/i.test(m[0]) ? 'bastu' : 'bubbelpool';
+      const ren = mening.split('"').find(x => ORD.test(x) && (ORD.lastIndex = 0, true)) || mening;
+      ORD.lastIndex = 0;
+      if (!ut[k]) ut[k] = ren.replace(/^[\s,:.]+/, '').trim().slice(0, 160);
+    }
+    return ut;
+  };
+
   // Annonssidan: sovrum/sängar ur rubriken, gäster, bastu och badtunna (privat eller delad) ur bekvämligheterna.
   // Ger null om sidan saknar data (för snabb hämtning ger ett tomt skal – vänta och försök igen).
   W.abDetalj = function (html, kod) {
@@ -184,6 +209,8 @@
     const ordning = [...new Set([...u.matchAll(/https:\/\/a0\.muscache\.com\/im\/pictures\/(?:hosting|miso|prohost-api)\/[^"?\s\\]+/g)].map(x => x[0]))];
     const bilder = ordning.map(url => ({ url, text: (bm.get(url) || []).join(' ') }));
     if (bilder.length >= 3) { o.bilder = W.stugValjBilder(bilder).map(x => x + '?im_w=720'); o.bilderValda = o.bubbelpoolKollad; }
+    const ex = W.stugExtra(j);
+    if (ex.bubbelpool) o.bubbelpoolExtra = ex.bubbelpool; if (ex.bastu) o.bastuExtra = ex.bastu;
     return o;
   };
 

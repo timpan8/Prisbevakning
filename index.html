@@ -1347,13 +1347,13 @@ function stImgErr(img) {
 }
 function stFakta(h) {
   const B = stSet().bonus || {}, on = b => h.bonus?.includes(b) ? ' class="on"' : '';
-  const bp = (h.bubbelpoolText || 'Bubbelpool').replace(/\s*:\s*(\d+)\s*människor/i, ' $1 pers');
+  const bpHel = (h.bubbelpoolText || 'Bubbelpool').replace(/\s*:\s*(\d+)\s*människor/i, ' $1 pers'), bp = bpHel.split(' – ')[0];
   return [
-    `<span class="${h.bubbelpoolInne ? 'warn' : 'on'}"${h.bubbelpoolCitat || h.bubbelpoolKollad ? ` title="${esc([h.bubbelpoolCitat, h.bubbelpoolKollad && 'Kontrollerat i annonsen ' + h.bubbelpoolKollad].filter(Boolean).join(' – '))}"` : ''}>🛁 ${esc(bp)}</span>`,
+    `<span class="${h.bubbelpoolInne || h.bubbelpoolExtra ? 'warn' : 'on'}"${bpHel !== bp || h.bubbelpoolExtra || h.bubbelpoolCitat || h.bubbelpoolKollad ? ` title="${esc([bpHel !== bp && bpHel, h.bubbelpoolExtra && 'Kostar extra: ' + h.bubbelpoolExtra, h.bubbelpoolCitat, h.bubbelpoolKollad && 'Kontrollerat i annonsen ' + h.bubbelpoolKollad].filter(Boolean).join(' – '))}"` : ''}>🛁 ${esc(bp)}${h.bubbelpoolExtra ? ' – kostar extra' : ''}</span>`,
     h.baddar != null && `<span${on('baddar')}>${h.baddar} bäddar</span>`,
     h.sovrum && `<span${on('sovrum')}>${h.sovrum} sovrum</span>`,
     h.sangar && `<span title="Antal sängar (en dubbelsäng = 1)">${h.sangar} ${h.sangar === 1 ? 'säng' : 'sängar'}</span>`,
-    h.bastu ? `<span class="on"${h.bastuText ? ` title="${esc(h.bastuText)}"` : ''}>Bastu</span>` : h.bastu === false ? '<span class="no">Bastu</span>' : '',
+    h.bastu ? `<span class="${h.bastuExtra ? 'warn' : 'on'}"${h.bastuExtra || h.bastuText ? ` title="${esc(h.bastuExtra ? 'Kostar extra: ' + h.bastuExtra : h.bastuText)}"` : ''}>Bastu${h.bastuExtra ? ' – kostar extra' : ''}</span>` : h.bastu === false ? '<span class="no">Bastu</span>' : '',
     (h.sjotomt || h.vattenMeter != null) && `<span${on('sjotomt')}>${h.sjotomt && h.vattenMeter == null ? 'Sjö-/havstomt' : `${esc(h.vattenNamn || 'Vatten')} ${stM(h.vattenMeter)}`}</span>`,
     h.centrum && `<span${h.centrum.meter <= (B.bar?.centrumMaxMeter ?? 4000) ? ' class="on"' : ''} title="Närmaste tätort med minst ${(stSet().centrum?.minInvanare ?? 2000).toLocaleString('sv-SE')} invånare (${h.centrum.inv.toLocaleString('sv-SE')} inv.), fågelväg till ortens mitt">Centrum: ${esc(h.centrum.namn)} ${stM(h.centrum.meter)}</span>`,
     h.restaurangMeter != null && `<span${on('bar')} title="Närmaste restaurang${h.ortNamn ? ` · närmaste ort ${esc(h.ortNamn)} ${stM(h.ortMeter)}` : ''}">Restaurang ${stM(h.restaurangMeter)}</span>`,

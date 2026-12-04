@@ -142,6 +142,31 @@
     return valda.map(b => b.url);
   };
 
+  // Badtunna/bastu som kostar extra ("vildmarksbad och bastu kan hyras för 1000:-"): kostnad/avgift/hyra/belopp inom ca 70
+  // tecken från ordet, i samma mening, och inte "ingår"/"gratis", Bookings faktalistor (husdjur, handdukar, parkering)
+  // eller Airbnbs sidrubrik ("… – Hus att hyra i X").
+  // { bubbelpool?: text, bastu?: text }
+  W.stugExtra = function (text) {
+    const BS = String.fromCharCode(92);
+    const T = String(text).split(BS + 'u003c').join('<').split(BS + 'n').join(' . ').replace(/<[^>]+>/g, ' . ').replace(/\s+/g, ' ');
+    const ORD = /badtunna|badtunnan|vildmarksbad|bubbelpool|jacuzzi|spabad|hot ?tub|bastu|bastun|sauna/gi;
+    const KOST = /kostnad(?!sfri)|avgift|tillägg|mot betalning|\bhyra\b|hyras|\d+\s*(kr|:-|sek|kronor)\b/i;
+    const INTE = /ingår|inkluder|utan extra|gratis|kostnadsfri|husdjur|handduk|parkering|husregler|faciliteter|i betyg|poäng|wifi|debiteras|böter|ersätt|skadegör|nedskräp|nedsmuts|städavgift|deposition|förorena|tömning|att hyra (i|på|vid|nära)\b|"\w+":"/i; // sidrubriken "… – Hus att hyra i X" och JSON
+    const ut = {};
+    for (const m of T.matchAll(ORD)) {
+      let a = Math.max(0, m.index - 70), b = Math.min(T.length, m.index + m[0].length + 70);
+      const s = T.slice(a, b), i = m.index - a;
+      const start = Math.max(s.lastIndexOf('. ', i), s.lastIndexOf('! ', i), s.lastIndexOf('? ', i)) + 1;
+      const slutR = s.slice(i).search(/[.!?] /), mening = s.slice(start, slutR < 0 ? s.length : i + slutR + 1).trim();
+      if (!KOST.test(mening) || INTE.test(mening)) continue;
+      const k = /bastu|sauna/i.test(m[0]) ? 'bastu' : 'bubbelpool';
+      const ren = mening.split('"').find(x => ORD.test(x) && (ORD.lastIndex = 0, true)) || mening;
+      ORD.lastIndex = 0;
+      if (!ut[k]) ut[k] = ren.replace(/^[\s,:.]+/, '').trim().slice(0, 160);
+    }
+    return ut;
+  };
+
   // Boendesidan (/hotel/se/<namn>.sv.html): sovrum och sängar ur "Det bästa med boendet", bastu och bubbelbad ur
   // beskrivningen och de populäraste faciliteterna, och bilderna (hotelPhotos med bildtexter). Ger null om sidan saknar data.
   W.bkDetalj = function (html, kod) {
@@ -164,7 +189,8 @@
     // läses: värdens text, omdömen och bildtexter. Bara om inget där tyder på något utomhus markeras det som osäkert.
     const allt = strip(t.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, ' ')) + ' ' + foton.map(x => x.text).join(' ');
     const UTE = /badtunna|vildmarksbad|bubbelpool|jacuzzi|spabad|hot ?tub|whirlpool|utomhusbubbel\w*|poolen|utomhuspool/i;
-    const ute = (besk + ' ' + pop).match(UTE) || allt.match(UTE);
+    const KAR = /badtunna|vildmarksbad|bubbelpool|jacuzzi|spabad|hot ?tub|whirlpool|utomhusbubbel\w*/i;
+    const ute = (besk + ' ' + pop).match(KAR) || allt.match(KAR) || (besk + ' ' + pop).match(UTE) || allt.match(UTE);
     if (ute && !/pool/i.test(ute[0])) o.bubbelpoolText = ute[0][0].toUpperCase() + ute[0].slice(1).toLowerCase() + ' (Booking)';
     else if (ute) o.bubbelpoolText = 'Bubbelbad, pool ute (Booking)';
     else if (/badrum[^.]*bubbelbad/i.test(besk)) { o.bubbelpoolText = 'Bubbelbad – kanske badkar inne (Booking)'; o.bubbelpoolInne = true; }
@@ -172,6 +198,8 @@
     if (ute) { o.bubbelpoolInne = false; if (!UTE.test(o.bubbelpoolCitat || '')) { const i = allt.search(UTE); o.bubbelpoolCitat = '…' + allt.slice(Math.max(0, i - 100), i + 120).trim() + '…'; } }
     if (!o.bastu && /bastu|sauna/i.test(allt)) { o.bastu = true; const i = allt.search(/bastu|sauna/i); o.bastuText = 'Står på sidan: …' + allt.slice(Math.max(0, i - 60), i + 60).trim() + '…'; }
     o.bubbelpool = true;
+    const ex = W.stugExtra(allt);
+    if (ex.bubbelpool) o.bubbelpoolExtra = ex.bubbelpool; if (ex.bastu) o.bastuExtra = ex.bastu;
     if (foton.length >= 2) { o.bilder = W.stugValjBilder(foton).map(u => u.replace(/max\d+(x\d+)?/, 'max1024x768')); o.bilderValda = o.bubbelpoolKollad; }
     return o;
   };

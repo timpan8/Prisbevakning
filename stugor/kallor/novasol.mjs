@@ -17,6 +17,24 @@ export function novasolUrl(kod, helg, natter, gaster) {
   return `https://www.novasol.se/semesterhus/${kod.toLowerCase()}` + (helg ? `?start=${dmy(helg)}&nights=${natter}&adult=${gaster}` : '');
 }
 
+// Bilderna på annonssidan heter efter vad de visar (s50914_outdoor_01.jpg, _pool_, _living_, _bedroom_, _sauna_ …).
+// Väljer upp till 6: första bilden, sedan badtunna/pool, bastu, vardagsrum, sovrum, utsida – och aldrig Novasols platshållare
+// (placeholder_floorplan), som annars blir enda bilden för vissa hus.
+const NV_ONSKAN = [/pool|spa|jacuzzi|hottub|whirl/i, /sauna/i, /living/i, /bedroom|sleep/i, /outdoor|view|surround|garden|terrace|lake|sea/i];
+export function valjNovasolBilder(urls, n = 6) {
+  const fil = u => u.split('/').pop();
+  const sedda = new Set(), lista = [];
+  for (const u of urls) {
+    if (!u || /placeholder/i.test(u) || sedda.has(fil(u))) continue;
+    sedda.add(fil(u)); lista.push(u.replace(/\/pic\/\d+\//, '/pic/1024/'));
+  }
+  if (!lista.length) return [];
+  const valda = [lista[0]];
+  for (const re of NV_ONSKAN) { const b = lista.find(x => !valda.includes(x) && re.test(fil(x))); if (b && valda.length < n) valda.push(b); }
+  for (const b of lista) if (valda.length < n && !valda.includes(b) && !/floorplan/i.test(fil(b))) valda.push(b);
+  return valda;
+}
+
 // Detaljer ur annonssidans __NEXT_DATA__
 export function parseDetalj(html, inst) {
   const m = html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
@@ -57,7 +75,8 @@ export function parseDetalj(html, inst) {
     ortMeter: ort?.m ?? null, ortNamn: ort?.namn ?? null,
     grannarMeter: meter(near, /Närmaste bebyggelse:\s*(\d+)\s*m/i)?.m ?? null,
     kvm: kvm ? +kvm[1] : null,
-    bilder: (s.pim?.images || []).map(i => i.url).filter(Boolean).slice(0, 6),
+    bilder: valjNovasolBilder([...(s.pim?.images || []).map(i => i.url),
+      ...[...html.matchAll(/https:\/\/image\.novasol\.com\/pic\/\d+\/[a-z0-9]+\/[^"'\s)\\]+\.(?:jpe?g|png|webp)/gi)].map(x => x[0])]),
     stadningText: stadText,
     sangar: sangar || undefined, // hittas inget: okänt (behåll ev. tidigare värde)
     detaljHamtad: new Date().toISOString().slice(0, 10),
@@ -146,7 +165,8 @@ export default async function novasol(src, { getJson, getText, inst, db, helger,
     } catch (e) { fel.push(`städning ${h.kod}: ${e.message}`); if (e.constructor?.name === 'Blocked') break; }
   }
   for (const h of Object.values(hus)) {
-    const bilder = h.bilder?.length ? h.bilder : db.hus[h.id]?.bilder?.length ? db.hus[h.id].bilder : h.bilderSok;
+    const ok = b => (b || []).filter(u => !/placeholder/i.test(u));
+    const bilder = ok(h.bilder).length ? ok(h.bilder) : ok(db.hus[h.id]?.bilder).length ? ok(db.hus[h.id].bilder) : ok(h.bilderSok);
     h.bilder = bilder; delete h.bilderSok;
   }
   return { hus: Object.values(hus), erbjudanden: erb, full: true, helger: sokta,

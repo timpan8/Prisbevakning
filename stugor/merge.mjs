@@ -52,7 +52,7 @@ mergeHus(db, Object.values(hus), inst);
 
 // Husfakta utan pris: bara befintliga hus, och räknas inte som att huset setts i en sökning
 const INFOF = [...new Set([...HUSF, 'stadning', 'maxGaster', 'baddar', 'sovrum', 'sangar', 'bubbelpool', 'bubbelpoolText',
-  'bubbelpoolKollad', 'bilderValda', 'bubbelpoolInne', 'bubbelpoolCitat', 'bastuText', 'bastu', 'lat', 'lon', 'bilder'])];
+  'bubbelpoolKollad', 'bilderValda', 'bubbelpoolInne', 'bubbelpoolCitat', 'bubbelpoolExtra', 'bastuText', 'bastuExtra', 'bastu', 'lat', 'lon', 'bilder'])];
 const STADTYP = ['ingar', 'extra', 'sjalv', 'okand'];
 const info = [];
 for (const o of inp.husInfo || []) {

@@ -11,7 +11,15 @@ const arg = (n, d) => { const i = process.argv.indexOf(n); return i > 0 ? +proce
 const max = arg('--max', 60), dagar = arg('--dagar', 30), bara = process.argv.includes('--gillade');
 const db = JSON.parse(readFileSync(new URL('../data/stugor.json', import.meta.url), 'utf8'));
 const rf = new URL('../data/stugor-roster.json', import.meta.url);
-const roster = existsSync(rf) ? JSON.parse(readFileSync(rf, 'utf8')).roster || [] : [];
+const sparat = existsSync(rf) ? JSON.parse(readFileSync(rf, 'utf8')) : {};
+const roster = [...(sparat.roster || [])];
+// Röster som ännu inte sparats i stugor-roster.json ligger kvar i ntfy (samma som sidan läser)
+const ntfy = JSON.parse(readFileSync(new URL('./installningar.json', import.meta.url), 'utf8')).roster?.ntfy;
+if (ntfy) try {
+  const txt = await fetch(ntfy + '/json?poll=1&since=' + (sparat.senast || '12h')).then(r => r.ok ? r.text() : '');
+  for (const rad of txt.split('\n')) { try { const m = JSON.parse(rad); if (m.event !== 'message') continue; const v = JSON.parse(m.message);
+    if (v.hus && v.namn && [-1, 0, 1].includes(v.rost)) roster.push({ t: m.time, hus: v.hus, namn: v.namn, rost: v.rost }); } catch (e) {} }
+} catch (e) {}
 const rost = {};
 for (const v of roster.slice().sort((a, b) => a.t - b.t)) (rost[v.hus] ||= {})[v.namn] = v.rost;
 const gillad = id => Object.values(rost[id] || {}).includes(1);

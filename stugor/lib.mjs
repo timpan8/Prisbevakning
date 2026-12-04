@@ -144,7 +144,7 @@ export function bedom(h, inst) {
 // sedd: false = bara husfakta (inkorgens husInfo), räknas inte som att huset setts i en sökning.
 // Källans egna värden går före OpenStreetMaps (osmFalt); null från källan tar inte bort ett OSM-värde.
 // Flyttas huset (> ca 500 m) räknas bilväg och OSM om.
-const KOLLADE_FALT = ['bubbelpool', 'bubbelpoolText', 'bubbelpoolInne', 'bubbelpoolCitat', 'bastu', 'bastuText', 'sovrum', 'sangar', 'baddar', 'maxGaster'];
+const KOLLADE_FALT = ['bubbelpool', 'bubbelpoolText', 'bubbelpoolInne', 'bubbelpoolCitat', 'bubbelpoolExtra', 'bastu', 'bastuText', 'bastuExtra', 'sovrum', 'sangar', 'baddar', 'maxGaster'];
 const GEO_FALT = ['vagTimmar', 'vagKollad', 'osmKollad', 'osmFalt', 'osmUngefar'];
 export function mergeHus(db, list, inst, { sedd = true } = {}) {
   for (const h of list) {
