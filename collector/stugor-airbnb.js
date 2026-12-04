@@ -7,6 +7,7 @@
 //
 //   await abStugor()                                alla fredagar från i morgon och 6 månader fram, 5 sidor (á 18) per helg
 //   await abStugor({ helger: ['2026-12-04'], sidor: 5 })   bara vissa helger (fredagens datum)
+//   await abStugor({ helger: ['2027-01-15'], sidor: 15, rutor: stugRutor(3, 3) })   djupsökning: 9 kartrutor, alla sidor
 //   stugHelger({ manader: 6 })                      listan med fredagar som används som standard
 //   stugOmgangar(3)                                 standardhelgerna delade i 3 omgångar (för flera flikar), t.ex.
 //                                                   await abStugor({ helger: stugOmgangar(2)[0], del: 1 })
@@ -60,9 +61,18 @@
   const MAX_TIMMAR = 3.3, MAX_PRIS = 8000;
   const NEKADE = /lägenhet|hotell|vandrarhem|pensionat|b&b|bed and breakfast|camping|tält|båt(?!hus)|resort|motell|husbil|husvagn|glamping|rum i /i;
 
-  function sokUrl(helg, sida) {
+  // Kartruta [syd, väst, nord, öst]. Hela området är standard; en sökning visar högst ca 270 träffar (15 sidor),
+  // så en djupsökning delar området i mindre rutor (stugRutor) och läser alla sidor i varje.
+  const HELA = [55.3, 11.0, 61.6, 19.6];
+  W.stugRutor = function (rader = 3, kolumner = 3) {
+    const [s, v, n, o] = HELA, dy = (n - s) / rader, dx = (o - v) / kolumner, out = [];
+    for (let i = 0; i < rader; i++) for (let j = 0; j < kolumner; j++)
+      out.push([+(s + i * dy).toFixed(3), +(v + j * dx).toFixed(3), +(s + (i + 1) * dy).toFixed(3), +(v + (j + 1) * dx).toFixed(3)]);
+    return out;
+  };
+  function sokUrl(helg, sida, ruta = HELA) {
     const p = new URLSearchParams({ checkin: helg, checkout: plusDagar(helg, 2), adults: '4', 'room_types[]': 'Entire home/apt', 'amenities[]': '25',
-      ne_lat: '61.6', ne_lng: '19.6', sw_lat: '55.3', sw_lng: '11.0', search_by_map: 'true', price_max: '4000' });
+      ne_lat: String(ruta[2]), ne_lng: String(ruta[3]), sw_lat: String(ruta[0]), sw_lng: String(ruta[1]), search_by_map: 'true', price_max: '4000' });
     if (sida > 0) p.set('cursor', btoa(JSON.stringify({ section_offset: 0, items_offset: sida * 18, version: 1 })));
     return 'https://www.airbnb.se/s/Sverige/homes?' + p.toString();
   }
@@ -116,7 +126,7 @@
     document.body.appendChild(a); a.click(); a.remove();
   }
 
-  W.abStugor = async function ({ helger = W.stugHelger(), sidor = 5, del = null, download = true, maxFel = 3 } = {}) {
+  W.abStugor = async function ({ helger = W.stugHelger(), sidor = 5, rutor = [HELA], del = null, download = true, maxFel = 3 } = {}) {
     if (typeof location !== 'undefined' && !/airbnb\./.test(location.hostname)) throw new Error('Kör skriptet på en sida på www.airbnb.se');
     W.__stStopp = false;
     const st = W.__st = { kalla: 'airbnb', startad: new Date().toISOString(), helger: helger.length, klaraHelger: 0, helg: null, sida: 0,
@@ -125,12 +135,14 @@
     let fel = 0, avbrott = null;
     yttre: for (const helg of helger) {
       st.helg = helg;
+      for (const ruta of rutor) {
+      st.ruta = ruta.join(',');
       for (let s = 0, antalSidor = sidor; s < Math.min(sidor, antalSidor); s++) {
         if (W.__stStopp) { avbrott = 'stoppad'; break yttre; }
         st.sida = s + 1;
         let p = null;
         try {
-          const r = await fetch(sokUrl(helg, s), { credentials: 'include' });
+          const r = await fetch(sokUrl(helg, s, ruta), { credentials: 'include' });
           st.hamtningar++;
           if (r.ok) p = W.abParse(await r.text(), helg);
         } catch (e) { p = null; }
@@ -145,6 +157,7 @@
         st.erbjudanden = basta.size;
         if (!p.antal) break;
         await pause(3500, 5000);
+      }
       }
       if (!avbrott) st.klaraHelger++;
     }
