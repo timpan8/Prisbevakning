@@ -1469,17 +1469,14 @@ function renderStugor() {
   if (STUGOR.fel) { el.innerHTML = '<p class="rs-empty" style="margin-top:18px">Stugorna kunde inte laddas just nu.</p>'; return; }
   stTillUrl();
   const S = stSet(), L = stLista();
-  const ok = ST.nedSist && L.some(x => !stNer(x.h).length) ? L.filter(x => !stNer(x.h).length) : L;
-  const kand = ok.filter(x => x.min.pris <= (S.mal ?? 6000));
-  const best = (kand.length ? [...kand].sort((a, b) => b.h.poang - a.h.poang || a.min.pris - b.min.pris) : ok)[0];
-  const rest = L.filter(x => x !== best), visa = rest.slice(0, ST.antal); ST_REST = rest;
+  const kand = L.filter(x => x.min.pris <= (S.mal ?? 6000)).length;
+  const rest = L, visa = rest.slice(0, ST.antal); ST_REST = rest;
+  const antal = `${L.length} stugor · ${kand} under målet`;
   el.innerHTML = `<p class="st-intro">Hela hus och stugor med <b>bubbelpool eller badtunna</b>, minst <b>${S.minBaddar ?? 4} bäddar</b>, fredag–söndag, högst ca <b>${S.maxTimmar ?? 3} h</b> från ${Object.keys(S.utgangspunkter || {}).join(', ')}. Mål <b>${kr(S.mal)}</b> (notis), max ${kr(S.max)} för hela helgen. Bonus för bastu, sjö-/havstomt, centrum eller restaurang nära och avskilt läge.</p>`
     + stFilter()
-    + (best ? `<section class="rs-sec"><div class="rs-h"><h2>${kand.length ? 'Bästa fyndet' : 'Billigast just nu'}</h2><span class="mal">${L.length} stugor · ${kand.length} under målet</span></div>
-        <p class="hint">${kand.length ? 'Flest bonuspoäng bland stugorna under målpriset, sedan billigast.' : `Inget under ${kr(S.mal)} med valda filter.`}</p>${stKort(best, true)}</section>`
-      : `<section class="rs-sec"><div class="rs-empty">${Object.keys(STUGOR.d.hus || {}).length ? 'Ingen stuga passar filtret.' : 'Inga stugor hämtade än.'} Datorn och AI-rutinen letar varje morgon och skickar notis när en stuga hamnar under ${kr(S.mal)}.</div></section>`)
-    + (ST.vy === 'karta' && L.length ? `<section class="rs-sec"><div class="rs-h"><h2>Karta</h2><span class="mal">${L.length} stugor · pris för billigaste helgen, grönt = under målet · tryck på en stuga för detaljer</span></div><div id="st-kplats"></div></section>`
-    : visa.length ? `<section class="rs-sec"><div class="rs-h"><h2>Alla stugor</h2><span class="mal">${ST.sort === 'pris' ? 'billigaste helgen först' : ST.sort === 'poang' ? 'flest bonuspoäng först' : 'mest lika de gillade först (bastu, sovrum, bäddar, vatten, betyg, pris)'}</span></div><div class="st-grid">${visa.map(x => stKort(x)).join('')}</div>
+    + (!L.length ? `<section class="rs-sec"><div class="rs-empty">${Object.keys(STUGOR.d.hus || {}).length ? 'Ingen stuga passar filtret.' : 'Inga stugor hämtade än.'} Datorn och AI-rutinen letar varje morgon och skickar notis när en stuga hamnar under ${kr(S.mal)}.</div></section>` : '')
+    + (ST.vy === 'karta' && L.length ? `<section class="rs-sec"><div class="rs-h"><h2>Karta</h2><span class="mal">${antal} · pris för billigaste helgen, grönt = under målet · tryck på en stuga för detaljer</span></div><div id="st-kplats"></div></section>`
+    : visa.length ? `<section class="rs-sec"><div class="rs-h"><h2>Alla stugor</h2><span class="mal">${antal} · ${ST.sort === 'pris' ? 'billigaste helgen först' : ST.sort === 'poang' ? 'flest bonuspoäng först' : 'mest lika de gillade först (bastu, sovrum, bäddar, vatten, betyg, pris)'}</span></div><div class="st-grid">${visa.map(x => stKort(x)).join('')}</div>
         <div class="st-mer" id="st-mer"${rest.length > ST.antal ? '' : ' hidden'}>Laddar fler stugor …</div></section>` : '')
     + stOvriga() + stFot();
   stBevaka();
