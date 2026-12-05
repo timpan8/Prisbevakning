@@ -203,7 +203,10 @@
     else if (/badrum[^.]*bubbelbad/i.test(besk)) { o.bubbelpoolText = 'Bubbelbad – kanske badkar inne (Booking)'; o.bubbelpoolInne = true; }
     else o.bubbelpoolText = 'Bubbelbad (Bookings filter)';
     if (ute) { o.bubbelpoolInne = false; if (!UTE.test(o.bubbelpoolCitat || '')) { const i = allt.search(UTE); o.bubbelpoolCitat = '…' + allt.slice(Math.max(0, i - 100), i + 120).trim() + '…'; } }
-    if (!o.bastu && /bastu|sauna/i.test(allt)) { o.bastu = true; const i = allt.search(/bastu|sauna/i); o.bastuText = 'Står på sidan: …' + allt.slice(Math.max(0, i - 60), i + 60).trim() + '…'; }
+    // Bastu någonstans på sidan – men inte en bastu någon annanstans (gym, simhall, hotell i närheten, "7 min" bort)
+    const ANNAN = /gym|simhall|badhus|hotell|spa-?anläggning|friskvård|camping|närhet|\d+\s*(min|km)\b|minuter/i;
+    const bastuSida = !o.bastu && [...allt.matchAll(/bastu|sauna/gi)].map(x => allt.slice(Math.max(0, x.index - 60), x.index + 60)).find(x => !ANNAN.test(x));
+    if (bastuSida) { o.bastu = true; o.bastuText = 'Står på sidan: …' + bastuSida.trim() + '…'; }
     o.bubbelpool = true;
     const ex = W.stugExtra(allt);
     if (ex.bubbelpool) o.bubbelpoolExtra = ex.bubbelpool; if (ex.bastu) o.bastuExtra = ex.bastu;

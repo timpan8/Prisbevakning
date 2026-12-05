@@ -177,6 +177,9 @@
     return ut;
   };
 
+  // En bastu i texten som inte hör till huset: gym, simhall, badhus, hotell/spa i närheten, "7 min", "2 km" bort
+  W.stugBastuAnnan = t => /gym|simhall|badhus|hotell|spa-?anläggning|friskvård|camping|närhet|\d+\s*(min|km)\b|minuter/i.test(t);
+
   // Annonssidan: sovrum/sängar ur rubriken, gäster, bastu och badtunna (privat eller delad) ur bekvämligheterna.
   // Ger null om sidan saknar data (för snabb hämtning ger ett tomt skal – vänta och försök igen).
   W.abDetalj = function (html, kod) {
@@ -192,7 +195,9 @@
     // Bastu: bland bekvämligheterna eller i annonstexten ("bastutunna ute", "egen bastu") – inte de som saknas (available:false)
     const text = j.replace(/"available":false,"title":"[^"]*","icon":"[A-Z_0-9]*"/g, '');
     const bastuAm = am.some(a => a.ok && (a.i === 'SYSTEM_SAUNA' || /bastu/i.test(a.t)));
-    const bastuTxt = (text.match(/[^."\\]{0,60}(bastu|sauna)[^."\\]{0,60}/i) || [])[0];
+    // …men inte en bastu någon annanstans ("Gym med bastu – 7 min", "simhall med bastu i byn")
+    const bastuTxt = [...text.replace(/u003cbr ?\/?>|\\n/g, ' . ').matchAll(/[^."\\]{0,60}(bastu|sauna)[^."\\]{0,60}/gi)].map(x => x[0])
+      .find(x => !W.stugBastuAnnan(x));
     const o = { kalla: 'airbnb', kod, bastu: bastuAm || !!bastuTxt, bubbelpoolKollad: isoDag(new Date()) };
     if (!bastuAm && bastuTxt) o.bastuText = 'Står i annonstexten: ' + bastuTxt.trim().slice(0, 120);
     if (sovrum) o.sovrum = sovrum; if (sangar) o.sangar = sangar;
