@@ -125,7 +125,7 @@
   // Väljer upp till 6 bilder som snabbt visar det viktiga: omslaget, badtunnan/bubbelpoolen, bastun, vardagsrummet,
   // ett sovrum och utsidan/utsikten – i den ordningen, och fyller sedan på i annonsens ordning (planritningar sist).
   // bilder: [{ url, text }] där text är taggar/bildtext.
-  const BILD_ONSKAN = [/badtunna|bubbel|jacuzzi|spabad|spa\b|hot.?tub|wellness|pool/i, /bastu|sauna/i,
+  const BILD_ONSKAN = [/badtunna|bubbel|jacuzzi|spabad|spa\b|hot.?tub|wellness|pool|varmbad|vildmarksbad|badtunn/i, /bastu|sauna/i,
     /living|vardagsrum|sittgrupp|sittområde|lounge/i, /bedroom|säng|sovrum/i,
     /exterior|backyard|trädgård|utanför|byggnaden|natur|utsikt|view|lake|sjö|strand|beach|water|fasad/i];
   const BILD_SIST = /planlösning|floor.?plan|karta|map\b|tjänstedjur/i;
@@ -176,6 +176,10 @@
     const sek = (id, n) => { const i = t.indexOf('data-testid="' + id + '"'); return i < 0 ? '' : strip(t.slice(i, i + n)); };
     const foton = [...t.matchAll(/id: '(\d+)',\s*thumb_url: '[^']*',\s*large_url: '([^']+)',\s*alt: "([^"]*)"/g)].map(x => ({ url: x[2].replace(/&o=.*$/, ''), text: dec(x[3]) }));
     if (foton.length < 1) return null;
+    // Bildtexterna innehåller boendets namn ("Ett badrum på Stuga med badtunna och bastu") – ta bort det, annars ser
+    // varje bild ut att visa badtunnan/bastun
+    const namn = dec((t.match(/b_hotel_name\s*[:=]\s*['"]([^'"]+)/) || [])[1] || '');
+    if (namn.length > 3) for (const f of foton) f.text = f.text.split(namn).join('');
     const hl = sek('PropertyHighlightList-wrapper', 6000), besk = dec(sek('property-description', 8000)), pop = sek('property-most-popular-facilities-wrapper', 8000);
     const m = (hl + ' ' + besk).match(/(\d+) sovrum/), sg = hl.match(/(\d+) sängar?/);
     const o = { kalla: 'booking', kod, bubbelpoolKollad: isoDag(new Date()), bastu: /bastu|sauna/i.test(besk + ' ' + pop) };
@@ -203,7 +207,15 @@
     o.bubbelpool = true;
     const ex = W.stugExtra(allt);
     if (ex.bubbelpool) o.bubbelpoolExtra = ex.bubbelpool; if (ex.bastu) o.bastuExtra = ex.bastu;
-    if (foton.length >= 2) { o.bilder = W.stugValjBilder(foton).map(u => u.replace(/max\d+(x\d+)?/, 'max1024x768')); o.bilderValda = o.bubbelpoolKollad; }
+    // Grill: Bookings fullständiga facilitetslista laddas inte med sidan, så bara när beskrivningen, de populäraste
+    // faciliteterna eller en bildtext ("Grillmöjligheter vid villan") nämner det – annars okänt
+    if (/grill|bbq|barbecue/i.test(besk + ' ' + pop + ' ' + foton.map(x => x.text).join(' '))) o.grill = true;
+    if (foton.length >= 2) {
+      const valda = W.stugValjBilder(foton), txt = u => foton.find(x => x.url === u)?.text || '';
+      o.bilder = valda.map(u => u.replace(/max\d+(x\d+)?/, 'max1024x768')); o.bilderValda = o.bubbelpoolKollad;
+      o.bildBad = valda.some(u => BILD_ONSKAN[0].test(txt(u)));
+      if (o.bastu) o.bildBastu = valda.some(u => BILD_ONSKAN[1].test(txt(u)));
+    }
     return o;
   };
 
@@ -214,6 +226,7 @@
     W.__stStopp = false;
     const st = W.__st = { kalla: 'booking', fas: 'kontroll', startad: new Date().toISOString(), kvar: lista.length, kollade: 0, fel: 0, borta: [], status: 'kör' };
     const husInfo = []; let fel = 0, avbrott = null;
+    W.__kontrollDelvis = husInfo; // det som hunnit kontrolleras, om körningen avbryts
     for (let i = 0; i < lista.length; i++) {
       if (W.__stStopp) { avbrott = 'stoppad'; break; }
       const { kod, url } = lista[i];

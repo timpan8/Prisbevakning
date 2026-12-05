@@ -62,21 +62,25 @@ export function parseDetalj(html, inst) {
       const t = typ.toLowerCase();
       sangar += /enkel/.test(t) ? +n : /dubbel/.test(t) ? Math.max(1, Math.floor(n / 2)) : /vånings/.test(t) ? Math.max(1, Math.ceil(n / 2)) : /soffa/.test(t) ? 1 : +n;
     }
+  const bilder = valjNovasolBilder([...(s.pim?.images || []).map(i => i.url),
+    ...[...html.matchAll(/https:\/\/image\.novasol\.com\/pic\/\d+\/[a-z0-9]+\/[^"'\s)\\]+\.(?:jpe?g|png|webp)/gi)].map(x => x[0])]);
+  const bastu = lc.some(f => /bastu|sauna/.test(f)), fil = u => u.split('/').pop();
   return {
     typ: s.propertyType || s.pim?.type || null,
     lat: s.mapDetail?.latitude ?? null, lon: s.mapDetail?.longitude ?? null,
     baddar: s.bookingRules?.totalCapacity ?? s.capacity?.adults ?? undefined, // saknas: behåll sökningens antal
     bubbelpool: ja ? true : nej ? false : null,
     bubbelpoolText: ja || nej || null,
-    bastu: lc.some(f => /bastu|sauna/.test(f)),
+    bastu,
+    grill: alla.some(x => /grill|bbq/i.test(x)),
     sjotomt: lc.some(f => /strandtomt|sjötomt|havstomt|egen strand|vid stranden/.test(f)) || undefined,
     vattenMeter: vatten?.m ?? null, vattenNamn: vatten?.namn ?? null,
     restaurangMeter: meter(near, /Närmaste restaurang:\s*(\d+)\s*m/i)?.m ?? null,
     ortMeter: ort?.m ?? null, ortNamn: ort?.namn ?? null,
     grannarMeter: meter(near, /Närmaste bebyggelse:\s*(\d+)\s*m/i)?.m ?? null,
     kvm: kvm ? +kvm[1] : null,
-    bilder: valjNovasolBilder([...(s.pim?.images || []).map(i => i.url),
-      ...[...html.matchAll(/https:\/\/image\.novasol\.com\/pic\/\d+\/[a-z0-9]+\/[^"'\s)\\]+\.(?:jpe?g|png|webp)/gi)].map(x => x[0])]),
+    bilder,
+    bildBad: bilder.some(u => NV_ONSKAN[0].test(fil(u))), bildBastu: bastu ? bilder.some(u => NV_ONSKAN[1].test(fil(u))) : undefined,
     stadningText: stadText,
     sangar: sangar || undefined, // hittas inget: okänt (behåll ev. tidigare värde)
     detaljHamtad: new Date().toISOString().slice(0, 10),

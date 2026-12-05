@@ -135,6 +135,7 @@ export function bedom(h, inst) {
   if (h.avskilt || (h.grannarMeter != null && h.grannarMeter >= (B.avskilt?.minMeter ?? 200))) bonus.push('avskilt');
   if (h.baddar >= (inst.helstBaddar || 6)) bonus.push('baddar');
   if (h.sovrum >= (B.sovrum?.min ?? 4)) bonus.push('sovrum');
+  if (h.grill) bonus.push('grill');
   h.bonus = bonus; h.poang = bonus.reduce((s, b) => s + (B[b]?.poang ?? 1), 0);
   return h;
 }
@@ -144,7 +145,7 @@ export function bedom(h, inst) {
 // sedd: false = bara husfakta (inkorgens husInfo), räknas inte som att huset setts i en sökning.
 // Källans egna värden går före OpenStreetMaps (osmFalt); null från källan tar inte bort ett OSM-värde.
 // Flyttas huset (> ca 500 m) räknas bilväg och OSM om.
-const KOLLADE_FALT = ['bubbelpool', 'bubbelpoolText', 'bubbelpoolInne', 'bubbelpoolCitat', 'bubbelpoolExtra', 'bastu', 'bastuText', 'bastuExtra', 'sovrum', 'sangar', 'baddar', 'maxGaster'];
+const KOLLADE_FALT = ['bubbelpool', 'bubbelpoolText', 'bubbelpoolInne', 'bubbelpoolCitat', 'bubbelpoolExtra', 'bastu', 'bastuText', 'bastuExtra', 'sovrum', 'sangar', 'baddar', 'maxGaster', 'grill', 'bildBad', 'bildBastu'];
 const GEO_FALT = ['vagTimmar', 'vagKollad', 'osmKollad', 'osmFalt', 'osmUngefar'];
 export function mergeHus(db, list, inst, { sedd = true } = {}) {
   for (const h of list) {

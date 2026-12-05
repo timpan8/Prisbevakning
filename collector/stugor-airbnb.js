@@ -135,7 +135,7 @@
   // Väljer upp till 6 bilder som snabbt visar det viktiga: omslaget, badtunnan/bubbelpoolen, bastun, vardagsrummet,
   // ett sovrum och utsidan/utsikten – i den ordningen, och fyller sedan på i annonsens ordning (planritningar sist).
   // bilder: [{ url, text }] där text är taggar/bildtext.
-  const BILD_ONSKAN = [/badtunna|bubbel|jacuzzi|spabad|spa\b|hot.?tub|wellness|pool/i, /bastu|sauna/i,
+  const BILD_ONSKAN = [/badtunna|bubbel|jacuzzi|spabad|spa\b|hot.?tub|wellness|pool|varmbad|vildmarksbad|badtunn/i, /bastu|sauna/i,
     /living|vardagsrum|sittgrupp|sittområde|lounge/i, /bedroom|säng|sovrum/i,
     /exterior|backyard|trädgård|utanför|byggnaden|natur|utsikt|view|lake|sjö|strand|beach|water|fasad/i];
   const BILD_SIST = /planlösning|floor.?plan|karta|map\b|tjänstedjur/i;
@@ -199,19 +199,36 @@
     if (gaster) { o.maxGaster = gaster; o.baddar = gaster; }
     if (privat.length) { o.bubbelpool = true; o.bubbelpoolText = privat[0].t.slice(0, 80); }
     else if (delad.length) { o.bubbelpool = false; o.bubbelpoolText = delad[0].t.slice(0, 80); }
-    // Bilder med Airbnbs taggar (Exterior, Living_room, Bedroom, Pool …) i annonsens ordning
+    // Grill bland bekvämligheterna (BBQ-grill, Grill …)
+    o.grill = am.some(a => a.ok && (a.i === 'SYSTEM_GRILL' || /grill|bbq/i.test(a.t)));
+    // Bilder i annonsens ordning, med text om vad de visar: Airbnbs taggar (Exterior, Living_room, Pool …),
+    // värdens bildtext ("Bastu/relax") och rummet i fotorundturen ("Bubbelbad", "Bastu", "Exteriör")
     const u = String(html).replace(/\\"/g, '"').split(String.fromCharCode(92) + 'u002F').join('/');
-    const bm = new Map();
-    for (const x of u.matchAll(/"__typename":"ImageEntity"[^{}]*?"uri":"(https:[^"]+)"[^]*?"tags":(null|\[[^\]]*\])/g)) {
-      const tg = x[2] === 'null' ? [] : [...x[2].matchAll(/"name":"([^"]+)"/g)].map(y => y[1]);
-      if (!bm.has(x[1]) || tg.length > bm.get(x[1]).length) bm.set(x[1], tg);
+    const bm = new Map(), lagg = (url, t) => { if (!url) return; if (!bm.has(url)) bm.set(url, new Set()); if (t) bm.get(url).add(t); };
+    for (const del of u.split('"__typename":"ImageEntity"').slice(1)) {
+      const c = del.slice(0, 1500), url = (c.match(/"uri":"(https:[^"]+)"/) || [])[1];
+      lagg(url);
+      const cap = c.match(/"caption":\{"__typename":"MediaText","user":\{"__typename":"UGCText","localizedStringWithTranslationPreference":"([^"]*)"/);
+      const alt = c.match(/"altText":"([^"]*)"/), tg = c.match(/"tags":\[([^\]]*)\]/);
+      if (cap) lagg(url, cap[1]); if (alt) lagg(url, alt[1]);
+      if (tg) for (const y of tg[1].matchAll(/"name":"([^"]+)"/g)) lagg(url, y[1]);
+    }
+    for (const del of u.split('"__typename":"MediaTourStop"').slice(1)) {
+      const namn = (del.match(/^,"id":"[^"]*","name":"([^"]*)"/) || [])[1]; if (!namn) continue;
+      for (const y of del.split('"description"')[0].matchAll(/"uri":"(https:[^"]+)"/g)) lagg(y[1], namn);
     }
     // Äldre annonser har bilder direkt under /im/pictures/<id>/… – ta med allt som är en ImageEntity eller en värdbild,
     // men inte Airbnbs egna ikoner och profilbilder
     const ordning = [...new Set([...u.matchAll(/https:\/\/a0\.muscache\.com\/im\/pictures\/[^"?\s\\]+/g)].map(x => x[0]))]
       .filter(x => bm.has(x) || /\/pictures\/(?:hosting|miso|prohost-api)\//.test(x));
-    const bilder = ordning.map(url => ({ url, text: (bm.get(url) || []).join(' ') }));
-    if (bilder.length >= 3) { o.bilder = W.stugValjBilder(bilder).map(x => x + '?im_w=720'); o.bilderValda = o.bubbelpoolKollad; }
+    const bilder = ordning.map(url => ({ url, text: [...(bm.get(url) || [])].join(' ') }));
+    if (bilder.length >= 3) {
+      const valda = W.stugValjBilder(bilder), txt = url => bilder.find(b => b.url === url)?.text || '';
+      o.bilder = valda.map(x => x + '?im_w=720'); o.bilderValda = o.bubbelpoolKollad;
+      // Finns badtunnan/bastun bland de valda bilderna? (annars har annonsen ingen bild som säger att den visar den)
+      o.bildBad = valda.some(x => BILD_ONSKAN[0].test(txt(x)));
+      if (o.bastu) o.bildBastu = valda.some(x => BILD_ONSKAN[1].test(txt(x)));
+    }
     const ex = W.stugExtra(j);
     if (ex.bubbelpool) o.bubbelpoolExtra = ex.bubbelpool; if (ex.bastu) o.bastuExtra = ex.bastu;
     return o;
@@ -224,6 +241,7 @@
     W.__stStopp = false;
     const st = W.__st = { kalla: 'airbnb', fas: 'kontroll', startad: new Date().toISOString(), kvar: koder.length, kollade: 0, fel: 0, borta: [], status: 'kör' };
     const husInfo = []; let fel = 0, avbrott = null;
+    W.__kontrollDelvis = husInfo; // det som hunnit kontrolleras, om körningen avbryts
     for (let i = 0; i < koder.length; i++) {
       if (W.__stStopp) { avbrott = 'stoppad'; break; }
       let d = null, borta = false;
