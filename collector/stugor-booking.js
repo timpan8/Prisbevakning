@@ -171,7 +171,7 @@
   // beskrivningen och de populäraste faciliteterna, och bilderna (hotelPhotos med bildtexter). Ger null om sidan saknar data.
   W.bkDetalj = function (html, kod) {
     const t = String(html);
-    const dec = s => s.replace(/\\u([0-9a-f]{4})/gi, (_, h) => String.fromCharCode(parseInt(h, 16))).replace(/&#47;/g, '/').replace(/&amp;/g, '&');
+    const dec = s => s.replace(/\\u([0-9a-f]{4})/gi, (_, h) => String.fromCharCode(parseInt(h, 16))).replace(/&#47;/g, '/').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
     const strip = s => s.replace(/<svg[\s\S]*?<\/svg>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ');
     const sek = (id, n) => { const i = t.indexOf('data-testid="' + id + '"'); return i < 0 ? '' : strip(t.slice(i, i + n)); };
     const foton = [...t.matchAll(/id: '(\d+)',\s*thumb_url: '[^']*',\s*large_url: '([^']+)',\s*alt: "([^"]*)"/g)].map(x => ({ url: x[2].replace(/&o=.*$/, ''), text: dec(x[3]) }));

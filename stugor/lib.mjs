@@ -145,7 +145,7 @@ export function bedom(h, inst) {
 // sedd: false = bara husfakta (inkorgens husInfo), räknas inte som att huset setts i en sökning.
 // Källans egna värden går före OpenStreetMaps (osmFalt); null från källan tar inte bort ett OSM-värde.
 // Flyttas huset (> ca 500 m) räknas bilväg och OSM om.
-const KOLLADE_FALT = ['bubbelpool', 'bubbelpoolText', 'bubbelpoolInne', 'bubbelpoolCitat', 'bubbelpoolExtra', 'bastu', 'bastuText', 'bastuExtra', 'sovrum', 'sangar', 'baddar', 'maxGaster', 'grill', 'bildBad', 'bildBastu'];
+const KOLLADE_FALT = ['bubbelpool', 'bubbelpoolText', 'bubbelpoolInne', 'bubbelpoolCitat', 'bubbelpoolExtra', 'bastu', 'bastuText', 'bastuExtra', 'sovrum', 'sangar', 'baddar', 'maxGaster', 'grill'];
 const GEO_FALT = ['vagTimmar', 'vagKollad', 'osmKollad', 'osmFalt', 'osmUngefar'];
 export function mergeHus(db, list, inst, { sedd = true } = {}) {
   for (const h of list) {
@@ -158,7 +158,7 @@ export function mergeHus(db, list, inst, { sedd = true } = {}) {
     }
     // Det som lästs i själva annonsen (husInfo med bubbelpoolKollad/bilderValda) går före sökresultatens grövre uppgifter
     if (old.bubbelpoolKollad && !clean.bubbelpoolKollad) for (const f of KOLLADE_FALT) if (old[f] != null) delete clean[f];
-    if (old.bilderValda && !clean.bilderValda) delete clean.bilder;
+    if (old.bilderValda && !clean.bilderValda) { delete clean.bilder; delete clean.bildBad; delete clean.bildBastu; }
     // Ny annonstext utan sängantal: räkna om sängarna ur texten (bedom)
     if (clean.not != null && clean.not !== old.not && clean.sangar === undefined && old.kalla !== 'novasol' && !old.bubbelpoolKollad) delete old.sangar;
     if (old.osmFalt?.length) {

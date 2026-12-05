@@ -1363,6 +1363,8 @@ function stFakta(h) {
     h.betyg && `<span title="Gästbetyg">★ ${String(h.betyg).replace('.', ',')}</span>`,
   ].filter(Boolean).join('');
 }
+// Sajtens korta not ("7 sängar · 1 badrum") utan det som redan står i taggarna
+const stNot = h => String(h.not || '').split(' · ').filter(d => !(h.sangar && /^\d+ sängar?$/.test(d.trim())) && !(h.sovrum && /^\d+ sovrum$/.test(d.trim()))).join(' · ');
 // Städning: ingår, tillkommer (redan inräknad i priset), städar själva eller okänt
 function stStad(h) {
   const s = h.stadning; if (!s || s.typ === 'okand') return '';
@@ -1389,7 +1391,7 @@ function stKort(x, best) {
       <div class="st-fakta">${stFakta(h)}</div>
       ${upp.length || ner.length ? `<div class="st-rost">${upp.length ? `<span class="st-namn-upp">👍 ${esc(upp.join(', '))}</span>` : ''}${ner.length ? `<span class="st-namn-ner">👎 ${esc(ner.join(', '))}</span>` : ''}</div>` : ''}
       ${best ? `<div class="st-not">Billigaste helgen bland ${e.length} lediga${ST.helg !== 'alla' ? ` vecka ${stVecka(ST.helg)}` : ST.man !== 'alla' ? ' i ' + MONTHS[+ST.man.slice(5) - 1] : ''}. Grönt = under ${kr(S.mal)}.</div>` : ''}
-      ${stHelger(h, e)}${h.not ? `<div class="st-not">${esc(h.not)}</div>` : ''}</div></article>`;
+      ${stHelger(h, e)}${stNot(h) ? `<div class="st-not">${esc(stNot(h))}</div>` : ''}</div></article>`;
 }
 function stFilter() {
   const S = stSet(), akt = (STUGOR.d.erbjudanden || []).filter(o => !o.borta);

@@ -52,7 +52,7 @@ mergeHus(db, Object.values(hus), inst);
 
 // Husfakta utan pris: bara befintliga hus, och räknas inte som att huset setts i en sökning
 const INFOF = [...new Set([...HUSF, 'stadning', 'maxGaster', 'baddar', 'sovrum', 'sangar', 'bubbelpool', 'bubbelpoolText',
-  'bubbelpoolKollad', 'bilderValda', 'bubbelpoolInne', 'bubbelpoolCitat', 'bubbelpoolExtra', 'bastuText', 'bastuExtra', 'bastu', 'grill', 'bildBad', 'bildBastu', 'lat', 'lon', 'bilder'])];
+  'bubbelpoolKollad', 'bilderValda', 'bubbelpoolInne', 'bubbelpoolCitat', 'bubbelpoolExtra', 'bastuText', 'bastuExtra', 'bastu', 'grill', 'bildBad', 'bildBastu', 'bilderManuella', 'lat', 'lon', 'bilder'])];
 const STADTYP = ['ingar', 'extra', 'sjalv', 'okand'];
 const info = [];
 for (const o of inp.husInfo || []) {
@@ -63,6 +63,8 @@ for (const o of inp.husInfo || []) {
   for (const f of INFOF) if (o[f] !== undefined && o[f] !== null && f !== 'kalla' && f !== 'kod') h[f] = f === 'bilder' ? [].concat(o[f]).filter(Boolean).slice(0, 6) : o[f];
   if (h.lat != null) h.lat = +h.lat; if (h.lon != null) h.lon = +h.lon;
   if (o.bubbelpool === false) h.bubbelpool = false;
+  // Bilder som valts för hand (badtunnan/bastun hittad genom att titta på fotona) skrivs inte över av en automatisk kontroll
+  if (db.hus[id].bilderManuella && !o.bilderManuella) for (const f of ['bilder', 'bildBad', 'bildBastu', 'bilderValda']) delete h[f];
   if (h.stadning) {
     const s = h.stadning;
     if (!STADTYP.includes(s?.typ)) { out.push(`husInfo ${id}: okänd städtyp`); delete h.stadning; }

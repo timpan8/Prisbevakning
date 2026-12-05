@@ -186,6 +186,10 @@ Skripten hämtar bara sökresultatsidor från sajten själv i lugn takt, bokar o
   **Titta själv på de gillade:** öppna annonserna för de gillade husen som kontrollen ändrade något på (resultatet visar
   `ingenPrivatBadtunna`; jämför också med sidan) och läs beskrivningen och bilderna – stämmer sovrum, sängar, gäster,
   badtunna (privat, ute) och bastu? Rätta i en egen fil med `husInfo` och skriv vad som ändrades i rapporten.
+  **Bild på badtunnan och bastun:** kontrollen sätter `bildBad`/`bildBastu` (och `grill`). För gillade hus där
+  `bildBad` eller (med bastu) `bildBastu` är false: titta på annonsens foton, välj det som visar badtunnan/bastun och lägg
+  det direkt efter omslaget i `bilder` (högst 6, samma storlek som de andra) i en `husInfo` med `bilderManuella: true`,
+  `bilderValda: <datum>`, `bildBad`/`bildBastu: true`. Handvalda bilder skrivs inte över av senare kontroller.
 - **Booking** (~35 min i en flik): öppna `https://www.booking.com/`, klistra in `collector/stugor-booking.js` och kör
   `await bkStugor()`. Går fortare i 2–3 flikar samtidigt: i flik N kör `await bkStugor({ helger: stugOmgangar(3)[N-1], del: N })`
   (filerna får `-delN` i namnet). Booking-filen har `kallorLasta` för de helger som lästes klart.
