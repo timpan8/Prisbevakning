@@ -1,6 +1,6 @@
 // Listan med hus som ska kontrolleras i annonsen (abKontroll på Airbnb, bkKontroll på Booking).
 // Ordning: gillade (👍) först, sedan hus som klarar kraven och aldrig kontrollerats eller saknar utvalda bilder,
-// sedan de äldst kontrollerade. Hus som kontrollerats de senaste `--dagar` dagarna hoppas över (gillade: 7 dagar).
+// sedan de äldst kontrollerade, sist hus utanför kraven (som visas under Annat vi hittat) så att även de får bilder. Hus som kontrollerats de senaste `--dagar` dagarna hoppas över (gillade: 7 dagar).
 //
 //   node stugor/kontrollista.mjs                 { airbnb: [kod, ...], booking: [{ kod, url }, ...] } högst 60 per sajt
 //   node stugor/kontrollista.mjs --max 400 --dagar 0   allt som visas på sidan, oavsett när det kontrollerades
@@ -27,11 +27,11 @@ const gillad = id => Object.values(rost[id] || {}).includes(1);
 const idag = new Date().toISOString().slice(0, 10);
 const alder = d => d ? Math.round((Date.parse(idag) - Date.parse(d)) / 864e5) : 1e9;
 const aktiva = new Set(db.erbjudanden.filter(o => !o.borta).map(o => o.hus));
-const prio = h => gillad(h.id) ? 0 : !h.bubbelpoolKollad || !h.bilderValda ? 1 : 2;
+const prio = h => gillad(h.id) ? 0 : !h.kravOk ? 3 : !h.bubbelpoolKollad || !h.bilderValda ? 1 : 2;
 const lista = Object.values(db.hus)
   .filter(h => ['airbnb', 'booking'].includes(h.kalla) && h.kod)
-  .filter(h => bara ? gillad(h.id) : gillad(h.id) || (h.kravOk && aktiva.has(h.id)))
-  .filter(h => alder(h.bubbelpoolKollad) > (gillad(h.id) ? Math.min(dagar, 7) : dagar) || !h.bilderValda)
+  .filter(h => bara ? gillad(h.id) : gillad(h.id) || aktiva.has(h.id))
+  .filter(h => alder(h.bubbelpoolKollad) > (gillad(h.id) ? Math.min(dagar, 7) : dagar) || (!h.bilderValda && alder(h.bubbelpoolKollad) > 7))  // annonser med färre än 3 bilder: inte varje dag
   .sort((a, b) => prio(a) - prio(b) || alder(b.bubbelpoolKollad) - alder(a.bubbelpoolKollad));
 
 const out = { airbnb: [], booking: [] };

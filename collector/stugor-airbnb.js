@@ -206,7 +206,10 @@
       const tg = x[2] === 'null' ? [] : [...x[2].matchAll(/"name":"([^"]+)"/g)].map(y => y[1]);
       if (!bm.has(x[1]) || tg.length > bm.get(x[1]).length) bm.set(x[1], tg);
     }
-    const ordning = [...new Set([...u.matchAll(/https:\/\/a0\.muscache\.com\/im\/pictures\/(?:hosting|miso|prohost-api)\/[^"?\s\\]+/g)].map(x => x[0]))];
+    // Äldre annonser har bilder direkt under /im/pictures/<id>/… – ta med allt som är en ImageEntity eller en värdbild,
+    // men inte Airbnbs egna ikoner och profilbilder
+    const ordning = [...new Set([...u.matchAll(/https:\/\/a0\.muscache\.com\/im\/pictures\/[^"?\s\\]+/g)].map(x => x[0]))]
+      .filter(x => bm.has(x) || /\/pictures\/(?:hosting|miso|prohost-api)\//.test(x));
     const bilder = ordning.map(url => ({ url, text: (bm.get(url) || []).join(' ') }));
     if (bilder.length >= 3) { o.bilder = W.stugValjBilder(bilder).map(x => x + '?im_w=720'); o.bilderValda = o.bubbelpoolKollad; }
     const ex = W.stugExtra(j);
