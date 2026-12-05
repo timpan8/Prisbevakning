@@ -1252,13 +1252,15 @@ $('v-resor').addEventListener('click', e => {
 // Stugor: datorns jobb (stugor/run.mjs, Novasol) och AI-rutinen (andra sajter via inkorgen) skriver data/stugor.json
 // (okrypterat, bara offentliga annonser). Ett kort per hus med bilder och husets helgpriser (fre–sön, totalt för hela huset).
 let STUGOR = null;
-const ST = { man: 'alla', stad: 'alla', krav: new Set(), utan: new Set(), sort: 'pris', antal: 24, oppna: new Set(), vy: 'lista', nedSist: true, gillade: false, minSovrum: 0, minSangar: 0, maxPris: null, maxCentrum: 0, helg: 'alla' };
+const ST = { man: 'alla', stad: 'alla', krav: new Set(), utan: new Set(), sort: 'pris', antal: 24, oppna: new Set(), vy: 'lista', nedSist: true, gillade: 'alla', minSovrum: 0, minSangar: 0, maxPris: null, maxCentrum: 0, helg: 'alla' };
 const ST_STEG = 24; let ST_REST = [], ST_OBS = null, ST_MAP = null, ST_ROST = {};
 // Nedröstningar: delas via ntfy.sh (stugor/installningar.json, roster.ntfy); datorn sparar dem i data/stugor-roster.json
 const stNtfy = () => stSet().roster?.ntfy;
 const stNamn = () => { try { return localStorage.getItem('st-namn') || ''; } catch (e) { return ''; } };
 const stNer = h => Object.entries(ST_ROST[h.id] || {}).filter(([, r]) => r === -1).map(([n]) => n);
 const stUpp = h => Object.entries(ST_ROST[h.id] || {}).filter(([, r]) => r === 1).map(([n]) => n);
+// Gillade-filtret: alla hus, gillade av någon, av mig (namnet på den här enheten) eller av någon annan än mig
+const stGillOk = h => { if (ST.gillade === 'alla') return true; const u = stUpp(h), jag = stNamn(); return ST.gillade === 'mina' ? u.includes(jag) : ST.gillade === 'andras' ? u.some(n => n !== jag) : u.length > 0; };
 const stRostLagg = list => list.sort((a, b) => a.t - b.t).forEach(v => { (ST_ROST[v.hus] ||= {})[v.namn] = v.rost; });
 async function loadRoster() {
   const sparat = await fetch('data/stugor-roster.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null);
@@ -1303,7 +1305,7 @@ const stErb = (h, alla) => (STUGOR.d.erbjudanden || []).filter(o => o.hus === h.
   && (alla || ((ST.man === 'alla' || o.helg.slice(0, 7) === ST.man) && (ST.helg === 'alla' || o.helg === ST.helg))));
 // ISO-veckonummer för ett datum ÅÅÅÅ-MM-DD
 const stVecka = d => { const x = new Date(d + "T00:00:00Z"); x.setUTCDate(x.getUTCDate() + 4 - (x.getUTCDay() || 7)); return Math.ceil(((x - Date.UTC(x.getUTCFullYear(), 0, 1)) / 864e5 + 1) / 7); };
-const stOk = h => h.kravOk && (!ST.gillade || stUpp(h).length > 0) && stTal(h.sovrum, ST.minSovrum) && stTal(h.sangar, ST.minSangar) && stTal(h.centrum?.meter, ST.maxCentrum * 1000, true) && (ST.stad === 'alla' || (h.restider?.[ST.stad] ?? 99) <= (stSet().maxTimmar ?? 3)) && [...ST.krav].every(b => h.bonus?.includes(b)) && [...ST.utan].every(b => !h.bonus?.includes(b));
+const stOk = h => h.kravOk && stGillOk(h) && stTal(h.sovrum, ST.minSovrum) && stTal(h.sangar, ST.minSangar) && stTal(h.centrum?.meter, ST.maxCentrum * 1000, true) && (ST.stad === 'alla' || (h.restider?.[ST.stad] ?? 99) <= (stSet().maxTimmar ?? 3)) && [...ST.krav].every(b => h.bonus?.includes(b)) && [...ST.utan].every(b => !h.bonus?.includes(b));
 // n > 0: minst n (eller högst n med max); n < 0: färre än |n| (eller längre än) – hus där värdet är okänt visas inte då
 function stTal(v, n, max) { if (!n) return true; if (n > 0) return max ? (v ?? 1e9) <= n : (v ?? 0) >= n; return v != null && (max ? v > -n : v < -n); }
 // "Som de gillade": vilka egenskaper de gillade stugorna har gemensamt (andel av dem som har egenskapen = vikt),
@@ -1412,7 +1414,8 @@ function stFilter() {
     <div class="st-pris"><label for="st-maxpris">Maxpris <b id="st-maxpris-v">${kr(stMax())}</b></label><input type="range" id="st-maxpris" min="${stPrisMin()}" max="${S.max ?? 8000}" step="250" value="${stMax()}" aria-valuetext="${kr(stMax())}"><div class="sk"><span>${kr(stPrisMin())}</span><span>${kr(S.max ?? 8000)}</span></div></div>
     <div><span>Bonus <span class="mute">(tryck igen = saknar)</span></span><div class="st-chk">${Object.entries(ST_BONUS).map(([k, n]) => `<button type="button" data-sk="${k}" aria-pressed="${ST.krav.has(k) || ST.utan.has(k)}"${ST.utan.has(k) ? ' class="utan"' : ''} title="${ST.krav.has(k) ? 'Visar bara hus med ' + n.toLowerCase() + '. Tryck för att visa de som saknar det' : ST.utan.has(k) ? 'Visar bara hus utan ' + n.toLowerCase() + '. Tryck för att ta bort filtret' : 'Tryck för att bara visa hus med ' + n.toLowerCase()}">${ST.krav.has(k) ? '✓ ' : ST.utan.has(k) ? '✕ Utan ' + n.toLowerCase() : ''}${ST.utan.has(k) ? '' : n}</button>`).join('')}</div></div>
     ${seg('sort', 'Sortera', ['pris', 'poang', 'likt'], v => v === 'pris' ? 'Billigast' : v === 'poang' ? 'Mest bonus' : '👍 Som de gillade')}
-    <div class="st-chk"><button type="button" data-stgillade aria-pressed="${ST.gillade}">👍 Bara gillade</button><button type="button" data-stnedsist aria-pressed="${ST.nedSist}">👎 Nedröstade sist</button></div>
+    <div><label for="st-gillade">👍 Gillade</label><select id="st-gillade" class="st-sel-f">${[['alla', 'Alla hus'], ['nagon', 'Gillade av någon'], ...(stNamn() ? [['mina', 'Gillade av mig'], ['andras', 'Gillade av andra']] : [])].map(([v, t]) => `<option value="${v}"${ST.gillade === v ? ' selected' : ''}>${t}</option>`).join('')}</select></div>
+    <div class="st-chk"><button type="button" data-stnedsist aria-pressed="${ST.nedSist}">👎 Nedröstade sist</button></div>
     ${seg('vy', 'Visa', ['lista', 'karta'], v => v === 'lista' ? 'Lista' : 'Karta')}</div>`;
 }
 // Hus som inte klarar kraven (ingen riktig bubbelpool, för få bäddar, för långt bort) men har helger inom maxpriset
@@ -1608,7 +1611,6 @@ $('v-stugor').addEventListener('click', e => {
   if (e.target.closest('button[data-ststang]')) { ST.sel = null; stPins(); stSido(); return; }
   const ned = e.target.closest('button[data-stned]'); if (ned) { e.preventDefault(); stRosta(ned.dataset.stned, -1); return; }
   const upp = e.target.closest('button[data-stupp]'); if (upp) { e.preventDefault(); stRosta(upp.dataset.stupp, 1); return; }
-  if (e.target.closest('button[data-stgillade]')) { ST.gillade = !ST.gillade; ST.antal = ST_STEG; renderStugor(); return; }
   if (e.target.closest('button[data-stnedsist]')) { ST.nedSist = !ST.nedSist; ST.antal = ST_STEG; renderStugor(); return; }
   const b = e.target.closest('button[data-sf], button[data-sk], button[data-sthelg]'); if (!b) return;
   if (!b.dataset.sthelg) ST.antal = ST_STEG; // nytt filter: börja om från toppen av listan
@@ -1619,6 +1621,7 @@ $('v-stugor').addEventListener('click', e => {
 });
 // Bildräknaren följer svepningen
 $('v-stugor').addEventListener('change', e => {
+  if (e.target.id === 'st-gillade') { ST.gillade = e.target.value; ST.antal = ST_STEG; renderStugor(); }
   if (e.target.id === 'st-sovrum') { ST.minSovrum = +e.target.value; ST.antal = ST_STEG; renderStugor(); }
   if (e.target.id === 'st-sangar') { ST.minSangar = +e.target.value; ST.antal = ST_STEG; renderStugor(); }
   if (e.target.id === 'st-centrum') { ST.maxCentrum = +e.target.value; ST.antal = ST_STEG; renderStugor(); }
