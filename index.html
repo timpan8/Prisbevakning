@@ -1253,6 +1253,35 @@ $('v-resor').addEventListener('click', e => {
 // (okrypterat, bara offentliga annonser). Ett kort per hus med bilder och husets helgpriser (fre–sön, totalt för hela huset).
 let STUGOR = null;
 const ST = { man: 'alla', stad: 'alla', krav: new Set(), utan: new Set(), sort: 'pris', antal: 24, oppna: new Set(), vy: 'lista', nedSist: true, gillade: 'alla', minSovrum: 0, minSangar: 0, maxPris: null, maxCentrum: 0, helg: 'alla' };
+// Filtret sparas i adressen (?sovrum=-3&utan=bastu#/stugor) så att man kan länka till det. Bara ändrade val skrivs ut.
+const ST_URL = { man: 'man', helg: 'helg', stad: 'stad', sort: 'sort', vy: 'vy', gillade: 'gillade', minSovrum: 'sovrum', minSangar: 'sangar', maxCentrum: 'centrum', maxPris: 'pris', krav: 'med', utan: 'utan', nedSist: 'nedsist' };
+const ST_STD = { man: 'alla', helg: 'alla', stad: 'alla', sort: 'pris', vy: 'lista', gillade: 'alla', minSovrum: 0, minSangar: 0, maxCentrum: 0, maxPris: null, nedSist: true };
+function stFranUrl() {
+  const p = new URLSearchParams(location.search);
+  for (const [k, q] of Object.entries(ST_URL)) {
+    if (!p.has(q)) continue; const v = p.get(q);
+    if (k === 'krav' || k === 'utan') ST[k] = new Set(v.split(',').filter(b => ST_BONUS[b]));
+    else if (k === 'nedSist') ST[k] = v !== '0';
+    else if (typeof ST_STD[k] === 'number' || k === 'maxPris') { if (Number.isFinite(+v)) ST[k] = +v; }
+    else ST[k] = v;
+  }
+}
+function stTillUrl() {
+  if (document.body.classList.contains('gast') ? false : location.hash !== '#/stugor') return;
+  const p = new URLSearchParams();
+  for (const [k, q] of Object.entries(ST_URL)) {
+    const v = ST[k];
+    if (v instanceof Set) { if (v.size) p.set(q, [...v].join(',')); }
+    else if (k === 'nedSist') { if (!v) p.set(q, '0'); }
+    else if (v !== ST_STD[k] && v != null) p.set(q, v);
+  }
+  const ny = (p.size ? '?' + p.toString().replace(/%2C/g, ',') : '') + location.hash;
+  if (ny !== location.search + location.hash) history.replaceState(null, '', location.pathname + ny);
+}
+async function stKopieraLank(b) {
+  stTillUrl(); const url = location.href;
+  try { if (navigator.share && matchMedia('(pointer:coarse)').matches) await navigator.share({ title: 'Stugor', url }); else { await navigator.clipboard.writeText(url); b.textContent = '✓ Länken kopierad'; setTimeout(() => { b.textContent = '🔗 Länk till filtret'; }, 2000); } } catch (e) {}
+}
 const ST_STEG = 24; let ST_REST = [], ST_OBS = null, ST_MAP = null, ST_ROST = {};
 // Nedröstningar: delas via ntfy.sh (stugor/installningar.json, roster.ntfy); datorn sparar dem i data/stugor-roster.json
 const stNtfy = () => stSet().roster?.ntfy;
@@ -1415,7 +1444,7 @@ function stFilter() {
     <div><span>Bonus <span class="mute">(tryck igen = saknar)</span></span><div class="st-chk">${Object.entries(ST_BONUS).map(([k, n]) => `<button type="button" data-sk="${k}" aria-pressed="${ST.krav.has(k) || ST.utan.has(k)}"${ST.utan.has(k) ? ' class="utan"' : ''} title="${ST.krav.has(k) ? 'Visar bara hus med ' + n.toLowerCase() + '. Tryck för att visa de som saknar det' : ST.utan.has(k) ? 'Visar bara hus utan ' + n.toLowerCase() + '. Tryck för att ta bort filtret' : 'Tryck för att bara visa hus med ' + n.toLowerCase()}">${ST.krav.has(k) ? '✓ ' : ST.utan.has(k) ? '✕ Utan ' + n.toLowerCase() : ''}${ST.utan.has(k) ? '' : n}</button>`).join('')}</div></div>
     ${seg('sort', 'Sortera', ['pris', 'poang', 'likt'], v => v === 'pris' ? 'Billigast' : v === 'poang' ? 'Mest bonus' : '👍 Som de gillade')}
     <div><label for="st-gillade">👍 Gillade</label><select id="st-gillade" class="st-sel-f">${[['alla', 'Alla hus'], ['nagon', 'Gillade av någon'], ...(stNamn() ? [['mina', 'Gillade av mig'], ['andras', 'Gillade av andra']] : [])].map(([v, t]) => `<option value="${v}"${ST.gillade === v ? ' selected' : ''}>${t}</option>`).join('')}</select></div>
-    <div class="st-chk"><button type="button" data-stnedsist aria-pressed="${ST.nedSist}">👎 Nedröstade sist</button></div>
+    <div class="st-chk"><button type="button" data-stnedsist aria-pressed="${ST.nedSist}">👎 Nedröstade sist</button><button type="button" data-stlank title="Kopiera en länk som öppnar sidan med de här filtren">🔗 Länk till filtret</button></div>
     ${seg('vy', 'Visa', ['lista', 'karta'], v => v === 'lista' ? 'Lista' : 'Karta')}</div>`;
 }
 // Hus som inte klarar kraven (ingen riktig bubbelpool, för få bäddar, för långt bort) men har helger inom maxpriset
@@ -1432,10 +1461,13 @@ function stFot() {
   return `<div class="rs-fot"><div>Uppdaterad ${rsTid(d.uppdaterad)}. Priserna gäller hela boendet fredag–söndag (2 nätter); slutstädning och förbrukning kan tillkomma enligt annonsen. Restiden är ungefärlig (fågelväg).</div>
     ${st ? `<div style="margin-top:8px">Senaste hämtning</div><ul>${st}</ul>` : ''}${kl ? `<div>Källor (läses av datorn eller av AI:n i webbläsaren)</div><ul>${kl}</ul>` : ''}</div>`;
 }
+let ST_URL_LAST = false;
 function renderStugor() {
   const el = $('stugor'); if (!el) return;
+  if (!ST_URL_LAST) { ST_URL_LAST = true; stFranUrl(); }
   if (!STUGOR || STUGOR.laddar) { el.innerHTML = '<p class="rs-empty" style="margin-top:18px">Laddar stugor …</p>'; return; }
   if (STUGOR.fel) { el.innerHTML = '<p class="rs-empty" style="margin-top:18px">Stugorna kunde inte laddas just nu.</p>'; return; }
+  stTillUrl();
   const S = stSet(), L = stLista();
   const ok = ST.nedSist && L.some(x => !stNer(x.h).length) ? L.filter(x => !stNer(x.h).length) : L;
   const kand = ok.filter(x => x.min.pris <= (S.mal ?? 6000));
@@ -1611,6 +1643,7 @@ $('v-stugor').addEventListener('click', e => {
   if (e.target.closest('button[data-ststang]')) { ST.sel = null; stPins(); stSido(); return; }
   const ned = e.target.closest('button[data-stned]'); if (ned) { e.preventDefault(); stRosta(ned.dataset.stned, -1); return; }
   const upp = e.target.closest('button[data-stupp]'); if (upp) { e.preventDefault(); stRosta(upp.dataset.stupp, 1); return; }
+  const lk = e.target.closest('button[data-stlank]'); if (lk) { stKopieraLank(lk); return; }
   if (e.target.closest('button[data-stnedsist]')) { ST.nedSist = !ST.nedSist; ST.antal = ST_STEG; renderStugor(); return; }
   const b = e.target.closest('button[data-sf], button[data-sk], button[data-sthelg]'); if (!b) return;
   if (!b.dataset.sthelg) ST.antal = ST_STEG; // nytt filter: börja om från toppen av listan
@@ -1642,7 +1675,7 @@ function showView() {
   const v = document.body.classList.contains('gast') ? 'stugor' : ({ '#/lista': 'lista', '#/onskelista': 'onskelista', '#/resor': 'resor', '#/stugor': 'stugor', '#/boende': 'boende', '#/ergostolar': 'ergostolar' })[location.hash] || 'oversikt';
   if (v === 'ergostolar') openErgo();
   if (v === 'resor') renderResor();
-  if (v === 'stugor') renderStugor();
+  if (v === 'stugor') renderStugor(); else if (location.search) history.replaceState(null, '', location.pathname + location.hash);
   if (v === 'boende') window.renderBoende?.();
   document.querySelectorAll('.view').forEach(el => el.classList.toggle('on', el.id === 'v-' + (v === 'onskelista' ? 'lista' : v)));
   document.querySelectorAll('.views a').forEach(a => a.dataset.v === v ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
