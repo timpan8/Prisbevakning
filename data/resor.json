@@ -1,268 +1,7 @@
 {
  "version": 1,
- "uppdaterad": "2026-12-05T07:45:06.879Z",
+ "uppdaterad": "2026-12-06T06:34:49.534Z",
  "erbjudanden": [
-  {
-   "kallaNamn": "Nazar sista minuten",
-   "kalla": "nazar",
-   "typ": "paket",
-   "fran": "ARN",
-   "ort": "Side",
-   "avresa": "2026-12-05",
-   "dagar": 7,
-   "hotell": "Side Spring Hotel",
-   "kost": "Frukost",
-   "rum": "Dubbelrum, 2-3 personer",
-   "standard": "2N+",
-   "prisPerPerson": 3998,
-   "url": "https://www.nazar.se/sista-minuten",
-   "prisTva": 7996,
-   "hem": "2026-12-11",
-   "id": "nazar-arn-side-2026-12-05-7-side-spring-hotel",
-   "region": "medelhavet",
-   "land": "Turkiet",
-   "temp": 17,
-   "varm": false,
-   "kategori": null,
-   "hittad": "2026-11-27T19:50:15.161Z",
-   "senast": "2026-12-02T05:45:06.863Z",
-   "lagsta": 7396,
-   "bild": "https://www.nazar.se/fileadmin/Multimedia/Vara_hotell/Side/Side_Spring_Hotel/Photos/Nazar_Side_Spring_Hotel_Side_001.jpg?v=1779104826",
-   "forraPris": 7396,
-   "borta": "2026-12-04"
-  },
-  {
-   "kallaNamn": "Nazar sista minuten",
-   "kalla": "nazar",
-   "typ": "paket",
-   "fran": "ARN",
-   "ort": "Türkler",
-   "avresa": "2026-12-05",
-   "dagar": 7,
-   "hotell": "Eftalia Ocean",
-   "kost": "All Inclusive",
-   "rum": "Dubbelrum för tre personer",
-   "standard": "Holiday Collection - 4N+",
-   "prisPerPerson": 5998,
-   "url": "https://www.nazar.se/sista-minuten",
-   "prisTva": 11996,
-   "hem": "2026-12-11",
-   "id": "nazar-arn-turkler-2026-12-05-7-eftalia-ocean",
-   "region": "medelhavet",
-   "land": "Turkiet",
-   "temp": 18,
-   "varm": false,
-   "kategori": null,
-   "hittad": "2026-11-27T19:50:15.161Z",
-   "senast": "2026-12-02T05:45:06.863Z",
-   "lagsta": 9596,
-   "bild": "https://www.nazar.se/fileadmin/Multimedia/Vara_hotell/Incekum/Eftalia_Ocean/Photos/eftalia-ocean-01.jpg?v=1569314624",
-   "forraPris": 9596,
-   "borta": "2026-12-04"
-  },
-  {
-   "kallaNamn": "Nazar sista minuten",
-   "kalla": "nazar",
-   "typ": "paket",
-   "fran": "ARN",
-   "ort": "Alanya",
-   "avresa": "2026-12-05",
-   "dagar": 7,
-   "hotell": "Relax Beach Hotel",
-   "kost": "All Inclusive",
-   "rum": "Dubbelrum",
-   "standard": "Value Collection - 3N",
-   "prisPerPerson": 5398,
-   "url": "https://www.nazar.se/sista-minuten",
-   "prisTva": 10796,
-   "hem": "2026-12-11",
-   "id": "nazar-arn-alanya-2026-12-05-7-relax-beach-hotel",
-   "region": "medelhavet",
-   "land": "Turkiet",
-   "temp": 18,
-   "varm": false,
-   "kategori": null,
-   "hittad": "2026-11-27T19:50:15.161Z",
-   "senast": "2026-12-02T05:45:06.863Z",
-   "lagsta": 10196,
-   "bild": "https://www.nazar.se/fileadmin/Multimedia/Vara_hotell/Alanya/Relax_Beach_Hotel/Photos/Nazar_Relax_Beach_Alanya_001.jpg?v=1786450248",
-   "forraPris": 10196,
-   "borta": "2026-12-04"
-  },
-  {
-   "kallaNamn": "Nazar sista minuten",
-   "kalla": "nazar",
-   "typ": "paket",
-   "fran": "ARN",
-   "ort": "Alanya",
-   "avresa": "2026-12-05",
-   "dagar": 7,
-   "hotell": "Gardenia Hotel",
-   "kost": "All Inclusive",
-   "rum": "Dubbelrum",
-   "standard": "Holiday Collection - 4N",
-   "prisPerPerson": 5898,
-   "url": "https://www.nazar.se/sista-minuten",
-   "prisTva": 11796,
-   "hem": "2026-12-11",
-   "id": "nazar-arn-alanya-2026-12-05-7-gardenia-hotel",
-   "region": "medelhavet",
-   "land": "Turkiet",
-   "temp": 18,
-   "varm": false,
-   "kategori": null,
-   "hittad": "2026-11-27T19:50:15.161Z",
-   "senast": "2026-12-02T05:45:06.863Z",
-   "lagsta": 10396,
-   "bild": "https://www.nazar.se/fileadmin/Multimedia/Vara_hotell/Alanya/Gardenia/Photos/Nazar_Gardenia_Hotel_Alanya_001.jpg?v=1575471302",
-   "forraPris": 10396,
-   "borta": "2026-12-04"
-  },
-  {
-   "kallaNamn": "Nazar sista minuten",
-   "kalla": "nazar",
-   "typ": "paket",
-   "fran": "ARN",
-   "ort": "Belek",
-   "avresa": "2026-12-05",
-   "dagar": 7,
-   "hotell": "Megasaray Club Belek",
-   "kost": "All Inclusive",
-   "rum": "Dubbelrum Club Endast ett fåtal rum kvar",
-   "standard": "Holiday Collection - 5N",
-   "prisPerPerson": 7498,
-   "url": "https://www.nazar.se/sista-minuten",
-   "prisTva": 14996,
-   "hem": "2026-12-11",
-   "id": "nazar-arn-belek-2026-12-05-7-megasaray-club-belek",
-   "region": "medelhavet",
-   "land": "Turkiet",
-   "temp": 17,
-   "varm": false,
-   "kategori": null,
-   "hittad": "2026-11-27T19:50:15.161Z",
-   "senast": "2026-12-02T05:45:06.863Z",
-   "lagsta": 14996,
-   "bild": "https://www.nazar.se/fileadmin/Multimedia/Vara_hotell/Belek/Mega_Saray/photos/Nazar_Megasaray_Club_Belek_001.jpg?v=1672919318",
-   "forraPris": 16196,
-   "borta": "2026-12-04"
-  },
-  {
-   "kallaNamn": "Nazar sista minuten",
-   "kalla": "nazar",
-   "typ": "paket",
-   "fran": "ARN",
-   "ort": "Antalya och Lara",
-   "avresa": "2026-12-05",
-   "dagar": 7,
-   "hotell": "Rixos Downtown",
-   "kost": "All Inclusive",
-   "rum": "Dubbelrum landutsikt",
-   "standard": "Premium Collection - 5N",
-   "prisPerPerson": 8498,
-   "url": "https://www.nazar.se/sista-minuten",
-   "prisTva": 16996,
-   "hem": "2026-12-11",
-   "id": "nazar-arn-antalya-och-lara-2026-12-05-7-rixos-downtown",
-   "region": "medelhavet",
-   "land": "Turkiet",
-   "temp": 17,
-   "varm": false,
-   "kategori": null,
-   "hittad": "2026-11-27T19:50:15.161Z",
-   "senast": "2026-12-02T05:45:06.863Z",
-   "lagsta": 16396,
-   "bild": "https://www.nazar.se/fileadmin/Multimedia/Vara_hotell/Antalya/Rixos_Downtown_Antalya/Photos/Nazar_Rixos_Downtown_Antalya_001.jpg?v=1670254387",
-   "forraPris": 16396,
-   "borta": "2026-12-04"
-  },
-  {
-   "kallaNamn": "Nazar sista minuten",
-   "kalla": "nazar",
-   "typ": "paket",
-   "fran": "ARN",
-   "ort": "Belek",
-   "avresa": "2026-12-05",
-   "dagar": 7,
-   "hotell": "Susesi Luxury Resort",
-   "kost": "All Inclusive",
-   "rum": "Dubbelrum med landutsikt",
-   "standard": "Premium Collection - 5N",
-   "prisPerPerson": 9798,
-   "url": "https://www.nazar.se/sista-minuten",
-   "prisTva": 19596,
-   "hem": "2026-12-11",
-   "id": "nazar-arn-belek-2026-12-05-7-susesi-luxury-resort",
-   "region": "medelhavet",
-   "land": "Turkiet",
-   "temp": 17,
-   "varm": false,
-   "kategori": null,
-   "hittad": "2026-11-27T19:50:15.161Z",
-   "senast": "2026-12-02T05:45:06.863Z",
-   "lagsta": 19196,
-   "bild": "https://www.nazar.se/fileadmin/Multimedia/Vara_hotell/Belek/Susesi_Luxury_Resort/Photos/2018-Susesi-001.jpg?v=1678356612",
-   "forraPris": 19196,
-   "borta": "2026-12-04"
-  },
-  {
-   "kallaNamn": "Nazar sista minuten",
-   "kalla": "nazar",
-   "typ": "paket",
-   "fran": "ARN",
-   "ort": "Belek",
-   "avresa": "2026-12-05",
-   "dagar": 7,
-   "hotell": "Land of Legends Nickelodeon",
-   "kost": "Helpension+",
-   "rum": "Dubbelrum",
-   "standard": "Premium Collection - 5N",
-   "prisPerPerson": 11398,
-   "url": "https://www.nazar.se/sista-minuten",
-   "prisTva": 22796,
-   "hem": "2026-12-11",
-   "id": "nazar-arn-belek-2026-12-05-7-land-of-legends-nickelodeon",
-   "region": "medelhavet",
-   "land": "Turkiet",
-   "temp": 17,
-   "varm": false,
-   "kategori": null,
-   "hittad": "2026-11-27T19:50:15.161Z",
-   "senast": "2026-12-02T05:45:06.863Z",
-   "lagsta": 22396,
-   "bild": "https://www.nazar.se/fileadmin/Multimedia/Vara_hotell/Belek/Nikelodeon/Photos/Nazar_Nickelodeon_Antalya_006.jpg?v=1766144349",
-   "forraPris": 22396,
-   "borta": "2026-12-04"
-  },
-  {
-   "kallaNamn": "Nazar sista minuten",
-   "kalla": "nazar",
-   "typ": "paket",
-   "fran": "ARN",
-   "ort": "Belek",
-   "avresa": "2026-12-05",
-   "dagar": 7,
-   "hotell": "Land of Legends Kingdom",
-   "kost": "All Inclusive",
-   "rum": "Dubbelrum",
-   "standard": "Premium Collection - 5N",
-   "prisPerPerson": 17698,
-   "url": "https://www.nazar.se/sista-minuten",
-   "prisTva": 35396,
-   "hem": "2026-12-11",
-   "id": "nazar-arn-belek-2026-12-05-7-land-of-legends-kingdom",
-   "region": "medelhavet",
-   "land": "Turkiet",
-   "temp": 17,
-   "varm": false,
-   "kategori": null,
-   "hittad": "2026-11-27T19:50:15.161Z",
-   "senast": "2026-12-02T05:45:06.863Z",
-   "lagsta": 34996,
-   "bild": "https://www.nazar.se/fileadmin/Multimedia/Vara_hotell/Belek/Land_of_Legends_Kingdom/Photos/2018-Kingdom-001.jpg?v=1661840701",
-   "forraPris": 34996,
-   "borta": "2026-12-04"
-  },
   {
    "kallaNamn": "Nazar sista minuten",
    "kalla": "nazar",
@@ -547,7 +286,7 @@
    "varm": false,
    "kategori": null,
    "hittad": "2026-11-27T19:50:15.161Z",
-   "senast": "2026-12-05T05:45:05.999Z",
+   "senast": "2026-12-06T06:30:05.340Z",
    "lagsta": 12596,
    "bild": "https://www.nazar.se/fileadmin/Multimedia/Vara_hotell/Alanya/Citrus_Plaza_Hotel/Photos/Nazar_Citrus_Hotel_Alanya_001.JPG?v=1764341167"
   },
@@ -574,7 +313,7 @@
    "varm": false,
    "kategori": null,
    "hittad": "2026-11-27T19:50:15.161Z",
-   "senast": "2026-12-05T05:45:05.999Z",
+   "senast": "2026-12-06T06:30:05.340Z",
    "lagsta": 18396,
    "bild": "https://www.nazar.se/fileadmin/Multimedia/Vara_hotell/Belek/Mega_Saray/photos/Nazar_Megasaray_Club_Belek_001.jpg?v=1672919318"
   },
@@ -1521,7 +1260,7 @@
    "varm": false,
    "kategori": null,
    "hittad": "2026-12-04T06:15:03.596Z",
-   "senast": "2026-12-05T05:45:05.999Z",
+   "senast": "2026-12-06T06:30:05.340Z",
    "lagsta": 20596
   },
   {
@@ -1548,7 +1287,7 @@
    "varm": false,
    "kategori": null,
    "hittad": "2026-12-04T06:15:03.596Z",
-   "senast": "2026-12-05T05:45:05.999Z",
+   "senast": "2026-12-06T06:30:05.340Z",
    "lagsta": 21196
   },
   {
@@ -1575,7 +1314,7 @@
    "varm": false,
    "kategori": null,
    "hittad": "2026-12-04T06:15:03.596Z",
-   "senast": "2026-12-05T05:45:05.999Z",
+   "senast": "2026-12-06T06:30:05.340Z",
    "lagsta": 23396
   },
   {
@@ -1658,7 +1397,7 @@
    "varm": false,
    "kategori": null,
    "hittad": "2026-12-04T06:15:03.596Z",
-   "senast": "2026-12-05T05:45:05.999Z",
+   "senast": "2026-12-06T06:30:05.340Z",
    "lagsta": 26196
   },
   {
@@ -1685,7 +1424,7 @@
    "varm": false,
    "kategori": null,
    "hittad": "2026-12-04T06:15:03.596Z",
-   "senast": "2026-12-05T05:45:05.999Z",
+   "senast": "2026-12-06T06:30:05.340Z",
    "lagsta": 11796
   },
   {
@@ -1712,7 +1451,7 @@
    "varm": false,
    "kategori": null,
    "hittad": "2026-12-04T06:15:03.596Z",
-   "senast": "2026-12-05T05:45:05.999Z",
+   "senast": "2026-12-06T06:30:05.340Z",
    "lagsta": 18596
   },
   {
@@ -1739,7 +1478,7 @@
    "varm": false,
    "kategori": null,
    "hittad": "2026-12-04T06:15:03.596Z",
-   "senast": "2026-12-05T05:45:05.999Z",
+   "senast": "2026-12-06T06:30:05.340Z",
    "lagsta": 21396
   },
   {
@@ -1766,7 +1505,7 @@
    "varm": false,
    "kategori": null,
    "hittad": "2026-12-05T05:45:05.999Z",
-   "senast": "2026-12-05T05:45:05.999Z",
+   "senast": "2026-12-06T06:30:05.340Z",
    "lagsta": 24596
   },
   {
@@ -1793,7 +1532,7 @@
    "varm": false,
    "kategori": null,
    "hittad": "2026-12-05T05:45:05.999Z",
-   "senast": "2026-12-05T05:45:05.999Z",
+   "senast": "2026-12-06T06:30:05.340Z",
    "lagsta": 25196
   },
   {
@@ -1820,7 +1559,7 @@
    "varm": false,
    "kategori": null,
    "hittad": "2026-12-05T05:45:05.999Z",
-   "senast": "2026-12-05T05:45:05.999Z",
+   "senast": "2026-12-06T06:30:05.340Z",
    "lagsta": 21996
   },
   {
@@ -1847,7 +1586,7 @@
    "varm": false,
    "kategori": null,
    "hittad": "2026-12-05T05:45:05.999Z",
-   "senast": "2026-12-05T05:45:05.999Z",
+   "senast": "2026-12-06T06:30:05.340Z",
    "lagsta": 23596
   },
   {
@@ -1874,7 +1613,7 @@
    "varm": false,
    "kategori": null,
    "hittad": "2026-12-05T05:45:05.999Z",
-   "senast": "2026-12-05T05:45:05.999Z",
+   "senast": "2026-12-06T06:30:05.340Z",
    "lagsta": 24996
   },
   {
@@ -1901,7 +1640,7 @@
    "varm": false,
    "kategori": null,
    "hittad": "2026-12-05T05:45:05.999Z",
-   "senast": "2026-12-05T05:45:05.999Z",
+   "senast": "2026-12-06T06:30:05.340Z",
    "lagsta": 25596
   },
   {
@@ -1928,7 +1667,7 @@
    "varm": false,
    "kategori": null,
    "hittad": "2026-12-05T05:45:05.999Z",
-   "senast": "2026-12-05T05:45:05.999Z",
+   "senast": "2026-12-06T06:30:05.340Z",
    "lagsta": 28396
   },
   {
@@ -1955,7 +1694,7 @@
    "varm": false,
    "kategori": null,
    "hittad": "2026-12-05T05:45:05.999Z",
-   "senast": "2026-12-05T05:45:05.999Z",
+   "senast": "2026-12-06T06:30:05.340Z",
    "lagsta": 12396
   },
   {
@@ -1982,7 +1721,7 @@
    "varm": false,
    "kategori": null,
    "hittad": "2026-12-05T05:45:05.999Z",
-   "senast": "2026-12-05T05:45:05.999Z",
+   "senast": "2026-12-06T06:30:05.340Z",
    "lagsta": 18996
   },
   {
@@ -2009,7 +1748,7 @@
    "varm": false,
    "kategori": null,
    "hittad": "2026-12-05T05:45:05.999Z",
-   "senast": "2026-12-05T05:45:05.999Z",
+   "senast": "2026-12-06T06:30:05.340Z",
    "lagsta": 21796
   },
   {
@@ -2036,7 +1775,7 @@
    "varm": false,
    "kategori": null,
    "hittad": "2026-12-05T05:45:05.999Z",
-   "senast": "2026-12-05T05:45:05.999Z",
+   "senast": "2026-12-06T06:30:05.340Z",
    "lagsta": 23996
   },
   {
@@ -3056,7 +2795,7 @@
   }
  ],
  "malaga": {
-  "uppdaterad": "2026-12-05T05:45:06.011Z",
+  "uppdaterad": "2026-12-06T06:30:05.344Z",
   "manader": {
    "2026-12": {
     "fran": "ARN",
@@ -3064,9 +2803,9 @@
     "ut": "2026-12-07",
     "hem": "2026-12-17",
     "dagar": 11,
-    "pris": 815,
-    "utPris": 546,
-    "hemPris": 269,
+    "pris": 1060,
+    "utPris": 803,
+    "hemPris": 257,
     "url": "https://www.ryanair.com/se/sv/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-07&dateIn=2026-12-17&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=ARN&destinationIata=AGP"
    },
    "2026-12:helg": {
@@ -3086,9 +2825,9 @@
     "ut": "2027-01-18",
     "hem": "2027-01-23",
     "dagar": 6,
-    "pris": 537,
-    "utPris": 246,
-    "hemPris": 291,
+    "pris": 538,
+    "utPris": 269,
+    "hemPris": 269,
     "url": "https://www.ryanair.com/se/sv/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-18&dateIn=2027-01-23&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=ARN&destinationIata=AGP"
    },
    "2027-01:helg": {
@@ -3097,8 +2836,8 @@
     "ut": "2027-01-29",
     "hem": "2027-01-31",
     "dagar": 3,
-    "pris": 698,
-    "utPris": 355,
+    "pris": 708,
+    "utPris": 365,
     "hemPris": 343,
     "url": "https://www.ryanair.com/se/sv/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-29&dateIn=2027-01-31&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=ARN&destinationIata=AGP"
    },
@@ -3108,9 +2847,9 @@
     "ut": "2027-02-14",
     "hem": "2027-02-20",
     "dagar": 7,
-    "pris": 694,
+    "pris": 671,
     "utPris": 313,
-    "hemPris": 381,
+    "hemPris": 358,
     "url": "https://www.ryanair.com/se/sv/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-14&dateIn=2027-02-20&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=ARN&destinationIata=AGP"
    },
    "2027-02:helg": {
@@ -3127,13 +2866,13 @@
    "2027-03": {
     "fran": "ARN",
     "till": "AGP",
-    "ut": "2027-03-14",
+    "ut": "2027-03-13",
     "hem": "2027-03-24",
-    "dagar": 11,
-    "pris": 839,
-    "utPris": 425,
-    "hemPris": 414,
-    "url": "https://www.ryanair.com/se/sv/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-14&dateIn=2027-03-24&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=ARN&destinationIata=AGP"
+    "dagar": 12,
+    "pris": 720,
+    "utPris": 451,
+    "hemPris": 269,
+    "url": "https://www.ryanair.com/se/sv/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-13&dateIn=2027-03-24&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=ARN&destinationIata=AGP"
    },
    "2027-03:helg": {
     "fran": "ARN",
@@ -3141,9 +2880,9 @@
     "ut": "2027-03-20",
     "hem": "2027-03-24",
     "dagar": 5,
-    "pris": 1096,
-    "utPris": 682,
-    "hemPris": 414,
+    "pris": 930,
+    "utPris": 661,
+    "hemPris": 269,
     "url": "https://www.ryanair.com/se/sv/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-20&dateIn=2027-03-24&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=ARN&destinationIata=AGP"
    },
    "2027-04": {
@@ -3163,21 +2902,21 @@
     "ut": "2027-04-16",
     "hem": "2027-04-19",
     "dagar": 4,
-    "pris": 1455,
+    "pris": 1547,
     "utPris": 705,
-    "hemPris": 750,
+    "hemPris": 842,
     "url": "https://www.ryanair.com/se/sv/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-16&dateIn=2027-04-19&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=ARN&destinationIata=AGP"
    },
    "2027-05": {
     "fran": "ARN",
     "till": "AGP",
-    "ut": "2027-05-11",
-    "hem": "2027-05-19",
-    "dagar": 9,
-    "pris": 1130,
+    "ut": "2027-05-25",
+    "hem": "2027-06-03",
+    "dagar": 10,
+    "pris": 1119,
     "utPris": 481,
-    "hemPris": 649,
-    "url": "https://www.ryanair.com/se/sv/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-05-11&dateIn=2027-05-19&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=ARN&destinationIata=AGP"
+    "hemPris": 638,
+    "url": "https://www.ryanair.com/se/sv/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-05-25&dateIn=2027-06-03&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=ARN&destinationIata=AGP"
    },
    "2027-05:helg": {
     "fran": "VST",
@@ -3196,9 +2935,9 @@
     "ut": "2027-06-01",
     "hem": "2027-06-03",
     "dagar": 3,
-    "pris": 1263,
+    "pris": 1252,
     "utPris": 614,
-    "hemPris": 649,
+    "hemPris": 638,
     "url": "https://www.ryanair.com/se/sv/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-06-01&dateIn=2027-06-03&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=ARN&destinationIata=AGP"
    },
    "2027-06:helg": {
@@ -3207,8 +2946,8 @@
     "ut": "2027-06-04",
     "hem": "2027-06-08",
     "dagar": 5,
-    "pris": 1869,
-    "utPris": 1119,
+    "pris": 1870,
+    "utPris": 1120,
     "hemPris": 750,
     "url": "https://www.ryanair.com/se/sv/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-06-04&dateIn=2027-06-08&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=ARN&destinationIata=AGP"
    },
@@ -3229,9 +2968,9 @@
     "ut": "2027-07-16",
     "hem": "2027-07-19",
     "dagar": 4,
-    "pris": 2790,
+    "pris": 2791,
     "utPris": 854,
-    "hemPris": 1936,
+    "hemPris": 1937,
     "url": "https://www.ryanair.com/se/sv/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-07-16&dateIn=2027-07-19&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=ARN&destinationIata=AGP"
    },
    "2027-08": {
@@ -3251,9 +2990,9 @@
     "ut": "2027-08-26",
     "hem": "2027-08-30",
     "dagar": 5,
-    "pris": 1689,
-    "utPris": 727,
-    "hemPris": 962,
+    "pris": 1691,
+    "utPris": 728,
+    "hemPris": 963,
     "url": "https://www.ryanair.com/se/sv/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-08-26&dateIn=2027-08-30&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=ARN&destinationIata=AGP"
    },
    "2027-09": {
@@ -3307,9 +3046,9 @@
    "ut": "2027-01-18",
    "hem": "2027-01-23",
    "dagar": 6,
-   "pris": 537,
-   "utPris": 246,
-   "hemPris": 291,
+   "pris": 538,
+   "utPris": 269,
+   "hemPris": 269,
    "url": "https://www.ryanair.com/se/sv/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-18&dateIn=2027-01-23&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=ARN&destinationIata=AGP"
   },
   "helg": {
@@ -3318,8 +3057,8 @@
    "ut": "2027-01-29",
    "hem": "2027-01-31",
    "dagar": 3,
-   "pris": 698,
-   "utPris": 355,
+   "pris": 708,
+   "utPris": 365,
    "hemPris": 343,
    "url": "https://www.ryanair.com/se/sv/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-29&dateIn=2027-01-31&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=ARN&destinationIata=AGP"
   },
@@ -3363,6 +3102,10 @@
    [
     "2026-12-05",
     537
+   ],
+   [
+    "2026-12-06",
+    538
    ]
   ]
  },
@@ -3372,14 +3115,14 @@
     "till": "GDN",
     "ort": "Gdańsk",
     "land": "Polen",
-    "datum": "2026-12-29",
-    "pris": 158
+    "datum": "2027-01-30",
+    "pris": 164
    },
    {
     "till": "POZ",
     "ort": "Poznań",
     "land": "Polen",
-    "datum": "2027-01-22",
+    "datum": "2027-01-17",
     "pris": 164
    },
    {
@@ -3397,6 +3140,13 @@
     "pris": 168
    },
    {
+    "till": "CGN",
+    "ort": "Köln",
+    "land": "Tyskland",
+    "datum": "2027-01-16",
+    "pris": 168
+   },
+   {
     "till": "KRK",
     "ort": "Krakow",
     "land": "Polen",
@@ -3407,13 +3157,20 @@
     "till": "STN",
     "ort": "London",
     "land": "Storbritannien",
-    "datum": "2027-01-23",
+    "datum": "2027-01-31",
     "pris": 168
    },
    {
     "till": "BGY",
     "ort": "Bergamo",
     "land": "Italien",
+    "datum": "2027-01-11",
+    "pris": 168
+   },
+   {
+    "till": "RIX",
+    "ort": "Riga",
+    "land": "Lettland",
     "datum": "2027-01-11",
     "pris": 168
    },
@@ -3425,10 +3182,17 @@
     "pris": 168
    },
    {
+    "till": "TLL",
+    "ort": "Tallinn",
+    "land": "Estland",
+    "datum": "2027-01-09",
+    "pris": 168
+   },
+   {
     "till": "TIA",
     "ort": "Tirana",
     "land": "Albanien",
-    "datum": "2027-01-15",
+    "datum": "2027-01-29",
     "pris": 168
    },
    {
@@ -3449,21 +3213,7 @@
     "till": "KUN",
     "ort": "Kaunas",
     "land": "Litauen",
-    "datum": "2027-01-22",
-    "pris": 168
-   },
-   {
-    "till": "RIX",
-    "ort": "Riga",
-    "land": "Lettland",
-    "datum": "2027-01-24",
-    "pris": 168
-   },
-   {
-    "till": "TLL",
-    "ort": "Tallinn",
-    "land": "Estland",
-    "datum": "2027-01-30",
+    "datum": "2027-01-15",
     "pris": 168
    },
    {
@@ -3471,13 +3221,6 @@
     "ort": "Banja Luka",
     "land": "Bosnia & Herzegovina",
     "datum": "2027-02-05",
-    "pris": 190
-   },
-   {
-    "till": "CGN",
-    "ort": "Köln",
-    "land": "Tyskland",
-    "datum": "2027-01-16",
     "pris": 190
    },
    {
@@ -3527,14 +3270,21 @@
     "ort": "Malaga",
     "land": "Spanien",
     "datum": "2027-01-18",
-    "pris": 246
+    "pris": 269
    },
    {
     "till": "VIE",
     "ort": "Vienna",
     "land": "Österrike",
-    "datum": "2027-02-01",
-    "pris": 252
+    "datum": "2027-01-11",
+    "pris": 276
+   },
+   {
+    "till": "BCN",
+    "ort": "Barcelona",
+    "land": "Spanien",
+    "datum": "2027-02-06",
+    "pris": 302
    },
    {
     "till": "ALC",
@@ -3544,25 +3294,18 @@
     "pris": 313
    },
    {
-    "till": "BCN",
-    "ort": "Barcelona",
-    "land": "Spanien",
-    "datum": "2027-01-10",
+    "till": "RAK",
+    "ort": "Marrakesh",
+    "land": "Marocko",
+    "datum": "2027-01-31",
     "pris": 336
    },
    {
     "till": "OPO",
     "ort": "Porto",
     "land": "Portugal",
-    "datum": "2027-01-07",
+    "datum": "2027-01-14",
     "pris": 336
-   },
-   {
-    "till": "RAK",
-    "ort": "Marrakesh",
-    "land": "Marocko",
-    "datum": "2027-01-31",
-    "pris": 347
    }
   ],
   "VST": [
@@ -3570,7 +3313,7 @@
     "till": "STN",
     "ort": "London",
     "land": "Storbritannien",
-    "datum": "2027-01-17",
+    "datum": "2027-01-31",
     "pris": 179
    }
   ]
@@ -3583,11 +3326,11 @@
  },
  "kallstatus": {
   "nazar": {
-   "senast": "2026-12-05T05:45:05.999Z",
+   "senast": "2026-12-06T06:30:05.340Z",
    "antal": 20
   },
   "ryanair": {
-   "senast": "2026-12-05T05:49:45.442Z",
+   "senast": "2026-12-06T06:34:49.531Z",
    "antal": 22
   },
   "reseguiden": {
