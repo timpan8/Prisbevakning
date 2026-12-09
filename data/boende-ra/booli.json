@@ -258524,7 +258524,7 @@
  },
  "6372896": {
   "forst": "2026-12-09T19:45:04.987Z",
-  "senast": "2026-12-09T19:45:04.987Z",
+  "senast": "2026-12-09T21:15:05.930Z",
   "falt": {
    "kalla": "booli",
    "kod": "6372896",
@@ -258562,7 +258562,14 @@
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/M18503/OBJ5QD3HG22TLTF5WWBB5/Booli",
    "bostadId": "651713",
-   "detaljHamtad": "2026-12-09"
+   "detaljHamtad": "2026-12-09",
+   "maklarText": {
+    "url": "https://connect-resolve.maklare.vitec.net/Description/M18503/OBJ5QD3HG22TLTF5WWBB5/Booli",
+    "beskrivning": "Förtroende att förmedla några av de mest framstående bostäderna i Stockholm. Edward & Partners kombinerar lång erfarenhet med en framåtanda som formar morgondagens bostadsförsäljning. Vi har ett noggrant utvalt nätverk, djup lokalkännedom samt en modulär försäljningsprocess som komponeras för varje bostad.",
+    "kallaText": "meta",
+    "langd": 307,
+    "datum": "2026-12-09"
+   }
   }
  }
 }
