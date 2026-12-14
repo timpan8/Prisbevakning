@@ -5066,7 +5066,7 @@
  },
  "4495429": {
   "forst": "2026-12-06T19:45:04.382Z",
-  "senast": "2026-12-14T07:45:10.146Z",
+  "senast": "2026-12-14T08:00:06.221Z",
   "falt": {
    "kalla": "booli",
    "kod": "4495429",
@@ -5100,12 +5100,23 @@
    "upplatelse": "Bostadsrätt",
    "maklare": "BOSTHLM",
    "maklarUrl": "https://www.bosthlm.se/1578543/thunbergsgatan-20-1578543",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-14",
+   "maklarText": {
+    "url": "https://www.bosthlm.se/1578543/thunbergsgatan-20-1578543",
+    "beskrivning": "BOSTHLM är en mäklare & fastighetsmäklare i Stockholm. Vi satsar inte på att vara störst, utan att vara bäst. Kontakta oss för mer information.",
+    "kallaText": "meta",
+    "rubrik": "Thunbergsgatan 20",
+    "rum": 2,
+    "kvm": 41,
+    "avgift": 2846,
+    "langd": 143,
+    "datum": "2026-12-14"
+   }
   }
  },
  "4501273": {
   "forst": "2026-12-06T07:45:06.002Z",
-  "senast": "2026-12-14T07:45:10.146Z",
+  "senast": "2026-12-14T08:00:06.221Z",
   "falt": {
    "kalla": "booli",
    "kod": "4501273",
@@ -5139,7 +5150,21 @@
    "upplatelse": "Bostadsrätt",
    "maklare": "BOSTHLM",
    "maklarUrl": "https://www.bosthlm.se/1569059/tamnarvagen-10-1569059",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-14",
+   "maklarText": {
+    "url": "https://www.bosthlm.se/1569059/tamnarvagen-10-1569059",
+    "beskrivning": "Varmt välkomna till Tämnarvägen 10 och till en av Årstas bästa föreningar. Här ges möjlighet att förvärva en välplanerad tvåa med balkong belägen på lugn återvändsgata.\n\nVälkomnande och rymlig hall med ljusa väggar och klinkergolv i original. I hallen finns garderober som erbjuder goda förvaringsmöjligheter. Säkerhetsdörr är installerad. Från hallen når du bostadens lättmöblerade vardagsrum med utrymme för soffgrupp, matplats och/eller övrigt önskat möblemang. Från vardagsrummet nås utgång till balkong med sydvästligtläge. Väldisponerat kök utrustat med kombinerad kyl/frys, skafferi, spis och fläkt. Fönster mot lummig innergård. I bostadens sovrum finns plats för dubbelsäng och dessutom originalgarderob med överskåp som erbjuder goda förvaringsmöjligheter. Fräscht badrum som är utrustat med badkar, handfat, badrumsskåp och wc. Ljusinsläpp från badrumsfönster.",
+    "kallaText": "meta",
+    "rubrik": "Tämnarvägen 10",
+    "rum": 2,
+    "vaning": "2",
+    "hiss": true,
+    "kvm": 45,
+    "avgift": 2548,
+    "balkong": true,
+    "langd": 871,
+    "datum": "2026-12-14"
+   }
   }
  },
  "4502734": {
@@ -5277,7 +5302,7 @@
  },
  "4512191": {
   "forst": "2026-12-06T19:45:04.382Z",
-  "senast": "2026-12-14T07:45:10.146Z",
+  "senast": "2026-12-14T08:00:06.221Z",
   "falt": {
    "kalla": "booli",
    "kod": "4512191",
@@ -5313,7 +5338,19 @@
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://www.bosthlm.se/objekt/1551383",
    "bostadId": "4034877",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-14",
+   "maklarText": {
+    "url": "https://www.bosthlm.se/objekt/1551383",
+    "beskrivning": "Hemtrevlig tvåa med perfekt läge i underbara Hammarbyhöjden! Här bjuds du in av en välkomnande hall med goda förvaringsmöjligheter, ett fullt utrustat kök, sovrum med plats för större säng samt ett rymligt vardagsrum med många inredningsmöjligheter.",
+    "kallaText": "meta",
+    "rubrik": "Olaus Magnus väg 46",
+    "rum": 2,
+    "vaning": "1 av 3",
+    "kvm": 39,
+    "avgift": 3141,
+    "langd": 249,
+    "datum": "2026-12-14"
+   }
   }
  },
  "4520016": {
@@ -9336,7 +9373,7 @@
  },
  "4833695": {
   "forst": "2026-12-06T19:45:04.382Z",
-  "senast": "2026-12-14T07:45:10.146Z",
+  "senast": "2026-12-14T08:00:06.221Z",
   "falt": {
    "kalla": "booli",
    "kod": "4833695",
@@ -9371,7 +9408,19 @@
    "upplatelse": "Bostadsrätt",
    "maklare": "BOSTHLM",
    "maklarUrl": "https://www.bosthlm.se/1666647/slatbaksvagen-8-2-tr-1666647",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-14",
+   "maklarText": {
+    "url": "https://www.bosthlm.se/1666647/slatbaksvagen-8-2-tr-1666647",
+    "beskrivning": "BOSTHLM är en mäklare & fastighetsmäklare i Stockholm. Vi satsar inte på att vara störst, utan att vara bäst. Kontakta oss för mer information.",
+    "kallaText": "meta",
+    "rubrik": "Slätbaksvägen 8, 2 tr",
+    "rum": 2,
+    "vaning": "2",
+    "hiss": true,
+    "kvm": 44.5,
+    "langd": 143,
+    "datum": "2026-12-14"
+   }
   }
  },
  "4834506": {
@@ -17234,7 +17283,7 @@
  },
  "5136496": {
   "forst": "2026-12-06T19:45:04.382Z",
-  "senast": "2026-12-14T07:45:10.146Z",
+  "senast": "2026-12-14T08:00:06.221Z",
   "falt": {
    "kalla": "booli",
    "kod": "5136496",
@@ -17275,7 +17324,23 @@
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://www.husmanhagberg.se/objekt/annons/OBJ19465_1961355933",
    "bostadId": "4196892",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-14",
+   "maklarText": {
+    "url": "https://www.husmanhagberg.se/objekt/annons/OBJ19465_1961355933",
+    "beskrivning": "Nu saluförs denna otroliga 2:a om 51 kvm i det nybyggda Kista äng. Detta är den perfekta bostaden för den som skulle vilja flytta in utan några som helst komplikationer. \n\nKliv in över tröskeln in i den välkomnande hallen med gott om plats för avhängning i form av hatthylla och platsbyggd garderob. I anslutning till hallen finner du badrummet utrustat med kombinerad tvättmaskin/torktumlare, duschhörna med duschdörrar, handfat, kommod, spegel och toalett. Bostaden erbjuder ett stort sovrum med plats för sängar i de flesta storlekar. I sovrummet finns platsbyggda garderober med gott om plats för förvaring. Köket i grå kulör är fullutrustat med all maskinell utrustning som du kan behöva från kvalitetsmärket Cylinda och med en öppen planlösning till vardagsrummet, här finns mycket plats för vänner och familj. Från vardagsrummet når du balkongen som vetter mot den fina innergården. I övrigt genomsyras denna lägenhet av ljus och rymd i klädd i en ljus parkett.\n\n- Låg avgift då det ingår värme, vatten, kabel-tv och internet genom fiber!\n\n5 minuters promenad från Kista Galleria ligger nybyggda Brf Reykjavik i det första kvarteret av den nya stadsdelen Kista Ängar. Här planeras för mer bostäder och service de kommande åren. I Kista finns över 8 olika gymkedjor, bio, en internationell foodcourt och shopping med generösa öppettider. Från Kista tar du dig till City på 18 minuter med tunnelbanan och här finns flygbussar samt lokalbussar som tar dig till större delen av Norra Storstockholm.\n\nVarmt välkomna till Kista Gårdsväg 18 önskar Abbe Karakus, din lokala mäklare i Kista!",
+    "kallaText": "ld",
+    "rubrik": "Kista Gårdsväg 18 - Kista - Lägenhet - HusmanHagberg",
+    "rum": 2,
+    "kvm": 51,
+    "vaning": "3",
+    "hiss": true,
+    "avgift": 4865,
+    "byggar": 2020,
+    "balkong": true,
+    "brf": "Brf Reykjavik i Kista",
+    "langd": 1589,
+    "datum": "2026-12-14"
+   }
   }
  },
  "5136887": {
@@ -24116,7 +24181,7 @@
  },
  "5263013": {
   "forst": "2026-12-06T07:45:06.002Z",
-  "senast": "2026-12-14T07:45:10.146Z",
+  "senast": "2026-12-14T08:00:06.221Z",
   "falt": {
    "kalla": "booli",
    "kod": "5263013",
@@ -24147,7 +24212,24 @@
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/M22127/OBJ22127_2060331582/Booli",
    "bostadId": "4262600",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-14",
+   "maklarText": {
+    "url": "https://connect-resolve.maklare.vitec.net/Description/M22127/OBJ22127_2060331582/Booli",
+    "beskrivning": "Föreningen omfattar 105 lägenheter och sex hyreslokaler samt garage för 54 bilar. Fastigheternas sammantagna areal: 2300kvm Bostadsarea (BOA) 6 560 kvm. Byggnadsår 2018-2021\n\nÖverlåtelse- samt pantsättningsavgift tas ut enligt stadgar. Uppgifterna i denna objektsbeskrivning är grundade på av säljaren och av berörd förening lämnad information. Köpare/spekulanter uppmanas att kontrollera dessa uppgifter med föreningen rörande kommande renoveringar och eventuella avgiftsförändringar. Köpare/spekulanter är medvetna om att bostaden köpes i befintligt skick och uppmanas att undersöka bostaden ordentligt. Köparen uppmanas att kontrollera bostadens bo- och biarea om denna är väsentlig för köparen. Observera att nedtagning av väggar och/ eller väsentliga förändringar och ingrepp i bärande konstruktioner och ändring av ledningar för avlopp, värme, gas eller vatten av en lägenhet är alltid en fråga för föreningens styrelse att ta ställning till i varje enskilt fall. Detta gäller även om förändringen inte medför risker för byggnadens konstruktion. Köpare uppmanas även att kontrollera eventuella byggplaner o.s.v. i området om detta är av betydelse för köparen.\n\nBostadsrättens indirekta nettoskuldsättning anger hur stor andel av bostadsrättsföreningens lån som indirekt belastar bostadsrätten. Underlagen för beräkningen kommer från föreningen.",
+    "kallaText": "html",
+    "rubrik": "Tappvägen 31B - Bergets Ro Fastighetsförmedling",
+    "rum": 2,
+    "kvm": 42,
+    "avgift": 2822,
+    "vaning": "7 av 7",
+    "hiss": true,
+    "balkong": true,
+    "byggar": 2021,
+    "brf": "Föreningen",
+    "langd": 1350,
+    "slutUrl": "https://www.bergetsro.se/houses/tappvagen-31b/",
+    "datum": "2026-12-14"
+   }
   }
  },
  "5263102": {
@@ -36312,7 +36394,7 @@
  },
  "5486201": {
   "forst": "2026-12-06T07:45:06.002Z",
-  "senast": "2026-12-14T07:45:10.146Z",
+  "senast": "2026-12-14T08:00:06.221Z",
   "falt": {
    "kalla": "booli",
    "kod": "5486201",
@@ -36341,7 +36423,25 @@
    "visad": 1014,
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/M22127/OBJ22127_2089536229/Booli",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-14",
+   "maklarText": {
+    "url": "https://connect-resolve.maklare.vitec.net/Description/M22127/OBJ22127_2089536229/Booli",
+    "beskrivning": "Här har du en unik möjlighet att förvärva en 2-rums lägenhet på 55 kvm, belägen på våning 3, i det trivsamma området Ritorp. Denna lägenhet är perfekt för dig som vill sätta din egen prägel och skapa ett personligt hem!\n\nerbjuder ett rymligt vardagsrum med stora fönster som släpper in ett härligt ljusflöde och ger en känsla av rymd. Den inglasade balkongen är en riktig pärla – här kan du njuta av frisk luft och avkoppling oavsett väder, en perfekt plats för morgonkaffet eller en lugn kväll.\n\nKöket har stor potential att bli en mysig samlingspunkt för matlagning och umgänge. Med lite kreativitet och engagemang kan du förvandla det till ditt dröm-kök. Det mysiga sovrummet erbjuder en trygg och lugn plats för avkoppling.\n\nRitorp är ett område som erbjuder närhet till kommunikationer, affärer och grönområden, vilket ger en bekväm livsstil för både familjer och studenter.\n\nDetta är en fantastisk chans för dig som är händig och har visioner om att renovera och skapa ditt drömhem. Välkommen på visning och upptäck potentialen i denna bostad!\n\nStockholms Garnisons BRF nr 1 omfattar förvaltningen av 151 bostadsrättslägenheter i fem huskroppar. I fastigheterna finns förutom lägenheter även garage, parkeringsplatser, förrådsutrymmen och 3 kommersiella lokaler som hyrs ut.\n\nPåbörjat dränering av dagvattensystemet. Åtgärdat utanför garagen i dec 2017 och påbörjat hela baksidan av Reg 46-54 med fortsättning jan 2018. Dränering\n\nOVK (obligatorisk ventilationskontroll) ska genomföras under året Klar 2018 i maj men ej godkänd. Ny mätning planerad till i början av 2019.\n\nÖverlåtelse- samt pantsättningsavgift tas ut enligt stadgar. Uppgifterna i denna objektsbeskrivning är grundade på av säljaren och av berörd förening lämnad information. Köpare/spekulanter uppmanas att kontrollera dessa uppgifter med föreningen rörande kommande renoveringar och eventuella avgiftsförändringar. Köpare/spekulanter är medvetna om att bostaden köpes i befintligt skick och uppmanas att undersöka bostaden ordentligt. Köparen uppmanas att kontrollera bostadens bo- och biarea om denna är väsentlig för köparen. Observera att nedtagning av väggar och/ eller väsentliga förändringar och ingrepp i bärande konstruktioner och ändring av ledningar för avlopp, värme, gas eller vatten av en lägenhet är alltid en fråga för föreningens styrelse att ta ställning till i varje enskilt fall. Detta gäller även om förändringen inte medför risker för byggnadens konstruktion. Köpare uppmanas även att kontrollera eventuella byggplaner o.s.v. i området om detta är av betydelse för köparen.\n\n16 laddplatser för elbilar, 24 p-platser med el för motorvärmare, 32 p-platser utan el, 7 platser i storgarage, 18 separata garageboxar, Gemensam kö med SGB2\n\nVärme, vatten, avlopp, sophämtning, 1000/1000 Mbit bredband (från Ownit), Grundutbud TV (från Tele2), Gemensamt bostadsrättstillägg (behöver inte tecknas). Gemensam anslutning till elnätet (IMD) El delvis från solcellsanläggning.\n\nBostadsrättens indirekta nettoskuldsättning anger hur stor andel av bostadsrättsföreningens lån som indirekt belastar bostadsrätten. Underlagen för beräkningen kommer från föreningen.",
+    "kallaText": "html",
+    "rubrik": "Regementsgatan 52 - Bergets Ro Fastighetsförmedling",
+    "rum": 2,
+    "kvm": 54.7,
+    "avgift": 3231,
+    "vaning": "3",
+    "hiss": false,
+    "balkong": true,
+    "byggar": 1956,
+    "energiklass": "E",
+    "brf": "Föreningen",
+    "langd": 3144,
+    "slutUrl": "https://www.bergetsro.se/houses/regementsgatan-52/",
+    "datum": "2026-12-14"
+   }
   }
  },
  "5486343": {
@@ -37977,7 +38077,7 @@
  },
  "5513159": {
   "forst": "2026-12-06T07:45:06.002Z",
-  "senast": "2026-12-14T07:45:10.146Z",
+  "senast": "2026-12-14T08:00:06.221Z",
   "falt": {
    "kalla": "booli",
    "kod": "5513159",
@@ -38013,7 +38113,20 @@
    "upplatelse": "Bostadsrätt",
    "maklare": "BOSTHLM",
    "maklarUrl": "https://www.bosthlm.se/1849857/skontorpsvagen-53-1849857",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-14",
+   "maklarText": {
+    "url": "https://www.bosthlm.se/1849857/skontorpsvagen-53-1849857",
+    "beskrivning": "BOSTHLM är en mäklare & fastighetsmäklare i Stockholm. Vi satsar inte på att vara störst, utan att vara bäst. Kontakta oss för mer information.",
+    "kallaText": "meta",
+    "rubrik": "Sköntorpsvägen 53",
+    "rum": 2,
+    "vaning": "2 av 3",
+    "hiss": true,
+    "kvm": 47.3,
+    "avgift": 3653,
+    "langd": 143,
+    "datum": "2026-12-14"
+   }
   }
  },
  "5513847": {
@@ -55290,7 +55403,7 @@
  },
  "5708008": {
   "forst": "2026-12-05T19:45:05.456Z",
-  "senast": "2026-12-14T07:45:10.146Z",
+  "senast": "2026-12-14T08:00:06.221Z",
   "falt": {
    "kalla": "booli",
    "kod": "5708008",
@@ -55326,7 +55439,17 @@
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/S10416/CMBOLGH5KQTG5BJLHAM2RRK/Booli",
    "bostadId": "688406",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-14",
+   "maklarText": {
+    "url": "https://connect-resolve.maklare.vitec.net/Description/S10416/CMBOLGH5KQTG5BJLHAM2RRK/Booli",
+    "beskrivning": "Välkommen till en stilren och välplanerad tvåa med genomgående smakfulla materialval och en öppen, social planlösning mellan kök och vardagsrum. Lägenheten ligger helt mot föreningens innergård, vilket ger ett insynsskyddat och tyst boende med fint ljusinsläpp.\n\nDe vackra fiskbensparkettgolven löper genom hela bostaden och ger ett klassiskt och varmt intryck som harmoniserar fint med den moderna renoveringen. Köket och vardagsrummet är integrerade i en öppen planlösning, vilket skapar rymd och bjuder in till umgänge. Köket är modernt renoverat med stilrena ytskikt, gott om förvaring och generösa arbetsytor.\n\nVardagsrummet har en naturlig plats för både soffgrupp och matbord, och tack vare fönstret mot gården får rummet ett behagligt ljus större delen av dagen. Sovrummet är rogivande med gott om plats för dubbelsäng och förvaring, även det med fönster mot innergården. Badrummet är stambytt 2018-19 och är stilrent inrett med dusch och ljusa ytskikt.\n\nDet här är en lägenhet där allt är genomtänkt – från färgsättning och materialval till planlösning och ljus. Ett hem som både är vackert, funktionellt och bekvämt att leva i.\n\nBostadsföreningen Nya Hemmet 2 bildades för snart 100 år sedan (1927). De har en väldigt stabil ekonomi med låga avgifter och större renoveringar gjorda. Under de senaste åren har de gjort bland annat stambyte, dränering, fönster, uppvärmning med mera. Föreningen innehar även två hyreslokaler varav en hyrs ut till pizzeria Tomatis.\n\nI hjärtat av Gamla Enskedes charmiga villakvarter bor du med närhet till både service och småstadskänsla. Här finns populära ställen som Delselius Bageri, Gamla Enskede Matbod och Matateljén, samt flera antikbutiker, inredningsaffärer och secondhand. Globenområdet med shopping och evenemang ligger bara några minuter bort, och till Sandsborgs tunnelbana är det ca 200 meter – därifrån tar du dig till Södermalm på 6 minuter och till T-Centralen på ca 15 minuter. Flera mataffärer finns i närområdet, inklusive ICA Bea ca 1,3 km bort.\n\nÄr du nyfiken på nästa steg? Registrera dina uppgifter, så finns möjligheten för oss att nå dig med mer information eller svara på de funderingar du har kring bostaden.\n\nHos Notar erbjuder vi kostnadsfria värderingar för att ge en tydlig och rättvis bedömning av din bostads värde, helt utan krav eller förpliktelser.\n\nUtöver undersökningen är det bra att sätta sig in i alla praktiska och ekonomiska delar av köpet. Läs igenom objektsbeskrivning, årsredovisning och stadgar om det gäller en bostadsrätt, kontrollera driftkostnader och avgifter, och säkerställ att finansieringen är klar i god tid. Ju bättre förberedd du är, desto tryggare blir processen från budgivning till tillträde.",
+    "kallaText": "html",
+    "rubrik": "Notar - Nynäsvägen 328, Stockholm",
+    "avgift": 4084,
+    "langd": 2697,
+    "slutUrl": "https://www.notar.se/kopa-bostad/objekt/CMBOLGH5KQTG5BJLHAM2RRK",
+    "datum": "2026-12-14"
+   }
   }
  },
  "5708934": {
@@ -56445,7 +56568,7 @@
  },
  "5718963": {
   "forst": "2026-12-05T19:45:05.456Z",
-  "senast": "2026-12-14T07:45:10.146Z",
+  "senast": "2026-12-14T08:00:06.221Z",
   "falt": {
    "kalla": "booli",
    "kod": "5718963",
@@ -56481,7 +56604,24 @@
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/M22127/OBJ22127_2139419951/Booli",
    "bostadId": "4549373",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-14",
+   "maklarText": {
+    "url": "https://connect-resolve.maklare.vitec.net/Description/M22127/OBJ22127_2139419951/Booli",
+    "beskrivning": "Högt upp i huset på våning 3 finner ni denna stilrena och moderna lägenhet i trevligt läge med balkong. Lägenheten är optimalt planerad och bostaden är mycket ljus tack vare större vackra fönsterpartier samt genomgående …\n\nljust parkettgolv och rymlig balkong direkt från vardagsrummet. Lägenheten erbjuder en rymlig sovalkov, ett fräscht badrum samt goda förvaringsmöjligheter. Det stilrena och fullutrustade köket ligger i en öppen planlösning mot det trevliga vardagsrummet. Här utlovas många trevliga middagar med vänner och familj. Bostaden har flertalet vackra och påkostade materialval både i kök och badrum. Till bostaden hör även ett förråd.\n\nPå attraktiv adress finner du denna härliga och välplanerade 1a. Här väntar ett perfekt första boende alternativt övernattningslägenhet precis intill Hagastaden. Bostaden har en smart planlösning med ett rymligt allrum och mycket goda förvaringsmöjligheter i form av platsbyggda garderober. Detta tillsammans med ett modernt kök samt ett helkaklat och gediget badrum, gör denna bostad till en riktig pärla.\n\nBrf Haga Palett Verde är en nyetablerad förening i Solna, med inflyttning påbörjad i början av 2025. Föreningen består av 125 bostäder samt 5st lokaler i ett modernt flerbostadshus med hiss, garage och generösa gemensamma utrymmen som cykelrum, barnvagnsförråd och innergård med lekplats och grill.\n\nFöreningens gård är en upphöjd innergård som delas med angränsande föreningar. Gården är skyddad från trafik och erbjuder en lugn miljö med grönytor, lekplats och grillmöjligheter. Här finns även utemöbler som kan nyttjas av de boende för samvaro och avkoppling.\n\nGaraget är en gemensamhetsanläggning som ännu inte är helt färdigställd. Hittills har 113 parkeringsplatser byggts, medan resterande platser kommer att färdigställas i samband med etapp 3 under 2027. Brf Haga Palett Verde har en andel som motsvarar 71 parkeringsplatser.\n\nÖverlåtelse- samt pantsättningsavgift tas ut enligt stadgar. Uppgifterna i denna objektsbeskrivning är grundade på av säljaren och av berörd förening lämnad information. Köpare/spekulanter uppmanas att kontrollera dessa uppgifter med föreningen rörande kommande renoveringar och eventuella avgiftsförändringar. Köpare/spekulanter är medvetna om att bostaden köpes i befintligt skick och uppmanas att undersöka bostaden ordentligt. Köparen uppmanas att kontrollera bostadens bo- och biarea om denna är väsentlig för köparen. Observera att nedtagning av väggar och/ eller väsentliga förändringar och ingrepp i bärande konstruktioner och ändring av ledningar för avlopp, värme, gas eller vatten av en lägenhet är alltid en fråga för föreningens styrelse att ta ställning till i varje enskilt fall. Detta gäller även om förändringen inte medför risker för byggnadens konstruktion. Köpare uppmanas även att kontrollera eventuella byggplaner o.s.v. i området om detta är av betydelse för köparen.",
+    "kallaText": "html",
+    "rubrik": "Solnavägen 15I - Bergets Ro Fastighetsförmedling",
+    "rum": 2,
+    "kvm": 35,
+    "avgift": 2116,
+    "vaning": "3 av 8",
+    "hiss": true,
+    "balkong": true,
+    "byggar": 2025,
+    "brf": "Föreningen",
+    "langd": 2886,
+    "slutUrl": "https://www.bergetsro.se/houses/solnavagen-15i-3/",
+    "datum": "2026-12-14"
+   }
   }
  },
  "5719042": {
@@ -58802,7 +58942,7 @@
  },
  "5746455": {
   "forst": "2026-12-05T19:45:05.456Z",
-  "senast": "2026-12-14T07:45:10.146Z",
+  "senast": "2026-12-14T08:00:06.221Z",
   "falt": {
    "kalla": "booli",
    "kod": "5746455",
@@ -58837,7 +58977,19 @@
    "maklare": "BOSTHLM",
    "maklarUrl": "https://www.bosthlm.se/1892121/lodosevagen-6-1892121",
    "bostadId": "3878497",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-14",
+   "maklarText": {
+    "url": "https://www.bosthlm.se/1892121/lodosevagen-6-1892121",
+    "beskrivning": "BOSTHLM är en mäklare & fastighetsmäklare i Stockholm. Vi satsar inte på att vara störst, utan att vara bäst. Kontakta oss för mer information.",
+    "kallaText": "meta",
+    "rubrik": "Lödösevägen 6",
+    "rum": 2,
+    "vaning": "3 av 3",
+    "kvm": 44,
+    "avgift": 3724,
+    "langd": 143,
+    "datum": "2026-12-14"
+   }
   }
  },
  "5746902": {
@@ -59035,7 +59187,7 @@
  },
  "5747930": {
   "forst": "2026-12-05T07:45:07.382Z",
-  "senast": "2026-12-14T07:45:10.146Z",
+  "senast": "2026-12-14T08:00:06.221Z",
   "falt": {
    "kalla": "booli",
    "kod": "5747930",
@@ -59074,7 +59226,24 @@
    "visad": 5578,
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/M12911/OBJ12911_2145972125/Booli",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-14",
+   "maklarText": {
+    "url": "https://connect-resolve.maklare.vitec.net/Description/M12911/OBJ12911_2145972125/Booli",
+    "beskrivning": "Här erbjuds en bostad som kombinerar komfort och funktionalitet på bästa sätt genom en öppen planlösning mellan kök och vardagsrum, enskilt sovrum med bra förvaring och ett rymligt helkaklat badrum med tvättmaskin. Bostaden har en härlig balkong i soligt läge som kan avnjutas på ljumna sommarkvällar med nära och kära.\n\nGoda faciliteter i föreningen med över 77 garageplatser ink. 26 laddplatser. Det finns även utomhusparkeringar samt mycket bra boendeparkering på omkringliggande gator.\n\nPå Sandhamnsgatan bor ni med närhet till gym (Sats och utomhusgym), mataffärer (Hemköp, ICA Gärdet/Rökubbsgatan och ICA Kvantum Värtan) samt Gärdesfältet som närmsta granne. Vid Gärdesfältet och Djurgården finns vackra grönområden med motionsspår och cykelvägar för er som gillar att vistas i natursköna områden. Området erbjuder goda kommunikationer med närhet till city genom T-bana station Gärdet (röd linje) samt flertalet busslinjer strax utanför porten.\n\nDet här är ett hem som verkligen har allt – rymliga ytor och ett oslagbart läge på Gärdet med närhet till både natur, restauranger och kommunikationer.\n\nVälkomnande hall med praktiska avhängningsmöjligheter för ytterkläder och skor samt möjlighet att placera en mindre förvaringsmöbel vid behov. Väggarna är målade i en ljus kulör och golvet belagt med grått klinker.\n\nTrevligt vardagsrum med öppen planlösning mot köket som skapar en flexibel och social yta. Här finns plats för både soffa och matbord tillsammans med annan personlig inredning. Flertalet fönsterpartier ger rikligt med dagsljus och från vardagsrummet finns dessutom direkt utgång till bostadens trevliga balkong. Väggarna är målade i en ljus kulör och golvet belagt med parkett.\n\nModernt kök med ljusa, släta köksluckor kompletterade med eleganta trädetaljer som tillsammans med den vita väggpanelen och den ljusa bänkskivan skapar en stilren och funktionell arbetsyta. Den maskinella utrustningen består av kyl/frys, spishäll, ugn, fläkt, diskmaskin och mikro.\n\nMysigt sovrum med gott om plats för en dubbelsäng och garderober för förvaring. Ett stort fönster släpper in rikligt med naturligt ljus och bidrar till en ljus och rymlig känsla i rummet. Väggarna är målade i en ljus kulör och golvet belagt med parkett.\n\nHelkaklat badrum med ljust kakel och mörkgrått klinkergolv. Badrummet är utrustat med WC, handfat med kommod, spegel, tvättmaskin och dusch med infällbar duschvägg i klarglas.\n\nKabel-TV levereras av Telenor där basutbudet ingår i månadsavgiften. Bredband levereras även det av Telenor där 1000/1000 Mbit/s ingår i månadsavgiften.\n\nFöreningen förvaltar över 77 garageplatser (varav sex extra stora platser) samt en MC-plats. För närvarande uppgår antalet laddplatser med 26 och antalet ökas successivt efter behov. Det finns även 19 utomhusparkeringar varav två snöröjningsplatser. För tillfället finns inga lediga p-platser i garaget, men omsättningen är relativt god och lediga platser brukar dyka upp med jämna mellanrum (kontrollerat 2026-03-25).\n\nLaddplats: + 300 kr/mån utöver kostnad för garageplats. Debitering av el efter förbrukning till en kostnad av 2,50 kr/kWh.\n\nFöreningen har en gemensam gård med planteringar, sittplatser samt cykelställ. Det finns även en gemensam tvättstuga. Barnvagnsförråd finns i varje trapphus. Det finns totalt 3 stora cykelförråd i föreningen samt ett par mindre runt om i fastigheten.\n\nBrf Tegeludden 11 är en äkta bostadsrättsförening som bildades 2007. I föreningen finns 138 st bostadsrätter samt två hyresrättslokaler som närvarande nyttjas som restaurang (Funkalistic Bistro & Bar) och förskola (Thorengruppen, förskola).\n\nEn överlåtelseavgift tas ut om 2,5% av gällande prisbasbelopp på ca 1 480 kr som betalas av köpare. Vid belåning av bostaden tas en pantsättningsavgift ut om 1% av gällande prisbasbelopp på ca 592 kr. Beloppen är beräknade på prisbasbeloppet för år 2026.\n\n583 873 kr. Bostadsrättens indirekta nettoskuldsättning anger hur stor andel av bostadsrättsföreningens lån som indirekt belastar bostadsrätten. Andelen beräknas som andelstalet för avgifter multiplicerat med föreningens nettoskuldsättning. Den består av räntebärande skulder med avdrag för räntebärande tillgångar och likvida medel. Underlagen för beräkningen kommer från föreningen.\n\nMäklaren upprättar en objektsbeskrivning som beskriver bostadsrätten. Uppgifterna kommer från säljaren, föreningen och myndighetsregister, och kontrolleras normalt sett inte av mäklaren.\n\nUppgiften om boarean kan av olika skäl avvika från den verkliga boarean, beroende på att standarden för hur man mäter bo- och biarea har varierat över tid. Därför uppmanas den köpare som anser att den exakta arean är av väsentlig betydelse att göra en uppmätning innan köpet.\n\nÄr du intresserad av att gå vidare - meddela mäklaren ditt intresse så riskerar du inte att missa vid ett snabbt avslut. Försök att vara förberedd med lånelöfte från bank och ev. värdering av din nuvarande bostad.\n\nBostadsrätten ska efter köpet stämma överens med vad som avtalats mellan köpare och säljare samt vad köparen har fog att förvänta sig; sett i ljuset av bostadsrättens ålder, pris, skick och användning. Reglerna om fel i bostadsrätt finns i köplagen (eftersom en bostadsrätt är lös egendom) men vid prövning av fel och felansvar hämtas ofta inspiration från reglerna i jordabalken. En del av reglerna har också bildats genom praxis, efter att tvister om fel och felansvar har prövats av domstol.\n\nKöparens undersökning av bostadsrätten möjliggörs i regel genom att en visning av bostaden genomförs. Om köparen före sitt köp har genomfört en undersökning, får köparen inte i efterhand såsom fel åberopa vad som borde ha märkts vid undersökningen. Om köparen uppmärksammar något vid sin undersökning, och inte själv kan dra någon slutsats av detta, måste köparen gå vidare; t.ex. genom att anlita en sakkunnig, för att fullgöra sin undersökningsplikt. Annorlunda beskrivet kan köparen inte i efterhand åberopa något som ett fel, om det kan konstateras att omständigheten had",
+    "kallaText": "html",
+    "rubrik": "Sandhamnsgatan 53, Gärdet, Alicia Edelman",
+    "rum": 2,
+    "kvm": 39,
+    "vaning": "2 av 5",
+    "hiss": true,
+    "avgift": 2462,
+    "byggar": 2010,
+    "balkong": true,
+    "energiklass": "D",
+    "langd": 6000,
+    "slutUrl": "https://aliciaedelman.se/bostad/lagenhet/sandhamnsgatan-53-2-tr-stockholm-obj12911_2145972125",
+    "datum": "2026-12-14"
+   }
   }
  },
  "5748050": {
@@ -67161,7 +67330,7 @@
  },
  "5844912": {
   "forst": "2026-12-05T07:45:07.382Z",
-  "senast": "2026-12-14T07:45:10.146Z",
+  "senast": "2026-12-14T08:00:06.221Z",
   "falt": {
    "kalla": "booli",
    "kod": "5844912",
@@ -67198,7 +67367,24 @@
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/S13995/CMBOLGH5M6K90O6MS7LRG8D/Booli",
    "bostadId": "4185729",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-14",
+   "maklarText": {
+    "url": "https://connect-resolve.maklare.vitec.net/Description/S13995/CMBOLGH5M6K90O6MS7LRG8D/Booli",
+    "beskrivning": "Välkommen till denna välplanerade och ljusa tvåa på 40 kvm med stilren, modern design och genomgående ljusa materialval. Lägenheten bjuder på ett fint ljusinsläpp från stora fönster och en öppen planlösning där köket från Vedum elegant möter vardagsrumsytan - perfekt för sociala stunder eller mysiga hemmakvällar!\n\nSovrummet rymmer enkelt en dubbelsäng och har garderober på plats, vilket gör förvaringen smidig och ytorna praktiska. Badrummet är helkaklat och utrustat med en modern tvätt/tork-kombi, vilket ger både komfort och funktionalitet i vardagen.\n\nFrån vardagsrummet når du den rymliga och mysiga balkongen, delvis inglasad med trallgolv, där du kan njuta av både morgonkaffe och soliga eftermiddagar.\n\nHSB Brf Byxfickan är en stabil förening med bra sammanhållning och erbjuder sina medlemmar en exklusiv takterrass med kök inomhus intill, belägen i soligt läge med fantastisk utsikt över Kallhäll och Mälaren. En perfekt plats för grillkvällar, sommarfester eller avkopplande stunder med utsikt. Till lägenheten ingår även källarförråd som är inkluderat i månadsavgiften!\n\nLäget kan sällan bli bättre, Kallhälls trevliga torg utanför dörren och 2 minuter till pendeltågsstationen. Biblioteket ligger runt hörnet, gröna promenadstråk och Görvälns naturreservat ligger ett stenkast bort, och Bolinder Strand med Mälarens glittrande vatten når du enkelt med en kort promenad.\n\nNärliggande parkeringsdäck med 34 p-platser som består av både markparkering och garageplatser för boende i föreningen. Handikapparkering finns i direkt anslutning till fastigheten. Kostnad för -parkeringsplats med tak uppgår till 550 kr/mån, och för plats utan tak 350 kr/mån. Köplatser till parkeringen handläggs av HSB Norra Stor-Stockholm.\n\nBostadsrättens indirekta nettoskuldsättning baseras på föreningens skulder/lån minus föreningens räntebärande tillgångar och likvida medel. Beräkningen är gjord och baseras på senaste tillgängliga årsredovisningen. För mer information kontakta ansvarig fastighetsmäklare.\n\nFastigheten består av 77 lägenheter fördelade på totalt 11 våningar. Fasaden består delvis av ingjutet tegel samt puts i olika kulörer.\n\nGemensamhetslokal med tillhörande takterass med utsikt mot Mälarens vatten finns i fastigheten på plan 10. Barnvagnsrum och cykelförvaring finns i källare, samt cykelställ utomhus. En mindre uthyrningslokal för kommersiell verksamhet finns på entréplan.\n\nKallhäll ligger naturskönt och har en stark industrihistoria. Här är det nära till såväl grönskande och lugna naturområden som Mälarens glittrande vatten. Bebyggelsen i området är blandad. Här finns såväl etablerade som nybyggda villa- och radhusområden. Det finns även lägenheter som byggdes under mitten av 1900-talet tillsammans med modern nyproduktion bl a vid Kallhälls Centrum och Bolinder Strand. Kallhäll centrum är mittpunkten med butiker, restauranger, service, och kommunikationer. På senare år har centrumet fått en ansiktslyftning och pendeltågsstationen har byggts om. I Kallhäll finns bl a Ulvsättraskolan årskurs 3-5 och Källtorpsskolan årskurs 6-9. Det finns flertalet förskolor i Kallhäll med bl a Gullivers förskola, Askungens förskola, Förskolan Svetsarvägen och Bolinders förskola. I Järfälla kommun finns även flertalet skolor och gymnasier för alla åldrar med olika inriktning.\n\nDet finns många lugna och vackra naturområden i Kallhäll med Järvafältet, Ängsjö och Görvälns naturreservat. I Kallhällsområdet finns också tennishall, ishallen, Bolindervallen, badplatser och Brukets skidbacke. Naturskönt vid Mälaren och i skogsområdena som omgärdar Kallhäll finns motionsspår.\n\nVid Kallhälls centrum finns pendeltåget som tar dig till Stockholms City på c:a 25 minuter. Här finns även bussar som tar dig runt i kommunen. E18 som passerar Kallhäll gör att det går snabbt att ta sig med bil såväl mot Stockholm som västerut. Även Arlanda och Bromma flygplatser nås snabbt och enkelt.\n\nVill du köpa, sälja eller värdera bostad i Kallhäll? Kontakta våra mäklare i Järfälla och Upplands-Bro ! Passa också på att anmäla dig till vår kostnadsfria söktjänst Boagenten som hjälper dig att hitta ditt drömboende.",
+    "kallaText": "html",
+    "rubrik": "Gjutarplan 2 - 1308, Kallhäll, Järfälla",
+    "avgift": 3800,
+    "rum": 2,
+    "kvm": 40,
+    "vaning": "4 av 11",
+    "hiss": true,
+    "balkong": true,
+    "takterrass": true,
+    "vattenutsikt": true,
+    "langd": 4120,
+    "slutUrl": "https://www.bjurfors.se/sv/tillsalu/stockholm/jarfalla/kallhall/gjutarplan-2/",
+    "datum": "2026-12-14"
+   }
   }
  },
  "5844991": {
@@ -67236,7 +67422,7 @@
  },
  "5845157": {
   "forst": "2026-12-05T07:45:07.382Z",
-  "senast": "2026-12-14T07:45:10.146Z",
+  "senast": "2026-12-14T08:00:06.221Z",
   "falt": {
    "kalla": "booli",
    "kod": "5845157",
@@ -67275,7 +67461,25 @@
    "visad": 737,
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/M22127/OBJ22127_2091623324/Booli",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-14",
+   "maklarText": {
+    "url": "https://connect-resolve.maklare.vitec.net/Description/M22127/OBJ22127_2091623324/Booli",
+    "beskrivning": "Välkommen till en charmig och välskött tvårummare med uteplats i ett av husets bästa lägen. På den soliga och rofyllda gavelsidan finner du detta hem med ljus och modern färgsättning, smakfulla materialval och vackra parkettgolv lagda i holländskt mönster. Här bor du med …\n\nKöket och vardagsrummet flyter harmoniskt samman i en öppen planlösning som inbjuder till både middagsbjudningar och sociala stunder. Härifrån kliver du ut på den generösa uteplatsen i söderläge – en privat oas med gott om plats för både matgrupp, loungehörna och mer därtill. Tack vare storleken finns utrymme att skapa flera olika miljöer, och med naturen som närmsta granne blir det en perfekt förlängning av bostaden.\n\nSovrummet, som nås genom eleganta dubbeldörrar, rymmer enkelt en dubbelsäng och kompletterande möbler. Här finns gott om förvaring i hel garderobsvägg, och dessutom har du en egen utgång till uteplatsen – perfekt för morgonkaffet i solen eller en stilla kvällsstund utomhus.\n\nBadrummet är modernt och påkostat med stilfull design. Det är utrustat med alla bekvämligheter som golvvärme, takdusch, handdukstork och en praktisk kombinerad tvättmaskin/torktumlare.\n\nBostaden ligger i populära Mariehäll på en lugn trivsam gata. Den erbjuder ett bekymmersfritt boende i en stabil och välskött förening. I närområdet finns flertalet förskolor och lekparker att tillgå. Marabouparken på andra sidan Bällstaån är ett riktigt smultronställe för alla åldrar med dess konsthall, restaurang och plaskdamm samt stora gräsytor.\n\nEn kort promenad bort ligger mysiga Sundbyberg Centrum med dess genuina småstadskänsla. Här finns alla bekvämligheter du kan önska dig såsom caféer, restauranger, service, gym och matbutiker. Inom promenadavstånd ligger även handelsplatsen Bromma blocks med massor av butiker. För den båtintresserade finns flera båtklubbar i området.\n\nKommunikationsutbudet är väldigt bra med bara några minuters promenad till tunnelbana, pendeltåg, tvärbana, flygbussar och bussar. Från Sundbyberg nås Stockholm C på ca 8 minuter.\n\nBRF The Bronze är en äkta bostadsrättsförening som äger marken och bildades 2014. Föreningens fastigheter uppfördes 2016 och är belägna på Kratsbodavägen 50 A-D i Mariehäll, Bromma. Totalt är det tre flerbostadshus om 5-7 våningar med 125 lägenheter där samtliga upplåtes med bostadsrätt.\n\nUnder 2025 har föreningen haft ett tydligt fokus på att stärka sitt sparande och kassaflöde. Sparandet uppgick till 303 kr per kvadratmeter, vilket är en hög nivå och har bidragit till både avgiftssänkningen och en fortsatt stark ekonomisk utveckling.\n\nTidigare renoveringar har varit införande av laddstolpar till samtliga parkeringsplatser för bilar i garaget. Utöver det har inget varit nödvändigt till följd av att man är en nyproducerad förening.\n\nÖverlåtelse- samt pantsättningsavgift tas ut enligt stadgar. Uppgifterna i denna objektsbeskrivning är grundade på av säljaren och av berörd förening lämnad information. Köpare/spekulanter uppmanas att kontrollera dessa uppgifter med föreningen rörande kommande renoveringar och eventuella avgiftsförändringar. Köpare/spekulanter är medvetna om att bostaden köpes i befintligt skick och uppmanas att undersöka bostaden ordentligt. Köparen uppmanas att kontrollera bostadens bo- och biarea om denna är väsentlig för köparen. Observera att nedtagning av väggar och/ eller väsentliga förändringar och ingrepp i bärande konstruktioner och ändring av ledningar för avlopp, värme, gas eller vatten av en lägenhet är alltid en fråga för föreningens styrelse att ta ställning till i varje enskilt fall. Detta gäller även om förändringen inte medför risker för byggnadens konstruktion. Köpare uppmanas även att kontrollera eventuella byggplaner o.s.v. i området om detta är av betydelse för köparen.\n\nFöreningen erbjuder både utomhus- och garageparkering för medlemmar. Garaget har 22 bilplatser med laddstation för elbilar, samt 6 MC-platser och 5 mopedplatser. Utomhus finns ytterligare 5 parkeringsplatser. Endast föreningens medlemmar kan hyra dessa platser. För närvarande är det en kort kö till garageplatserna, vilket innebär snabb tillgång till parkering enligt föreningen 2026-06-09.\n\nBostadsrättens indirekta nettoskuldsättning anger hur stor andel av bostadsrättsföreningens lån som indirekt belastar bostadsrätten. Underlagen för beräkningen kommer från föreningen.",
+    "kallaText": "html",
+    "rubrik": "Kratsbodavägen 50C - Bergets Ro Fastighetsförmedling",
+    "rum": 2,
+    "kvm": 49,
+    "avgift": 4507,
+    "vaning": "1",
+    "hiss": true,
+    "uteplats": true,
+    "byggar": 2016,
+    "energiklass": "D",
+    "brf": "Föreningen",
+    "langd": 4341,
+    "slutUrl": "https://www.bergetsro.se/houses/kratsbodavagen-50c-2/",
+    "datum": "2026-12-14"
+   }
   }
  },
  "5845324": {
@@ -74034,7 +74238,7 @@
  },
  "5900122": {
   "forst": "2026-12-05T07:45:07.382Z",
-  "senast": "2026-12-14T07:45:10.146Z",
+  "senast": "2026-12-14T08:00:06.221Z",
   "falt": {
    "kalla": "booli",
    "kod": "5900122",
@@ -74070,7 +74274,19 @@
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/S13280/CMBOLGH5MJ3DEQ40L9LHNE3/Booli",
    "bostadId": "4195786",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-14",
+   "maklarText": {
+    "url": "https://connect-resolve.maklare.vitec.net/Description/S13280/CMBOLGH5MJ3DEQ40L9LHNE3/Booli",
+    "beskrivning": "I ett modernt hus byggt 2020 finner du denna välplanerade lägenhet med en härlig balkong som bjuder på lummig grönska och fin eftermiddags- och kvällssol, perfekt för avkoppling och sociala stunder.\n\nBostaden har en genomtänkt planlösning med ett stilrent, modernt kök som erbjuder gott om förvaring i flera skåp samt plats för en matgrupp. Det ljusa vardagsrummet har stora fönster som ger ett fantastiskt ljusinsläpp och utgång till balkongen med utsikt över det grönskande landskapet, helt utan insyn.\n\nDet rymliga sovrummet har plats för en bred säng, garderob och nattduksbord. Badrummet är helkaklat och utrustat med dusch, en djup kommod samt tvättmaskin och torktumlare för extra bekvämlighet.\n\nFöreningen erbjuder både parkeringsplatser och garage mot avgift. Hiss finns i huset och månadsavgiften inkluderar snabbt bredband (1000/1000 Mb) samt ett grundutbud av TV-kanaler.\n\nLäget är oslagbart med närhet till både Duvbo och Näckrosens tunnelbanestationer, bussar som stannar precis intill huset och flera servicealternativ såsom Ica, frisör och gymmet Puls & Träning inom gångavstånd. I området finns även charmiga Gamla Filmstaden med biograf, restauranger och butiker, samt Tuletorget med SATS och populära restauranger.\n\nFör dig som gillar natur och motion finns de vackra promenadstråken runt Lötsjön och Råstasjön nära till hands. För shopping finns ett brett utbud i Sundbyberg med Signalfabriken, Sturegatan och närhet till Mall of Scandinavia, Bromma Blocks, Solna Centrum och Kista Galleria.\n\nÄr du nyfiken på nästa steg? Registrera dina uppgifter, så finns möjligheten för oss att nå dig med mer information eller svara på de funderingar du har kring bostaden.\n\nHos Notar erbjuder vi kostnadsfria värderingar för att ge en tydlig och rättvis bedömning av din bostads värde, helt utan krav eller förpliktelser.\n\nUtöver undersökningen är det bra att sätta sig in i alla praktiska och ekonomiska delar av köpet. Läs igenom objektsbeskrivning, årsredovisning och stadgar om det gäller en bostadsrätt, kontrollera driftkostnader och avgifter, och säkerställ att finansieringen är klar i god tid. Ju bättre förberedd du är, desto tryggare blir processen från budgivning till tillträde.",
+    "kallaText": "html",
+    "rubrik": "Notar - Vackra vägen 20, Centrala Sundbyberg",
+    "avgift": 4605,
+    "balkong": true,
+    "hiss": true,
+    "langd": 2200,
+    "slutUrl": "https://www.notar.se/kopa-bostad/objekt/CMBOLGH5MJ3DEQ40L9LHNE3",
+    "datum": "2026-12-14"
+   }
   }
  },
  "5900705": {
@@ -74739,7 +74955,7 @@
  },
  "5906051": {
   "forst": "2026-12-05T07:45:07.382Z",
-  "senast": "2026-12-14T07:45:10.146Z",
+  "senast": "2026-12-14T08:00:06.221Z",
   "falt": {
    "kalla": "booli",
    "kod": "5906051",
@@ -74774,7 +74990,16 @@
    "visad": 941,
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/S10416/CMBOLGH5EGRGUGUVTBS8G3S/Booli",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-14",
+   "maklarText": {
+    "url": "https://connect-resolve.maklare.vitec.net/Description/S10416/CMBOLGH5EGRGUGUVTBS8G3S/Booli",
+    "beskrivning": "Köket är praktiskt utformat med gott om förvaring, bänkskiva i mörk sten och helkaklade väggar i harmoniska toner. Det öppna sambandet mellan kök och vardagsrum ger en luftig känsla och skapar naturliga ytor för både måltider och vardagsliv. Här finns plats för matgrupp, soffa och tillgång till stora fönster som släpper in bra ljus.\n\nSovrummet är avskilt bakom glaspartier som ger rummet karaktär och samtidigt släpper igenom ljus. Det rymmer en större säng och har smart förvaring längs väggen.\n\nBadrummet är helkaklat i neutrala färger med dusch bakom glasvägg, kombinerad tvättmaskin, kommod och spegelskåp med belysning.\n\nStabil och trevlig förening med gemensamhetslokal och flertalet av de större renoveringarna genomförda. Bredband 1000/1000 från Ownit ingår i avgiften och även grundutbudet för TV via Canal Digital. Dessutom intäkter från hyreslokaler\n\nStabil och trevlig förening med gemensamhetslokal och flertalet av de större renoveringarna genomförda. Bredband 1000/1000 från Ownit ingår i avgiften och även grundutbudet för TV via Canal Digital. Dessutom intäkter från hyreslokaler.\n\nHär bor ni med ett riktigt bekvämt läge: bara några minuters promenad från tunnelbanestationen vid Blåsut och det charmiga kvarteret kring Gamla Enskede. Tunnelbanan tar er in till city på cirka 12 minuter och passerar både Gullmarsplan och Södermalm. I närheten av tunnelbanestationen vid Sandsborg samt shopping- och serviceområdet finns livsmedelsbutik, apotek, pizzeria, sushi och fler butiker och restauranger. Vidare ligger arenan 3Arena som erbjuder restauranger, aktiviteter och evenemang året om.\n\nDet pågående stadsutvecklingsområdet Slakthusområdet, precis intill, är i full omvandling. Gamla industri och slakthusmiljöer byggs om till en modern blandstad med bostäder, kontor, handel, service och parker, vilket förstärker områdets framtidsläge.\n\nÄr du nyfiken på nästa steg? Registrera dina uppgifter, så finns möjligheten för oss att nå dig med mer information eller svara på de funderingar du har kring bostaden.\n\nHos Notar erbjuder vi kostnadsfria värderingar för att ge en tydlig och rättvis bedömning av din bostads värde, helt utan krav eller förpliktelser.\n\nUtöver undersökningen är det bra att sätta sig in i alla praktiska och ekonomiska delar av köpet. Läs igenom objektsbeskrivning, årsredovisning och stadgar om det gäller en bostadsrätt, kontrollera driftkostnader och avgifter, och säkerställ att finansieringen är klar i god tid. Ju bättre förberedd du är, desto tryggare blir processen från budgivning till tillträde.",
+    "kallaText": "html",
+    "rubrik": "Notar - Glasmålarvägen 8, Stockholm",
+    "langd": 2547,
+    "slutUrl": "https://www.notar.se/kopa-bostad/objekt/CMBOLGH5EGRGUGUVTBS8G3S",
+    "datum": "2026-12-14"
+   }
   }
  },
  "5906114": {
@@ -86230,7 +86455,7 @@
  },
  "5958065": {
   "forst": "2026-12-05T19:45:05.456Z",
-  "senast": "2026-12-14T07:45:10.146Z",
+  "senast": "2026-12-14T08:00:06.221Z",
   "falt": {
    "kalla": "booli",
    "kod": "5958065",
@@ -86261,7 +86486,23 @@
    "maklare": "Svensk Fastighetsförmedling",
    "maklarUrl": "https://www.svenskfast.se/bostadsratt/stockholm/stockholm/bromma/spannvagen-11/434846/",
    "bostadId": "744117",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-14",
+   "maklarText": {
+    "url": "https://www.svenskfast.se/bostadsratt/stockholm/stockholm/bromma/spannvagen-11/434846/",
+    "beskrivning": "Välkommen till Spannvägen 11 - Här bor du på en lugn gata med ett härligt ljusinsläpp och en solig balkong som vetter mot trädtopparna. Lägenheten har en genomgående trivsam känsla med luftiga rum och bra planlösning.\n\nRedan i hallen finns praktiska förvaringsmöjligheter tack vare bevarade originalgarderober. Vardagsrummet är rymligt och lättmöblerat med gott om rymd. Här finns plats för både soffgrupp, matgrupp och en mindre arbetshörna om man så önskar. Rummet har trägolv i original, ljusa väggar och ett fint ljusinsläpp. Från vardagsrummet når du även den högt belägna balkongen, som har plats för en mindre möbel.\n\nSovrummet ligger rofyllt beläget och har gott om plats för dubbelsäng och förvaring. \n\nKöket är funktionellt med bra arbetsytor och gott om skåp – perfekt för dig som gillar att laga mat. Badrummet är i original och har ett fönster som ger ett naturligt ljusinsläpp.\n\nLäget är svårt att slå, på bara några minuter når du Brommaplan, där du hittar matbutiker, apotek, gym, Systembolag och mycket mer. Tunnelbanan tar dig till city på cirka 18 minuter, och det finns även gott om bussförbindelser, inklusive flygbuss. För den som söker natur och lugn är det enkelt att ta sig till Drottningholm och Kärsön – perfekt för en cykeltur, promenad eller picknick vid vattnet.",
+    "kallaText": "ld",
+    "rubrik": "Spannvägen 11, vån 2, Bromma | Svensk Fastighetsförmedling",
+    "avgift": 2884,
+    "rum": 2,
+    "kvm": 38.5,
+    "byggar": 1942,
+    "drift": 1160,
+    "vaning": "2",
+    "hiss": false,
+    "balkong": true,
+    "langd": 1292,
+    "datum": "2026-12-14"
+   }
   }
  },
  "5958066": {
@@ -87875,7 +88116,7 @@
  },
  "5970538": {
   "forst": "2026-12-05T07:45:07.382Z",
-  "senast": "2026-12-14T07:45:10.146Z",
+  "senast": "2026-12-14T08:00:06.221Z",
   "falt": {
    "kalla": "booli",
    "kod": "5970538",
@@ -87911,7 +88152,22 @@
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/M32413/OBJ5NCWQZN3HCMZF4BQBS/Booli",
    "bostadId": "796986",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-14",
+   "maklarText": {
+    "url": "https://connect-resolve.maklare.vitec.net/Description/M32413/OBJ5NCWQZN3HCMZF4BQBS/Booli",
+    "beskrivning": "Varmt välkommen till en charmig och välplanerad lägenhet på Älvkarleövägen 9. Här bor du i ett lugnt och omtyckt område med närhet till både grönska, service och smidiga kommunikationer. Lägenheten präglas av tidstypisk 30-talscharm, fina ljusinsläpp och en genomgående trivsam känsla, perfekt för dig som vill bo i ett klassiskt och stabilt område med närhet till city men ändå avskilt från pulsen.\n\nHär bor du med naturen runt hörnet, endast några minuter bort väntar Lill-Jansskogen, Norra Djurgårdens grönområden och vackra promenadstråk som bjuder in till löprundor, picknick eller en lugn stund i det fria. Områdets kombination av stadsnära bekvämlighet och naturnära känsla gör att du kan njuta av det bästa av två världar. Kommunikationerna är utmärkta med både bussar och tunnelbana på kort gångavstånd, vilket ger snabba och smidiga förbindelser in mot city.\n\n4 109 kr/mån . I månadsavgiften ingår vatten, värme, bredband (1000/1000 Mbit/s) samt kabel-tv (basutbud). Föreningen har IMD, el debiteras efter förbrukning. Vid årsskiftet höjs månadsavgiften till 4233 kr/mån.\n\nVälkomnande och ljus hall med vacker träparkett. Innanför dörren finns praktisk avhängningsmöjlighet och en smidig skohylla. Här erbjuds även tre rymliga garderober samt en sittmöjlighet, perfekt när skorna ska av eller på.\n\nGenom en generös dörröppning nås det luftiga vardagsrummet, där de ljusa väggarna och den vackra träparketten fortsätter. Två fina fönsterpartier ger rikligt med ljus och bidrar till rummets öppna känsla. Här finns gott om plats för både soffa, bokhylla, byrå, avlastningsbord och fåtölj.\n\nKöket nås smidigt från vardagsrummet och får ett fint ljus tack vare både sina två egna fönsterpartier och glasdörren som förbinder rummen. Här möts ljusa väggar och ett ljusgrått golv av ett kök med ljusgrå skåpsluckor, bänkskiva i trä och vitt kaklat stänkskydd. Utrustat med kyl, frys, spis, fläkt och en diskho placerad vid fönstret. Det finns dessutom plats för ett matbord för två.\n\nGeneröst sovrum med samma vackra träparkett som i övriga delar av bostaden, här kombinerad med lugna, ljusgröna väggar. Rummet rymmer dubbelsäng, sängbord och avlastningsbord och har dessutom en stor garderob samt ett trevligt fönsterparti.\n\nLjust och fräscht badrum med grått klinkergolv och vita kakelväggar. Ett fönster ger både dagsljus och möjlighet till vädring. Här finns dusch, WC, handfat samt spegel med förvaring på baksidan. Badrummet är dessutom utrustat med tvättmaskin för extra bekvämlighet.\n\nKabel-TV levereras av Tele2 där basutbudet ingår i månadsavgiften. Bredband levereras via fiber (Ownit) där 1000/1000 Mbit/s ingår i månadsavgiften.\n\nFöreningen har även två stora tvättstugor belägna på Älvkarleövägen 9 och på Motalavägen 17 samt flertalet cykelförråd utspridda i byggnaderna. I varje port finns gemensamma vädringsbalkonger.\n\nBrf Hjorthagshus är en äkta bostadsrättsförening och en av Stockholms äldsta. Föreningen upplåter 351 lägenheter med bostadsrätt samt 14 lokaler varav 1 med bostadsrätt och resterande upplåtna med hyresrätt.\n\nFastigheten byggdes 1935 vilket är samma år som föreningen förvärvade byggnaderna. Marken upplåts med tomträtt och omförhandlas 2025. Se tomträttsavgäld under dokument.\n\n4 109 kr/mån. I månadsavgiften ingår vatten, värme, bredband (1000/1000 Mbit/s) samt kabel-tv (basutbud). Föreningen har IMD, el debiteras efter förbrukning. Vid årsskiftet höjs månadsavgiften till 4233 kr/mån.\n\n34 554 kr. Bostadsrättens indirekta nettoskuldsättning anger hur stor andel av bostadsrättsföreningens lån som indirekt belastar bostadsrätten. Andelen beräknas som andelstalet för avgifter multiplicerat med föreningens nettoskuldsättning. Den består av räntebärande skulder med avdrag för räntebärande tillgångar och likvida medel. Underlagen för beräkningen kommer från föreningen.\n\nDriftkostnaderna är baserade på schablon och kan komma att variera efter egen förbrukning. I angiven driftkostnad ingår kostnad för el 4000 kr/år samt kostnad för hemförsäkring 2400 kr/år.\n\nMäklaren upprättar en objektsbeskrivning som beskriver bostadsrätten. Uppgifterna kommer från säljaren, föreningen och myndighetsregister, och kontrolleras normalt sett inte av mäklaren.\n\nUppgiften om boarean kan av olika skäl avvika från den verkliga boarean, beroende på att standarden för hur man mäter bo- och biarea har varierat över tid. Därför uppmanas den köpare som anser att den exakta arean är av väsentlig betydelse att göra en uppmätning innan köpet.\n\nÄr du intresserad av att gå vidare - meddela mäklaren ditt intresse så riskerar du inte att missa vid ett snabbt avslut. Försök att vara förberedd med lånelöfte från bank och ev. värdering av din nuvarande bostad.\n\nBostadsrätten ska efter köpet stämma överens med vad som avtalats mellan köpare och säljare samt vad köparen har fog att förvänta sig; sett i ljuset av bostadsrättens ålder, pris, skick och användning. Reglerna om fel i bostadsrätt finns i köplagen (eftersom en bostadsrätt är lös egendom) men vid prövning av fel och felansvar hämtas ofta inspiration från reglerna i jordabalken. En del av reglerna har också bildats genom praxis, efter att tvister om fel och felansvar har prövats av domstol.\n\nKöparens undersökning av bostadsrätten möjliggörs i regel genom att en visning av bostaden genomförs. Om köparen före sitt köp har genomfört en undersökning, får köparen inte i efterhand såsom fel åberopa vad som borde ha märkts vid undersökningen. Om köparen uppmärksammar något vid sin undersökning, och inte själv kan dra någon slutsats av detta, måste köparen gå vidare; t.ex. genom att anlita en sakkunnig, för att fullgöra sin undersökningsplikt. Annorlunda beskrivet kan köparen inte i efterhand åberopa något som ett fel, om det kan konstateras att omständigheten hade upptäckts om en sådan undersökning som varit påkallad hade genomförts.\n\nKöparen bör också tänka på att säljaren inte ansvarar för fel eller brister som köparen borde ha räknat med eller borde förväntat sig. Skulle t.ex. ett fel uppstå på någ",
+    "kallaText": "html",
+    "rubrik": "Älvkarleövägen 9, Hjorthagen, Alicia Edelman",
+    "rum": 2,
+    "kvm": 44.2,
+    "avgift": 4109,
+    "byggar": 1935,
+    "energiklass": "F",
+    "balkong": true,
+    "langd": 6000,
+    "slutUrl": "https://aliciaedelman.se/bostad/lagenhet/alvkarleovagen-9-stockholm-obj5ncwqzn3hcmzf4bqbs",
+    "datum": "2026-12-14"
+   }
   }
  },
  "5970814": {
@@ -100045,7 +100301,7 @@
  },
  "6041975": {
   "forst": "2026-12-04T20:30:07.198Z",
-  "senast": "2026-12-14T07:45:10.146Z",
+  "senast": "2026-12-14T08:00:06.221Z",
   "falt": {
    "kalla": "booli",
    "kod": "6041975",
@@ -100080,7 +100336,21 @@
    "visad": 901,
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/M14499/OBJ5P342TR2NHT723JJBE/Booli",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-14",
+   "maklarText": {
+    "url": "https://connect-resolve.maklare.vitec.net/Description/M14499/OBJ5P342TR2NHT723JJBE/Booli",
+    "beskrivning": "Snart saluförs denna ljusa och luftiga 2:a på populära Älvkarleövägen! Lägenheten är genomgående ljus med fönster i två väderstreck och utsikt över grönska!\n\nI denna välplanerade lägenhet har du ett härligt ljusflöde tack vare den öppna planlösningen mellan kök och vardagsrum, perfekt för sociala tillställningar. I det ljusa vardagsrummet finns plats för en ordentlig soffgrupp samt övrig trivselmöblering. Köket är komplett utrustat med alla vitvaror man kan tänkas behöva såsom: kyl, frys, diskmaskin, ugn, gasspis, mikrovågsugn och fläkt. Köksö med överhängd bänkskiva och förvaring, fungerar utmärkt som matbord. Tidlösa färgval med vita köksluckor. Sovrummet är rymligt och har fönster i ett rofyllt läge samt gott om plats för dubbelsäng, nattduksbord och garderober. Badrummet har vitkaklade väggar och beiget klinkergolv, utrustat med dusch, WC, spegel, handfat med kommod, tvättmaskin och fönster.\n\nRunt hörnet ligger Hjorthagens Tennisklubb och lummiga Lill-Jansskogen för sköna promenader och joggingturer. För andra aktiviteter finner ni Ryttarstadion, Kungliga tennishallen och Östermalms IP som vintertid spolas till is. Förskola och skola finns i området. Mataffär finns på Artemisgatan, liksom Hjorthagens kvarterskrog, Sushi och kebabrestaurang. En kort promenad bort finner ni Norra Djurgårdsstaden med fina promenadstråk och bryggor vid Husarviken och stort utbud av mataffärer, systembolag, gym, restauranger och fik. Goda kommunikationer med både buss 57, buss 6 och 75 samt T-bana Ropsten i direkt närhet till bostaden. Närhet till Stockholms universitet och Kungliga Tekniska Högskolan.\n\nI denna välplanerade lägenhet har du ett härligt ljusflöde tack vare den öppna planlösningen mellan kök och vardagsrum, perfekt för sociala tillställningar. I det ljusa vardagsrummet finns plats för en ordentlig soffgrupp samt övrig trivselmöblering. Köket är komplett utrustat med alla vitvaror man kan tänkas behöva såsom: kyl, frys, diskmaskin, ugn, gasspis, mikrovågsugn och fläkt. Köksö med överhängd bänkskiva och förvaring, fungerar utmärkt som matbord. Tidlösa färgval med vita köksluckor. Sovrummet är rymligt och har fönster i ett rofyllt läge samt gott om plats för dubbelsäng, nattduksbord och garderober. Badrummet har vitkaklade väggar och beigt klinkergolv, utrustat med dusch, WC, spegel, handfat med kommod, tvättmaskin och fönster.\n\n20 902 kr. Bostadsrättens indirekta nettoskuldsättning baseras på föreningens skulder/lån minus föreningens räntebärande tillgångar och likvida medel. Beräkningen är gjord och baseras på årsredovisningen för 2024. För mer information kontakta ansvarig fastighetsmäklare.\n\nDet finns en fin park i kvarteret som har stora gräsytor, en damm och sittbänkar, denna är mycket uppskattad av de som bor i föreningen.\n\nDet är inte tillåtet att installera en utsugsfläkt i ventilationsgången. Det är tillåtet att installera en kolfilterfläkt.\n\nLägenheterna är kopplade till gasnätet. Då lägenheterna har 1-fas och är säkrad till 16Amp är det ej tillåtet att byta ut gasspis till elspis, dock kan elugn användas. Gasspisen kräver att ny medlem kontaktar Stockholm Gas och skriver avtal.\n\nBrf Hjorthagshus är en äkta bostadsrättsförening. Fastigheten byggdes och förvärvades år 1935. Föreningen har 351 lägenheter med bostadsrätt, 1 lokal med bostadsrätt samt 13 lokaler med hyresrätt.",
+    "kallaText": "html",
+    "rubrik": "Älvkarleövägen 5, 2tr, Hjorthagen",
+    "rum": 2,
+    "avgift": 4232,
+    "kvm": 44.2,
+    "byggar": 1935,
+    "vaning": "2 av 3",
+    "langd": 3337,
+    "slutUrl": "https://innerstadsspecialisten.se/bostad/lagenhet/alvkarleovagen-5-2tr-stockholm-obj5p342tr2nht723jjbe",
+    "datum": "2026-12-14"
+   }
   }
  },
  "6042101": {
