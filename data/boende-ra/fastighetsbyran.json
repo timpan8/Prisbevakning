@@ -81,7 +81,7 @@
  },
  "1949106": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "1949106",
@@ -202,7 +202,7 @@
  },
  "2386329": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "2386329",
@@ -222,7 +222,7 @@
  },
  "2430719": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "2430719",
@@ -237,7 +237,8 @@
    "lat": 59.33285,
    "lon": 18.26166,
    "kommande": true,
-   "maklare": "Fastighetsbyrån"
+   "maklare": "Fastighetsbyrån",
+   "utrop": 1495000
   }
  },
  "2490838": {
@@ -262,7 +263,7 @@
  },
  "2496602": {
   "forst": "2026-12-15T07:30:10.544Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "2496602",
@@ -345,7 +346,7 @@
  },
  "2663440": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "2663440",
@@ -426,7 +427,7 @@
  },
  "2797077": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "2797077",
@@ -467,7 +468,7 @@
  },
  "2801332": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "2801332",
@@ -607,7 +608,7 @@
  },
  "2863170": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "2863170",
@@ -647,7 +648,7 @@
  },
  "2926526": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "2926526",
@@ -668,7 +669,7 @@
  },
  "2954887": {
   "forst": "2026-12-15T07:30:10.544Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "2954887",
@@ -683,6 +684,26 @@
    ],
    "lat": 59.40489,
    "lon": 17.97677,
+   "kommande": true,
+   "maklare": "Fastighetsbyrån"
+  }
+ },
+ "2967308": {
+  "forst": "2026-12-16T08:15:14.118Z",
+  "senast": "2026-12-16T08:15:14.118Z",
+  "falt": {
+   "kalla": "fastighetsbyran",
+   "kod": "2967308",
+   "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan/nacka-kommun/objekt/?objektID=2967308",
+   "adress": "Trillans väg 51",
+   "omrade": "Jarlaberg",
+   "rum": 2,
+   "kvm": 63,
+   "bilder": [
+    "https://media.fastighetsbyran.se/50851597.png?Bredd=500"
+   ],
+   "lat": 59.31732,
+   "lon": 18.17363,
    "kommande": true,
    "maklare": "Fastighetsbyrån"
   }
@@ -710,7 +731,7 @@
  },
  "3047222": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3047222",
@@ -770,6 +791,26 @@
    "maklare": "Fastighetsbyrån"
   }
  },
+ "3094822": {
+  "forst": "2026-12-16T08:15:14.118Z",
+  "senast": "2026-12-16T08:15:14.118Z",
+  "falt": {
+   "kalla": "fastighetsbyran",
+   "kod": "3094822",
+   "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan/stockholms-stad/objekt/?objektID=3094822",
+   "adress": "Sätragårdsvägen 4D",
+   "omrade": "Sätra",
+   "rum": 2,
+   "kvm": 50,
+   "bilder": [
+    "https://media.fastighetsbyran.se/43480743.jpg?Bredd=500"
+   ],
+   "lat": 59.28797,
+   "lon": 17.90777,
+   "kommande": true,
+   "maklare": "Fastighetsbyrån"
+  }
+ },
  "3104785": {
   "forst": "2026-12-12T08:30:13.306Z",
   "senast": "2026-12-15T07:30:10.544Z",
@@ -807,6 +848,26 @@
    ],
    "lat": 59.22747,
    "lon": 17.97438,
+   "kommande": true,
+   "maklare": "Fastighetsbyrån"
+  }
+ },
+ "3145029": {
+  "forst": "2026-12-16T08:15:14.118Z",
+  "senast": "2026-12-16T08:15:14.118Z",
+  "falt": {
+   "kalla": "fastighetsbyran",
+   "kod": "3145029",
+   "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan/stockholms-stad/objekt/?objektID=3145029",
+   "adress": "Östersundsgatan 7",
+   "omrade": "Vällingby Parkstad / Råcksta",
+   "rum": 2,
+   "kvm": 64,
+   "bilder": [
+    "https://media.fastighetsbyran.se/43876579.jpg?Bredd=500"
+   ],
+   "lat": 59.3547,
+   "lon": 17.88402,
    "kommande": true,
    "maklare": "Fastighetsbyrån"
   }
@@ -875,7 +936,7 @@
  },
  "3174755": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3174755",
@@ -936,7 +997,7 @@
  },
  "3198916": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3198916",
@@ -956,7 +1017,7 @@
  },
  "3200706": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3200706",
@@ -1017,7 +1078,7 @@
  },
  "3230651": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3230651",
@@ -1078,7 +1139,7 @@
  },
  "3241973": {
   "forst": "2026-12-14T07:30:06.765Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3241973",
@@ -1200,7 +1261,7 @@
  },
  "3278056": {
   "forst": "2026-12-15T07:30:10.544Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3278056",
@@ -1300,6 +1361,27 @@
    "maklare": "Fastighetsbyrån"
   }
  },
+ "3296754": {
+  "forst": "2026-12-16T08:15:14.118Z",
+  "senast": "2026-12-16T08:15:14.118Z",
+  "falt": {
+   "kalla": "fastighetsbyran",
+   "kod": "3296754",
+   "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan/stockholms-stad/objekt/?objektID=3296754",
+   "adress": "Enevägen 34",
+   "omrade": "Spånga - Flysta",
+   "rum": 2,
+   "kvm": 53,
+   "utrop": 1795000,
+   "bilder": [
+    "https://media.fastighetsbyran.se/46397629.jpg?Bredd=500"
+   ],
+   "lat": 59.36633,
+   "lon": 17.90154,
+   "kommande": true,
+   "maklare": "Fastighetsbyrån"
+  }
+ },
  "3297871": {
   "forst": "2026-12-02T07:45:20.820Z",
   "senast": "2026-12-02T07:45:20.820Z",
@@ -1323,7 +1405,7 @@
  },
  "3299189": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3299189",
@@ -1343,7 +1425,7 @@
  },
  "3309718": {
   "forst": "2026-12-15T07:30:10.544Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3309718",
@@ -1464,7 +1546,7 @@
  },
  "3370991": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3370991",
@@ -1485,7 +1567,7 @@
  },
  "3377688": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3377688",
@@ -1506,7 +1588,7 @@
  },
  "3383594": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3383594",
@@ -1567,7 +1649,7 @@
  },
  "3391735": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3391735",
@@ -1669,7 +1751,7 @@
  },
  "3399100": {
   "forst": "2026-12-14T07:30:06.765Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3399100",
@@ -1710,7 +1792,7 @@
  },
  "3406945": {
   "forst": "2026-12-15T07:30:10.544Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3406945",
@@ -1725,6 +1807,27 @@
    ],
    "lat": 59.37135,
    "lon": 17.84486,
+   "kommande": true,
+   "maklare": "Fastighetsbyrån"
+  }
+ },
+ "3407465": {
+  "forst": "2026-12-16T08:15:14.118Z",
+  "senast": "2026-12-16T08:15:14.118Z",
+  "falt": {
+   "kalla": "fastighetsbyran",
+   "kod": "3407465",
+   "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan/sigtuna-kommun/objekt/?objektID=3407465",
+   "adress": "Bagarstugans väg 34",
+   "omrade": "Steninge Slottsby",
+   "rum": 5,
+   "kvm": 108,
+   "utrop": 3600000,
+   "bilder": [
+    "https://media.fastighetsbyran.se/49882965.jpg?Bredd=500"
+   ],
+   "lat": 59.61106,
+   "lon": 17.79848,
    "kommande": true,
    "maklare": "Fastighetsbyrån"
   }
@@ -1790,6 +1893,27 @@
    "maklare": "Fastighetsbyrån"
   }
  },
+ "3442773": {
+  "forst": "2026-12-16T08:15:14.118Z",
+  "senast": "2026-12-16T08:15:14.118Z",
+  "falt": {
+   "kalla": "fastighetsbyran",
+   "kod": "3442773",
+   "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan/stockholms-stad/objekt/?objektID=3442773",
+   "adress": "17",
+   "omrade": "Spånga - Tensta Stadingeplan",
+   "rum": 3,
+   "kvm": 72,
+   "utrop": 1795000,
+   "bilder": [
+    "https://media.fastighetsbyran.se/51241593.jpg?Bredd=500"
+   ],
+   "lat": 59.39867,
+   "lon": 17.82272,
+   "kommande": true,
+   "maklare": "Fastighetsbyrån"
+  }
+ },
  "3444656": {
   "forst": "2026-11-28T16:46:51.649Z",
   "senast": "2026-12-02T07:45:20.820Z",
@@ -1850,6 +1974,26 @@
    "maklare": "Fastighetsbyrån"
   }
  },
+ "3447776": {
+  "forst": "2026-12-16T08:15:14.118Z",
+  "senast": "2026-12-16T08:15:14.118Z",
+  "falt": {
+   "kalla": "fastighetsbyran",
+   "kod": "3447776",
+   "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan/sundbybergs-stad/objekt/?objektID=3447776",
+   "adress": "Lötsjövägen 27",
+   "omrade": "Hallonbergen",
+   "rum": 3,
+   "kvm": 82.1,
+   "bilder": [
+    "https://media.fastighetsbyran.se/51226334.jpg?Bredd=500"
+   ],
+   "lat": 59.37582,
+   "lon": 17.96799,
+   "kommande": true,
+   "maklare": "Fastighetsbyrån"
+  }
+ },
  "3448993": {
   "forst": "2026-11-28T16:46:51.649Z",
   "senast": "2026-11-29T08:45:19.553Z",
@@ -1890,9 +2034,30 @@
    "maklare": "Fastighetsbyrån"
   }
  },
+ "3451460": {
+  "forst": "2026-12-16T08:15:14.118Z",
+  "senast": "2026-12-16T08:15:14.118Z",
+  "falt": {
+   "kalla": "fastighetsbyran",
+   "kod": "3451460",
+   "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan/sodertalje-kommun/objekt/?objektID=3451460",
+   "adress": "Övre Villagatan 28A",
+   "omrade": "Centrala Södertälje",
+   "rum": 3,
+   "kvm": 76,
+   "utrop": 1750000,
+   "bilder": [
+    "https://media.fastighetsbyran.se/51258394.jpg?Bredd=500"
+   ],
+   "lat": 59.19837,
+   "lon": 17.61823,
+   "kommande": true,
+   "maklare": "Fastighetsbyrån"
+  }
+ },
  "3460729": {
   "forst": "2026-12-15T07:30:10.544Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3460729",
@@ -1933,7 +2098,7 @@
  },
  "3461600": {
   "forst": "2026-12-13T08:15:12.170Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3461600",
@@ -2156,7 +2321,7 @@
  },
  "3485442": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3485442",
@@ -2238,7 +2403,7 @@
  },
  "3494213": {
   "forst": "2026-12-15T07:30:10.544Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3494213",
@@ -2252,6 +2417,26 @@
    ],
    "lat": 59.60724,
    "lon": 17.80266,
+   "kommande": true,
+   "maklare": "Fastighetsbyrån"
+  }
+ },
+ "3494324": {
+  "forst": "2026-12-16T08:15:14.118Z",
+  "senast": "2026-12-16T08:15:14.118Z",
+  "falt": {
+   "kalla": "fastighetsbyran",
+   "kod": "3494324",
+   "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan/stockholms-stad/objekt/?objektID=3494324",
+   "adress": "Harplingegränd 16",
+   "omrade": "Älvsjö / Östbergahöjden",
+   "rum": 4,
+   "kvm": 95,
+   "bilder": [
+    "https://media.fastighetsbyran.se/51298455.png?Bredd=500"
+   ],
+   "lat": 59.28818,
+   "lon": 18.03527,
    "kommande": true,
    "maklare": "Fastighetsbyrån"
   }
@@ -2339,6 +2524,66 @@
    "maklare": "Fastighetsbyrån"
   }
  },
+ "3525343": {
+  "forst": "2026-12-16T08:15:14.118Z",
+  "senast": "2026-12-16T08:15:14.118Z",
+  "falt": {
+   "kalla": "fastighetsbyran",
+   "kod": "3525343",
+   "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan/stockholms-stad/objekt/?objektID=3525343",
+   "adress": "Ekholmsvägen 226",
+   "omrade": "Skärholmen",
+   "rum": 3,
+   "kvm": 81,
+   "bilder": [
+    "https://media.fastighetsbyran.se/50333867.jpg?Bredd=500"
+   ],
+   "lat": 59.28091,
+   "lon": 17.90634,
+   "kommande": true,
+   "maklare": "Fastighetsbyrån"
+  }
+ },
+ "3527055": {
+  "forst": "2026-12-16T08:15:14.118Z",
+  "senast": "2026-12-16T08:15:14.118Z",
+  "falt": {
+   "kalla": "fastighetsbyran",
+   "kod": "3527055",
+   "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan/stockholms-stad/objekt/?objektID=3527055",
+   "adress": "Sibbarpsgränd 39",
+   "omrade": "Älvsjö / Östbergahöjden",
+   "rum": 3,
+   "kvm": 83,
+   "bilder": [
+    "https://media.fastighetsbyran.se/50187128.jpg?Bredd=500"
+   ],
+   "lat": 59.28984,
+   "lon": 18.03631,
+   "kommande": true,
+   "maklare": "Fastighetsbyrån"
+  }
+ },
+ "3528610": {
+  "forst": "2026-12-16T08:15:14.118Z",
+  "senast": "2026-12-16T08:15:14.118Z",
+  "falt": {
+   "kalla": "fastighetsbyran",
+   "kod": "3528610",
+   "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan/sollentuna-kommun/objekt/?objektID=3528610",
+   "adress": "Silverdalsstråket 13",
+   "omrade": "Silverdal",
+   "rum": 3,
+   "kvm": 75,
+   "bilder": [
+    "https://media.fastighetsbyran.se/51249470.jpg?Bredd=500"
+   ],
+   "lat": 59.40473,
+   "lon": 17.97766,
+   "kommande": true,
+   "maklare": "Fastighetsbyrån"
+  }
+ },
  "3530074": {
   "forst": "2026-11-28T16:46:51.649Z",
   "senast": "2026-12-02T07:45:20.820Z",
@@ -2381,7 +2626,7 @@
  },
  "3530793": {
   "forst": "2026-12-15T07:30:10.544Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3530793",
@@ -2422,7 +2667,7 @@
  },
  "3556336": {
   "forst": "2026-12-15T07:30:10.544Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3556336",
@@ -2503,7 +2748,7 @@
  },
  "3578863": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3578863",
@@ -2560,6 +2805,26 @@
    ],
    "lat": 59.76144,
    "lon": 18.71802,
+   "kommande": true,
+   "maklare": "Fastighetsbyrån"
+  }
+ },
+ "3582246": {
+  "forst": "2026-12-16T08:15:14.118Z",
+  "senast": "2026-12-16T08:15:14.118Z",
+  "falt": {
+   "kalla": "fastighetsbyran",
+   "kod": "3582246",
+   "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan/stockholms-stad/objekt/?objektID=3582246",
+   "adress": "Årevägen 19",
+   "omrade": "Vällingby Centrum",
+   "rum": 3,
+   "kvm": 69,
+   "bilder": [
+    "https://media.fastighetsbyran.se/50568495.jpg?Bredd=500"
+   ],
+   "lat": 59.36084,
+   "lon": 17.8738,
    "kommande": true,
    "maklare": "Fastighetsbyrån"
   }
@@ -2647,7 +2912,7 @@
  },
  "3584578": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3584578",
@@ -2810,7 +3075,7 @@
  },
  "3589474": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3589474",
@@ -2950,7 +3215,7 @@
  },
  "3595962": {
   "forst": "2026-12-14T07:30:06.765Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3595962",
@@ -2971,7 +3236,7 @@
  },
  "3596145": {
   "forst": "2026-12-15T07:30:10.544Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3596145",
@@ -3010,6 +3275,27 @@
    "maklare": "Fastighetsbyrån"
   }
  },
+ "3596298": {
+  "forst": "2026-12-16T08:15:14.118Z",
+  "senast": "2026-12-16T08:15:14.118Z",
+  "falt": {
+   "kalla": "fastighetsbyran",
+   "kod": "3596298",
+   "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan/sollentuna-kommun/objekt/?objektID=3596298",
+   "adress": "Ribbings väg 6B",
+   "omrade": "Edsberg",
+   "rum": 3,
+   "kvm": 70,
+   "utrop": 1795000,
+   "bilder": [
+    "https://media.fastighetsbyran.se/50886803.jpg?Bredd=500"
+   ],
+   "lat": 59.44493,
+   "lon": 17.96994,
+   "kommande": true,
+   "maklare": "Fastighetsbyrån"
+  }
+ },
  "3596319": {
   "forst": "2026-11-28T16:46:51.649Z",
   "senast": "2026-11-29T08:45:19.553Z",
@@ -3032,7 +3318,7 @@
  },
  "3597338": {
   "forst": "2026-12-13T08:15:12.170Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3597338",
@@ -3072,7 +3358,7 @@
  },
  "3598126": {
   "forst": "2026-12-15T07:30:10.544Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3598126",
@@ -3111,9 +3397,29 @@
    "maklare": "Fastighetsbyrån"
   }
  },
+ "3598463": {
+  "forst": "2026-12-16T08:15:14.118Z",
+  "senast": "2026-12-16T08:15:14.118Z",
+  "falt": {
+   "kalla": "fastighetsbyran",
+   "kod": "3598463",
+   "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan/stockholms-stad/objekt/?objektID=3598463",
+   "adress": "Skogängsvägen 31D",
+   "omrade": "Spånga - Bromsten",
+   "rum": 2,
+   "kvm": 51,
+   "bilder": [
+    "https://media.fastighetsbyran.se/50979070.webp?Bredd=500"
+   ],
+   "lat": 59.37998,
+   "lon": 17.90831,
+   "kommande": true,
+   "maklare": "Fastighetsbyrån"
+  }
+ },
  "3598587": {
   "forst": "2026-12-14T07:30:06.765Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3598587",
@@ -3127,6 +3433,26 @@
    ],
    "lat": 59.37754,
    "lon": 17.90651,
+   "kommande": true,
+   "maklare": "Fastighetsbyrån"
+  }
+ },
+ "3598643": {
+  "forst": "2026-12-16T08:15:14.118Z",
+  "senast": "2026-12-16T08:15:14.118Z",
+  "falt": {
+   "kalla": "fastighetsbyran",
+   "kod": "3598643",
+   "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan/sundbybergs-stad/objekt/?objektID=3598643",
+   "adress": "Lötsjövägen 83",
+   "omrade": "Hallonbergen",
+   "rum": 4,
+   "kvm": 95.3,
+   "bilder": [
+    "https://media.fastighetsbyran.se/51282028.jpg?Bredd=500"
+   ],
+   "lat": 59.37428,
+   "lon": 17.96753,
    "kommande": true,
    "maklare": "Fastighetsbyrån"
   }
@@ -3193,7 +3519,7 @@
  },
  "3599840": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3599840",
@@ -3233,7 +3559,7 @@
  },
  "3600021": {
   "forst": "2026-12-13T08:15:12.170Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3600021",
@@ -3293,7 +3619,7 @@
  },
  "3600607": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3600607",
@@ -3516,7 +3842,7 @@
  },
  "3604508": {
   "forst": "2026-12-15T07:30:10.544Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3604508",
@@ -3556,7 +3882,7 @@
  },
  "3605333": {
   "forst": "2026-12-15T07:30:10.544Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3605333",
@@ -3731,6 +4057,26 @@
    ],
    "lat": 59.30787,
    "lon": 18.17561,
+   "kommande": true,
+   "maklare": "Fastighetsbyrån"
+  }
+ },
+ "3606545": {
+  "forst": "2026-12-16T08:15:14.118Z",
+  "senast": "2026-12-16T08:15:14.118Z",
+  "falt": {
+   "kalla": "fastighetsbyran",
+   "kod": "3606545",
+   "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan/danderyds-kommun/objekt/?objektID=3606545",
+   "adress": "Kevingeringen 65",
+   "omrade": "Kevinge",
+   "rum": 2,
+   "kvm": 60.8,
+   "bilder": [
+    "https://media.fastighetsbyran.se/51297283.jpg?Bredd=500"
+   ],
+   "lat": 59.39748,
+   "lon": 18.02423,
    "kommande": true,
    "maklare": "Fastighetsbyrån"
   }
@@ -4040,7 +4386,7 @@
  },
  "3609217": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3609217",
@@ -4080,7 +4426,7 @@
  },
  "3610013": {
   "forst": "2026-12-15T07:30:10.544Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3610013",
@@ -4140,7 +4486,7 @@
  },
  "3610431": {
   "forst": "2026-12-15T07:30:10.544Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3610431",
@@ -4302,7 +4648,7 @@
  },
  "3611916": {
   "forst": "2026-12-15T07:30:10.544Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3611916",
@@ -4322,7 +4668,7 @@
  },
  "3611958": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3611958",
@@ -4646,9 +4992,30 @@
    "maklare": "Fastighetsbyrån"
   }
  },
+ "3613723": {
+  "forst": "2026-12-16T08:15:14.118Z",
+  "senast": "2026-12-16T08:15:14.118Z",
+  "falt": {
+   "kalla": "fastighetsbyran",
+   "kod": "3613723",
+   "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan/stockholms-stad/objekt/?objektID=3613723",
+   "adress": "Sibeliusgången 48, 9 tr",
+   "omrade": "Akalla",
+   "rum": 4,
+   "kvm": 93.2,
+   "utrop": 1995000,
+   "bilder": [
+    "https://media.fastighetsbyran.se/51282206.jpg?Bredd=500"
+   ],
+   "lat": 59.41652,
+   "lon": 17.90948,
+   "kommande": true,
+   "maklare": "Fastighetsbyrån"
+  }
+ },
  "3613868": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3613868",
@@ -4769,7 +5136,7 @@
  },
  "3615016": {
   "forst": "2026-12-13T08:15:12.170Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3615016",
@@ -4968,9 +5335,29 @@
    "maklare": "Fastighetsbyrån"
   }
  },
+ "3619208": {
+  "forst": "2026-12-16T08:15:14.118Z",
+  "senast": "2026-12-16T08:15:14.118Z",
+  "falt": {
+   "kalla": "fastighetsbyran",
+   "kod": "3619208",
+   "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan/stockholms-stad/objekt/?objektID=3619208",
+   "adress": "Eldsbergagränd 7",
+   "omrade": "Östberga",
+   "rum": 2,
+   "kvm": 57,
+   "bilder": [
+    "https://media.fastighetsbyran.se/51306655.webp?Bredd=500"
+   ],
+   "lat": 59.2873,
+   "lon": 18.03327,
+   "kommande": true,
+   "maklare": "Fastighetsbyrån"
+  }
+ },
  "3619663": {
   "forst": "2026-12-15T07:30:10.544Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3619663",
@@ -4990,7 +5377,7 @@
  },
  "3619746": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3619746",
@@ -5010,7 +5397,7 @@
  },
  "3620107": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3620107",
@@ -5071,7 +5458,7 @@
  },
  "3622363": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3622363",
@@ -5091,7 +5478,7 @@
  },
  "3622432": {
   "forst": "2026-12-12T08:30:13.306Z",
-  "senast": "2026-12-15T07:30:10.544Z",
+  "senast": "2026-12-16T08:15:14.118Z",
   "falt": {
    "kalla": "fastighetsbyran",
    "kod": "3622432",
@@ -5105,6 +5492,26 @@
    ],
    "lat": 59.34266,
    "lon": 18.03065,
+   "kommande": true,
+   "maklare": "Fastighetsbyrån"
+  }
+ },
+ "3623751": {
+  "forst": "2026-12-16T08:15:14.118Z",
+  "senast": "2026-12-16T08:15:14.118Z",
+  "falt": {
+   "kalla": "fastighetsbyran",
+   "kod": "3623751",
+   "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan/stockholms-stad/objekt/?objektID=3623751",
+   "adress": "Ninni Kronbergs gata 28",
+   "omrade": "Vasastan - Hagastaden",
+   "rum": 2,
+   "kvm": 47,
+   "bilder": [
+    "https://media.fastighetsbyran.se/51306918.png?Bredd=500"
+   ],
+   "lat": 59.34898,
+   "lon": 18.03557,
    "kommande": true,
    "maklare": "Fastighetsbyrån"
   }
