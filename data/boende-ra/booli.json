@@ -280332,7 +280332,7 @@
  },
  "6378307": {
   "forst": "2026-12-17T07:45:05.640Z",
-  "senast": "2026-12-17T07:45:05.640Z",
+  "senast": "2026-12-17T08:15:05.764Z",
   "falt": {
    "kalla": "booli",
    "kod": "6378307",
@@ -280369,7 +280369,17 @@
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/S20556/OBJ5QDG3T62GSBNMX86B6/Booli",
    "bostadId": "3955965",
-   "detaljHamtad": "2026-12-17"
+   "detaljHamtad": "2026-12-17",
+   "maklarText": {
+    "url": "https://connect-resolve.maklare.vitec.net/Description/S20556/OBJ5QDG3T62GSBNMX86B6/Booli",
+    "beskrivning": "Är du nyfiken på nästa steg? Registrera dina uppgifter, så finns möjligheten för oss att nå dig med mer information eller svara på de funderingar du har kring bostaden.\n\nHos Notar erbjuder vi kostnadsfria värderingar för att ge en tydlig och rättvis bedömning av din bostads värde, helt utan krav eller förpliktelser.\n\nUtöver undersökningen är det bra att sätta sig in i alla praktiska och ekonomiska delar av köpet. Läs igenom objektsbeskrivning, årsredovisning och stadgar om det gäller en bostadsrätt, kontrollera driftkostnader och avgifter, och säkerställ att finansieringen är klar i god tid. Ju bättre förberedd du är, desto tryggare blir processen från budgivning till tillträde.",
+    "kallaText": "html",
+    "rubrik": "Notar - Nybohovsbacken 43, vån 6/6, Liljeholmen",
+    "avgift": 1813,
+    "langd": 687,
+    "slutUrl": "https://www.notar.se/kopa-bostad/objekt/OBJ5QDG3T62GSBNMX86B6",
+    "datum": "2026-12-17"
+   }
   }
  }
 }
