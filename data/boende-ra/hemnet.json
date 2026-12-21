@@ -822,7 +822,7 @@
  },
  "20960922": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "20960922",
@@ -1320,7 +1320,7 @@
  },
  "21277279": {
   "forst": "2026-12-03T19:45:15.198Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21277279",
@@ -1360,10 +1360,10 @@
    "brf": "BRF Vegabonusen",
    "energiklass": "B",
    "vattenMeter": 900,
-   "dagarHemnet": 10,
-   "visad": 219,
+   "dagarHemnet": 18,
+   "visad": 277,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21285098": {
@@ -1877,7 +1877,7 @@
  },
  "21326550": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21326550",
@@ -3006,7 +3006,7 @@
  },
  "21390089": {
   "forst": "2026-12-18T19:45:11.282Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21390089",
@@ -5997,7 +5997,7 @@
  },
  "21501374": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21501374",
@@ -6033,10 +6033,10 @@
    "brf": "BRF Svea Ett",
    "energiklass": "D",
    "vattenMeter": 1100,
-   "dagarHemnet": 25,
-   "visad": 119,
+   "dagarHemnet": 32,
+   "visad": 154,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21501767": {
@@ -8130,7 +8130,7 @@
  },
  "21561158": {
   "forst": "2026-12-03T19:45:15.198Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21561158",
@@ -8166,10 +8166,10 @@
    "brf": "BRF Mosshagestigen",
    "energiklass": "E",
    "vattenMeter": 650,
-   "dagarHemnet": 10,
-   "visad": 154,
+   "dagarHemnet": 18,
+   "visad": 210,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21561370": {
@@ -8307,7 +8307,7 @@
  },
  "21564476": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21564476",
@@ -8319,7 +8319,7 @@
    "lon": 17.86713,
    "rum": 2,
    "kvm": 43,
-   "vaning": "vån 3/5",
+   "vaning": "3 av 5, hiss finns",
    "avgift": 3794,
    "utrop": 2095000,
    "publicerad": "2026-12-10",
@@ -8328,9 +8328,12 @@
     "https://bilder.hemnet.se/images/itemgallery_cut/6c/40/6c40c06d70465840aaab57063f4693a4.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/27/c8/27c8f00739ece400b997118951616cc0.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/c1/32/c132425d5b1756c9ce69e55f2eadccb4.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/35/31/353149c93c80d26f07d3319459e7cb47.jpg"
+    "https://bilder.hemnet.se/images/itemgallery_cut/35/31/353149c93c80d26f07d3319459e7cb47.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/ed/f7/edf7433dcebff267dd30d057a3a42cf6.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/60/26/602682e334aa77ccff98bcc45239accb.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/3f/93/3f93af8a9bfc5612cdb507a8f1605653.jpg"
    ],
-   "beskrivning": "Välkommen till denna fina 2:a på Parkvägen 3 som erbjuder vy, rörelse och ett framtida boende som passar de flesta!\n\nDirekt vid första inträdet, efter man tagit av sig skorna, står man i hallen som i helhet sätter ribban för resten av lägenheten. Ett boende med genomgående exklusiva tillval, stora fönsterpartier härligt ljusinsläpp samt en balkong som vetter mot innergågården. Det stilrena,…",
+   "beskrivning": "Välkommen till denna fina 2:a på Parkvägen 3 som erbjuder vy, rörelse och ett framtida boende som passar de flesta!\n\nDirekt vid första inträdet, efter man tagit av sig skorna, står man i hallen som i helhet sätter ribban för resten av lägenheten. Ett boende med genomgående exklusiva tillval, stora fönsterpartier härligt ljusinsläpp samt en balkong som vetter mot innergågården. Det stilrena, praktiska och moderna köket bjuder på påkostade material, generösa arbetsytor, skåpsluckor i vit kulör och plats för matbord och stolar.\nDet sociala, trevliga och lättmöblerade vardagsrummet bjuder på fint ljusinsläpp via stora fönster samt utgång till bostadens balkong som vetter mot innergården. I badrummet finns toalett, duschvägg, kommod, kombimaskin med praktisk bänkskiva ovan och gott om förvaringsutrymmen. Ett stort sovrum med plats för dubbelsäng och garderob.\n\nTill bostaden hör även ett förråd som man når bekvämt via hissen och det ingår i avgiften.\n\nI hjärtat av Barkarbystaden bor du centralt och attraktivt med närhet till bland annat matbutiker, Ica Maxi 2 min bort med generösa öppettider, restauranger, tågstation, gym och butiker. IKEA och Stockholm Quality Outlet ligger ett stenkast från lägenheten, Kista galleria, Görvälnsbadet och Viksjö golfklubb tio minuter bort och Mall of Scandinavia, Stockholm City och Arlanda flygplats ligger 20 minuter från bostaden. Söker du efter ett boende med ett centralt läge har du hamnat rätt!\nFör den aktiva finns det också grönområden och friluftsmöjligheter i närheten.\n\nSammanfattningsvis är detta en bostad som verkligen har allt - en central och bekväm placering, vacker utsikt och en stabil förening.\n\n**Missa inte denna möjlighet** Önskas en privat visning, kontakta Karmo på telnr: 0733777733",
    "balkong": true,
    "hiss": true,
    "budgivning": false,
@@ -8341,10 +8344,10 @@
    "brf": "BRF Lyfta",
    "energiklass": "C",
    "vattenMeter": 1400,
-   "dagarHemnet": 23,
-   "visad": 128,
+   "dagarHemnet": 11,
+   "visad": 141,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-03"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21564605": {
@@ -8866,7 +8869,7 @@
  },
  "21578180": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-15T08:00:12.323Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21578180",
@@ -8878,21 +8881,18 @@
    "lon": 17.8922277167,
    "rum": 2,
    "kvm": 52,
-   "vaning": "3 av 8, hiss finns",
+   "vaning": "vån 3/8",
    "avgift": 4437,
    "utrop": 1995000,
-   "publicerad": "2026-11-20",
+   "publicerad": "2026-12-21",
    "bilder": [
     "https://bilder.hemnet.se/images/itemgallery_cut/fe/7d/fe7d714d49a263c41a3bd6c6e6c2bd60.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/9e/82/9e827df84c01981f4920c33b1d8218a0.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/f2/88/f288347c070ffb393a7d11d5017c2f3f.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/20/92/2092bb0ee102cb66377ac4bb6cb58037.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/1c/9e/1c9e9e4f77958ba2032f63acfca21691.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/ad/4a/ad4a0c68cc8875907b10f95e27edddea.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/22/f2/22f2343639df292796293a5bdf47a724.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/9d/63/9d6393f11d51e17523d3a4c639856268.jpg"
+    "https://bilder.hemnet.se/images/itemgallery_cut/1c/9e/1c9e9e4f77958ba2032f63acfca21691.jpg"
    ],
-   "beskrivning": "Nu har ni en ypperlig möjlighet att lägga vantarna på denna yteffektiva bostad!  Varmt välkommen på visning eller kontakta ansvarig mäklare för att boka en privatvisning! Optimal planlösning, härlig balkong, bra läge i huset och gott om förvaring. Här nyttjas varenda kvadratmeter optimalt. Kvarteret Väsby terass ligger väldigt centralt runt hörnet från både pendeltågsstationen, restauranger och Runby centrum/torg. I föreningen finns gym för de boende på markplan, gemensam gård med grill, rymlig hiss, parkeringsgarage och parkeringsplatser finns att hyra.",
+   "beskrivning": "Nu har ni en ypperlig möjlighet att lägga vantarna på denna yteffektiva bostad!  Varmt välkommen på visning eller kontakta ansvarig mäklare för att boka en privatvisning! Optimal planlösning, härlig balkong, bra läge i huset och gott om förvaring. Här nyttjas varenda kvadratmeter optimalt. Kvarteret Väsby terass ligger väldigt centralt runt hörnet från både pendeltågsstationen, restauranger och…",
    "balkong": true,
    "hiss": true,
    "budgivning": false,
@@ -8906,7 +8906,10 @@
    "dagarHemnet": 25,
    "visad": 100,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-15"
+   "detaljHamtad": "2026-12-15",
+   "visningar": [
+    "2027-01-10T11:00:00.000Z"
+   ]
   }
  },
  "21579923": {
@@ -9075,7 +9078,7 @@
  },
  "21583826": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21583826",
@@ -9111,10 +9114,10 @@
    "brf": "BRF Gripen i Barkarby",
    "energiklass": "D",
    "vattenMeter": 1200,
-   "dagarHemnet": 25,
-   "visad": 137,
+   "dagarHemnet": 32,
+   "visad": 164,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21584182": {
@@ -9592,7 +9595,7 @@
  },
  "21592890": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21592890",
@@ -10561,7 +10564,7 @@
  },
  "21615711": {
   "forst": "2026-11-28T19:45:04.721Z",
-  "senast": "2026-12-17T19:45:11.139Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21615711",
@@ -10573,25 +10576,22 @@
    "lon": 17.8278275,
    "rum": 2,
    "kvm": 68.5,
-   "vaning": "1 av 3, hiss finns",
+   "vaning": "vån 1/3",
    "avgift": 6218,
-   "utrop": 1495000,
-   "publicerad": "2026-11-07",
+   "utrop": 1450000,
+   "publicerad": "2026-12-21",
    "visningar": [
-    "2027-01-02T23:00:00.000Z",
-    "2027-01-09T23:00:00.000Z"
+    "2027-01-03T11:00:00.000Z",
+    "2027-01-10T11:00:00.000Z"
    ],
    "bilder": [
     "https://bilder.hemnet.se/images/itemgallery_cut/ca/ea/caeac993d0289f11326d8293cd7e78dd.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/1a/98/1a98cd9167ec253cd883d22504dcc93c.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/87/48/8748a1c62a56230bb59c4bbc5143b5b8.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/cb/b6/cbb661aafb0d1dc02bc284df9d85727f.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/7d/ae/7dae07b008c9f266eac191850e2d6e6b.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/79/fe/79fee044ec09ba05fe306861cb463aad.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/a8/20/a820ce160250c0a772dfacacc30659ef.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/fb/da/fbdab657832fc4a50f753736cc5d8d93.jpg"
+    "https://bilder.hemnet.se/images/itemgallery_cut/7d/ae/7dae07b008c9f266eac191850e2d6e6b.jpg"
    ],
-   "beskrivning": "\r\nEndast bokade visningar – kontakta ansvarig mäklare för att boka tid!\r\n\r\nHär bor du bekvämt i markplan med en stor, hemtrevlig uteplats som enkelt blir en förlängning av bostaden. Från köket når du direkt ut till denna inbjudande yta – perfekt för grillkvällar, fika i solen eller avkopplande stunder med familj och vänner.\r\n\r\nLägenheten erbjuder en öppen och social planlösning med gott om plats för både soffgrupp och matbord. De stora fönstren släpper in generöst med ljus och skapar en luftig och ljus atmosfär. Genomgående parkettgolv och vitmålade väggar ger en stilren och neutral bas som passar alla inredningsstilar.\r\n\r\nKöket är modernt och funktionellt, utrustat med bra arbetsytor och goda förvaringsmöjligheter – ett kök som både inspirerar till vardagsmatlagning och bjuder in till socialt umgänge. Från köket kliver du ut till uteplatsen som blir en naturlig samlingspunkt under årets varmare månader.\r\n\r\nBadrummet är helkaklat och fullt utrustat med dusch, dubbla handfat, tvättmöjligheter och praktisk förvaring. Lägenheten rymmer även en generös klädkammare, som ger gott om extra förvaringsutrymme – en smart detalj som höjer vardagskomforten.\r\n\r\nDu bor i en stabil och välskött HSB-förening med fina faciliteter såsom pool, gym, övernattningslägenhet och mer – ett boende med det lilla extra!\r\n\r\nFör mer information, kontakta ansvarig mäklare Fadi Haddad!",
+   "beskrivning": "\r\nEndast bokade visningar – kontakta ansvarig mäklare för att boka tid!\r\n\r\nHär bor du bekvämt i markplan med en stor, hemtrevlig uteplats som enkelt blir en förlängning av bostaden. Från köket når du direkt ut till denna inbjudande yta – perfekt för grillkvällar, fika i solen eller avkopplande stunder med familj och vänner.\r\n\r\nLägenheten erbjuder en öppen och social planlösning med gott om plats…",
    "uteplats": true,
    "hiss": true,
    "budgivning": false,
@@ -11325,7 +11325,7 @@
  },
  "21627291": {
   "forst": "2026-12-03T19:45:15.198Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21627291",
@@ -11363,16 +11363,16 @@
    "brf": "BRF The Brick Terra",
    "energiklass": "E",
    "vattenMeter": 1300,
-   "dagarHemnet": 10,
-   "visad": 980,
+   "dagarHemnet": 18,
+   "visad": 1378,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13",
+   "detaljHamtad": "2026-12-21",
    "byggar": 2019
   }
  },
  "21627919": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21627919",
@@ -11389,7 +11389,7 @@
    "utrop": 2695000,
    "publicerad": "2026-11-22",
    "visningar": [
-    "2026-12-12T23:00:00.000Z"
+    "2026-12-21T23:00:00.000Z"
    ],
    "bilder": [
     "https://bilder.hemnet.se/images/itemgallery_cut/c8/10/c810ae099401271c9c466136769fe483.jpg",
@@ -11411,10 +11411,10 @@
    "brf": "BRF Ursvikshöjden",
    "energiklass": "D",
    "vattenMeter": 1500,
-   "dagarHemnet": 21,
-   "visad": 152,
+   "dagarHemnet": 29,
+   "visad": 161,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21629103": {
@@ -11533,7 +11533,7 @@
  },
  "21631542": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21631542",
@@ -11920,7 +11920,7 @@
  },
  "21634798": {
   "forst": "2026-12-03T19:45:15.198Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21634798",
@@ -11957,10 +11957,10 @@
    "brf": "BRF Fågelholken",
    "energiklass": "D",
    "vattenMeter": 450,
-   "dagarHemnet": 10,
-   "visad": 92,
+   "dagarHemnet": 18,
+   "visad": 141,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21634854": {
@@ -12152,7 +12152,7 @@
  },
  "21637707": {
   "forst": "2026-12-03T19:45:15.198Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21637707",
@@ -12189,10 +12189,10 @@
    "brf": "BRF Flossamattan 27",
    "energiklass": "G",
    "vattenMeter": 1000,
-   "dagarHemnet": 10,
-   "visad": 127,
+   "dagarHemnet": 18,
+   "visad": 179,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21637757": {
@@ -12230,7 +12230,7 @@
  },
  "21637805": {
   "forst": "2026-12-03T19:45:15.198Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21637805",
@@ -12267,10 +12267,10 @@
    "brf": "BRF Orion i Hägerneholm",
    "energiklass": "D",
    "vattenMeter": 650,
-   "dagarHemnet": 10,
-   "visad": 202,
+   "dagarHemnet": 18,
+   "visad": 270,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21638140": {
@@ -12670,7 +12670,7 @@
  },
  "21643835": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21643835",
@@ -12689,7 +12689,10 @@
     "https://bilder.hemnet.se/images/itemgallery_cut/b0/21/b021f25594eb10ded0b7973283281d47.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/54/3f/543faa59ac167217bcbf5b323cbe9aed.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/df/7f/df7ffab987ef6cc02c838a22a89aacc2.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/ca/52/ca52d4f39d399e7ce5678dd942fbff0d.jpg"
+    "https://bilder.hemnet.se/images/itemgallery_cut/ca/52/ca52d4f39d399e7ce5678dd942fbff0d.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/c1/34/c134b291169442f863e54eed483d0eee.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/2f/cf/2fcf82c4aba668fed981a3853f98c63f.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/d1/c0/d1c032d6deda08e013de06f00c92e2d0.jpg"
    ],
    "beskrivning": "Välkommen till ett charmigt boende i två plan invid hamnen och anrika Grand Hotel! Ljusa, öppna sällskapsytor, stort kök, två sovrum, tvättstuga och badrum. Attraktivt läge i hjärtat av Saltsjöbaden  på levande gata med närhet till förskola och skola, Saltsjöbanan, restauranger, gym, med mera.",
    "budgivning": false,
@@ -12698,10 +12701,10 @@
    "brf": "BRF Rösunda 26:8",
    "energiklass": "F",
    "vattenMeter": 200,
-   "dagarHemnet": 27,
-   "visad": 339,
+   "dagarHemnet": 10,
+   "visad": 211,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-07"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21644217": {
@@ -12968,7 +12971,7 @@
  },
  "21647095": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21647095",
@@ -12988,7 +12991,10 @@
     "https://bilder.hemnet.se/images/itemgallery_cut/8c/3a/8c3af75b76822bfc946cf4071750b8a6.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/a1/7b/a17bf387fe424947c544d4c375d78162.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/9d/0a/9d0afa9adfc49ff377e111e934d28d29.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/92/79/9279f278647892c8c8d7fb7de944e71c.jpg"
+    "https://bilder.hemnet.se/images/itemgallery_cut/92/79/9279f278647892c8c8d7fb7de944e71c.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/e1/1e/e11e59c3f38a3a5a997062096e91f5f6.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/e2/3c/e23c596ef077d9fe63905d282d01ea29.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/b8/c8/b8c86754623b0a5d792f2729aa4c32d5.jpg"
    ],
    "beskrivning": "Kontakta ansvarig mäklare för privatvisning.\r\n\r\nI en stabil förening med historia har en nyproducerad lägenhet vuxit fram – där modern funktion möter tidlös form. Lägenheten har renoverats med stor omsorg, där Unges Byggservice stått för både gestaltning och utförande. Resultatet är en genomtänkt helhet med välvalda material, lugna kulörer och integrerad förvaring som sömlöst smälter in i rummen.…",
    "uteplats": true,
@@ -13001,10 +13007,10 @@
    "brf": "BRF Ibsengatan 62",
    "energiklass": "F",
    "vattenMeter": 250,
-   "dagarHemnet": 22,
-   "visad": 299,
+   "dagarHemnet": 11,
+   "visad": 296,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-02"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21648195": {
@@ -13753,7 +13759,7 @@
  },
  "21654558": {
   "forst": "2026-11-28T19:45:04.721Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21654558",
@@ -13765,7 +13771,7 @@
    "lon": 17.980581,
    "rum": 3,
    "kvm": 71.5,
-   "vaning": "vån 2",
+   "vaning": "2, hiss finns",
    "avgift": 3774,
    "utrop": 3650000,
    "publicerad": "2026-12-11",
@@ -13774,9 +13780,12 @@
     "https://bilder.hemnet.se/images/itemgallery_cut/b1/c2/b1c2c50d4f57cbc7ff9e49b29418e0b0.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/6c/24/6c242a1376248a9bc47e6117fd1948fe.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/72/54/7254fde80c8a401f284c6864eec69366.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/5d/6b/5d6bb63fcdf4903bbe21e3ea4dbe42a0.jpg"
+    "https://bilder.hemnet.se/images/itemgallery_cut/5d/6b/5d6bb63fcdf4903bbe21e3ea4dbe42a0.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/3d/39/3d398ba49887a9af92a211b8df4c4075.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/4f/5d/4f5d32ab8c6bd926d3df1846f77afe9d.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/44/80/44808e5e57c9b947caeaebc6785cd12c.jpg"
    ],
-   "beskrivning": "Välkommen till denna ljusa och välplanerade trea i populära Silverdal, Sollentuna!\n\nDenna trivsamma bostad om 71,5 kvm bjuder på en stor och solig balkong, sociala ytor och en öppen planlösning mellan kök och vardagsrum – perfekt för både vardag och umgänge.\n\nBostaden erbjuder ett stilrent kök med vita köksluckor, vitvaror och gott om arbetsyta. Vardagsrummet är rymligt och inbjudande med plats…",
+   "beskrivning": "Välkommen till denna ljusa och välplanerade trea i populära Silverdal, Sollentuna!\n\nDenna trivsamma bostad om 71,5 kvm bjuder på en stor och solig balkong, sociala ytor och en öppen planlösning mellan kök och vardagsrum – perfekt för både vardag och umgänge.\n\nBostaden erbjuder ett stilrent kök med vita köksluckor, vitvaror och gott om arbetsyta. Vardagsrummet är rymligt och inbjudande med plats för både soffgrupp och matbord.\n\nDet större sovrummet är harmoniskt inrett med plats för dubbelsäng och förvaring, och härifrån nås bostadens härliga balkong. Det andra sovrummet har ett fönster som släpper in gott om ljus samt en egen rymlig klädkammare som även kan användas som kontor eller extra förvaringsyta.\n\nBadrummet är helkaklat och modernt, utrustat med dusch, toalett, tvättmaskin och torktumlare. Hallen är välkomnande med gott om förvaring, och till lägenheten hör även ett förråd.\n\nStor och stabil förening med mycket god ekonomi (endast 6 411 kr /kvm i lån) och flera lokaler som genererar intäkter för föreningen. Det har dessutom installerats solceller för att ta ner kostnaderna ytterligare och skapa en mer hållbar energiförbrukning.\n\nOmrådet är lugnt och barnvänligt med närhet till både natur och service. Bostaden ligger intill Silverdals torg, där du hittar närbutik, café, restauranger, frisör och gym. Härifrån finns goda bussförbindelser till bland annat Danderyds sjukhus, Karolinska och Kista, samt direktbussar till Sergels torg på vardagar. Helenelund station ligger inom bekvämt avstånd och erbjuder pendeltåg samt ytterligare service i Helenelund centrum.\n\nI Silverdal finns flera uppskattade förskolor och skolor, och området bjuder på ett rikt friluftsliv med gång- och cykelvägar, badplatser vid Edsviken, motionsspår och grönområden. En promenad längs vattnet tar dig till Ulriksdals slott och dess populära trädgårdscafé – en perfekt utflykt för hela familjen.\n\nEn trivsam, modern och välbelägen bostad för dig som vill bo naturnära men ändå ha nära till stadens puls.",
    "balkong": true,
    "hiss": true,
    "budgivning": false,
@@ -13787,10 +13796,10 @@
    "brf": "BRF Silverdals Torg",
    "energiklass": "D",
    "vattenMeter": 900,
-   "dagarHemnet": 25,
-   "visad": 519,
+   "dagarHemnet": 10,
+   "visad": 381,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-04"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21655341": {
@@ -14333,7 +14342,7 @@
  },
  "21660463": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21660463",
@@ -15364,6 +15373,51 @@
    "visad": 386,
    "upplatelse": "Bostadsrätt",
    "detaljHamtad": "2026-12-19"
+  }
+ },
+ "21669209": {
+  "forst": "2026-12-21T19:45:10.998Z",
+  "senast": "2026-12-21T19:45:10.998Z",
+  "falt": {
+   "kalla": "hemnet",
+   "kod": "21669209",
+   "url": "https://www.hemnet.se/bostad/lagenhet-2,5rum-vasjon-sollentuna-kommun-molnstigen-41c-21669209",
+   "adress": "Molnstigen 41C",
+   "omrade": "Väsjön",
+   "kommun": "Sollentuna kommun",
+   "lat": 59.458992,
+   "lon": 17.979044,
+   "rum": 2.5,
+   "kvm": 33.9,
+   "avgift": 2926,
+   "utrop": 2870000,
+   "publicerad": "2026-12-21",
+   "bilder": [
+    "https://bilder.hemnet.se/images/itemgallery_cut/49/46/4946f97b36d3f3c9cccf8cbb16cb5070.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/6f/21/6f21fa674d038068e92f66711dd4884b.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/ea/f1/eaf1a7295ac4a972e5775a8b7f5808e2.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/72/b8/72b82207c680cd1aa7a0ffdc2e8ceb34.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/ea/12/ea12d0ea1d8bd3e6fa0b148726915bf5.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/70/4d/704d5de5c0db7476f9faf36bd405dfde.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/6c/26/6c262869738ee2adb576f7c1fe415709.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/62/19/62193265654e6fa85821532a7d6a2a11.jpg"
+   ],
+   "beskrivning": "Fri uthyrning, uteplats och balkong i två våningsplan med två entréer samt två badrum. Bostaden är 66 m2 stor och har en låg månadsavgift som inkluderar värme. Bägge plan har golvvärme och badrum med dusch. Kök och vardagsrum disponeras i en öppen planlösning på övre plan med goda förvaringsmöjligheter. På nedre plan finns ett stort sovrum och två halva rum som ger utrymme för ytterligare…",
+   "balkong": true,
+   "uteplats": true,
+   "hiss": false,
+   "budgivning": false,
+   "typ": "Lägenhet",
+   "nyproduktion": false,
+   "biarea": 32.1,
+   "drift": 5640,
+   "byggar": 2023,
+   "brf": "BRF Väsjöhöjden",
+   "vattenMeter": 200,
+   "dagarHemnet": 0,
+   "visad": 28,
+   "upplatelse": "Bostadsrätt",
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21669218": {
@@ -16909,7 +16963,7 @@
  },
  "21677361": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-15T20:00:11.742Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21677361",
@@ -16921,21 +16975,18 @@
    "lon": 17.9337845,
    "rum": 4,
    "kvm": 91,
-   "vaning": "2, hiss finns ej",
+   "vaning": "vån 2",
    "avgift": 7047,
    "utrop": 2895000,
-   "publicerad": "2026-11-19",
+   "publicerad": "2026-12-21",
    "bilder": [
     "https://bilder.hemnet.se/images/itemgallery_cut/08/83/08839a814ace0bb50364834accca2470.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/c7/de/c7def96fd6c2165395f926c92fe23925.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/ff/27/ff275d60d609c62e13ddb96bbe9f348b.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/c3/d6/c3d6346731878372acfa5313525aea68.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/ee/04/ee04703004be530bef531f1109ccf39e.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/a6/1f/a61fe6b650d9ccc55347f6446cf7087b.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/48/74/48746c46dbb6c542a978c63a55a53696.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/f9/12/f9123c64f9f36e6c8318ef624e99dafe.jpg"
+    "https://bilder.hemnet.se/images/itemgallery_cut/ee/04/ee04703004be530bef531f1109ccf39e.jpg"
    ],
-   "beskrivning": "Ring för visning!\r\n\r\nVälkommen till ett hem utöver det vanliga! Denna charmiga och ljusa etagelägenhet erbjuder en flexibel planlösning med en härlig kombination av rymd, karaktär och smart funktionalitet. Perfekt för dig som söker något annorlunda – men också bekvämt.\r\n\r\nHallen erbjuder praktiska lösningar, med gott om förvaring i garderober samt en stilren sittbänk med dold förvaring. Det öppna köket är modernt och socialt, med direkt kontakt till det luftiga vardagsrummet där den stämningshöjande kaminen blir en självklar samlingspunkt. De stora fönsterpartierna släpper in ett generöst ljusflöde och förstärker den redan imponerande takhöjden. Från vardagsrummet når du en solig balkong vänd mot sydväst – den perfekta platsen för morgonkaffet eller sena sommarkvällar. En trappa upp finns ett mysigt loftplan, vilket inte bara frigör golvyta utan också bidrar till den unika och öppna känslan i bostaden. Två rejäla sovrum med garderober samt möjlighet till ytterligare sovrum på loftplanet. Helkaklat badrum med klinkergolv.\r\n\r\nLäget i Kästa är optimalt för den som vill kombinera lugnet med närheten till service och kommunikation. Här bor du i ett trivsamt och barnvänligt område, omgiven av både äldre och nyare bebyggelse samt vacker natur. Flera populära naturreservat finns inom räckhåll, som Flottsbro och Lida – perfekta för helgutflykter året om. För badsugna ligger Stendalsbadet endast 15 minuter bort med cykel.\r\n\r\nKästa erbjuder även ett bekvämt vardagsliv med förskola och nybyggda Kästaskolan endast ca 150 meter från hemmet – perfekt för barnfamiljen. Det är heller inte långt till Glömstaskolan. Närmaste busshållplats ligger cirka 100 meter bort och tar dig smidigt till Flemingsberg eller Huddinge station för vidare pendling. Promenadavstånd till pendeltåget (ca 1,5 km) och endast 8 minuter med bil till Huddinge Centrum.\r\n\r\nBarnens fritid är väl omhändertagen med närhet till Källbrinks IP, som erbjuder fotboll, tennis, padel, orientering och friidrott. Här anordnas även flera populära sommarläger.",
+   "beskrivning": "Ring för visning!\r\n\r\nVälkommen till ett hem utöver det vanliga! Denna charmiga och ljusa etagelägenhet erbjuder en flexibel planlösning med en härlig kombination av rymd, karaktär och smart funktionalitet. Perfekt för dig som söker något annorlunda – men också bekvämt.\r\n\r\nHallen erbjuder praktiska lösningar, med gott om förvaring i garderober samt en stilren sittbänk med dold förvaring. Det öppna…",
    "balkong": true,
    "budgivning": false,
    "typ": "Lägenhet",
@@ -18223,7 +18274,7 @@
  },
  "21687076": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21687076",
@@ -18263,10 +18314,10 @@
     "2026-12-06T11:00:00.000Z"
    ],
    "vattenMeter": 600,
-   "dagarHemnet": 30,
-   "visad": 512,
+   "dagarHemnet": 37,
+   "visad": 744,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21687197": {
@@ -19572,6 +19623,16 @@
    "nyproduktion": false
   }
  },
+ "21696272": {
+  "forst": "2026-12-21T19:45:10.998Z",
+  "senast": "2026-12-21T19:45:10.998Z",
+  "falt": {
+   "kalla": "hemnet",
+   "kod": "21696272",
+   "status": "borttagen",
+   "borta": true
+  }
+ },
  "21696681": {
   "forst": "2026-12-03T19:45:15.198Z",
   "senast": "2026-12-04T08:45:17.935Z",
@@ -20610,7 +20671,7 @@
  },
  "21705007": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-18T07:45:11.117Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21705007",
@@ -20624,18 +20685,15 @@
    "kvm": 34.8,
    "avgift": 4619,
    "utrop": 1595000,
-   "publicerad": "2026-11-16",
+   "publicerad": "2026-12-21",
    "bilder": [
     "https://bilder.hemnet.se/images/itemgallery_cut/e2/3a/e23aeeca77680d96c212ec4e8ec764d7.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/b8/61/b861937b71e20edfde2498df890e8968.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/fe/04/fe04b0125761908bd65aca80acb887bc.png",
     "https://bilder.hemnet.se/images/itemgallery_cut/3d/01/3d0163100e4f9b2429e6e2f8008941f6.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/1b/8a/1b8acc57ec3b4d6c946494a0ab93904c.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/a0/3a/a03a9538db72c657b214c9fcc806794a.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/ba/de/badec65a0153a376a6dd5f22ecf70889.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/68/89/68890359ae1a4fb826849938a858e681.jpg"
+    "https://bilder.hemnet.se/images/itemgallery_cut/1b/8a/1b8acc57ec3b4d6c946494a0ab93904c.jpg"
    ],
-   "beskrivning": "Välkommen till denna stilrena och välplanerade mini-tvåa med en härlig radhuskänsla och en generös, inhägnad uteplats som bjuder på både trädäck och gräsytor – perfekt för avkoppling från förmiddagssol till sen kväll.\r\n\r\nBostaden möter dig med en trevlig entré med klinkergolv, målade väggar och god förvaring i två garderober. Vidare öppnar bostaden upp sig i ett ljust och socialt allrum med parkettgolv och målade väggar, i direkt anslutning till köket. Härifrån når du den inbjudande uteplatsen i ett bra läge i området, utrustad med både belysning och markis för varma dagar. I anslutning till köket finns även en praktisk skjutdörrsgarderob.\r\n\r\nDet renoverade köket från 2017 är smakfullt utformat med induktionshäll, inbyggd ugn, kyl/frys och diskmaskin. Den stilrena granitbänkskivan tillsammans med en nedsänkt diskho ger ett exklusivt intryck.\r\n\r\nSovrummet är rofyllt och erbjuder plats för en 160 cm säng, med parkettgolv och målade väggar.\r\n\r\nBadrummet totalrenoverades 2019 och håller en hög standard med kaklade väggar och klinkergolv. Här finns WC, handfat med kommod, duschhörn med takdusch samt väggskåp. För extra bekvämlighet finns även egen tvättmaskin (2020) och torktumlare (2019) med en praktisk bänkskiva ovan.\r\n\r\nTill bostaden hör ett rymligt förråd om ca 6–7 kvm som ingår i avgiften, samt ett extra förråd på baksidan om ca 3 kvm.\r\n\r\nEn genomgående fräsch och välskött bostad med renoverat kök och badrum samt fina ytskikt – här är det bara att flytta in och börja trivas!",
+   "beskrivning": "Välkommen till denna stilrena och välplanerade mini-tvåa med en härlig radhuskänsla och en generös, inhägnad uteplats som bjuder på både trädäck och gräsytor – perfekt för avkoppling från förmiddagssol till sen kväll.\r\n\r\nBostaden möter dig med en trevlig entré med klinkergolv, målade väggar och god förvaring i två garderober. Vidare öppnar bostaden upp sig i ett ljust och socialt allrum med…",
    "uteplats": true,
    "budgivning": false,
    "typ": "Lägenhet",
@@ -20707,7 +20765,7 @@
  },
  "21705685": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21705685",
@@ -20744,10 +20802,10 @@
    "brf": "BRF Kista Torn",
    "energiklass": "D",
    "vattenMeter": 2800,
-   "dagarHemnet": 31,
-   "visad": 70,
+   "dagarHemnet": 38,
+   "visad": 76,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21705767": {
@@ -21114,7 +21172,7 @@
  },
  "21708778": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21708778",
@@ -21134,7 +21192,10 @@
     "https://bilder.hemnet.se/images/itemgallery_cut/0e/c3/0ec3f8ba714a8e26e7f8b87388a4c5fd.png",
     "https://bilder.hemnet.se/images/itemgallery_cut/8b/2e/8b2e0abfc2d5934b8c071300d82dceac.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/b9/97/b9970a1cbf74d1afe366f32b0507edc2.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/01/06/01061d6c914a36394c951dbbe3760ced.jpg"
+    "https://bilder.hemnet.se/images/itemgallery_cut/01/06/01061d6c914a36394c951dbbe3760ced.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/6a/f6/6af6aa647f80840f02c4bfedc631b0fb.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/54/41/5441630405731397b05adbbeb22eb573.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/4f/10/4f101b7fa65c1659cf3a2da68a36180e.jpg"
    ],
    "beskrivning": "Välkommen till denna moderna och välplanerade 2:a om 54 kvm i populära Silverdal! Lägenheten är ljus och stilren, perfekt för dig som vill bo bekvämt i ett lugnt område med närhet till grönskande natur och goda kommunikationer. Fastigheten stod klar 2021 och bostaden erbjuder en härlig uteplats mot den privata innergården.\n\nHär möts du av en öppen och social planlösning mellan kök och vardagsrum…",
    "uteplats": true,
@@ -21147,10 +21208,10 @@
    "brf": "BRF Porten i Silverdal",
    "energiklass": "C",
    "vattenMeter": 1000,
-   "dagarHemnet": 23,
-   "visad": 252,
+   "dagarHemnet": 10,
+   "visad": 136,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-03"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21709245": {
@@ -21288,7 +21349,7 @@
  },
  "21709878": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21709878",
@@ -22006,7 +22067,7 @@
  },
  "21714761": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21714761",
@@ -22042,10 +22103,13 @@
    "brf": "BRF Kallhällshus Nr1",
    "energiklass": "E",
    "vattenMeter": 350,
-   "dagarHemnet": 25,
-   "visad": 105,
+   "dagarHemnet": 33,
+   "visad": 133,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21",
+   "visningar": [
+    "2027-01-10T00:00:00.000Z"
+   ]
   }
  },
  "21714764": {
@@ -22601,7 +22665,7 @@
  },
  "21717990": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21717990",
@@ -23205,6 +23269,16 @@
    "detaljHamtad": "2026-12-09"
   }
  },
+ "21722307": {
+  "forst": "2026-12-21T19:45:10.998Z",
+  "senast": "2026-12-21T19:45:10.998Z",
+  "falt": {
+   "kalla": "hemnet",
+   "kod": "21722307",
+   "status": "borttagen",
+   "borta": true
+  }
+ },
  "21723656": {
   "forst": "2026-11-30T20:00:15.901Z",
   "senast": "2026-11-30T20:00:15.901Z",
@@ -23465,7 +23539,7 @@
  },
  "21724431": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-17T19:45:11.139Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21724431",
@@ -23477,21 +23551,18 @@
    "lon": 17.8923473,
    "rum": 2,
    "kvm": 42,
-   "vaning": "2 av 2, hiss finns ej",
+   "vaning": "vån 2/2",
    "avgift": 5574,
    "utrop": 1795000,
-   "publicerad": "2026-11-16",
+   "publicerad": "2026-12-21",
    "bilder": [
     "https://bilder.hemnet.se/images/itemgallery_cut/ab/00/ab00b0a6c7b0ae335799924ad73a959b.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/70/49/70496a1f6c9b53244f7fa3a20680b7fc.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/a8/14/a8149f26071f49c6c0af93cd99512b57.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/e1/ab/e1ab362739e12ab29f0ae8c0c14cc297.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/12/7f/127f7fc5cb30140aebec9bc3c15d3d88.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/7b/99/7b99fda714ca4b3f0c85148f888bfb4d.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/bf/05/bf055265f54e748d7e3b913d8422a651.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/6f/28/6f28c30914a1e1d9256f1a15269046af.jpg"
+    "https://bilder.hemnet.se/images/itemgallery_cut/12/7f/127f7fc5cb30140aebec9bc3c15d3d88.jpg"
    ],
-   "beskrivning": "Välkommen till ett stilrent och välplanerat hem med härligt ljusinsläpp och generösa ytor. Här erbjuds en modern och social planlösning där kök och vardagsrum samspelar på ett naturligt sätt, perfekt för både vardag och umgänge. Bostaden är belägen mitt i ett lugnt och omtyckt villaområde med naturen som närmsta granne. Precis intill finner du vackra Järvafältet med sina natursköna promenadstråk, motionsspår och mysiga grillplatser. Här bor du i en miljö som kombinerar tryggheten och lugnet från villaområdet med närheten till grönområden och stadens bekvämligheter, ett hem att verkligen trivas i.\r\n\r\nVardagsrum\r\nDet första som möter dig i det generösa vardagsrummet är de unika fönsterpartierna som ramar in utsikten och låter dagsljuset flöda fritt. Det luftiga vardagsrummet är rustad med parkettgolv, målade väggar med en tapetserad vägg i vitt tegel som ger karaktär. \r\n\r\nBalkong\r\nFrån vardagsrummet har du direkt utgång till den rymliga balkongen med plats för loungemöbler, växter och avkoppling under årets varmare dagar. \r\n\r\nKök\r\nStilrent kök med vita, släta skåpsluckor och integrerade handtag. Stänkskydd i grått kakel som bryter av mot den ljusa bänkskivan i marmormönstrad laminat. Köket erbjuder gott om förvaring, bra arbetsytor samt modern maskinell utrustning som spishäll, diskmaskin, kyl, frys och microvågsugn.\r\n\r\nBadrum\r\nFräscht badrum med egen tvättavdelning som underlättar vardagen. Vitt kakel på väggarna och en praktisk, halkfri våtrumsmatta i grått på golvet. Här finns även en rymlig arbetsbänk ovanpå tvättmaskin och torktumlare.\r\n\r\nSovrum\r\nEtt rofyllt sovrum med harmonisk känsla och fina ljusinsläpp. Sovrummet har ett insynsskyddat läge och utsikt mot grönska. De ljusa målade väggarna och de stora fönsterpartiet skapar en lugn atmosfär där du kan koppla av efter en lång dag.\r\n\r\nHär bor du i en trivsam bostad med genomgående ljusa materialval, modern känsla och en inbjudande atmosfär, ett hem att verkligen trivas i.\r\n\r\nÖvrigt\r\nTill lägenheten hör ett separat förråd och en P-plats med el ingår i avgiften. Föreningen har dessutom en gemensam uteplats man kan nyttja.",
+   "beskrivning": "Välkommen till ett stilrent och välplanerat hem med härligt ljusinsläpp och generösa ytor. Här erbjuds en modern och social planlösning där kök och vardagsrum samspelar på ett naturligt sätt, perfekt för både vardag och umgänge. Bostaden är belägen mitt i ett lugnt och omtyckt villaområde med naturen som närmsta granne. Precis intill finner du vackra Järvafältet med sina natursköna promenadstråk,…",
    "balkong": true,
    "budgivning": false,
    "typ": "Lägenhet",
@@ -23709,7 +23780,7 @@
  },
  "21725272": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-11-28T19:15:12.202Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21725272",
@@ -23721,24 +23792,21 @@
    "lon": 17.78656,
    "rum": 3,
    "kvm": 75,
-   "vaning": "2 av 2, hiss finns ej",
+   "vaning": "vån 2/2",
    "avgift": 6214,
    "utrop": 1950000,
-   "publicerad": "2026-11-18",
+   "publicerad": "2026-12-21",
    "visningar": [
-    "2026-11-28T23:00:00.000Z"
+    "2026-12-27T11:00:00.000Z"
    ],
    "bilder": [
     "https://bilder.hemnet.se/images/itemgallery_cut/b5/a1/b5a1801003bd9e42c241cfdf4cd404ac.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/39/d8/39d83d1b2e5cb927168552e366ec76c6.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/2c/b9/2cb9e15823981a51b3b1aa6e0051781f.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/e2/4c/e24c16701bbd0a4e37e8f3bee064480f.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/e6/73/e67315b75ef893a147ef959ab980507f.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/fc/05/fc05b2e6d8ac4ce17154f64e4a0461d7.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/25/e6/25e6b4d13c77f01546b393b0a517c4aa.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/7a/46/7a46a7d727b07b881b11e9f04f2450ae.jpg"
+    "https://bilder.hemnet.se/images/itemgallery_cut/e6/73/e67315b75ef893a147ef959ab980507f.jpg"
    ],
-   "beskrivning": "Välkommen till denna välplanerade och trivsamma gavellägenhet med fint ljusinsläpp, generösa sällskapsytor och två uteplatser i olika väderstreck. Här bor du i ett lugnt och familjevänligt område med en genomgående ljus interiör, social planlösning och gott om förvaring. Bostaden erbjuder ett rymligt vardagsrum med stora fönsterpartier och utgång till balkong med plats för loungemöbler och grill. Intill ligger det stilrena köket med vita skåpluckor, goda arbetsytor och naturlig plats för större matgrupp vid fönstret. Lägenheten har två rogivande sovrum. I anslutning till hallen finns dessutom en praktisk klädkammare som underlättar vardagen ytterligare. Badrummet är generöst tilltaget och utrustat med dusch och tvättmaskin samt bra förvaringsmöjligheter.\r\n\r\nMosshagestigen är ett lugnt och barnvänligt område där barnen tryggt kan leka i det bilfria området, omgivet av natur, plana gräsytor, lekplats och härlig grönska. Här har du verkligen nära till allt - förskola och busshållplats med goda kommunikationer som snabbt tar dig till både Tumba och Rönninge. Därifrån når du enkelt pendeltåget vidare in till city. Du har även nära till både Salems centrum och Tumba centrum med ett bra utbud av butiker och service, samt smidig anslutning till E4.",
+   "beskrivning": "Välkommen till denna välplanerade och trivsamma gavellägenhet med fint ljusinsläpp, generösa sällskapsytor och två uteplatser i olika väderstreck. Här bor du i ett lugnt och familjevänligt område med en genomgående ljus interiör, social planlösning och gott om förvaring. Bostaden erbjuder ett rymligt vardagsrum med stora fönsterpartier och utgång till balkong med plats för loungemöbler och grill.…",
    "balkong": true,
    "hiss": false,
    "budgivning": false,
@@ -24146,7 +24214,7 @@
  },
  "21727510": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21727510",
@@ -24162,7 +24230,7 @@
    "utrop": 2150000,
    "publicerad": "2026-11-23",
    "visningar": [
-    "2026-12-12T23:00:00.000Z"
+    "2026-12-20T23:00:00.000Z"
    ],
    "bilder": [
     "https://bilder.hemnet.se/images/itemgallery_cut/4c/3c/4c3c368ddd4bd2174223b5fd22a8d4e2.jpg",
@@ -24185,10 +24253,10 @@
    "brf": "HSB BRF Byxfickan i Järfälla",
    "energiklass": "C",
    "vattenMeter": 600,
-   "dagarHemnet": 20,
-   "visad": 260,
+   "dagarHemnet": 28,
+   "visad": 295,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21727558": {
@@ -24510,7 +24578,7 @@
  },
  "21731288": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21731288",
@@ -24546,10 +24614,10 @@
    "brf": "HSB BRF Fågelsången i Järfälla",
    "energiklass": "F",
    "vattenMeter": 1800,
-   "dagarHemnet": 20,
-   "visad": 300,
+   "dagarHemnet": 28,
+   "visad": 375,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21731756": {
@@ -24696,7 +24764,7 @@
  },
  "21732147": {
   "forst": "2026-12-02T19:45:16.716Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21732147",
@@ -24736,12 +24804,16 @@
    "dagarHemnet": 11,
    "visad": 309,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-13",
+   "status": "sald",
+   "slutpris": 2350000,
+   "datum": "2026-12-14",
+   "borta": true
   }
  },
  "21732200": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21732200",
@@ -24775,7 +24847,7 @@
    "brf": "BRF Logen i Ör",
    "energiklass": "E",
    "visningar": [
-    "2026-12-20T10:00:00.000Z"
+    "2026-12-27T11:00:00.000Z"
    ],
    "vattenMeter": 50,
    "dagarHemnet": 31,
@@ -26220,7 +26292,7 @@
  },
  "21739671": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-17T19:45:11.139Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21739671",
@@ -26232,10 +26304,10 @@
    "lon": 17.7844832,
    "rum": 2,
    "kvm": 42,
-   "vaning": "2 av 2, hiss finns ej",
+   "vaning": "vån 2/2",
    "avgift": 4186,
    "utrop": 1570000,
-   "publicerad": "2026-11-18",
+   "publicerad": "2026-12-21",
    "visningar": [
     "2026-11-29T12:00:00.000Z"
    ],
@@ -26244,10 +26316,7 @@
     "https://bilder.hemnet.se/images/itemgallery_cut/96/d5/96d50908d923448114693dfb87e81ebd.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/90/f3/90f3f0b5e07184cfa9f56510d82bad41.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/5a/0b/5a0b4b39e47ba5183098b767724f5987.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/72/4f/724f61229e16da025498da90d460df71.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/f5/f1/f5f1b4f9c0bf9870b302e85c812961c1.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/84/ec/84ecac1f49acc2ef060155bb5e80dfc6.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/e3/e0/e3e0653f6e78193c846ed193e0b4aac5.jpg"
+    "https://bilder.hemnet.se/images/itemgallery_cut/72/4f/724f61229e16da025498da90d460df71.jpg"
    ],
    "beskrivning": "Välkommen till denna trivsamma 2:a belägen en våning upp i en trevlig port på omtyckta Mosshagestigen. Här erbjuds en välplanerad bostad med fina ytskikt, stilrent renoverat kök och en öppen planlösning mellan kök, matplats och vardagsrum som skapar en härlig känsla av rymd.\nKöket är modernt och smakfullt utformat med inbyggd ugn, mikro och diskmaskin. Vardagsrummet är generöst tilltaget och ger…",
    "balkong": true,
@@ -27002,7 +27071,7 @@
  },
  "21743060": {
   "forst": "2026-12-20T20:45:10.273Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21743060",
@@ -27945,7 +28014,7 @@
  },
  "21747766": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21747766",
@@ -27981,10 +28050,10 @@
    "brf": "BRF Skogen",
    "energiklass": "D",
    "vattenMeter": 1400,
-   "dagarHemnet": 25,
-   "visad": 82,
+   "dagarHemnet": 32,
+   "visad": 149,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21748313": {
@@ -28120,7 +28189,7 @@
  },
  "21748903": {
   "forst": "2026-11-28T19:45:04.721Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21748903",
@@ -28155,10 +28224,10 @@
    "byggar": 1980,
    "brf": "HSB BRF Agersö i Stockholm",
    "vattenMeter": 3000,
-   "dagarHemnet": 35,
-   "visad": 417,
+   "dagarHemnet": 42,
+   "visad": 455,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21749194": {
@@ -28580,7 +28649,7 @@
  },
  "21750784": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21750784",
@@ -28620,10 +28689,10 @@
     "2026-11-29T12:00:00.000Z"
    ],
    "vattenMeter": 750,
-   "dagarHemnet": 33,
-   "visad": 181,
+   "dagarHemnet": 40,
+   "visad": 207,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21751193": {
@@ -28858,7 +28927,7 @@
  },
  "21752886": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21752886",
@@ -28895,10 +28964,10 @@
    "brf": "HSB BRF Wibbla Äng i Järfälla",
    "energiklass": "F",
    "vattenMeter": 2500,
-   "dagarHemnet": 23,
-   "visad": 136,
+   "dagarHemnet": 31,
+   "visad": 159,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13",
+   "detaljHamtad": "2026-12-21",
    "visningar": [
     "2026-12-04T23:00:00.000Z",
     "2026-12-05T23:00:00.000Z"
@@ -29821,7 +29890,7 @@
  },
  "21756420": {
   "forst": "2026-12-02T19:45:16.716Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21756420",
@@ -29858,10 +29927,10 @@
    "brf": "HSB BRF Trollberget i Järfälla",
    "energiklass": "E",
    "vattenMeter": 1200,
-   "dagarHemnet": 11,
-   "visad": 128,
+   "dagarHemnet": 19,
+   "visad": 168,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21756441": {
@@ -30250,7 +30319,7 @@
  },
  "21757649": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21757649",
@@ -30287,10 +30356,10 @@
    "brf": "HSB BRF Kvarnen i Järfälla",
    "energiklass": "E",
    "vattenMeter": 1900,
-   "dagarHemnet": 17,
-   "visad": 304,
+   "dagarHemnet": 24,
+   "visad": 358,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21757694": {
@@ -30689,7 +30758,7 @@
  },
  "21758331": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21758331",
@@ -30823,7 +30892,7 @@
  },
  "21758517": {
   "forst": "2026-11-28T19:45:04.721Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21758517",
@@ -30859,10 +30928,10 @@
    "byggar": 1965,
    "brf": "BRF Hästhoven 2",
    "vattenMeter": 400,
-   "dagarHemnet": 35,
-   "visad": 1150,
+   "dagarHemnet": 42,
+   "visad": 1318,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21758624": {
@@ -31175,7 +31244,7 @@
  },
  "21759526": {
   "forst": "2026-12-03T19:45:15.198Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21759526",
@@ -31204,7 +31273,7 @@
     "https://bilder.hemnet.se/images/itemgallery_cut/ad/97/ad970d88d6da0c9f9db84b1020b0791b.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/0f/4e/0f4e81a893f134afd02dc620c0c95502.jpg"
    ],
-   "beskrivning": "Välkommen högst upp i huset till denna smakfullt disponerade bostad om 41 kvm – ett hem där ljus, rymd och tidlösa materialval samspelar på bästa sätt. Med ett attraktivt läge i omtyckta Riksby erbjuds ett boende som förenar lugna, grönskande omgivningar med närhet till stadens puls och utmärkta kommunikationer.\r\n\r\nBostaden präglas av en genomtänkt planlösning där varje kvadratmeter tagits tillvara. Det generösa vardagsrummet badar i naturligt ljus från den franska balkongen och erbjuder gott om plats för såväl en inbjudande soffgrupp som en rymlig matplats. Det vackra parkettgolvet i holländskt mönster ger rummet en elegant karaktär och förstärker bostadens tidlösa uttryck. Den avskilda sovdelen skapar en harmonisk och privat miljö med plats för en säng och tillhörande möblemang.\r\n\r\nKöket är ljust och välplanerat med goda arbetsytor, generös förvaring och en stilren utformning som gör matlagningen både praktisk och trivsam. Badrummet är fräscht och funktionellt med egen tvättmaskin – en uppskattad bekvämlighet som förenklar vardagen.\r\n\r\nHär bor du i Brf Riksby, en av Brommas mest välskötta och eftertraktade bostadsrättsföreningar med mycket låg belåning och omfattande renoveringar redan genomförda. Till lägenheten hör dessutom ett ovanligt stort källarförråd om cirka 6–7 kvm.\r\n\r\nLäget är svårslaget med närhet till grönskande parker, vackra promenadstråk och Mälarens glittrande vatten. Samtidigt ligger Brommaplan endast en kort promenad bort med tunnelbana, bussar, restauranger, service och ett brett utbud av butiker. Ett hem som passar lika bra för förstagångsköparen som för dig som söker ett stilrent och bekvämt boende med ett av Brommas bästa lägen.",
+   "beskrivning": "* Accepterat pris* Kontakta ansvarig mäklare för mer information. Välkommen högst upp i huset till denna smakfullt disponerade bostad om 41 kvm – ett hem där ljus, rymd och tidlösa materialval samspelar på bästa sätt. Med ett attraktivt läge i omtyckta Riksby erbjuds ett boende som förenar lugna, grönskande omgivningar med närhet till stadens puls och utmärkta kommunikationer.\r\n\r\nBostaden präglas av en genomtänkt planlösning där varje kvadratmeter tagits tillvara. Det generösa vardagsrummet badar i naturligt ljus från den franska balkongen och erbjuder gott om plats för såväl en inbjudande soffgrupp som en rymlig matplats. Det vackra parkettgolvet i holländskt mönster ger rummet en elegant karaktär och förstärker bostadens tidlösa uttryck. Den avskilda sovdelen skapar en harmonisk och privat miljö med plats för en säng och tillhörande möblemang.\r\n\r\nKöket är ljust och välplanerat med goda arbetsytor, generös förvaring och en stilren utformning som gör matlagningen både praktisk och trivsam. Badrummet är fräscht och funktionellt med egen tvättmaskin – en uppskattad bekvämlighet som förenklar vardagen.\r\n\r\nHär bor du i Brf Riksby, en av Brommas mest välskötta och eftertraktade bostadsrättsföreningar med mycket låg belåning och omfattande renoveringar redan genomförda. Till lägenheten hör dessutom ett ovanligt stort källarförråd om cirka 6–7 kvm.\r\n\r\nLäget är svårslaget med närhet till grönskande parker, vackra promenadstråk och Mälarens glittrande vatten. Samtidigt ligger Brommaplan endast en kort promenad bort med tunnelbana, bussar, restauranger, service och ett brett utbud av butiker. Ett hem som passar lika bra för förstagångsköparen som för dig som söker ett stilrent och bekvämt boende med ett av Brommas bästa lägen.",
    "balkong": true,
    "budgivning": false,
    "typ": "Lägenhet",
@@ -31215,10 +31284,10 @@
    "brf": "BRF Riksby UPA",
    "energiklass": "F",
    "vattenMeter": 450,
-   "dagarHemnet": 10,
-   "visad": 338,
+   "dagarHemnet": 18,
+   "visad": 495,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21759830": {
@@ -33023,7 +33092,7 @@
  },
  "21765869": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21765869",
@@ -33059,10 +33128,10 @@
    "brf": "BRF Ulvsättra",
    "energiklass": "G",
    "vattenMeter": 900,
-   "dagarHemnet": 25,
-   "visad": 552,
+   "dagarHemnet": 32,
+   "visad": 591,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21765908": {
@@ -33195,7 +33264,7 @@
  },
  "21766362": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21766362",
@@ -33232,10 +33301,10 @@
    "brf": "BRF Kista Torn",
    "energiklass": "D",
    "vattenMeter": 2800,
-   "dagarHemnet": 31,
-   "visad": 526,
+   "dagarHemnet": 38,
+   "visad": 541,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21766373": {
@@ -33427,7 +33496,7 @@
  },
  "21766749": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21766749",
@@ -34480,7 +34549,7 @@
  },
  "21770163": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21770163",
@@ -34520,10 +34589,10 @@
    "brf": "BRF Kista Torn",
    "energiklass": "D",
    "vattenMeter": 2800,
-   "dagarHemnet": 22,
-   "visad": 329,
+   "dagarHemnet": 30,
+   "visad": 355,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21770357": {
@@ -35394,7 +35463,7 @@
  },
  "21771971": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21771971",
@@ -35767,7 +35836,7 @@
  },
  "21773047": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21773047",
@@ -35804,10 +35873,10 @@
    "brf": "BRF Porkala",
    "energiklass": "F",
    "vattenMeter": 2400,
-   "dagarHemnet": 19,
-   "visad": 227,
+   "dagarHemnet": 26,
+   "visad": 393,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-14",
+   "detaljHamtad": "2026-12-21",
    "visningar": [
     "2026-12-20T11:45:00.000Z"
    ]
@@ -35815,7 +35884,7 @@
  },
  "21773115": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21773115",
@@ -36498,7 +36567,7 @@
  },
  "21774923": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21774923",
@@ -36538,15 +36607,15 @@
    "brf": "HSB BRF Diktaren i Solna",
    "energiklass": "C",
    "vattenMeter": 900,
-   "dagarHemnet": 23,
-   "visad": 872,
+   "dagarHemnet": 31,
+   "visad": 1157,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21774977": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21774977",
@@ -36580,10 +36649,10 @@
    "byggar": 1976,
    "brf": "HSB BRF Björnö i Stockholm",
    "vattenMeter": 3200,
-   "dagarHemnet": 28,
-   "visad": 396,
+   "dagarHemnet": 35,
+   "visad": 492,
    "upplatelse": "Andel i bostadsförening",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21775038": {
@@ -36995,7 +37064,7 @@
  },
  "21776452": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21776452",
@@ -37030,10 +37099,10 @@
    "byggar": 1938,
    "brf": "BRF Brickbandet",
    "vattenMeter": 350,
-   "dagarHemnet": 20,
-   "visad": 1344,
+   "dagarHemnet": 28,
+   "visad": 1763,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21776520": {
@@ -37218,7 +37287,7 @@
  },
  "21776687": {
   "forst": "2026-12-02T19:45:16.716Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21776687",
@@ -37261,7 +37330,9 @@
    "dagarHemnet": 11,
    "visad": 402,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-13",
+   "status": "borttagen",
+   "borta": true
   }
  },
  "21776702": {
@@ -37842,7 +37913,7 @@
  },
  "21777413": {
   "forst": "2026-11-28T19:45:04.721Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21777413",
@@ -37854,7 +37925,7 @@
    "lon": 17.937843,
    "rum": 2,
    "kvm": 54,
-   "vaning": "vån 3/3",
+   "vaning": "3 av 3, hiss finns ej",
    "avgift": 5474,
    "utrop": 1995000,
    "publicerad": "2026-12-11",
@@ -37863,7 +37934,10 @@
     "https://bilder.hemnet.se/images/itemgallery_cut/68/14/681450f7d78f56bda025309d40703358.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/23/d8/23d89d3f652ea8577cdb38d93cf306de.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/04/1e/041e1b40649ec9e0c04bb93123867d8f.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/ab/63/ab632365cd97777946bdfca8e82f6474.jpg"
+    "https://bilder.hemnet.se/images/itemgallery_cut/ab/63/ab632365cd97777946bdfca8e82f6474.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/ac/7e/ac7eac3fba90de5ca3a48f3617471b11.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/3e/f2/3ef284548cb0037f5ca32a05a339ea6b.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/32/03/3203d6a232f64990033a36c5ca22df53.jpg"
    ],
    "beskrivning": "Solig balkong högst upp i huset – Häggvik\n\nVälkommen till denna ljusa och välplanerade tvåa om 54 kvm, belägen högst upp i huset i populära Häggvik. Ett hem med härligt ljusinsläpp, genomtänkt planlösning och en solig balkong som blir en självklar favoritplats.\n\nDet stilrena köket erbjuder gott om arbetsyta och förvaring, moderna materialval och en naturlig matplats vid fönstret. Här finns fina…",
    "balkong": true,
@@ -37875,10 +37949,10 @@
    "brf": "BRF Skeden Häggvik",
    "energiklass": "F",
    "vattenMeter": 800,
-   "dagarHemnet": 23,
-   "visad": 496,
+   "dagarHemnet": 10,
+   "visad": 237,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-02"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21777434": {
@@ -38736,7 +38810,7 @@
  },
  "21778645": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21778645",
@@ -38775,10 +38849,10 @@
    "byggar": 2018,
    "energiklass": "C",
    "vattenMeter": 2100,
-   "dagarHemnet": 23,
-   "visad": 154,
+   "dagarHemnet": 31,
+   "visad": 173,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21778788": {
@@ -39101,7 +39175,7 @@
  },
  "21779816": {
   "forst": "2026-12-02T19:45:16.716Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21779816",
@@ -39141,10 +39215,10 @@
    "brf": "BRF Brunkebergsgården",
    "energiklass": "D",
    "vattenMeter": 2200,
-   "dagarHemnet": 11,
-   "visad": 473,
+   "dagarHemnet": 19,
+   "visad": 610,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21779828": {
@@ -39320,7 +39394,7 @@
  },
  "21780514": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21780514",
@@ -39333,13 +39407,11 @@
    "rum": 2,
    "kvm": 57.5,
    "vaning": "1 av 4, hiss finns",
-   "avgift": 5630,
-   "utrop": 1495000,
+   "avgift": 6024,
+   "utrop": 1450000,
    "publicerad": "2026-11-19",
    "visningar": [
-    "2026-12-12T23:00:00.000Z",
-    "2026-12-13T23:00:00.000Z",
-    "2026-12-14T23:00:00.000Z"
+    "2026-12-20T23:00:00.000Z"
    ],
    "bilder": [
     "https://bilder.hemnet.se/images/itemgallery_cut/75/ad/75ade29ed9bc2c62fd75fd777fce0a8f.jpg",
@@ -39361,10 +39433,10 @@
    "brf": "HSB:s BRF Rondellen i Järfälla",
    "energiklass": "F",
    "vattenMeter": 400,
-   "dagarHemnet": 24,
-   "visad": 189,
+   "dagarHemnet": 32,
+   "visad": 220,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21780566": {
@@ -39716,7 +39788,7 @@
  },
  "21781692": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21781692",
@@ -39729,7 +39801,7 @@
    "rum": 2,
    "kvm": 58,
    "vaning": "1, hiss finns",
-   "avgift": 3696,
+   "avgift": 3844,
    "utrop": 3795000,
    "publicerad": "2026-11-20",
    "bilder": [
@@ -39754,10 +39826,10 @@
    "brf": "BRF Spiken 13",
    "energiklass": "D",
    "vattenMeter": 300,
-   "dagarHemnet": 23,
-   "visad": 687,
+   "dagarHemnet": 31,
+   "visad": 915,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21781710": {
@@ -42195,7 +42267,7 @@
  },
  "21788215": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21788215",
@@ -42209,16 +42281,13 @@
    "kvm": 47.7,
    "avgift": 3967,
    "utrop": 1695000,
-   "publicerad": "2026-11-18",
+   "publicerad": "2026-12-21",
    "bilder": [
     "https://bilder.hemnet.se/images/itemgallery_cut/94/3e/943e9963e20cb93fb5450afee2a092d9.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/dd/9a/dd9a477b5aae6ee3de7071ae2d65b7bd.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/94/b5/94b50f16dd470fe6746790412a344f08.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/5b/6e/5b6e86ff60474f7b04525a92df157de0.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/e0/65/e065c5d14cf48ce4e8faee37f998abf4.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/6b/1b/6b1b04be58cc8a3a25453c49501d77cd.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/ac/58/ac58c170ddd0f199f3c4ff62a336e65d.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/3f/0d/3f0dfdcd58b99d07f9a6ac4870d22d97.jpg"
+    "https://bilder.hemnet.se/images/itemgallery_cut/e0/65/e065c5d14cf48ce4e8faee37f998abf4.jpg"
    ],
    "beskrivning": "Välkommen till denna moderna och välplanerade bostad om 47,7 kvm på populära Kistahöjden. Här erbjuds ett trivsamt hem med genomtänkt planlösning, två rum och en härlig balkong som förlänger bostadens sociala ytor och skapar en naturlig plats för avkoppling och umgänge.\r\n\r\nBostaden är uppförd 2016 och präglas av moderna materialval, smarta lösningar och bekvämligheter som gör vardagen enkel. \r\n\r…",
    "balkong": true,
@@ -42238,7 +42307,7 @@
  },
  "21788264": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21788264",
@@ -42278,10 +42347,10 @@
    "brf": "BRF Kopparslanten",
    "energiklass": "E",
    "vattenMeter": 700,
-   "dagarHemnet": 27,
-   "visad": 185,
+   "dagarHemnet": 34,
+   "visad": 215,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21788266": {
@@ -42383,7 +42452,7 @@
  },
  "21788359": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-17T07:45:16.828Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21788359",
@@ -42395,24 +42464,21 @@
    "lon": 17.913147,
    "rum": 2,
    "kvm": 67,
-   "vaning": "3 av 9, hiss finns",
+   "vaning": "vån 3/9",
    "avgift": 5233,
    "utrop": 1495000,
-   "publicerad": "2026-11-19",
+   "publicerad": "2026-12-21",
    "visningar": [
-    "2027-01-09T23:00:00.000Z"
+    "2027-01-10T11:00:00.000Z"
    ],
    "bilder": [
     "https://bilder.hemnet.se/images/itemgallery_cut/ce/af/ceafa47eb65ecf9479ecc26b0fc6a12a.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/f1/90/f1904cd2330e012e7c58b536480e3431.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/e3/00/e30049c6e5edd173d491e4ce0ae9def4.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/ba/de/bade673bc5656011769b17b5a33a417d.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/35/63/3563afc28581ec8be87feba1d8f9d40b.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/66/f7/66f77aa1ba35dddcff984a3be9c13c43.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/0f/13/0f13aba215e6c65fd9fdd5debfcce4dd.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/37/b5/37b56b74cb7f64358abd81148884772c.jpg"
+    "https://bilder.hemnet.se/images/itemgallery_cut/35/63/3563afc28581ec8be87feba1d8f9d40b.jpg"
    ],
-   "beskrivning": "Välplanerad tvåa i +55 boende med ett centralt läge precis utanför Väsby centrum med all tänkbar service. Uteplats i söder i anslutning till entrén.\n\nVarmt välkommen på visning eller kontakta ansvarig mäklare för att boka en privatvisning! \n\nLjusa moderna ytskikt med ekparkett och vita väggar perfekt för att sätta sin egen prägel. Den genomgående planlösningen ger ett bra ljusinsläpp till hela lägenheten. Praktisk kök med matplats som har en halvöppen planlösning mot vardagsrummet med plats för soffgruppen. Härifrån nås sovrummet som har bra med förvaring i garderobsvägg med skjutdörrar. Helkaklat fint och rymligt badrum med egen tvättmaskin.\n\nFrån ditt nya hem är det gångavstånd till det mesta såsom Väsby Centrum, Vilunda badet, caféer och restauranger samt Väsby station med bussar samt tåg till Stockholms C, Arlanda och Uppsala.",
+   "beskrivning": "Välplanerad tvåa i +55 boende med ett centralt läge precis utanför Väsby centrum med all tänkbar service. Uteplats i söder i anslutning till entrén.\n\nVarmt välkommen på visning eller kontakta ansvarig mäklare för att boka en privatvisning! \n\nLjusa moderna ytskikt med ekparkett och vita väggar perfekt för att sätta sin egen prägel. Den genomgående planlösningen ger ett bra ljusinsläpp till hela…",
    "balkong": true,
    "hiss": true,
    "budgivning": false,
@@ -43240,7 +43306,7 @@
  },
  "21789946": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-15T20:00:11.742Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21789946",
@@ -43252,21 +43318,18 @@
    "lon": 17.8848077,
    "rum": 4,
    "kvm": 80,
-   "vaning": "0",
+   "vaning": "vån 0",
    "avgift": 7332,
    "utrop": 2800000,
-   "publicerad": "2026-11-19",
+   "publicerad": "2026-12-21",
    "bilder": [
     "https://bilder.hemnet.se/images/itemgallery_cut/5c/e4/5ce40d916c81be3a47b1f543268c7306.png",
     "https://bilder.hemnet.se/images/itemgallery_cut/d8/17/d81754edc8fce02ae2e66f519dfcae6e.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/4c/68/4c685bcbffa8bbbed28fe0fe5635cfd8.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/b8/ae/b8aeadc1a9b27e49ac6d16910c424ac0.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/b4/79/b479914743012b3adfc13c3f035e4d9e.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/81/a1/81a1fc681acd5e4fe1b3105810c8452f.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/0d/7c/0d7c346666cb663ba1472878fbbf9b37.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/83/2f/832f31bc64f2829cdde098bec7d0b6c8.jpg"
+    "https://bilder.hemnet.se/images/itemgallery_cut/b4/79/b479914743012b3adfc13c3f035e4d9e.jpg"
    ],
-   "beskrivning": "Välkommen till en totalrenoverad lägenhet i markplan där varje detalj är genomtänkt. Hemmet har ett flytande golv som ger en modern, harmonisk helhet och ett påkostat badrum med exklusiva materialval som höjer både komfort och känsla. Öppen planlösning mellan kök och vardagsrum ger stora sällskapsmöjligheter. Den generösa ytan skapar ett boende som är lätt att möblera och perfekt för dig som vill ha ett hem som känns nytt, fräscht och redo att flyttas in i.\n\nLägenheten ligger i Brf Runby Gårdar, en välskött och omtyckt förening med stabil ekonomi och lugna gårdar. Här bor du i ett tryggt område med närhet till skolor, naturstråk och service, men framför allt i en bostad som sticker ut genom sin kvalitet.\nVarmt välkommen till visning",
+   "beskrivning": "Välkommen till en totalrenoverad lägenhet i markplan där varje detalj är genomtänkt. Hemmet har ett flytande golv som ger en modern, harmonisk helhet och ett påkostat badrum med exklusiva materialval som höjer både komfort och känsla. Öppen planlösning mellan kök och vardagsrum ger stora sällskapsmöjligheter. Den generösa ytan skapar ett boende som är lätt att möblera och perfekt för dig som vill…",
    "uteplats": true,
    "budgivning": false,
    "typ": "Lägenhet",
@@ -43557,7 +43620,7 @@
  },
  "21790656": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21790656",
@@ -43596,10 +43659,10 @@
    "brf": "BRF K2 Kista Torn",
    "energiklass": "D",
    "vattenMeter": 2800,
-   "dagarHemnet": 31,
-   "visad": 130,
+   "dagarHemnet": 38,
+   "visad": 138,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21790660": {
@@ -44068,7 +44131,7 @@
  },
  "21791608": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21791608",
@@ -47001,7 +47064,7 @@
  },
  "21796592": {
   "forst": "2026-12-02T19:45:16.716Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21796592",
@@ -47041,10 +47104,10 @@
    "brf": "HSB BRF Lyckeby i Haninge",
    "energiklass": "E",
    "vattenMeter": 1000,
-   "dagarHemnet": 11,
-   "visad": 208,
+   "dagarHemnet": 19,
+   "visad": 280,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21796599": {
@@ -49315,7 +49378,7 @@
  },
  "21894668": {
   "forst": "2026-11-28T19:45:04.721Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21894668",
@@ -49355,10 +49418,10 @@
    "brf": "BRF Timotej i Söderdalen",
    "energiklass": "B",
    "vattenMeter": 2100,
-   "dagarHemnet": 37,
-   "visad": 483,
+   "dagarHemnet": 44,
+   "visad": 543,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21895635": {
@@ -49511,7 +49574,7 @@
  },
  "21895983": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21895983",
@@ -49528,8 +49591,7 @@
    "utrop": 2475000,
    "publicerad": "2026-11-19",
    "visningar": [
-    "2026-12-13T23:00:00.000Z",
-    "2026-12-14T23:00:00.000Z"
+    "2026-12-20T23:00:00.000Z"
    ],
    "bilder": [
     "https://bilder.hemnet.se/images/itemgallery_cut/03/6e/036e0c980dd18ce52ccf9b2fb82d950f.jpg",
@@ -49551,10 +49613,10 @@
    "brf": "BRF Svea Ett",
    "energiklass": "D",
    "vattenMeter": 1000,
-   "dagarHemnet": 25,
-   "visad": 253,
+   "dagarHemnet": 32,
+   "visad": 285,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21895998": {
@@ -51832,7 +51894,7 @@
  },
  "21903153": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21903153",
@@ -52714,7 +52776,7 @@
  },
  "21906798": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21906798",
@@ -52731,12 +52793,12 @@
    "utrop": 1595000,
    "publicerad": "2026-11-13",
    "bilder": [
+    "https://bilder.hemnet.se/images/itemgallery_cut/e6/d0/e6d07882f38111684b313cedccc62355.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/83/64/8364cfd07c21649bde55b47f132874e3.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/ce/0a/ce0a517cffa4e50c047344827079d2c0.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/2a/bc/2abc459853c6d5fb397f84e2e5acccd3.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/47/a1/47a1de01ddb8362a490339681c82d1eb.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/68/67/6867d5d10be890d8ed58f8aebe6e56ce.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/e6/d0/e6d07882f38111684b313cedccc62355.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/03/32/0332a0c204958f38f893ab70c9360acc.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/27/12/27129cc542b6a63f1465b35d1180611f.jpg"
    ],
@@ -52750,13 +52812,13 @@
    "brf": "BRF Koppartackan",
    "energiklass": "E",
    "visningar": [
-    "2026-12-06T10:00:00.000Z"
+    "2027-01-03T10:00:00.000Z"
    ],
    "vattenMeter": 800,
-   "dagarHemnet": 31,
-   "visad": 233,
+   "dagarHemnet": 38,
+   "visad": 260,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21906817": {
@@ -53922,7 +53984,7 @@
  },
  "21914156": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-20T07:45:16.464Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21914156",
@@ -53934,21 +53996,18 @@
    "lon": 17.9415035,
    "rum": 2,
    "kvm": 52,
-   "vaning": "4 av 17, hiss finns",
+   "vaning": "vån 4/17",
    "avgift": 4790,
    "utrop": 2295000,
-   "publicerad": "2026-11-19",
+   "publicerad": "2026-12-21",
    "bilder": [
     "https://bilder.hemnet.se/images/itemgallery_cut/88/15/881596ca29259cd4a7e4a83475cb7602.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/b5/5c/b55cbd4a6b7119fe225f6931b6abb00e.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/fe/4a/fe4ad3d3373b5fdb735d3753b9c1e565.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/9e/0f/9e0f7d242ee6b0019e5fc2add48b695f.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/22/d4/22d4c96645e130194d49ab9b1eea40d9.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/7b/1b/7b1b160010a98db72987101b7bf08857.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/5e/ca/5eca8dcbace89398152a7808f6fdc468.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/60/25/60256e534e1307d61661d79ff63b9b3a.jpg"
+    "https://bilder.hemnet.se/images/itemgallery_cut/22/d4/22d4c96645e130194d49ab9b1eea40d9.jpg"
    ],
-   "beskrivning": "Snart finns denna pärla till salu i Kista torn beläget mitt i Kista med ett stenkast från Kista Galleria och kommunikationer. Från Kista torn har du även nära till fina grönområden och härliga promenadstråk. \r\n\r\n- Vån 4\r\n- Stabil förening\r\n- Nära centrum och natur\r\n\r\nHär bor du i en bostad som präglas av parkett golv som går fint ihop med bostadens målade väggar, fräscha ytskikt, stora fönsterpartier som fyller lägenheten med ett härligt ljusflöde, välkomnande hall med klinker golv och förvaring bakom spegel-skjutdörrar, stilrent kök från Vedum utrustat med vitvaror från kvalitetsmärket Siemens, öppen planlösning mellan kök och vardagsrum, gott om plats till förvaring och ett stort och fräscht badrum med tvättmaskin och torktumlare från Siemens. I anslutning till det sociala utrymmet finns en loggia som kan nyttjas som ett mindre rum, lek hörna eller kontor. Bostaden erbjuder även ett mysigt sovrum med plats för sängar i de flesta storlekar och förvaring bakom spegel-skjutdörrar. \r\n\r\nI Avgiften ingår värme, kallvatten och ett förråd i källaren. Utöver angiven månadsavgift tillkommer avgift för varmvatten och triple-play (Bredband,TV,Telefoni) om 159 kr/mån. Månadsavgift för varmvatten debiteras efter individuellt uppmätt förbrukning. \r\n\r\nBrf K2 Kista torn är en stabil förening som består av 96 bostadsrättslägenheter samt 1 lokal. Det finns inga större underhåll/renoveringar planerade då huset är från 2015. Föreningen hanterar 63 parkeringsplatser plus 3 MC platser. Gemensamma utrymmen består av takterrass, övernattningslägenhet, lobby och förråd till varje lägenhet. \r\n\r\nHär bor du granne med Sveriges mest öppna galleria med shopping, foodcourt, matbutiker och flertalet gym. Här finns även tunnelbana som tar dig till City på 18 minuter! För dig som gillar att resa finns här även taxiterminal samt flygbussar som tar dig till Arlanda och Bromma flygplats. Kista är ett nav av kommunikationer med lokalbussar som tar dig till hela norra Storstockholm.\r\n\r\nVarmt välkomna till Borgarfjordsgatan 21B önskar Abbe Karakus, din lokala mäklare i Kista!",
+   "beskrivning": "Snart finns denna pärla till salu i Kista torn beläget mitt i Kista med ett stenkast från Kista Galleria och kommunikationer. Från Kista torn har du även nära till fina grönområden och härliga promenadstråk. \r\n\r\n- Vån 4\r\n- Stabil förening\r\n- Nära centrum och natur\r\n\r\nHär bor du i en bostad som präglas av parkett golv som går fint ihop med bostadens målade väggar, fräscha ytskikt, stora…",
    "balkong": true,
    "hiss": true,
    "budgivning": false,
@@ -53966,7 +54025,7 @@
  },
  "21914178": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21914178",
@@ -54191,7 +54250,7 @@
  },
  "21914878": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "21914878",
@@ -54225,10 +54284,10 @@
    "brf": "HSB BRF Trim i Järfälla",
    "energiklass": "B",
    "vattenMeter": 700,
-   "dagarHemnet": 24,
-   "visad": 260,
+   "dagarHemnet": 31,
+   "visad": 300,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "21914920": {
@@ -55816,7 +55875,7 @@
  },
  "22053485": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22053485",
@@ -55856,10 +55915,10 @@
    "brf": "BRF Malmparken 1",
    "energiklass": "E",
    "vattenMeter": 900,
-   "dagarHemnet": 23,
-   "visad": 709,
+   "dagarHemnet": 31,
+   "visad": 773,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "22053587": {
@@ -56857,7 +56916,7 @@
  },
  "22054926": {
   "forst": "2026-12-03T19:45:15.198Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22054926",
@@ -56893,10 +56952,10 @@
    "brf": "BRF Skrapkakan",
    "energiklass": "F",
    "vattenMeter": 700,
-   "dagarHemnet": 10,
-   "visad": 690,
+   "dagarHemnet": 18,
+   "visad": 921,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "22054937": {
@@ -57050,7 +57109,7 @@
  },
  "22055319": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22055319",
@@ -57809,7 +57868,7 @@
  },
  "22057360": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22057360",
@@ -57826,8 +57885,7 @@
    "utrop": 1695000,
    "publicerad": "2026-11-19",
    "visningar": [
-    "2026-12-13T23:00:00.000Z",
-    "2026-12-14T23:00:00.000Z"
+    "2026-12-20T23:00:00.000Z"
    ],
    "bilder": [
     "https://bilder.hemnet.se/images/itemgallery_cut/82/9e/829e996b2e937b523ad42960f8c9594e.jpg",
@@ -57849,10 +57907,10 @@
    "brf": "BRF Hårsta Backe",
    "energiklass": "E",
    "vattenMeter": 1000,
-   "dagarHemnet": 25,
-   "visad": 295,
+   "dagarHemnet": 32,
+   "visad": 356,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "22057605": {
@@ -58512,7 +58570,7 @@
  },
  "22059869": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22059869",
@@ -59390,7 +59448,7 @@
  },
  "22063260": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22063260",
@@ -59431,7 +59489,9 @@
    "dagarHemnet": 45,
    "visad": 1903,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-14",
+   "status": "borttagen",
+   "borta": true
   }
  },
  "22063268": {
@@ -60241,7 +60301,7 @@
  },
  "22064962": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22064962",
@@ -60258,8 +60318,7 @@
    "utrop": 2325000,
    "publicerad": "2026-11-19",
    "visningar": [
-    "2026-12-13T23:00:00.000Z",
-    "2026-12-14T23:00:00.000Z"
+    "2026-12-20T23:00:00.000Z"
    ],
    "bilder": [
     "https://bilder.hemnet.se/images/itemgallery_cut/5c/60/5c600f9bf0e601f6fb59416de69236b0.jpg",
@@ -60281,10 +60340,10 @@
    "brf": "BRF Svea Två",
    "energiklass": "D",
    "vattenMeter": 1100,
-   "dagarHemnet": 25,
-   "visad": 789,
+   "dagarHemnet": 32,
+   "visad": 871,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "22064966": {
@@ -60338,7 +60397,7 @@
  },
  "22064970": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22064970",
@@ -61604,7 +61663,7 @@
  },
  "22068399": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22068399",
@@ -61646,7 +61705,9 @@
    "dagarHemnet": 25,
    "visad": 929,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-14",
+   "status": "borttagen",
+   "borta": true
   }
  },
  "22068422": {
@@ -61963,7 +62024,7 @@
  },
  "22069802": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-17T19:45:11.139Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22069802",
@@ -61975,21 +62036,18 @@
    "lon": 17.9743767,
    "rum": 2,
    "kvm": 46,
-   "vaning": "1 av 3, hiss finns ej",
+   "vaning": "vån 1/3",
    "avgift": 5033,
    "utrop": 1590000,
-   "publicerad": "2026-11-18",
+   "publicerad": "2026-12-21",
    "bilder": [
     "https://bilder.hemnet.se/images/itemgallery_cut/5f/e7/5fe75b1603e436d30dd69af5a951c971.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/44/b9/44b9737660c5afc9cd6a0e5f0fa1c073.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/0a/a5/0aa5e2dd1890d50d4e230bac759aee8d.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/ad/0f/ad0f37bf545992e45dfb3775c609bb23.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/dc/ce/dcce53610fafe738d9b2a910debb0036.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/d5/0e/d50e0ff3d0ffae1d69380f7784fdc42e.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/d4/e3/d4e3e925a4e6aca6a941ad0e6681c3a5.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/9a/d8/9ad8d76c03345b35f3c362860abfd1df.jpg"
+    "https://bilder.hemnet.se/images/itemgallery_cut/dc/ce/dcce53610fafe738d9b2a910debb0036.jpg"
    ],
-   "beskrivning": "Välkommen till en stilfull och välplanerad bostad om 46 kvm, belägen på entréplan i omtyckta Edsberg. Här erbjuds ett modernt hem med genomtänkta materialval, sociala ytor och en härlig uteplats i västerläge. Bostaden vetter mot föreningens grönskande innergård och erbjuder ett lugnt och avskilt läge.\r\n\r\nKök & matplats\r\nDet smakfulla köket från Marbodal har vita släta luckor som kombineras med en exklusiv bänkskiva i svart granit. Här finns gott om arbetsytor och förvaring samt en köksö som skapar en naturlig plats för både matlagning och socialt umgänge. Maskinparken består av induktionshäll från Electrolux samt inbyggd ugn, mikro, diskmaskin och kyl/frys från Siemens. Den öppna planlösningen mot vardagsrummet ger en luftig och inbjudande känsla.\r\n\r\nVardagsrum\r\nVardagsrummet präglas av ett generöst ljusinsläpp från stora fönsterpartier som sträcker sig från golv till tak. Här finns gott om utrymme för en trivsam soffgrupp och övrig möblering. De skjutbara dörrarna och lamellgardinerna bidrar till rummets moderna uttryck, medan den franska balkongen tillför ytterligare karaktär.\r\n\r\nSovrum\r\nEtt rofyllt sovrum med plats för dubbelsäng och tillhörande möblemang. Förvaringsmöjligheterna är goda tack vare garderoberna. Härifrån når du även bostadens uteplats, vilket skapar en naturlig koppling mellan inne- och utemiljön.\r\n\r\nUteplats\r\nEn av bostadens stora kvaliteter är den generösa uteplatsen i västerläge. Här kan du njuta av eftermiddags- och kvällssolen i ett lugnt läge mot föreningens grönskande innergård. En perfekt plats för avkoppling, middagar utomhus och sociala tillställningar under årets varmare månader.\r\n\r\nBadrum\r\nDet stilrena badrummet är helkaklat med vita väggar och svart klinkergolv med behaglig golvvärme. Här finns dusch med vikbara duschväggar, kommod med handfat, wc, handdukstork samt egen tvättmaskin. En praktisk och välutrustad lösning som förenklar vardagen.\r\n\r\nHall\r\nVälkomnande hall med goda möjligheter till avhängning och förvaring. Genom bostaden löper parkettgolv som tillsammans med de ljusgrå, målade väggarna skapar ett harmoniskt och enhetligt intryck.\r\n\r\nRenoveringar & skick\r\nBostaden genomgick en omfattande renovering 2015 då bland annat kök, badrum och ytskikt uppdaterades. Resultatet är ett väl sammanhållet hem med moderna materialval och en stilren interiör.\r\n\r\nFörening\r\nBostaden tillhör Brf Solhjulet, en uppskattad förening med stabil ekonomi. Månadsavgiften uppgår till 5 032 kr och inkluderar värme, vatten samt grundutbud av kabel-tv.\r\n\r\nOmråde & kommunikationer\r\nHär bor du med ett bekvämt avstånd till Edsbergs centrum, där du hittar matbutiker, restauranger och vårdcentral. För dig som uppskattar natur och friluftsliv finns Rösjöskogen med naturreservat, motionsspår och badmöjligheter alldeles i närheten. På promenadavstånd ligger även Edsbergs sportfält, tennishall och Väsjöbacken, som erbjuder fina möjligheter till aktiviteter året runt. Kommunikationerna är goda med bussförbindelser mot Danderyds sjukhus, Karolinska och Sollentuna station. Under rusningstid finns även direktbussar till Stockholm city.\r\n\r\nVälkommen på visning!",
+   "beskrivning": "Välkommen till en stilfull och välplanerad bostad om 46 kvm, belägen på entréplan i omtyckta Edsberg. Här erbjuds ett modernt hem med genomtänkta materialval, sociala ytor och en härlig uteplats i västerläge. Bostaden vetter mot föreningens grönskande innergård och erbjuder ett lugnt och avskilt läge.\r\n\r\nKök & matplats\r\nDet smakfulla köket från Marbodal har vita släta luckor som kombineras med en…",
    "balkong": true,
    "budgivning": false,
    "typ": "Lägenhet",
@@ -64749,7 +64807,7 @@
  },
  "22074360": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22074360",
@@ -64766,7 +64824,7 @@
    "utrop": 1595000,
    "publicerad": "2026-11-22",
    "visningar": [
-    "2026-12-12T23:00:00.000Z"
+    "2026-12-20T23:00:00.000Z"
    ],
    "bilder": [
     "https://bilder.hemnet.se/images/itemgallery_cut/16/1c/161c6baba7d376d92825ac8578c2d3c5.jpg",
@@ -64789,10 +64847,10 @@
    "brf": "BRF Skogen",
    "energiklass": "D",
    "vattenMeter": 1400,
-   "dagarHemnet": 21,
-   "visad": 155,
+   "dagarHemnet": 29,
+   "visad": 193,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "22074443": {
@@ -64873,7 +64931,7 @@
  },
  "22074515": {
   "forst": "2026-11-28T19:45:04.721Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22074515",
@@ -65901,7 +65959,7 @@
  },
  "22075350": {
   "forst": "2026-11-28T19:45:04.721Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22075350",
@@ -65913,7 +65971,7 @@
    "lon": 17.8914077853,
    "rum": 3,
    "kvm": 67.5,
-   "vaning": "vån 2/5",
+   "vaning": "2 av 5, hiss finns",
    "avgift": 5168,
    "utrop": 2995000,
    "publicerad": "2026-11-09",
@@ -65922,17 +65980,25 @@
     "https://bilder.hemnet.se/images/itemgallery_cut/c6/e0/c6e053b46b5bffb75904186cb119a67e.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/83/43/834376ec87e9fbff242af90a120eb4f6.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/3a/9e/3a9e987b66398c74360c16392214e37d.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/d2/35/d235a06d2f2b7f83f9fc72a6c134aa38.jpg"
+    "https://bilder.hemnet.se/images/itemgallery_cut/d2/35/d235a06d2f2b7f83f9fc72a6c134aa38.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/cb/5f/cb5f609cd2d8f9b41d0de732938f46e8.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/32/4b/324b14796686d130313d7cc5f8f40e89.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/e2/e3/e2e35882dffb30d4bde816d1b39ae48f.png"
    ],
    "beskrivning": "Välkommen till en trivsam och välplanerad 3:a med stor balkong! Ett perfekt boende för dig som vill bo centralt och bekvämt med närhet till både service och kommunikationer. Här bor du med endast cirka 10 minuter till Odenplan och med promenadavstånd till affärer, grönområden och fina promenadstråk.\n\nBostaden har en smart planlösning där du möts av en rymlig hall med goda avhängningsmöjligheter.…",
    "budgivning": false,
    "typ": "Lägenhet",
    "nyproduktion": false,
    "energiklass": "E",
-   "dagarHemnet": 35,
-   "visad": 661,
+   "dagarHemnet": 42,
+   "visad": 747,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-21",
+   "hiss": true,
+   "balkong": true,
+   "byggar": 2005,
+   "brf": "BRF Solgläntan 1",
+   "vattenMeter": 3600
   }
  },
  "22075382": {
@@ -66594,7 +66660,7 @@
  },
  "22076417": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22076417",
@@ -66606,7 +66672,7 @@
    "lon": 17.8422173,
    "rum": 2,
    "kvm": 56,
-   "vaning": "vån 2/3",
+   "vaning": "2 av 3, hiss finns ej",
    "avgift": 4544,
    "utrop": 1495000,
    "publicerad": "2026-12-10",
@@ -66615,7 +66681,10 @@
     "https://bilder.hemnet.se/images/itemgallery_cut/81/b7/81b75349fb44230b94bfa6a7985ee74a.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/10/6f/106fe17bc0ff20329cbe06f1ca993ca7.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/58/03/580325c86a04679f8b43c12ee2932e62.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/8b/70/8b703971a61c4a807868f3620e903a29.jpg"
+    "https://bilder.hemnet.se/images/itemgallery_cut/8b/70/8b703971a61c4a807868f3620e903a29.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/8b/8c/8b8c1c3ce398d2cde2063e16a8b85080.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/66/6a/666a32b43d62d8c8c14450003540c09e.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/7e/c8/7ec8b588e8791e5d8fa2999780f75aca.jpg"
    ],
    "beskrivning": "Välkommen till denna ljusa och välplanerade lägenhet med tilltalande materialval, generösa sällskapsytor och en härlig balkong. Här erbjuds ett trivsamt boende med en genomtänkt planlösning där funktion och komfort samspelar på bästa sätt.\n\nBostaden välkomnar med en rymlig hall med stilrent mörkt klinkergolv, ljusa väggar och goda möjligheter till avhängning. Den eleganta valvöppningen skapar en…",
    "balkong": true,
@@ -66631,10 +66700,10 @@
     "2026-11-29T10:00:00.000Z"
    ],
    "vattenMeter": 1400,
-   "dagarHemnet": 24,
-   "visad": 203,
+   "dagarHemnet": 11,
+   "visad": 158,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-04"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "22076425": {
@@ -69107,7 +69176,7 @@
  },
  "22079718": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22079718",
@@ -69150,7 +69219,11 @@
    "dagarHemnet": 32,
    "visad": 638,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-14",
+   "status": "sald",
+   "slutpris": 2420000,
+   "datum": "2026-12-21",
+   "borta": true
   }
  },
  "22079837": {
@@ -69504,7 +69577,7 @@
  },
  "22080252": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22080252",
@@ -69541,10 +69614,10 @@
    "brf": "BRF Solhem 1",
    "energiklass": "E",
    "vattenMeter": 3600,
-   "dagarHemnet": 19,
-   "visad": 431,
+   "dagarHemnet": 27,
+   "visad": 565,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "22080281": {
@@ -70355,7 +70428,7 @@
  },
  "22080811": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22080811",
@@ -73795,7 +73868,7 @@
  },
  "22084452": {
   "forst": "2026-11-28T19:15:12.202Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22084452",
@@ -74850,7 +74923,7 @@
  },
  "22085679": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22085679",
@@ -74875,9 +74948,9 @@
    "budgivning": false,
    "typ": "Lägenhet",
    "nyproduktion": false,
-   "dagarHemnet": 26,
+   "dagarHemnet": 33,
    "upplatelse": "Information saknas",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "22085838": {
@@ -74941,7 +75014,7 @@
  },
  "22085971": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22085971",
@@ -74953,7 +75026,7 @@
    "lon": 18.0303574,
    "rum": 2,
    "kvm": 57,
-   "vaning": "vån 1/3",
+   "vaning": "1 av 3, hiss finns",
    "avgift": 3938,
    "utrop": 2295000,
    "publicerad": "2026-11-19",
@@ -74962,17 +75035,26 @@
     "https://bilder.hemnet.se/images/itemgallery_cut/d4/08/d40870a9d530095d7674075f8bae753e.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/5b/8d/5b8da7222e74727258918ea3a4fe7a62.png",
     "https://bilder.hemnet.se/images/itemgallery_cut/a6/20/a62070a1377dd745597ad0ef3a77a1fb.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/5a/59/5a597d836da41cece102cc661ed47faf.jpg"
+    "https://bilder.hemnet.se/images/itemgallery_cut/5a/59/5a597d836da41cece102cc661ed47faf.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/d2/49/d249ea75f2b4f5cd41f0dc1e17947384.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/82/7d/827d31a0e313bae9d9102563c1a35237.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/ce/60/ce60ad7b8d33b5eb00e38bd0524d51c7.jpg"
    ],
-   "beskrivning": "Välkommen till Älvsåkersgränd 32 och denna välplanerade tvårummare om 57 kvm i Brf Ättegrenen 3. Bostaden erbjuder ett separat och modernt utrustat kök med matplats, ett rymligt vardagsrum med utgång till balkong samt ett sovrum med gott om plats för dubbelsäng och förvaring. Genomgående ekparkett, ljusa ytskikt och en genomtänkt färgsättning ger bostaden ett enhetligt och välhållet intryck.\r\n\r…",
+   "beskrivning": "Välkommen till Älvsåkersgränd 32 och denna välplanerade tvårummare om 57 kvm i Brf Ättegrenen 3. Bostaden erbjuder ett separat och modernt utrustat kök med matplats, ett rymligt vardagsrum med utgång till balkong samt ett sovrum med gott om plats för dubbelsäng och förvaring. Genomgående ekparkett, ljusa ytskikt och en genomtänkt färgsättning ger bostaden ett enhetligt och välhållet intryck.\r\n\r\nKöket är utformat i vinkel med vita, släta skåpluckor, mörka arbetsbänkar och vitt kakel. Här finns generösa arbetsytor, gott om skåpförvaring och maskinell utrustning i form av induktionshäll, ugn, inbyggd mikro samt kyl och frys. Intill fönstret finns en plats för matbord. \r\n\r\nVardagsrummet är lättmöblerat med plats för en större soffgrupp, soffbord, tv-möbel och ytterligare förvaring efter behov. Väggarna är målade i en ljus, neutral kulör som tillsammans med parkettgolvet ger goda möjligheter att anpassa inredningen. Ett större fönsterparti och balkongdörr bidrar med dagsljus och kontakt med utemiljön.\r\n\r\nSovrummet har väggar målade i en dov grön nyans och erbjuder plats för en större dubbelsäng med tillhörande sängbord samt byrå eller annan förvaringsmöbel. Rummets proportioner gör det möjligt att möblera med fullstor säng utan att behöva göra avkall på övrig möblering.\r\n\r\nBadrummet är utrustat med behaglig golvvärme som bidrar till extra komfort i vardagen.\r\n\r\nPlanlösningen fördelar bostadens 57 kvm mellan tydligt avgränsade rum med goda möbleringsmöjligheter. Kombinationen av separat kök, ett vardagsrum med balkong och ett rymligt sovrum gör bostaden användbar för såväl en som två personer.\r\n\r\nBostaden tillhör Brf Ättegrenen 3, en äkta bostadsrättsförening som registrerades 2001 och omfattar 43 bostadsrätter samt 7 kvarvarande hyresrätter. Föreningen har även lokaler och parkeringsplatser som bidrar med löpande hyresintäkter. Byggnaderna uppfördes 1968 och föreningen har en underhållsplan som sträcker sig flera decennier framåt. I fastigheterna finns bland annat hiss, tvättstuga och lägenhetsförråd enligt föreningens ursprungliga fastighetsbeskrivning.\r\n\r\nKontakta ansvarig mäklare Diana Zino på 0702-14 59 23 för att boka en privatvisning. Privatvisning erbjuds dig som har ett giltigt lånelöfte.",
    "budgivning": false,
    "typ": "Lägenhet",
    "nyproduktion": false,
    "energiklass": "D",
-   "dagarHemnet": 25,
-   "visad": 366,
+   "dagarHemnet": 32,
+   "visad": 388,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-21",
+   "hiss": true,
+   "balkong": true,
+   "drift": 6400,
+   "byggar": 1968,
+   "brf": "BRF Ättegrenen 3",
+   "vattenMeter": 1900
   }
  },
  "22085991": {
@@ -75486,7 +75568,7 @@
  },
  "22086216": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22086216",
@@ -77333,7 +77415,7 @@
  },
  "22087364": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-14T07:45:15.630Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22087364",
@@ -77359,7 +77441,7 @@
     "https://bilder.hemnet.se/images/itemgallery_cut/3b/5d/3b5da38df076090d47e46ea1d3d0441e.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/50/3d/503d3687e3c8d129d1acfc5eda991f2f.jpg"
    ],
-   "beskrivning": "VISNING INSTÄLLD - MER INFO KOMMER! Välkommen till denna välbevarade 3:a belägen på våning 11 i populära Skytteholm. Denna lägenhet bjuder på magnifik utsikt tack vare sitt höga och fria läge.\r\n\r\nBostaden präglas av ett generöst ljusinsläpp från stora fönsterpartier samt en luftig och social planlösning perfekt för hela familjen. Här möts ni av en hall med avhängning och med gott om förvaring . Vidare finns ett stort och rymligt vardagsrum med plats för större soffgrupp och matplats. Härifrån nås balkongen med fantasikt utsikt. Vidare finns ett separat kök, två bra och rymliga sovrum med plats för garderober, ett helkaklat och stambytt (2018) badrum med dusch. \r\n\r\nLäget är perfekt, lugnt och rofyllt med närhet till gröna parker (Skytteholmsparken) såväl som Solna centrum med sitt rika utbud av shopping och service. Bullens bageri ligger i grannhuset där ni kan njuta av färskt bakat bröd och andra bakverk. Skytteholmsparken är en grönskande oas. Här finns perfekta promenadstråk för er som har hund eller vill gå med barnen. Parken utnyttjas även av soldyrkare och för picknick och sport under vår och sommar. Solna Centrum ligger ett stenkast bort och här finns ett par stora livsmedelsbutiker, flera restauranger, modebutiker, systembolag, apotek, post, bank, frisör, blomsterbutiker m.m. Flera gym, däribland 24 Fitness ligger en bit upp på Huvudstagatan. På endast några minuters promenad når du ICA Maxi i Solna Business Park, smidigare än så blir det knappast. I Solna centrum finns både T-bana och flera busslinjer, det tar bara 10 minuter med T-bana in till Stockholm city. För den som vill ta pendeln eller tvärbanan nås den på kort promenad. Här bor Ni med närhet också till Sundbybergs centrum och Huvudsta som både erbjuder bad och har sin omtalade 4H-gård. Dessutom finns ett rikligt friluftsliv med strandpromenader, bad och sjöar på behagligt gångavstånd. På gångavstånd finns även kulturskola, segelskola och ridskola. Mall of Scandinavia ligger på gångavstånd. Ett tiotal förskolor och skolor ligger alldeles i närheten och nås tills fots på mindre än 10 minuter (t.ex Skytteholmsskolan 2 minuters promenad, Förskolan Dungen 2 minuters promenad). Medley Turkosen ligger även på kort avstånd med simskola och babysim.\r\n\r\nVälkommen till BRF Snickaren 2, en bostadsrättsförening från 1958 med 62 lägenheter i Skytteholm, Solna. Föreningen äger marken. Det finns 7 st garageplatser och 13 st parkeringsplatser.  Separat kö. I källaren finns en fin tvättstuga med totalt fem tvättmaskiner (varav en mattvätt), två torktumlare, en mangel och två separata torkrum. Här finns även pingisrum och bastu. Grovsoprum med pappersinsamling finns i entréplan.\r\nCykelrum finns i ett separat hus. Cykelställ finns utanför porten. Grillplats finns utanför på tomten.",
+   "beskrivning": "Välkommen till denna välbevarade 3:a belägen på våning 11 i populära Skytteholm. Denna lägenhet bjuder på magnifik utsikt tack vare sitt höga och fria läge.\r\n\r\nBostaden präglas av ett generöst ljusinsläpp från stora fönsterpartier samt en luftig och social planlösning perfekt för hela familjen. Här möts ni av en hall med avhängning och med gott om förvaring . Vidare finns ett stort och rymligt vardagsrum med plats för större soffgrupp och matplats. Härifrån nås balkongen med fantasikt utsikt. Vidare finns ett separat kök, två bra och rymliga sovrum med plats för garderober, ett helkaklat och stambytt (2018) badrum med dusch. \r\n\r\nLäget är perfekt, lugnt och rofyllt med närhet till gröna parker (Skytteholmsparken) såväl som Solna centrum med sitt rika utbud av shopping och service. Bullens bageri ligger i grannhuset där ni kan njuta av färskt bakat bröd och andra bakverk. Skytteholmsparken är en grönskande oas. Här finns perfekta promenadstråk för er som har hund eller vill gå med barnen. Parken utnyttjas även av soldyrkare och för picknick och sport under vår och sommar. Solna Centrum ligger ett stenkast bort och här finns ett par stora livsmedelsbutiker, flera restauranger, modebutiker, systembolag, apotek, post, bank, frisör, blomsterbutiker m.m. Flera gym, däribland 24 Fitness ligger en bit upp på Huvudstagatan. På endast några minuters promenad når du ICA Maxi i Solna Business Park, smidigare än så blir det knappast. I Solna centrum finns både T-bana och flera busslinjer, det tar bara 10 minuter med T-bana in till Stockholm city. För den som vill ta pendeln eller tvärbanan nås den på kort promenad. Här bor Ni med närhet också till Sundbybergs centrum och Huvudsta som både erbjuder bad och har sin omtalade 4H-gård. Dessutom finns ett rikligt friluftsliv med strandpromenader, bad och sjöar på behagligt gångavstånd. På gångavstånd finns även kulturskola, segelskola och ridskola. Mall of Scandinavia ligger på gångavstånd. Ett tiotal förskolor och skolor ligger alldeles i närheten och nås tills fots på mindre än 10 minuter (t.ex Skytteholmsskolan 2 minuters promenad, Förskolan Dungen 2 minuters promenad). Medley Turkosen ligger även på kort avstånd med simskola och babysim.\r\n\r\nVälkommen till BRF Snickaren 2, en bostadsrättsförening från 1958 med 62 lägenheter i Skytteholm, Solna. Föreningen äger marken. Det finns 7 st garageplatser och 13 st parkeringsplatser.  Separat kö. I källaren finns en fin tvättstuga med totalt fem tvättmaskiner (varav en mattvätt), två torktumlare, en mangel och två separata torkrum. Här finns även pingisrum och bastu. Grovsoprum med pappersinsamling finns i entréplan.\r\nCykelrum finns i ett separat hus. Cykelställ finns utanför porten. Grillplats finns utanför på tomten.",
    "balkong": true,
    "hiss": true,
    "budgivning": false,
@@ -77369,15 +77451,18 @@
    "brf": "BRF Snickaren Nr 2",
    "energiklass": "E",
    "vattenMeter": 1100,
-   "dagarHemnet": 24,
-   "visad": 1896,
+   "dagarHemnet": 31,
+   "visad": 2321,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-14"
+   "detaljHamtad": "2026-12-21",
+   "visningar": [
+    "2027-01-09T23:00:00.000Z"
+   ]
   }
  },
  "22087393": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22087393",
@@ -77416,10 +77501,10 @@
    "brf": "BRF Flustret 12",
    "energiklass": "E",
    "vattenMeter": 700,
-   "dagarHemnet": 23,
-   "visad": 1571,
+   "dagarHemnet": 31,
+   "visad": 1883,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "22087411": {
@@ -78919,7 +79004,7 @@
  },
  "22088115": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22088115",
@@ -78959,10 +79044,10 @@
    "brf": "HSB BRF Ängsö i Stockholm",
    "energiklass": "D",
    "vattenMeter": 500,
-   "dagarHemnet": 23,
-   "visad": 1324,
+   "dagarHemnet": 31,
+   "visad": 1644,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "22088116": {
@@ -79008,7 +79093,7 @@
  },
  "22088125": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22088125",
@@ -79045,10 +79130,10 @@
    "brf": "BRF Talgoxen 1 och 3",
    "energiklass": "E",
    "vattenMeter": 650,
-   "dagarHemnet": 22,
-   "visad": 1127,
+   "dagarHemnet": 30,
+   "visad": 1393,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13",
+   "detaljHamtad": "2026-12-21",
    "drift": 7368
   }
  },
@@ -79442,7 +79527,7 @@
  },
  "22088697": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22088697",
@@ -79454,10 +79539,10 @@
    "lon": 17.934016,
    "rum": 2,
    "kvm": 44.2,
-   "vaning": "0 av 2",
+   "vaning": "vån 0/2",
    "avgift": 3676,
    "utrop": 1695000,
-   "publicerad": "2026-11-21",
+   "publicerad": "2026-12-21",
    "visningar": [
     "2026-11-29T12:00:00.000Z"
    ],
@@ -79466,12 +79551,9 @@
     "https://bilder.hemnet.se/images/itemgallery_cut/cf/6f/cf6f372b903ecf307a5a344850eeca37.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/32/32/3232c65d1d21a0c926eaff649889032c.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/00/78/00782ad82bc0b82fc274dbba40b3b2db.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/41/de/41de08ac8ba0ace2856f44a527500d08.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/ca/19/ca19b39ecdf31a569c7667af07c60398.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/cb/6e/cb6e83130aded5cb8cff5cd2961967de.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/60/8a/608a07718e972f457e17c296f4f6cd6e.jpg"
+    "https://bilder.hemnet.se/images/itemgallery_cut/41/de/41de08ac8ba0ace2856f44a527500d08.jpg"
    ],
-   "beskrivning": "Bostadsrätt 2 rok, Heklagatan 66E Kistahöjden, 44,2 kvm, Bottenvåning. Wc/dusch, uteplats och uteförråd. Parkettgolv.\nGoda kommunikationer med buss, tunnelbana och pendel. Brf Kistaterassen. Byggår 2016.\n\nDu bor i ett av Kistas nyaste bostadsområden, i Kistahöjdens gröna, småskaliga och radhusliknande miljö. Här är en lugn fristad en kort promenad från Kista Centrums utbud av butiker, restauranger och kommunikationer. Du har stora grönområden och parker omkring dig men kan snabbt och enkelt slinka in till biografen. Din lägenhet är ljus och välplanerad och byggåret 2016 borgar för modern kvalitet och genomtänkt arkitektur. Du har gott om förvaring i garderober, skåp och förråd. Kök och wc/dusch har allt du önskar. Det är kompakt och behändigt men inte trångt. Köket är delvis öppet mot vardagsrummet vilket ger goda ljusförhållanden och underlättar den sociala samvaron. Du kanske tror att Kista bara är IT-bolag men här har du en egen skogsmiljö vid sidan av. Bara att kliva ut på uteplatsen och du är där.\n\nHus och fasad\n\nVitt tvåvånings trähus med liggande panel. Dörrar och fönsterfoder i engelskt rött. Samtliga fönster 3-glas. Vita plåtdetaljer och svart pulpettak. Väderskyddade ingångar och loftgång till andra våningen. Litet förråd utanför alla ytterdörrar. Grönt skogiga och sluttande omgivningar. Parkering för bil och cyklar utanför huset. \n\nHall\n\nDen röda ytterdörren är på insidan vit med en spalt av glas som släpper in ljus. Plats för klädhängare, hatt- och skohylla. Utrymmet har vitt tak, vita väggar och snickerier och vid dörren fuktsäker svart klinkeryta. Resten av hallen har ljus parkett och en rad vita fasta garderober och skåp som ger gott om förvaring. I fonden, bekvämt placerad, finns dörren till wc/dusch och till höger öppningen till köket. Samtliga dörrar i slätt vitt utförande. \n\nWC/dusch\n\nHelt bredkaklat i vitt med vitt tak och svarta golvklinkers. Wc-stol och handfat med kommodskåp i vitt samt vit tvättmaskin/torktumlare. Över handfatet en stor spotbelyst spegel. Dusch bakom fuktsäkert draperi. Kompakt, snyggt och ändamålsenligt med allt du behöver  Hängare och utkastare i rostfritt.\n\nKök\n\nKöket är öppet mot hall och vardagsrum vilket skapar ett luftigt intryck. Ljuset från vardagsrummet flödar in. Allt utrustning och förvaring integrerat längs ena väggen. Mot den andra får du till och med plats med ett litet matbord och två stolar eller ytterligare en förvaringsmöbel. Köket har hällspis med ugn, spisfläkt, kyl/frys, diskmaskin och mikro, allt i vitt utförande. Vit är också hela förvaringslängan med skåp, hyllor och lådor med vita, släta luckor och diskreta handtag i rostfritt. Över arbetsytan finns stänkskyddande vitt bredkakel. Du får en länga med sammanhängande diskbänk, arbetsyta i svart sten, spis och kryddförvaring samt handduksskåp. På golvet ljus parkett. Mellan kök och hall finns utrymme för ett par förvaringsmöbler.\n\nVardagsrum\n\nVardagsrummet är förstås ditt sociala utrymme som du når genom den breda öppningen från köket. Vitt tak, vita väggar och snickerier samt ljust parkettgolv. Två stora fönster och en helglasad spanjolettdörr mot uteplatsen släpper in rikligt med ljus och naturvyn utanför. Fönsterbrädor i sten. Det är lättmöblerat men inte stort. Ändå får du plats med en soffgrupp med bord, fåtölj, förvaringsmöbel och förstås en mediecenter plus ett matbord. Gott om väggyta för tavlor eller affischer. På sommaren kanske du och dina gäster mest vill vara på uteplatsen. Det blir ditt förlängda vardagsrum. Vill du ha påfyllning på kaffet? Det är inte många steg till köket. \n\nSovrum\n\nSovrummet ligger innanför köket bakom en vit, slät  dörr. Från sängen till frukosten är det bara några få steg. Här får du en lugn vrå med plats för bred säng och förvaringsmöbler. Här finns också en fiffig extrasäng, en vägghängd bädd för gästande barn. Väljer du en smalare säng kan du också ha en liten arbetsplats – ett skrivbord med stol och vägghängda hyllor. Du har dessutom två vita garderober i rummet. Vitt i tak, ",
+   "beskrivning": "Bostadsrätt 2 rok, Heklagatan 66E Kistahöjden, 44,2 kvm, Bottenvåning. Wc/dusch, uteplats och uteförråd. Parkettgolv.\nGoda kommunikationer med buss, tunnelbana och pendel. Brf Kistaterassen. Byggår 2016.\n\nDu bor i ett av Kistas nyaste bostadsområden, i Kistahöjdens gröna, småskaliga och radhusliknande miljö. Här är en lugn fristad en kort promenad från Kista Centrums utbud av butiker,…",
    "budgivning": false,
    "typ": "Lägenhet",
    "nyproduktion": false,
@@ -80685,7 +80767,7 @@
  },
  "22089726": {
   "forst": "2026-12-18T19:45:11.282Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22089726",
@@ -81017,7 +81099,7 @@
  },
  "22090229": {
   "forst": "2026-11-28T16:46:51.569Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22090229",
@@ -81029,7 +81111,7 @@
    "lon": 17.8348389,
    "rum": 3,
    "kvm": 84.5,
-   "vaning": "vån 4/5",
+   "vaning": "4 av 5, hiss finns",
    "avgift": 5076,
    "utrop": 2295000,
    "publicerad": "2026-11-24",
@@ -81037,15 +81119,20 @@
     "https://bilder.hemnet.se/images/itemgallery_cut/e6/44/e644fdfe87baeb9c71cdabb36d14b440.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/cb/f8/cbf8d45216c9c5a76b5f8b0afe8c9747.jpg"
    ],
-   "beskrivning": "Drömboende i Jakobsberg! Denna ljusa och moderna trerummare ligger högt upp på fjärde våningen och erbjuder 84,5 välplanerade kvadratmeter. Med sin västervända balkong kan du njuta av soliga eftermiddagar och kvällar i rofylld atmosfär. \r\n\r\nBostadsrätten ligger i ett område med ett oslagbart läge, där allt du behöver finns inom gångavstånd. Du når smidigt Jakobsbergs Centrumgalleria, IKEA och det…",
+   "beskrivning": "Drömboende i Jakobsberg! Denna ljusa och moderna trerummare ligger högt upp på fjärde våningen och erbjuder 84,5 välplanerade kvadratmeter. Med sin västervända balkong kan du njuta av soliga eftermiddagar och kvällar i rofylld atmosfär. \r\n\r\nBostadsrätten ligger i ett område med ett oslagbart läge, där allt du behöver finns inom gångavstånd. Du når smidigt Jakobsbergs Centrumgalleria, IKEA och det populära Barkarby outletområde. Området bjuder utmärkt service med bibliotek, vårdcentral och folktandvård. För den aktive finns ridstall, rackethallar och golfbanor, dessutom dammar Mälarens vatten inbjudande på kort avstånd. Utbudet av restauranger och kaféer i närområdet gör att alla smaklökar kan bli tillfredsställda. En perfekt bostad för dig som vill bo bekvämt och aktivt!",
    "budgivning": false,
    "typ": "Lägenhet",
    "nyproduktion": false,
    "energiklass": "D",
-   "dagarHemnet": 19,
-   "visad": 619,
+   "dagarHemnet": 27,
+   "visad": 775,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21",
+   "hiss": true,
+   "balkong": true,
+   "drift": 6800,
+   "brf": "BRF Jakob i Järfälla",
+   "vattenMeter": 1600
   }
  },
  "22090248": {
@@ -81166,7 +81253,7 @@
  },
  "22090343": {
   "forst": "2026-12-03T09:00:18.827Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22090343",
@@ -81206,10 +81293,10 @@
    "brf": "Riksbyggen BRF Eken i Vallentuna",
    "energiklass": "D",
    "vattenMeter": 500,
-   "dagarHemnet": 10,
-   "visad": 668,
+   "dagarHemnet": 18,
+   "visad": 930,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "22090363": {
@@ -86876,7 +86963,7 @@
  },
  "22095672": {
   "forst": "2026-12-02T07:45:25.552Z",
-  "senast": "2026-12-03T09:00:18.827Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22095672",
@@ -86887,11 +86974,11 @@
    "lat": 59.4431763,
    "lon": 17.9749985,
    "rum": 3,
-   "kvm": 67,
+   "kvm": 66,
    "vaning": "vån 3/3",
    "avgift": 5023,
    "utrop": 1995000,
-   "publicerad": "2026-12-01",
+   "publicerad": "2026-12-21",
    "visningar": [
     "2026-12-06T11:00:00.000Z"
    ],
@@ -88266,7 +88353,7 @@
  },
  "22097441": {
   "forst": "2026-12-03T19:45:15.198Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22097441",
@@ -88278,7 +88365,7 @@
    "lon": 17.8663028292,
    "rum": 3.5,
    "kvm": 70,
-   "vaning": "vån 0/5",
+   "vaning": "0 av 5, hiss finns",
    "avgift": 5545,
    "utrop": 2295000,
    "publicerad": "2026-12-03",
@@ -88287,17 +88374,26 @@
     "https://bilder.hemnet.se/images/itemgallery_cut/24/55/245542a39fb368773c67de9aad7ec2d1.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/83/6d/836dec7c6a93e6bb48122cbe8fd77f29.jpg",
     "https://bilder.hemnet.se/images/itemgallery_cut/2b/09/2b09d0856e2479d90b3fe47f3327391f.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/b5/ce/b5ce3c9ad35bd9d90d6bc1bef011805c.jpg"
+    "https://bilder.hemnet.se/images/itemgallery_cut/b5/ce/b5ce3c9ad35bd9d90d6bc1bef011805c.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/7e/d3/7ed334d14cf3c6e259a4b5b13bde30f3.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/3b/61/3b617e1bba04103dd6500e95cc947706.png",
+    "https://bilder.hemnet.se/images/itemgallery_cut/53/b2/53b280b6a389acac80baf11a537b1122.png"
    ],
    "beskrivning": "Precis intill vackra Grimsta naturreservat finner vi denna rymliga och renoverade mini-4:a, smakfullt omgjord från en 3:a. Här erbjuds ett trivsamt hem med genomtänkt planlösning, generösa ytor och ett härligt ljusinsläpp från stora fönsterpartier.\n\nBostaden erbjuder tre sovrum, trevliga sociala ytor och ett badrum utrustat med både tvättmaskin och torktumlare. Förvaringsmöjligheterna är goda…",
    "budgivning": false,
    "typ": "Lägenhet",
    "nyproduktion": false,
-   "dagarHemnet": 10,
-   "visad": 470,
+   "dagarHemnet": 18,
+   "visad": 613,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-13",
-   "energiklass": "E"
+   "detaljHamtad": "2026-12-21",
+   "energiklass": "E",
+   "hiss": true,
+   "uteplats": true,
+   "drift": 6420,
+   "byggar": 2006,
+   "brf": "BRF Tungstenen 5",
+   "vattenMeter": 750
   }
  },
  "22097562": {
@@ -88768,7 +88864,7 @@
  },
  "22097942": {
   "forst": "2026-12-03T19:45:15.198Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22097942",
@@ -88793,9 +88889,9 @@
    "typ": "Lägenhet",
    "nyproduktion": false,
    "avgift": 3224,
-   "dagarHemnet": 10,
+   "dagarHemnet": 18,
    "upplatelse": "Information saknas",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-21"
   }
  },
  "22097968": {
@@ -88845,7 +88941,7 @@
  },
  "22097974": {
   "forst": "2026-12-03T19:45:15.198Z",
-  "senast": "2026-12-13T19:45:16.655Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22097974",
@@ -88871,7 +88967,9 @@
    "nyproduktion": false,
    "dagarHemnet": 10,
    "upplatelse": "Information saknas",
-   "detaljHamtad": "2026-12-13"
+   "detaljHamtad": "2026-12-13",
+   "status": "borttagen",
+   "borta": true
   }
  },
  "22098014": {
@@ -89159,7 +89257,7 @@
  },
  "22098352": {
   "forst": "2026-12-04T20:30:19.324Z",
-  "senast": "2026-12-06T19:45:15.435Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22098352",
@@ -91556,7 +91654,7 @@
  },
  "22100201": {
   "forst": "2026-12-17T19:45:11.139Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22100201",
@@ -91566,7 +91664,7 @@
  },
  "22100202": {
   "forst": "2026-12-18T07:45:11.117Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22100202",
@@ -95585,7 +95683,7 @@
  },
  "22105878": {
   "forst": "2026-12-17T19:45:11.139Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22105878",
@@ -95720,7 +95818,7 @@
  },
  "22106096": {
   "forst": "2026-12-18T19:45:11.282Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22106096",
@@ -95772,7 +95870,7 @@
  },
  "22106156": {
   "forst": "2026-12-17T19:45:11.139Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22106156",
@@ -95845,7 +95943,7 @@
  },
  "22106214": {
   "forst": "2026-12-17T19:45:11.139Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22106214",
@@ -95933,7 +96031,7 @@
  },
  "22106463": {
   "forst": "2026-12-18T07:45:11.117Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22106463",
@@ -95961,7 +96059,7 @@
  },
  "22106482": {
   "forst": "2026-12-18T07:45:11.117Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22106482",
@@ -95989,7 +96087,7 @@
  },
  "22106505": {
   "forst": "2026-12-18T19:45:11.282Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22106505",
@@ -96004,9 +96102,13 @@
    "vaning": "vån 1/3",
    "avgift": 6181,
    "utrop": 2195000,
-   "publicerad": "2026-12-18",
+   "publicerad": "2026-12-21",
    "bilder": [
-    "https://bilder.hemnet.se/images/itemgallery_cut/51/21/51218f408f57aefb26a255e480ab918d.jpg"
+    "https://bilder.hemnet.se/images/itemgallery_cut/51/21/51218f408f57aefb26a255e480ab918d.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/73/df/73df6bbd86c8237b3d055152134f2d0f.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/fa/9e/fa9e5c1cfbdf10fe723775a335d98ee9.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/25/23/25234f4d50dd953e94800499a53569ed.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/42/b0/42b0bccc529a979250f1df7a1dce4466.jpg"
    ],
    "beskrivning": "Varmt välkommen till en personlig och trivsam trea där genomtänkta färgval, fina material och en varm atmosfär skapar ett hem att verkligen trivas i! Här möts du av en inbjudande bostad med en härlig kombination av karaktär och funktion, där varje rum har sin egen känsla och där det finns gott om utrymme för både vardagsliv och umgänge. Vardagsrummet bjuder in till avkoppling och sociala stunder…",
    "budgivning": false,
@@ -96015,12 +96117,16 @@
    "dagarHemnet": 0,
    "visad": 55,
    "upplatelse": "Bostadsrätt",
-   "detaljHamtad": "2026-12-18"
+   "detaljHamtad": "2026-12-18",
+   "visningar": [
+    "2027-01-07T16:30:00.000Z",
+    "2027-01-10T11:00:00.000Z"
+   ]
   }
  },
  "22106550": {
   "forst": "2026-12-19T19:45:11.356Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22106550",
@@ -96052,7 +96158,7 @@
  },
  "22106700": {
   "forst": "2026-12-18T19:45:11.282Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22106700",
@@ -96122,7 +96228,7 @@
  },
  "22106899": {
   "forst": "2026-12-18T19:45:11.282Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22106899",
@@ -96166,7 +96272,7 @@
  },
  "22106940": {
   "forst": "2026-12-18T19:45:11.282Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22106940",
@@ -96198,7 +96304,7 @@
  },
  "22107008": {
   "forst": "2026-12-18T19:45:11.282Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22107008",
@@ -96226,7 +96332,7 @@
  },
  "22107217": {
   "forst": "2026-12-20T07:45:16.464Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22107217",
@@ -96254,7 +96360,7 @@
  },
  "22107442": {
   "forst": "2026-12-20T07:45:16.464Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22107442",
@@ -96276,12 +96382,13 @@
    "nyproduktion": false,
    "dagarHemnet": 2,
    "upplatelse": "Information saknas",
-   "detaljHamtad": "2026-12-20"
+   "detaljHamtad": "2026-12-20",
+   "avgift": 3581
   }
  },
  "22107456": {
   "forst": "2026-12-20T07:45:16.464Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22107456",
@@ -96303,12 +96410,13 @@
    "nyproduktion": false,
    "dagarHemnet": 2,
    "upplatelse": "Information saknas",
-   "detaljHamtad": "2026-12-20"
+   "detaljHamtad": "2026-12-20",
+   "avgift": 2087
   }
  },
  "22107464": {
   "forst": "2026-12-20T07:45:16.464Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22107464",
@@ -96330,12 +96438,13 @@
    "nyproduktion": false,
    "dagarHemnet": 2,
    "upplatelse": "Information saknas",
-   "detaljHamtad": "2026-12-20"
+   "detaljHamtad": "2026-12-20",
+   "avgift": 3618
   }
  },
  "22107470": {
   "forst": "2026-12-20T07:45:16.464Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22107470",
@@ -96363,7 +96472,7 @@
  },
  "22107483": {
   "forst": "2026-12-20T07:45:16.464Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22107483",
@@ -96391,7 +96500,7 @@
  },
  "22107522": {
   "forst": "2026-12-20T07:45:16.464Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22107522",
@@ -96419,7 +96528,7 @@
  },
  "22107643": {
   "forst": "2026-12-20T20:45:10.273Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22107643",
@@ -96451,7 +96560,7 @@
  },
  "22107665": {
   "forst": "2026-12-21T08:00:18.593Z",
-  "senast": "2026-12-21T08:00:18.593Z",
+  "senast": "2026-12-21T19:45:10.998Z",
   "falt": {
    "kalla": "hemnet",
    "kod": "22107665",
@@ -96467,16 +96576,225 @@
    "utrop": 3895000,
    "publicerad": "2026-12-20",
    "bilder": [
-    "https://bilder.hemnet.se/images/itemgallery_cut/54/1b/541bb81d7177a59d43d5abb30879deac.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/5b/c3/5bc32445298210e7a78eac38e4e95baf.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/fb/d9/fbd98e939388063d81bb5b238566538b.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/ab/1e/ab1e07efbb01be6f934c09efde5d36c7.jpg",
-    "https://bilder.hemnet.se/images/itemgallery_cut/cb/7f/cb7fedc9f5f6a27830f039910232157c.jpg"
+    "https://bilder.hemnet.se/images/itemgallery_cut/54/1b/541bb81d7177a59d43d5abb30879deac.jpg"
    ],
    "budgivning": false,
    "typ": "Lägenhet",
    "nyproduktion": false,
    "dagarHemnet": 1,
+   "upplatelse": "Information saknas",
+   "detaljHamtad": "2026-12-21"
+  }
+ },
+ "22107722": {
+  "forst": "2026-12-21T19:45:10.998Z",
+  "senast": "2026-12-21T19:45:10.998Z",
+  "falt": {
+   "kalla": "hemnet",
+   "kod": "22107722",
+   "url": "https://www.hemnet.se/bostad/lagenhet-2rum-vega-haninge-kommun-gaffelseglet-37-22107722",
+   "adress": "Gaffelseglet 37",
+   "omrade": "Vega",
+   "kommun": "Haninge kommun",
+   "lat": 59.18234,
+   "lon": 18.13651,
+   "rum": 2,
+   "kvm": 35,
+   "vaning": "2 av 4, hiss finns",
+   "avgift": 3910,
+   "utrop": 1795000,
+   "publicerad": "2026-12-21",
+   "visningar": [
+    "2027-01-03T11:05:00.000Z"
+   ],
+   "bilder": [
+    "https://bilder.hemnet.se/images/itemgallery_cut/1e/73/1e7313c24af9e45f5280ac029766ea7d.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/16/35/1635bbb9de2394aebb77bd3026c7e7e6.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/e0/e1/e0e1e9c76e5bba1326f1fd426171422c.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/89/57/89576866708eeb027fdae8ea34aaeeb4.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/61/d2/61d2f603f4a745366300a55402d1cb5a.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/32/da/32da03662eecfe02c31c8ea0e99b680d.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/08/85/08852d2629fae037b66d9f892afa1996.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/35/bb/35bb6d6477fdab3302d31892a14b34fd.jpg"
+   ],
+   "beskrivning": "Fantastiskt läge med naturen precis utanför dörren\nVälkommen till en stilfull och välplanerad tvåa där ljus, rymd och exklusiva materialval samspelar på bästa sätt. Lägenhetens höga läge och generösa takhöjd skapar en härlig känsla av luftighet och ljus.\nKöket från Marbodal präglas av smakfull design och exklusiva materialval, kombinerat med modern utrustning som tillgodoser vardagens alla behov. Från bostaden nås den härliga balkongen som förlänger sällskapsytorna och bjuder på en fin utsikt över den omgivande grönskan – en perfekt plats för avkoppling och njutbara stunder. Som en extra bonus finns tillgång till föreningens gemensamma takterrass, där du kan njuta av solen och umgås med vänner i en härlig miljö. Det stilrena badrummet är smakfullt utformat och utrustat med behaglig golvvärme samt kombinerad tvätt- och torkmöjlighet. Sovrummet är rymligt och rogivande, med generösa förvaringsmöjligheter i garderoberna. Till lägenheten hör även ett praktiskt externt förråd.\n\nHär bor du med naturen som närmaste granne, i en bostad där varje detalj bidrar till en bekväm och trivsam vardag. Ett hem att verkligen trivas i!\nUtanför porten finns dessutom gott om parkeringsplatser, vilket gör vardagen smidig och bekväm.\n\nHär bor du bekvämt och centralt i populära Vega. Här finns restauranger, gym, matbutik, frisör mm. Pendeltåget tar dig till Stockholm City på 23 minuter. Behöver man storhandla är det inte långt till Port 73, Länna Köpcentrum eller Haninge Centrum. Området erbjuder även flera fina grönområden där du kan ta avkopplande promenader eller motionera. Vill man bada de heta sommardagarna finns Rudasjön eller Drevviken i närheten. I området finns det redan flera förskolor och skolar\n\nVänligen kontakta ansvarig mäklare Jimmy Rossetti för mer info och privat visning 0701088071",
+   "balkong": true,
+   "uteplats": true,
+   "hiss": true,
+   "budgivning": false,
+   "typ": "Lägenhet",
+   "nyproduktion": false,
+   "drift": 6600,
+   "byggar": 2019,
+   "brf": "BRF Cederhusen 1 i Haninge",
+   "energiklass": "D",
+   "vattenMeter": 850,
+   "dagarHemnet": 0,
+   "visad": 26,
+   "upplatelse": "Bostadsrätt",
+   "detaljHamtad": "2026-12-21"
+  }
+ },
+ "22107725": {
+  "forst": "2026-12-21T19:45:10.998Z",
+  "senast": "2026-12-21T19:45:10.998Z",
+  "falt": {
+   "kalla": "hemnet",
+   "kod": "22107725",
+   "url": "https://www.hemnet.se/bostad/lagenhet-3rum-vega-haninge-kommun-gaffelseglet-39-van-4-4-22107725",
+   "adress": "Gaffelseglet 39 vän 4/4",
+   "omrade": "Vega",
+   "kommun": "Haninge kommun",
+   "lat": 59.18192,
+   "lon": 18.13635,
+   "rum": 3,
+   "kvm": 68,
+   "vaning": "4 av 4, hiss finns",
+   "avgift": 5533,
+   "utrop": 2995000,
+   "publicerad": "2026-12-21",
+   "visningar": [
+    "2027-01-10T12:15:00.000Z",
+    "2027-01-11T17:45:00.000Z"
+   ],
+   "bilder": [
+    "https://bilder.hemnet.se/images/itemgallery_cut/b3/b3/b3b352db5b586fb968f7d91d73867329.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/17/54/175446b7048f3fb502027c719e2739ff.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/1c/66/1c665f8812cfe89b040b794d4aba332f.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/80/a3/80a3ac7405e66d64545506eabea7bcac.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/3b/15/3b1544a5fa9600cbe67bfab5c99351f2.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/da/bd/dabd1e3bba58063792cf640c16648775.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/0e/08/0e080a41b5499824e71b31eeba9fc02e.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/9b/12/9b12aae307c931fc359d255dd9f72c73.jpg"
+   ],
+   "beskrivning": "Magisk balkong med fantastiskt solläge\nVälkommen till en stilfull och välplanerad lägenhet där fint skick, genomtänkta ytor och modern funktionalitet samspelar på bästa sätt. Den öppna planlösningen skapar en härlig känsla av rymd och luftighet, samtidigt som kök och vardagsrum bjuder in till ett socialt liv med gott om plats för både matlagning, umgänge och en trivsam möblering.\nLägenhetens absoluta höjdpunkt är den fantastiska balkongen om hela 29 kvm. Här förlängs bostaden på ett naturligt sätt och du får en alldeles egen oas att njuta av under årets varmare månader. Det fina solläget ger möjlighet att välja mellan sol och skugga under stora delar av dagen. Med gott om plats för loungemöbler, matgrupp och grönskande växter skapas en underbar miljö för avkoppling, middagar och trevliga stunder med familj och vänner. Här kan du njuta av utelivet i en rofylld miljö utan störande insyn.\nMaster bedroom erbjuder en bra storlek med plats för en bekväm säng och tillhörande förvaring. Det andra sovrummet passar utmärkt som barnrum, gästrum eller hemmakontor, med utrymme för både möbler och personlig inredning. Det praktiska förrådet, som är beläget inne i lägenheten, ger dessutom fina möjligheter att skapa en lyxig walk-in-closet eller anpassa utrymmet efter egna behov.\nBadrummet håller en fin standard och är utrustat med tvättmöjligheter som förenklar vardagen. För extra bekvämlighet finns självklart hiss i huset.\nHär erbjuds ett modernt och trivsamt boende med genomtänkt planlösning, fina sociala ytor och en balkong utöver det vanliga – en perfekt kombination för dig som vill njuta av både komfort och härligt uteliv.\n\nSäljarens ord\n\"Balkongen är ett stort plus med lägenheten och att den ligger högst upp. Bästa solläget. otroligt fina kvällar. att det finns balkongdörrar i olika väderstreck gör att det blir skönt luftdrag under varma dagar. Sval lägenhet, trots att solen kan ligga på hela dagen. bra planlösning! ljuset är otroligt, då det ju är mycket fönster och i olika väderstreck.\"\n\nHär bor du centralt och bekvämt i populära Vega med restauranger, gym ICA och frisör inom någon minuts promenad. Pendeltåget tar dig till Stockholm City på 23 minuter. För extra smidighet finns även en direktbuss till Gullmarsplan. I närområdet hittar du fler butiker, restauranger och gym, samt närhet till större handelsplatser som Port 73, Länna Köpcentrum och Haninge Centrum. Området erbjuder dessutom fina grönområden för promenader och träning, och under varma sommardagar finns möjlighet till bad i Rudasjön eller Drevviken. För barnfamiljer finns flera förskolor och skolor, där Vegaskolan är den närmaste, belägen vid pendeltåget.\n\nFör mer information och privat visning, vänligen kontakta ansvarig mäklare:\nJimmy Rossetti\n 070-108 80 71\n-",
+   "balkong": true,
+   "hiss": true,
+   "budgivning": false,
+   "typ": "Lägenhet",
+   "nyproduktion": false,
+   "drift": 19956,
+   "byggar": 2019,
+   "brf": "BRF Bonneville i Vega",
+   "energiklass": "C",
+   "vattenMeter": 850,
+   "dagarHemnet": 0,
+   "visad": 58,
+   "upplatelse": "Bostadsrätt",
+   "detaljHamtad": "2026-12-21"
+  }
+ },
+ "22107900": {
+  "forst": "2026-12-21T19:45:10.998Z",
+  "senast": "2026-12-21T19:45:10.998Z",
+  "falt": {
+   "kalla": "hemnet",
+   "kod": "22107900",
+   "url": "https://www.hemnet.se/bostad/lagenhet-2,5rum-upplands-vasby-kommun-svedjevagen-25-22107900",
+   "adress": "Svedjevägen 25",
+   "omrade": "Upplands Väsby",
+   "kommun": "Upplands Väsby kommun",
+   "lat": 59.488953,
+   "lon": 17.942875,
+   "rum": 2.5,
+   "kvm": 62.5,
+   "vaning": "0 av 2",
+   "avgift": 6631,
+   "utrop": 1850000,
+   "publicerad": "2026-12-21",
+   "bilder": [
+    "https://bilder.hemnet.se/images/itemgallery_cut/5b/ba/5bba300ff3d30fdc66408f8ab8556a3d.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/04/c2/04c20921bac5d2dc4fd21c0df6821bb6.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/c6/cf/c6cf1cea6674ab8f2244159c017dd294.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/16/a1/16a12749f434ec9a9c4adcc9aef2b5e3.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/a4/c5/a4c5b01f173b074bc04d002988269b68.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/7b/b9/7bb9c9317ff07376addbc57c19ba0793.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/68/7e/687eca9a7e2a5a6990cc030a0d6ae656.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/c0/ca/c0ca867e5a1ebbaeecb6de2fbde974e4.jpg"
+   ],
+   "beskrivning": "Modern 2.5:a med radhuskänsla och fantastisk terrass mot grönskan\n\nVälkommen till ett hem som kombinerar det bästa av två världar, bekvämligheten i en bostadsrätt och känslan av ett eget radhus.\n\nRedan från första steget in möts du av en välplanerad och inbjudande bostad där ljusa ytskikt, genomgående ekparkett och smakfulla materialval skapar en harmonisk helhet. Den öppna planlösningen mellan kök, matplats och vardagsrum ger generösa sociala ytor med ett härligt ljusinsläpp från flera väderstreck.\n\nDet moderna köket erbjuder gott om arbetsytor och förvaring bakom stilrena vita luckor. Här finns plats för matbord i naturlig anslutning till köket, perfekt för både vardagsmiddagar och större sociala tillställningar.",
+   "budgivning": false,
+   "typ": "Lägenhet",
+   "nyproduktion": false,
+   "byggar": 1991,
+   "brf": "BRF Milan i Upplands Väsby",
+   "vattenMeter": 300,
+   "dagarHemnet": 0,
+   "visad": 21,
+   "upplatelse": "Bostadsrätt",
+   "detaljHamtad": "2026-12-21"
+  }
+ },
+ "22108085": {
+  "forst": "2026-12-21T19:45:10.998Z",
+  "senast": "2026-12-21T19:45:10.998Z",
+  "falt": {
+   "kalla": "hemnet",
+   "kod": "22108085",
+   "status": "borttagen",
+   "borta": true
+  }
+ },
+ "22108203": {
+  "forst": "2026-12-21T19:45:10.998Z",
+  "senast": "2026-12-21T19:45:10.998Z",
+  "falt": {
+   "kalla": "hemnet",
+   "kod": "22108203",
+   "url": "https://www.hemnet.se/bostad/lagenhet-2rum-stockholms-kommun-vintrosagatan-1-22108203",
+   "adress": "Vintrosagatan 1",
+   "omrade": "Bandhagen",
+   "kommun": "Stockholms kommun",
+   "lat": 59.263798,
+   "lon": 18.01436,
+   "rum": 2,
+   "kvm": 33,
+   "avgift": 2998,
+   "utrop": 1895000,
+   "publicerad": "2026-12-21",
+   "bilder": [
+    "https://bilder.hemnet.se/images/itemgallery_cut/f5/39/f539f61bad9624b2fc2693b9f2bcfd5c.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/e2/4e/e24e16c931ae5546a1c7ca1b6ad358e2.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/f3/af/f3af474788b3012beee6cab5ff55e204.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/2a/dc/2adcd19448a7e96b76d28cb5dc7f5e4f.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/da/e8/dae84ac002090a3eba67b81782e8f37e.jpg"
+   ],
+   "budgivning": false,
+   "typ": "Lägenhet",
+   "nyproduktion": false,
+   "dagarHemnet": 0,
+   "upplatelse": "Information saknas",
+   "detaljHamtad": "2026-12-21"
+  }
+ },
+ "22108269": {
+  "forst": "2026-12-21T19:45:10.998Z",
+  "senast": "2026-12-21T19:45:10.998Z",
+  "falt": {
+   "kalla": "hemnet",
+   "kod": "22108269",
+   "url": "https://www.hemnet.se/bostad/lagenhet-2rum-marks-kommun-dalarovagen-22108269",
+   "adress": "Dalarövägen",
+   "omrade": "Marks kommun",
+   "kommun": "Marks kommun",
+   "lat": 59.22637,
+   "lon": 18.13134,
+   "rum": 2,
+   "kvm": 49,
+   "avgift": 3947,
+   "utrop": 2295000,
+   "publicerad": "2026-12-21",
+   "bilder": [
+    "https://bilder.hemnet.se/images/itemgallery_cut/19/90/1990f0730767d5af8e1c6f0e13349a8c.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/b3/27/b3275921630171bcc65335c3123bef23.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/00/0e/000ed8dd90f10d0b282372e00e1065ce.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/b3/4d/b34dd3aa1c71112c9310b0d1b5815c92.jpg",
+    "https://bilder.hemnet.se/images/itemgallery_cut/d0/b6/d0b69001efc442bc92bda4e9adfcfedd.jpg"
+   ],
+   "budgivning": false,
+   "typ": "Lägenhet",
+   "nyproduktion": false,
+   "dagarHemnet": 0,
    "upplatelse": "Information saknas",
    "detaljHamtad": "2026-12-21"
   }
