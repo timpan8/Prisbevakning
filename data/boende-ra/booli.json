@@ -265192,7 +265192,7 @@
  },
  "6366945": {
   "forst": "2026-12-22T19:30:05.579Z",
-  "senast": "2026-12-22T19:30:05.579Z",
+  "senast": "2026-12-22T19:45:06.074Z",
   "falt": {
    "kalla": "booli",
    "kod": "6366945",
@@ -265233,7 +265233,19 @@
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://www.bosthlm.se/objekt/1979945",
    "bostadId": "4091546",
-   "detaljHamtad": "2026-12-22"
+   "detaljHamtad": "2026-12-22",
+   "maklarText": {
+    "url": "https://www.bosthlm.se/objekt/1979945",
+    "beskrivning": "BOSTHLM är en mäklare & fastighetsmäklare i Stockholm. Vi satsar inte på att vara störst, utan att vara bäst. Kontakta oss för mer information.",
+    "kallaText": "meta",
+    "rubrik": "Hallebergsvägen 34, 2tr",
+    "rum": 3,
+    "vaning": "2 av 3",
+    "kvm": 60,
+    "avgift": 4277,
+    "langd": 143,
+    "datum": "2026-12-22"
+   }
   }
  },
  "6366951": {
