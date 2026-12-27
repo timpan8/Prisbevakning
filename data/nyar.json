@@ -43,13 +43,116 @@
     }
    ],
    "pos": "54.8979,23.9115",
+   "mat": [
+    {
+     "typ": "ratt",
+     "kl": "11–20",
+     "rubrik": "Sill i päls på Rådhustorget",
+     "text": "Silkė pataluose är sill i lager med rödbeta, potatis, ägg och majonnäs. Den står på många litauiska festbord vid nyår. Etno Dvaras har den på menyn, och cepelinai.",
+     "pris": "8,75 €",
+     "plats": "Etno Dvaras, Rotušės a. 4, Kaunas",
+     "url": "https://etnodvaras.lt/vaises/"
+    },
+    {
+     "typ": "enkelt",
+     "kl": "till 01",
+     "rubrik": "Julbyn på torget har öppet till 01",
+     "text": "Stånden står där nyårsfesten är. De säljer munkar (spurgos), våfflor, tilltugg och varm dryck. Vill du ha riktig middag utan bokning, gå till Etno Dvaras på samma torg före 20.",
+     "plats": "Rotušės aikštė, Kaunas",
+     "url": "https://kaunasin.lt/naujienos/kauno-kaledu-gidas-2026/"
+    },
+    {
+     "typ": "middag",
+     "kl": "17–19.30",
+     "rubrik": "Fyra rätter på SIJA",
+     "text": "Tidig nyårsmiddag med välkomstdrink, fyra rätter. Du hinner till torget efteråt, drygt 2 km bort. Sen sittning från 20 med sex rätter kostar 125 €. Boka på webben.",
+     "pris": "85 €",
+     "plats": "SIJA restaurant, Nepriklausomybės a. 5, Kaunas",
+     "boka": true,
+     "url": "https://sija-restaurant.tablein.com/lt"
+    },
+    {
+     "typ": "skal",
+     "kl": "10–20",
+     "rubrik": "Köp alkohol före 20",
+     "text": "Butiker får sälja alkohol 10–20 enligt lag. Maxima har öppet till 21, men inte för alkohol. Att dricka på gator och torg kan ge 20–100 € i böter. Julbyn säljer glögg.",
+     "url": "https://www.infolex.lt/ta/97832:str18"
+    },
+    {
+     "typ": "frukost",
+     "kl": "12–23",
+     "rubrik": "Lunch vid torget på nyårsdagen",
+     "text": "Etno Dvaras öppnar 12 på nyårsdagen och har potatisplättar, soppor och cepelinai. Vill du ha något tidigare öppnar julbyn utanför 10 på helgdagar.",
+     "plats": "Etno Dvaras, Rotušės a. 4, Kaunas",
+     "url": "https://etnodvaras.lt/restoranai/"
+    }
+   ],
    "natt": [
     {
+     "typ": "kvall",
+     "kl": "till 22",
+     "rubrik": "Pariserhjulet på Nemunasön",
+     "text": "Se staden upplyst från pariserhjulet Kaunastic vid Žalgirisarenan. På nyårsafton går det kl. 11–22, vanliga dagar bara till 19.30. Biljett i kassan. Kan stängas vid hård vind.",
+     "pris": "12 €",
+     "plats": "Karaliaus Mindaugo pr. 50, Kaunas",
+     "url": "https://kaunasin.lt/naujienos/naujieji-metai-kaune-2027/"
+    },
+    {
+     "typ": "kvall",
+     "kl": "18–20",
+     "rubrik": "Berlinfilharmonikerna live på bio",
+     "text": "Biografen Romuva visar nyårskonserten direkt från Berlin med Kirill Petrenko. Den är 120 minuter lång och textad på engelska. Köp biljett på biografens sida.",
+     "plats": "Kino centras Romuva, Laisvės al. 54, Kaunas",
+     "url": "https://kcromuva.lt/filmai/gyvai-is-berlyno-filharmonijos-naujuju-metu-koncertas/"
+    },
+    {
+     "typ": "tolv",
+     "kl": "från 22.30",
+     "rubrik": "Rådhustorget vid granen",
+     "text": "Dj Lancevic börjar 22.30, Dynoro 23.30 med en akrobat som svävar över torget, fyrverkeri vid midnatt. Gå dit till fots. Förra nyår var trafiken begränsad i gamla stan kl. 21–02.",
+     "pris": "gratis",
+     "plats": "Rotušės aikštė, Kaunas",
+     "url": "https://renginiaikaune.lt/kauno-miesto-savivaldybe-naujuosius-metus-kaunas-pasitiks-muzikos-ir-sviesu-ritmu/"
+    },
+    {
+     "typ": "alternativ",
+     "kl": "från 23.30",
+     "rubrik": "Klockspel på Vienybės aikštė",
+     "text": "Lugnare än Rådhustorget: konsert på krigsmuseets klockspel in i det nya året, bredvid isbanan. Vill du se fyrverkeriet uppifrån går du till utsikten i Aleksotas, men där blir det bilköer.",
+     "pris": "gratis",
+     "plats": "Vytauto Didžiojo karo muziejaus sodelis, K. Donelaičio g. 64, Kaunas",
+     "url": "https://kaunasin.lt/naujienos/naujieji-metai-kaune-2027/"
+    },
+    {
      "typ": "efter",
-     "rubrik": "Disco på Laisvės alėja",
-     "text": "Från kl. 23 på Laisvės alėja 21, biljett köps i dörren. Julbyn på Rådhustorget har öppet till kl. 01.",
+     "kl": "22–05",
+     "rubrik": "Klubben Taboo vid slottet",
+     "text": "Några minuters promenad från Rådhustorget. Biljett köps i dörren, inget förköp. Efterfest från kl. 04. Åldersgräns 20 år, ta med legitimation.",
      "pris": "från 15 €",
-     "url": "https://allevents.in/kaunas/nauj%C5%B3j%C5%B3-diskoteka-egidijus-sipavi%C4%8Dius/200031291394315"
+     "plats": "Taboo, Pilies g. 12, Kaunas",
+     "url": "https://allevents.in/kaunas/new-year-party-2027-taboo-22-00/200031238147249"
+    },
+    {
+     "typ": "efter",
+     "kl": "18–04",
+     "rubrik": "Rockbaren Galera",
+     "text": "Hårdrocksbar nära Nemunas som firar nyår till kl. 04. Bord reserveras för 5 € i baren eller på telefon. Sidan nämner inget annat inträde.",
+     "pris": "reservation 5 €",
+     "plats": "Baras Galera, Nemuno g. 45, Kaunas",
+     "url": "https://allevents.in/kaunas/naujieji-metai-galeroje/200031379232329"
+    },
+    {
+     "typ": "sed",
+     "rubrik": "Som du firar, så blir året",
+     "text": "Ett gammalt litauiskt ordspråk säger att du får det nya året så som du möter det. Därför ska kvällen vara glad och helst sluta på dansgolvet.",
+     "url": "https://kaunasin.lt/naujienos/naujieji-metai-kaune-2027/"
+    },
+    {
+     "typ": "hem",
+     "kl": "till 02",
+     "rubrik": "Extrabussar till kl. 02",
+     "text": "Extra bussar (31P, 37P, 40P, 44P) och trådbussar (1P, 5P, 10P, 11P) går till kl. 02, flera av dem från slottet. Tidtabell på stops.lt/kaunas. Efter 02 får du gå eller ta taxi.",
+     "url": "https://renginiaikaune.lt/kauno-miesto-savivaldybe-del-viesojo-transporto-naujuju-metu-nakti/"
     }
    ],
    "bild": {
@@ -904,11 +1007,72 @@
    "pos": "56.9492,24.1062",
    "natt": [
     {
-     "typ": "efter",
-     "rubrik": "Fest i gamla stan till kl. 02",
-     "text": "Dj:ar på sex platser i gamla stan kl. 21–02. Isbanan i Esplanadparken har också öppet till 02.",
+     "typ": "kvall",
+     "kl": "till 02",
+     "rubrik": "Julmarknaden på Domplatsen",
+     "text": "Marknaden har öppet 10–02 på nyårsafton, med mat, glögg och dans till DJ Band och DJ Toms Grēviņš. Ingen bokning. Härifrån går du till stadens scener på några minuter.",
      "pris": "gratis",
-     "url": "https://www.riga.lv/en/article/riga-welcome-2027-spectacular-new-years-eve-celebrations-old-riga"
+     "plats": "Doma laukums, Rīga",
+     "url": "https://www.liveriga.com/en/14135-christmas-in-riga"
+    },
+    {
+     "typ": "kvall",
+     "kl": "till 02",
+     "rubrik": "Skridskor på Esplanaden",
+     "text": "Isbanan vid Rainismonumentet har öppet från kl. 9 till 02 på nyårsnatten. Den stänger för isvård 19–20. Gratis med egna skridskor, annars hyr du på plats.",
+     "pris": "gratis, hyra 2,49 €/tim",
+     "plats": "Esplanāde, Rīga",
+     "url": "https://www.riga.lv/lv/jaunums/rigas-pasvaldiba-ziemas-prieku-cienitajus-aicina-uz-publisko-slidotavu-esplanade"
+    },
+    {
+     "typ": "tolv",
+     "kl": "21–02",
+     "rubrik": "Börja på Rådhustorget",
+     "text": "Sex platser i gamla stan har dj, dans och samma ljusshow. Rådhustorget ligger mitt i, och Līvu-torget nås på några minuter om det är trångt. Egna raketer är förbjudna.",
+     "pris": "gratis",
+     "plats": "Rātslaukums, Rīga",
+     "url": "https://www.liveriga.com/en/12159-new-years-celebrations-in-riga-city-center"
+    },
+    {
+     "typ": "alternativ",
+     "kl": "vid midnatt",
+     "rubrik": "Fyrverkeriet vid Daugava",
+     "text": "Staden har inget eget fyrverkeri, men klubbarna på Eksporta iela 1a planerar ett över floden vid tolvslaget. Det bör synas från kajen, utan klubbens biljett för 50–70 €.",
+     "pris": "gratis från kajen",
+     "plats": "Eksporta iela 1a, Rīga",
+     "url": "https://www.liveriga.com/en/12158-venues"
+    },
+    {
+     "typ": "efter",
+     "kl": "från 19",
+     "rubrik": "Puben Ezītis miglā i gamla stan",
+     "text": "Enkel pub på Palasta iela, nära Domplatsen. Inträde 5 € per person, bord bokas på telefon. Stängningstiden är inte angiven, så fråga i dörren.",
+     "pris": "5 €",
+     "plats": "Ezītis miglā, Palasta iela 9, Rīga",
+     "url": "https://allevents.in/riga/sagaidi-jauno-vecajĀ-ezītis-miglā-palasta-ielā/200031371812421"
+    },
+    {
+     "typ": "efter",
+     "kl": "från 23",
+     "rubrik": "Skivbaren WCMW till gryningen",
+     "text": "Dj:ar spelar vinyl in på morgonen. Inträdet på 10 € ger ett glas mousserande vin. Efter kl. 03 är det fritt inträde.",
+     "pris": "10 €, gratis efter 03",
+     "plats": "WCMW, Baznīcas iela 20/22, Rīga",
+     "url": "https://allevents.in/riga/new-year-at-wcmw/200031267133337"
+    },
+    {
+     "typ": "sed",
+     "kl": "strax före midnatt",
+     "rubrik": "Bränn din önskan och drick upp den",
+     "text": "Skriv en önskan, bränn lappen och drick askan i skumpan vid tolvslaget. Var åttonde lett gör så enligt en enkät från 2018. Ännu fler lägger fiskfjäll i plånboken för tur med pengar.",
+     "url": "https://www.kantar.lv/puse-iedzivotaju-veic-kadu-jaungada-ritualu/"
+    },
+    {
+     "typ": "hem",
+     "kl": "0.30 och 2.15",
+     "rubrik": "Kolla om nattbussarna går i år",
+     "text": "Förra nyår var alla resor gratis 31 dec och 1 jan, och extrabussar och spårvagnar gick från centrum ca 0.30 och 2.15. Årets besked saknas, så kolla rigassatiksme.lv.",
+     "url": "https://www.tvnet.lv/8387020/gadu-mija-rigas-sabiedriskais-transports-bus-bez-maksas"
     }
    ],
    "bild": {
@@ -917,7 +1081,7 @@
     "lic": "CC BY-SA 4.0",
     "sida": "https://commons.wikimedia.org/wiki/File:Views_from_St._Peter%27s_Church_Spire,_Riga_20180808-2.jpg"
    },
-   "fest": "Domplatsen i Gamla stan",
+   "fest": "Rådhustorget",
    "resor": [
     {
      "typ": "flyg+hotell",
@@ -951,7 +1115,7 @@
        "antal": 21,
        "km": 2.1,
        "pos": "56.9450,24.0728",
-       "kmf": 2,
+       "kmf": 2.1,
        "omr": "Zemgales priekšpilsēta",
        "pris": 1039,
        "url": "https://www.booking.com/hotel/lv/kalnciema-18.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
@@ -964,7 +1128,7 @@
        "st": 4,
        "km": 1.1,
        "pos": "56.9586,24.1137",
-       "kmf": 1.1,
+       "kmf": 1.3,
        "omr": "Centrum",
        "pris": 1803,
        "url": "https://www.booking.com/hotel/lv/ac-hotel-riga.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
@@ -1006,7 +1170,7 @@
        "st": 3,
        "km": 2.4,
        "pos": "56.9391,24.1411",
-       "kmf": 2.5,
+       "kmf": 2.3,
        "omr": "Latgales priekšpilsēta",
        "pris": 1499,
        "medlem": 1349,
@@ -1019,7 +1183,7 @@
        "antal": 21,
        "km": 2.1,
        "pos": "56.9450,24.0728",
-       "kmf": 2,
+       "kmf": 2.1,
        "omr": "Zemgales priekšpilsēta",
        "pris": 1777,
        "url": "https://www.booking.com/hotel/lv/kalnciema-18.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
@@ -1032,7 +1196,7 @@
        "st": 3,
        "km": 0.9,
        "pos": "56.9487,24.1209",
-       "kmf": 1,
+       "kmf": 0.9,
        "omr": "Centrum",
        "pris": 2471,
        "url": "https://www.booking.com/hotel/lv/ibis-riga-centre.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
@@ -1045,7 +1209,7 @@
        "st": 4,
        "km": 1,
        "pos": "56.9571,24.1144",
-       "kmf": 1,
+       "kmf": 1.2,
        "omr": "Centrum",
        "pris": 2909,
        "url": "https://www.booking.com/hotel/lv/tribe-riga-city-center.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
@@ -1087,7 +1251,7 @@
        "st": 3,
        "km": 2.4,
        "pos": "56.9391,24.1411",
-       "kmf": 2.5,
+       "kmf": 2.3,
        "omr": "Latgales priekšpilsēta",
        "pris": 1624,
        "medlem": 1462,
@@ -1100,7 +1264,7 @@
        "antal": 21,
        "km": 2.1,
        "pos": "56.9450,24.0728",
-       "kmf": 2,
+       "kmf": 2.1,
        "omr": "Zemgales priekšpilsēta",
        "pris": 1777,
        "url": "https://www.booking.com/hotel/lv/kalnciema-18.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
@@ -1113,25 +1277,11 @@
        "st": 3,
        "km": 0.9,
        "pos": "56.9487,24.1209",
-       "kmf": 1,
+       "kmf": 0.9,
        "omr": "Centrum",
        "pris": 2572,
        "url": "https://www.booking.com/hotel/lv/ibis-riga-centre.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/948633269.jpg?k=e669a3b6b96135dd639bf7b3daaa211924a69bea6cb33ff479fa75b98b851f50&o="
-      },
-      {
-       "namn": "Monika Centrum Hotels",
-       "betyg": 8.6,
-       "antal": 4199,
-       "st": 4,
-       "km": 1,
-       "pos": "56.9588,24.1050",
-       "kmf": 1,
-       "omr": "Centrum",
-       "pris": 3032,
-       "medlem": 2737,
-       "url": "https://www.booking.com/hotel/lv/monika-centrum-hotels.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/178174131.jpg?k=09a9cf16daa7b746e5c213d3e8d5cedbce0b7ada308f304fa26922d861a89466&o="
       },
       {
        "namn": "Balcia Residence",
@@ -1139,7 +1289,7 @@
        "antal": 269,
        "km": 1.5,
        "pos": "56.9607,24.1209",
-       "kmf": 1.6,
+       "kmf": 1.7,
        "omr": "",
        "pris": 3371,
        "medlem": 3050,
@@ -1184,7 +1334,7 @@
        "st": 3,
        "km": 2.4,
        "pos": "56.9391,24.1411",
-       "kmf": 2.5,
+       "kmf": 2.3,
        "omr": "Latgales priekšpilsēta",
        "pris": 1939,
        "medlem": 1745,
@@ -1197,7 +1347,7 @@
        "antal": 21,
        "km": 2.1,
        "pos": "56.9450,24.0728",
-       "kmf": 2,
+       "kmf": 2.1,
        "omr": "Zemgales priekšpilsēta",
        "pris": 2616,
        "url": "https://www.booking.com/hotel/lv/kalnciema-18.sv.html?checkin=2026-12-29&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
@@ -1249,7 +1399,7 @@
        "st": 3,
        "pos": "56.9717,24.1602",
        "km": 4.1,
-       "kmf": 4.1,
+       "kmf": 4.2,
        "pp": 3179,
        "url": "https://www.loveholidays.com/se/resor/l/?masterId=3028690&boardBasis=RO&departureAirports=ARN&nights=2&rooms=2&date=2026-12-31",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/302231868.jpg?k=28fdc2f0d8ed427dead4d0387fb24d7b3ce049414740e9da410511d443ddac59&o="
@@ -1290,7 +1440,7 @@
        "st": 3,
        "km": 2.4,
        "pos": "56.9391,24.1411",
-       "kmf": 2.5,
+       "kmf": 2.3,
        "omr": "Latgales priekšpilsēta",
        "pris": 2100,
        "medlem": 1890,
@@ -1303,7 +1453,7 @@
        "antal": 21,
        "km": 2.1,
        "pos": "56.9450,24.0728",
-       "kmf": 2,
+       "kmf": 2.1,
        "omr": "Zemgales priekšpilsēta",
        "pris": 2616,
        "url": "https://www.booking.com/hotel/lv/kalnciema-18.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
@@ -1327,7 +1477,7 @@
        "antal": 269,
        "km": 1.5,
        "pos": "56.9607,24.1209",
-       "kmf": 1.6,
+       "kmf": 1.7,
        "omr": "",
        "pris": 4573,
        "medlem": 4140,
@@ -1370,7 +1520,7 @@
        "st": 3,
        "pos": "56.9717,24.1602",
        "km": 4.1,
-       "kmf": 4.1,
+       "kmf": 4.2,
        "pp": 3709,
        "url": "https://www.loveholidays.com/se/resor/l/?masterId=3028690&boardBasis=RO&departureAirports=ARN&nights=3&rooms=2&date=2026-12-31",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/302231868.jpg?k=28fdc2f0d8ed427dead4d0387fb24d7b3ce049414740e9da410511d443ddac59&o="
@@ -1409,7 +1559,7 @@
        "st": 3,
        "pos": "56.9487,24.1209",
        "km": 0.9,
-       "kmf": 1,
+       "kmf": 0.9,
        "pp": 3841,
        "url": "https://www.solfaktor.se/lettland/riga/ibis-riga-centre?airport=ARN&departure=2026-12-31&return=2027-01-02&ED=2026-12-26&genId=56273&meta=reisegiganten&infp=1138&room0adults=2&room0childages=&cs1=OztSTzs7NjExNDs7Ozs7Ow==&directFlight=true",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/948633269.jpg?k=e669a3b6b96135dd639bf7b3daaa211924a69bea6cb33ff479fa75b98b851f50&o="
@@ -1421,7 +1571,7 @@
        "st": 4,
        "pos": "56.9464,24.0770",
        "km": 1.8,
-       "kmf": 1.7,
+       "kmf": 1.8,
        "pp": 4073,
        "url": "https://www.solfaktor.se/lettland/riga/park-inn-by-radisson-riga-valdemara?airport=ARN&departure=2026-12-31&return=2027-01-02&ED=2026-12-26&genId=56273&meta=reisegiganten&infp=1138&room0adults=2&room0childages=&cs1=OztSTzs7NjQyNzs7Ozs7Ow==&directFlight=true",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/164313566.jpg?k=79f22ba6bed50c15692e510a8e9c564dd6a4e67de487aef5f2d746eaa1b5e126&o="
@@ -1432,7 +1582,7 @@
        "st": 4,
        "pos": "56.9586,24.1135",
        "km": 1.1,
-       "kmf": 1.1,
+       "kmf": 1.3,
        "pp": 4174,
        "url": "https://www.solfaktor.se/lettland/riga/ac-hotel-riga?airport=ARN&departure=2026-12-31&return=2027-01-02&ED=2026-12-26&genId=56273&meta=reisegiganten&infp=1138&room0adults=2&room0childages=&cs1=OztSTzs7Njc3Mjs7Ozs7Ow==&directFlight=true"
       },
@@ -1443,7 +1593,7 @@
        "st": 5,
        "pos": "56.9537,24.1118",
        "km": 0.6,
-       "kmf": 0.6,
+       "kmf": 0.8,
        "pp": 4361,
        "url": "https://www.solfaktor.se/lettland/riga/radisson-blu-ridzene?airport=ARN&departure=2026-12-31&return=2027-01-02&ED=2026-12-26&genId=56273&meta=reisegiganten&infp=1138&room0adults=2&room0childages=&cs1=OztSTzs7NzA0Nzs7Ozs7Ow==&directFlight=true",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/869519638.jpg?k=5cfabffd37f71396ca3e9828f78908b3d7d57ca9e2e66d4aaec3b3bbaca7f2ab&o="
@@ -1481,7 +1631,7 @@
        "st": 3,
        "pos": "56.9717,24.1602",
        "km": 4.1,
-       "kmf": 4.1,
+       "kmf": 4.2,
        "pp": 4258,
        "url": "https://se.trip.com/packages/list?adult=2&child=0&infants=0&aCityCode=RIX&dCityCode=STO&tripWay=round-trip&classType=ys&dDate=2026-12-30&rDate=2027-01-02&hCity=4079&iDate=2026-12-30&oDate=2027-01-02&room=1&destinationName=Riga&isOversea=true&locale=sv-SE&curr=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/302231868.jpg?k=28fdc2f0d8ed427dead4d0387fb24d7b3ce049414740e9da410511d443ddac59&o="
@@ -1493,7 +1643,7 @@
        "st": 4,
        "pos": "56.9588,24.1050",
        "km": 1.1,
-       "kmf": 1,
+       "kmf": 1.3,
        "pp": 4565,
        "frukost": true,
        "url": "https://se.trip.com/packages/list?adult=2&child=0&infants=0&aCityCode=RIX&dCityCode=STO&tripWay=round-trip&classType=ys&dDate=2026-12-30&rDate=2027-01-02&hCity=4079&iDate=2026-12-30&oDate=2027-01-02&room=1&destinationName=Riga&isOversea=true&locale=sv-SE&curr=SEK",
@@ -1518,7 +1668,7 @@
        "st": 3,
        "pos": "56.9487,24.1209",
        "km": 0.9,
-       "kmf": 1,
+       "kmf": 0.9,
        "pp": 4819,
        "url": "https://se.trip.com/packages/list?adult=2&child=0&infants=0&aCityCode=RIX&dCityCode=STO&tripWay=round-trip&classType=ys&dDate=2026-12-30&rDate=2027-01-02&hCity=4079&iDate=2026-12-30&oDate=2027-01-02&room=1&destinationName=Riga&isOversea=true&locale=sv-SE&curr=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/948633269.jpg?k=e669a3b6b96135dd639bf7b3daaa211924a69bea6cb33ff479fa75b98b851f50&o="
@@ -1530,7 +1680,7 @@
        "st": 4,
        "pos": "56.9571,24.1144",
        "km": 1,
-       "kmf": 1,
+       "kmf": 1.2,
        "pp": 4888,
        "url": "https://se.trip.com/packages/list?adult=2&child=0&infants=0&aCityCode=RIX&dCityCode=STO&tripWay=round-trip&classType=ys&dDate=2026-12-30&rDate=2027-01-02&hCity=4079&iDate=2026-12-30&oDate=2027-01-02&room=1&destinationName=Riga&isOversea=true&locale=sv-SE&curr=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/947676829.jpg?k=4d98dc93c7fa1dab345b47766e23d3623c7315d3403934d394ac3e514279280b&o="
@@ -1568,7 +1718,7 @@
        "st": 3,
        "pos": "56.9717,24.1602",
        "km": 4.1,
-       "kmf": 4.1,
+       "kmf": 4.2,
        "pp": 4479,
        "url": "https://www.loveholidays.com/se/resor/l/?masterId=3028690&boardBasis=RO&departureAirports=ARN&nights=3&rooms=2&date=2026-12-30",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/302231868.jpg?k=28fdc2f0d8ed427dead4d0387fb24d7b3ce049414740e9da410511d443ddac59&o="
@@ -1607,7 +1757,7 @@
        "st": 4.5,
        "pos": "56.9588,24.1050",
        "km": 1.1,
-       "kmf": 1,
+       "kmf": 1.3,
        "pp": 4648,
        "frukost": true,
        "url": "https://www.expedia.se/go/package/search/FlightHotel/2026-12-30/2027-01-02?FromAirport=STO&Destination=RIX&NumRoom=1&NumAdult=2&adults=2",
@@ -1647,7 +1797,7 @@
        "st": 4,
        "pos": "56.9464,24.0770",
        "km": 1.8,
-       "kmf": 1.7,
+       "kmf": 1.8,
        "pp": 4712,
        "url": "https://www.solfaktor.se/lettland/riga/park-inn-by-radisson-riga-valdemara?airport=ARN&departure=2026-12-31&return=2027-01-03&ED=2026-12-26&genId=56266&meta=reisegiganten&infp=1230&room0adults=2&room0childages=&cs1=OztSTzs7NzM4MTs7Ozs7Ow==&directFlight=true",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/164313566.jpg?k=79f22ba6bed50c15692e510a8e9c564dd6a4e67de487aef5f2d746eaa1b5e126&o="
@@ -1686,7 +1836,7 @@
        "st": 4.5,
        "pos": "56.9588,24.1050",
        "km": 1.1,
-       "kmf": 1,
+       "kmf": 1.3,
        "pp": 4928,
        "frukost": true,
        "url": "https://www.expedia.se/go/package/search/FlightHotel/2026-12-29/2027-01-02?FromAirport=STO&Destination=RIX&NumRoom=1&NumAdult=2&adults=2",
@@ -1725,7 +1875,7 @@
        "st": 3,
        "pos": "56.9717,24.1602",
        "km": 4.1,
-       "kmf": 4.1,
+       "kmf": 4.2,
        "pp": 5057,
        "url": "https://www.tripx.se/c/resa-till/lettland/riga/rija-vef-hotel?origin=STO&from=2026-12-29&to=2027-01-02&rooms=2&packageRoomId=27766&packageBoardCode=RO&packageDepFli=FR4640&packageRetFli=FR4641",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/302231868.jpg?k=28fdc2f0d8ed427dead4d0387fb24d7b3ce049414740e9da410511d443ddac59&o="
@@ -1737,7 +1887,7 @@
        "st": 4,
        "pos": "56.9588,24.1050",
        "km": 1.1,
-       "kmf": 1,
+       "kmf": 1.3,
        "pp": 5766,
        "frukost": true,
        "url": "https://www.tripx.se/c/resa-till/lettland/riga/hotel-monika-by-centrum-hotels?origin=STO&from=2026-12-29&to=2027-01-02&rooms=2&packageRoomId=27774&packageBoardCode=BB&packageDepFli=FR4640&packageRetFli=FR4641",
@@ -1750,7 +1900,7 @@
        "st": 4,
        "pos": "56.9571,24.1144",
        "km": 1,
-       "kmf": 1,
+       "kmf": 1.2,
        "pp": 6177,
        "url": "https://www.tripx.se/c/resa-till/lettland/riga/hotel-valdemars-riga-managed-by-accor?origin=STO&from=2026-12-29&to=2027-01-02&rooms=2&packageRoomId=27774&packageBoardCode=RO&packageDepFli=FR4640&packageRetFli=FR4641",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/947676829.jpg?k=4d98dc93c7fa1dab345b47766e23d3623c7315d3403934d394ac3e514279280b&o="
@@ -1788,7 +1938,7 @@
        "st": 3,
        "pos": "56.9717,24.1602",
        "km": 4.1,
-       "kmf": 4.1,
+       "kmf": 4.2,
        "pp": 5148,
        "url": "https://se.trip.com/packages/list?adult=2&child=0&infants=0&aCityCode=RIX&dCityCode=STO&tripWay=round-trip&classType=ys&dDate=2026-12-30&rDate=2027-01-03&hCity=4079&iDate=2026-12-30&oDate=2027-01-03&room=1&destinationName=Riga&isOversea=true&locale=sv-SE&curr=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/302231868.jpg?k=28fdc2f0d8ed427dead4d0387fb24d7b3ce049414740e9da410511d443ddac59&o="
@@ -1835,7 +1985,7 @@
        "namn": "Radisson Blu Latvija",
        "pos": "56.9550,24.1178",
        "km": 1,
-       "kmf": 1,
+       "kmf": 1.1,
        "pp": 5675,
        "frukost": true,
        "url": "https://www.rolfsbuss.se/flyg/riga-nyar"
@@ -1875,7 +2025,7 @@
        "st": 3,
        "pos": "56.9717,24.1602",
        "km": 4.1,
-       "kmf": 4.1,
+       "kmf": 4.2,
        "pp": 5823,
        "url": "https://sasholidays.flysas.com/se/affiliates/?rooms=2&airport=STO&from=2026-12-30&to=2027-01-01&hotel=10836&packageRoomId=27766&packageBoardCode=RO&packageDepFli=SK1427,SK1644&packageRetFli=SK1643,SK1428",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/302231868.jpg?k=28fdc2f0d8ed427dead4d0387fb24d7b3ce049414740e9da410511d443ddac59&o="
@@ -1887,7 +2037,7 @@
        "st": 4,
        "pos": "56.9571,24.1144",
        "km": 1,
-       "kmf": 1,
+       "kmf": 1.2,
        "pp": 6425,
        "url": "https://sasholidays.flysas.com/se/affiliates/?rooms=2&airport=STO&from=2026-12-30&to=2027-01-01&hotel=10825&packageRoomId=27774&packageBoardCode=RO&packageDepFli=SK1427,SK1644&packageRetFli=SK1643,SK1428",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/947676829.jpg?k=4d98dc93c7fa1dab345b47766e23d3623c7315d3403934d394ac3e514279280b&o="
@@ -1925,7 +2075,7 @@
        "st": 4.5,
        "pos": "56.9416,24.0816",
        "km": 1.7,
-       "kmf": 1.7,
+       "kmf": 1.6,
        "pp": 6065,
        "frukost": true,
        "url": "https://www.apollo.se/booking-guide/core/list?departureAirportCode=ARN&travelAreaUri=der%3Atravelarea%3Adtno%3A520923&orderBy=Price&paxAges=18%2C18&searchProductCategoryCodes=FlightAndHotel&departureDate=2026-12-31&endDate=&duration=3&searchType=Uncached&paxConfig=0%2C1",
@@ -1938,7 +2088,7 @@
        "st": 4.5,
        "pos": "56.9588,24.1050",
        "km": 1.1,
-       "kmf": 1,
+       "kmf": 1.3,
        "pp": 6089,
        "url": "https://www.apollo.se/booking-guide/core/list?departureAirportCode=ARN&travelAreaUri=der%3Atravelarea%3Adtno%3A520923&orderBy=Price&paxAges=18%2C18&searchProductCategoryCodes=FlightAndHotel&departureDate=2026-12-31&endDate=&duration=3&searchType=Uncached&paxConfig=0%2C1",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/178174131.jpg?k=09a9cf16daa7b746e5c213d3e8d5cedbce0b7ada308f304fa26922d861a89466&o="
@@ -1950,7 +2100,7 @@
        "st": 4,
        "pos": "56.9586,24.1137",
        "km": 1.1,
-       "kmf": 1.1,
+       "kmf": 1.3,
        "pp": 6100,
        "url": "https://www.apollo.se/booking-guide/core/list?departureAirportCode=ARN&travelAreaUri=der%3Atravelarea%3Adtno%3A520923&orderBy=Price&paxAges=18%2C18&searchProductCategoryCodes=FlightAndHotel&departureDate=2026-12-31&endDate=&duration=3&searchType=Uncached&paxConfig=0%2C1",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/626688213.jpg?k=ab421e8054d2a29c9d7c48b85e0226e9edd0e0bd00eda80b94f8af5900a76e5e&o="
@@ -1962,7 +2112,7 @@
        "st": 4,
        "pos": "56.9571,24.1144",
        "km": 1,
-       "kmf": 1,
+       "kmf": 1.2,
        "pp": 6162,
        "url": "https://www.apollo.se/booking-guide/core/list?departureAirportCode=ARN&travelAreaUri=der%3Atravelarea%3Adtno%3A520923&orderBy=Price&paxAges=18%2C18&searchProductCategoryCodes=FlightAndHotel&departureDate=2026-12-31&endDate=&duration=3&searchType=Uncached&paxConfig=0%2C1",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/947676829.jpg?k=4d98dc93c7fa1dab345b47766e23d3623c7315d3403934d394ac3e514279280b&o="
@@ -1973,7 +2123,7 @@
        "st": 4.5,
        "pos": "56.9469,24.1147",
        "km": 0.6,
-       "kmf": 0.6,
+       "kmf": 0.5,
        "pp": 6235,
        "url": "https://www.apollo.se/booking-guide/core/list?departureAirportCode=ARN&travelAreaUri=der%3Atravelarea%3Adtno%3A520923&orderBy=Price&paxAges=18%2C18&searchProductCategoryCodes=FlightAndHotel&departureDate=2026-12-31&endDate=&duration=3&searchType=Uncached&paxConfig=0%2C1"
       }
@@ -2020,7 +2170,102 @@
     }
    ],
    "pos": "54.3516,18.6463",
+   "mat": [
+    {
+     "typ": "ratt",
+     "kl": "21–04",
+     "rubrik": "Sill och vodka hos Ministerstwo",
+     "text": "Sill är en klassiker på polska nyårsbord, liksom bigos och röd barszcz med krokiet. Baren i gamla stan håller nyårsfest med fri entré. Boka, platserna är få.",
+     "plats": "Ministerstwo Śledzia i Wódki, Targ Drzewny 3/7, Gdańsk",
+     "boka": true,
+     "url": "https://www.trojmiasto.pl/sylwester/Sylwester-w-Ministerstwie-imp607617.html"
+    },
+    {
+     "typ": "enkelt",
+     "kl": "11–02",
+     "rubrik": "Matstånden i Hala Targowa",
+     "text": "Saluhallen mitt i gamla stan har gatumat till 02 och barer till 03 på nyårsafton. Fri entré, ABBA-coverband 21.30–00. Delikatesserna en trappa ner stänger 16.",
+     "plats": "Hala Targowa, Plac Dominikański 1, Gdańsk",
+     "url": "https://infowire.pl/generic/release/881712/hala-targowa-otwarta-takze-w-pierwszy-dzien-swiat-sprawdz-swiateczne-godziny-otwarcia?rss=true"
+    },
+    {
+     "typ": "middag",
+     "kl": "18–23",
+     "rubrik": "Nyårsmiddag på Grand Cru",
+     "text": "Förrätter, soppor och desserter på buffé, varmrätt vid bordet, välkomstdrink, kaffe och vatten ingår. Övrig dryck kostar extra. Förbetalas. Ring och fråga om det finns plats.",
+     "pris": "349 zł",
+     "plats": "Restauracja Grand Cru, Rycerska 11-12, Gdańsk",
+     "boka": true,
+     "url": "https://www.trojmiasto.pl/sylwester/Kolacja-sylwestrowa-w-Restauracji-Grand-Cru-imp607762.html"
+    },
+    {
+     "typ": "skal",
+     "kl": "köp före 22",
+     "rubrik": "Köp bubblet före 22",
+     "text": "Butiker och mackar får inte sälja alkohol 22–06 i hela Gdańsk. Lidl stänger 20, Biedronka 21. Barer serverar som vanligt. Att dricka ute är förbjudet i Polen, böter 100 zł.",
+     "url": "https://www.gdansk.pl/wiadomosci/Od-wrzesnia-w-Gdansku-bez-nocnej-sprzedazy-alkoholu,a,294938"
+    },
+    {
+     "typ": "frukost",
+     "kl": "från 13",
+     "rubrik": "Sen brunch i Hala Targowa",
+     "text": "Gatumaten öppnar 13 på nyårsdagen och håller öppet till midnatt. Restaurangerna en trappa upp har öppet 13–23. Vill ni äta tidigare får ni ta hotellfrukost.",
+     "plats": "Hala Targowa, Plac Dominikański 1, Gdańsk",
+     "url": "https://infowire.pl/generic/release/881712/hala-targowa-otwarta-takze-w-pierwszy-dzien-swiat-sprawdz-swiateczne-godziny-otwarcia?rss=true"
+    }
+   ],
    "natt": [
+    {
+     "typ": "kvall",
+     "kl": "16–21",
+     "rubrik": "Dans och karaoke i Hala Targowa",
+     "text": "Fri entré från kl. 16 i saluhallen i gamla stan. Danslektioner kl. 17–21 och karaoke med livemusik kl. 19–21. Det går att boka bord.",
+     "pris": "gratis",
+     "plats": "Hala Targowa, plac Dominikański 1, Gdańsk",
+     "url": "https://www.trojmiasto.pl/sylwester/Sylwester-w-Hali-Targowej-ABBA-Mamma-Mia-imp606796.html"
+    },
+    {
+     "typ": "tolv",
+     "kl": "från 22",
+     "rubrik": "Strandkonserten vid piren i Brzeźno",
+     "text": "Gratis scen på stranden, 7–8 km från gamla stan. Åk spårvagn 2, 3 eller 5 till Wczasy. Extra nattbuss N6 går hem från kl. 00.16. Staden har inget eget fyrverkeri.",
+     "pris": "gratis",
+     "plats": "Molo Brzeźno, Jantarowa 1, Gdańsk",
+     "url": "https://www.gdansk.pl/wiadomosci/Miejski-Sylwester-2026-gdansk-brzezno-jar-wilanowski-zabawa-sylwestrowa-gwiazdy,a,323884"
+    },
+    {
+     "typ": "alternativ",
+     "kl": "21.30–00",
+     "rubrik": "Tolvslaget inne i Hala Targowa",
+     "text": "För dig som vill stanna i gamla stan. ABBA-band från kl. 21.30, nedräkning och projicerat fyrverkeri i taket vid midnatt, sedan dj.",
+     "pris": "gratis",
+     "plats": "Hala Targowa, plac Dominikański 1, Gdańsk",
+     "url": "https://www.trojmiasto.pl/sylwester/Sylwester-w-Hali-Targowej-ABBA-Mamma-Mia-imp606796.html"
+    },
+    {
+     "typ": "efter",
+     "kl": "från 20",
+     "rubrik": "Dj:ar hela natten i Montownia",
+     "text": "Fri entré utan biljett eller bokat bord. Disco, funk och soul i en mathall med 19 restauranger och 2 barer. Stängningstid anges inte.",
+     "pris": "gratis",
+     "plats": "Montownia Food Hall, Lisia Grobla 7, Gdańsk",
+     "url": "https://www.montowniafoodhall.pl/wydarzenie/sylwester-2026-2027-w-montowni/"
+    },
+    {
+     "typ": "efter",
+     "kl": "från 21",
+     "rubrik": "90- och 00-talsfest på 100cznia",
+     "text": "Dansfest vid gamla varvet från kl. 21. 59–79 zł i förköp, 99 zł på nyårsafton. Stängningstid anges inte.",
+     "pris": "99 zł",
+     "plats": "100cznia, Popiełuszki 5, Gdańsk",
+     "url": "https://www.trojmiasto.pl/sylwester/SYLWESTER-100CZNI-x-SZPULA-DISCO-WELCOME-TO-THE-CANDY-SHOP-90s-2000s-imp607928.html"
+    },
+    {
+     "typ": "sed",
+     "rubrik": "Nyårsspratt på kasjubiskt vis",
+     "text": "I Kasjubien runt Gdańsk brukar man skoja med grannarna på nyårsafton, till exempel flytta en grind. Den som blir lurad ska inte bli arg. Lura någon i sällskapet.",
+     "url": "https://dzieje.pl/content/obyczaje-oraz-potrawy-%C5%9Bwi%C4%85teczne-i-noworoczne-na-kaszubach-i-kociewiu"
+    },
     {
      "typ": "hem",
      "rubrik": "Hem med spårvagn N0",
@@ -3137,7 +3382,112 @@
     }
    ],
    "pos": "60.1705,24.9422",
+   "mat": [
+    {
+     "typ": "ratt",
+     "kl": "10–18",
+     "rubrik": "Varm korv och potatissallad",
+     "text": "Nakit och perunasalaatti är Finlands nyårsmat. Köp färdigt i mataffären i Kampens köpcentrum. Centret har öppet 10–18 på nyårsafton, mataffären kan ha längre.",
+     "plats": "K-Supermarket Kamppi, Urho Kekkosen katu 1, Helsinki",
+     "url": "https://www.kamppihelsinki.fi/en/opening-hours"
+    },
+    {
+     "typ": "enkelt",
+     "kl": "8–18",
+     "rubrik": "Gamla saluhallen vid hamnen",
+     "text": "Matdiskar och små kaféer i hallen från 1800-talet. Ät här på dagen, för hallen stänger 18. Ca 1,5 km från Medborgartorget.",
+     "plats": "Vanha kauppahalli, Eteläranta, Helsinki",
+     "url": "https://vanhakauppahalli.fi/en/contact-information/"
+    },
+    {
+     "typ": "middag",
+     "kl": "från 17 eller 18",
+     "rubrik": "Fyra rätter på Clarion Mestari",
+     "text": "Fisk, rödbetssoppa, oxfilé och chokladmousse med ett glas bubbel. Knappt 1 km från Medborgartorget. Sidan anger start både 17 och 18, så kolla när du bokar.",
+     "pris": "68 €",
+     "plats": "The Social Bar & Bistro, Clarion Hotel Mestari, Fredrikinkatu 51-53, Helsinki",
+     "boka": true,
+     "url": "https://www.brunssit.fi/uudenvuoden-brunssi/kamppi-helsinki/"
+    },
+    {
+     "typ": "skal",
+     "kl": "9–21",
+     "rubrik": "Butiker säljer till 21, Alko till minst 18",
+     "text": "Lagen tillåter försäljning 9–21. Alla Alko har öppet till minst 18 på nyårsafton. Det är förbjudet att dricka på torg och gator. I parker går det om du inte stör andra.",
+     "url": "https://www.finlex.fi/sv/lagstiftning/2017/1102"
+    },
+    {
+     "typ": "frukost",
+     "kl": "9–14.30",
+     "rubrik": "Nyårsbrunch på Ekberg",
+     "text": "Kaféet på Bulevarden har öppet 9–18 på nyårsdagen. Brunchbuffén står framme till 14.30. Boka bord på kaféets sida.",
+     "pris": "32,90 €",
+     "plats": "Ekberg Café, Bulevardi 9, Helsinki",
+     "boka": true,
+     "url": "https://www.ekberg.fi/fi/kahvila"
+    }
+   ],
    "natt": [
+    {
+     "typ": "kvall",
+     "kl": "17–22",
+     "rubrik": "Ljuskonst från Järnvägstorget",
+     "text": "Lux Helsinki är tänt även på nyårsafton. Gå från Järnvägstorget via Långa bron till Senatstorget och Salutorget, i valfri ordning. Gratis och utan bokning.",
+     "pris": "gratis",
+     "plats": "Rautatientori, Helsinki",
+     "url": "https://luxhelsinki.fi/en/info-3/"
+    },
+    {
+     "typ": "kvall",
+     "kl": "12–22",
+     "rubrik": "Bastu och havsdopp på Löyly",
+     "text": "Offentlig bastu vid havet i Ärtholmen, öppen 12–22 på nyårsafton. Boka ett tvåtimmarspass på nätet. Handduk ingår, badkläder är krav och går att hyra för 8 €.",
+     "pris": "29 €",
+     "plats": "Löyly, Hernesaarenranta 4, Helsinki",
+     "url": "https://loylyhelsinki.fi/en/info"
+    },
+    {
+     "typ": "tolv",
+     "kl": "22.15–00.15",
+     "rubrik": "Musikhusets trappa på torget",
+     "text": "Gröna trappdäcket vid Musikhuset har bäst sikt. Kom från Mannerheimvägen, metro till Kampen. Gångvägarna från Sanomahuset och Ode är stängda. Egna raketer och tomtebloss är förbjudna.",
+     "pris": "gratis",
+     "plats": "Kansalaistori, Helsinki",
+     "url": "https://helsinginuusivuosi.fi/en/info-2/frequently-asked-questions/"
+    },
+    {
+     "typ": "alternativ",
+     "kl": "18–02",
+     "rubrik": "Klocktornet i järnvägsstationen",
+     "text": "Inomhus med utsikt över centrum: baren på andra våningen i stationens klocktorn. Fritt inträde, saxofon och dj 21–01, 18-årsgräns. Tur upp på plattformen säljs separat, kl. 18–19.30.",
+     "pris": "gratis, plattformen 19 €",
+     "plats": "Kellotorni, Kaivokatu 1, Helsinki",
+     "url": "https://kellotorni.fi/en/events/new-years-eve-at-the-clock-tower/"
+    },
+    {
+     "typ": "efter",
+     "kl": "från 23.45",
+     "rubrik": "Nyårsdisco på On the Rocks",
+     "text": "Rockklubb nära järnvägsstationen, cirka tio minuters promenad från Medborgartorget. Biljetten köps i dörren och garderoben ingår.",
+     "pris": "7 €",
+     "plats": "On the Rocks, Mikonkatu 15, Helsinki",
+     "url": "https://www.rocks.fi/"
+    },
+    {
+     "typ": "efter",
+     "kl": "till 04.30",
+     "rubrik": "Bar Loose i Kampen",
+     "text": "Rockbar med dansgolv i källaren. Dj Anaheim spelar disco och rock från 23.45, långt efter att metron slutat gå. Garderoben kostar 3,50 € extra.",
+     "pris": "6,50 €",
+     "plats": "Bar Loose, Annankatu 21, Helsinki",
+     "url": "https://barloose.com/"
+    },
+    {
+     "typ": "sed",
+     "rubrik": "Smält en lyckobit och spå året",
+     "text": "Finländare smälter tenn på nyårsnatten, häller det i kallt vatten och tolkar skuggan vid ett levande ljus. De gamla blyhästskorna är förbjudna, så smält bivax i vattenbad i stället.",
+     "url": "https://www.mtvuutiset.fi/artikkeli/mita-tina-kertoo-tulevasta-vuodesta-nain-tulkitset-varjoja-ja-muotoja/4651696"
+    },
     {
      "typ": "hem",
      "rubrik": "Metron går till ca kl. 01.40",
@@ -4975,6 +5325,52 @@
     }
    ],
    "pos": "52.5159,13.3766",
+   "mat": [
+    {
+     "typ": "ratt",
+     "kl": "9–18",
+     "rubrik": "Pfannkuchen, en av dem med senap",
+     "text": "Berlinarna äter syltmunkar på nyårsafton och gömmer gärna en med senap bland dem. Brammibal's vid Potsdamer Platz säljer en låda med fyra veganska och har öppet 9–18.",
+     "pris": "16 € för fyra",
+     "plats": "Brammibal's Donuts, Alte Potsdamer Straße 7, Berlin",
+     "boka": true,
+     "url": "https://www.brammibalsdonuts.com/de/products/4er-pfannkuchen-box/"
+    },
+    {
+     "typ": "enkelt",
+     "kl": "11–22",
+     "rubrik": "Vintermarknad på Schlossplatz",
+     "text": "Marknaden har öppet 11–22 varje dag, även 31 december och 1 januari. Du behöver inte boka. Följ Unter den Linden till Brandenburger Tor, knappt 2 km.",
+     "plats": "Wintermarkt Schlossplatz, Schlossplatz, Berlin",
+     "url": "https://www.visitberlin.de/de/blog/diese-weihnachtsmaerkte-sind-waehrend-der-feiertage-geoeffnet"
+    },
+    {
+     "typ": "middag",
+     "kl": "16–18.30 eller 19–22",
+     "rubrik": "Tre rätter på Ganymed Brasserie",
+     "text": "Fransk brasserie vid Spree med nyårsmeny i två sittningar, 16–18.30 och 19–22. Välj den tidiga om ni ska till Brandenburger Tor. Ring eller mejla och fråga om det finns plats.",
+     "pris": "89 €",
+     "plats": "Ganymed Brasserie, Schiffbauerdamm 5, Berlin",
+     "boka": true,
+     "url": "https://www.cremeguides.com/berlin/silvestermenues-2026/"
+    },
+    {
+     "typ": "skal",
+     "kl": "butiker till 13–16",
+     "rubrik": "Ta inte med egen alkohol till festen",
+     "text": "På festområdet vid Brandenburger Tor är egen alkohol, egen mat och glasflaskor förbjudna. Mat och dryck säljs där. De flesta matbutiker stänger 13–16, Rewe på Hauptbahnhof stänger 20.",
+     "url": "https://kulturprojekte.berlin/yeah-27-faq/?project=35145"
+    },
+    {
+     "typ": "frukost",
+     "kl": "10–18",
+     "rubrik": "Funk You i Mitte",
+     "text": "Kaféet vid Rosenthaler Straße har öppet 10–18 på nyårsdagen. Smörgås kostar 9,90 € och açaíbowl 12,90 €. Det är drygt 2 km från Brandenburger Tor.",
+     "pris": "ca 10–14 €",
+     "plats": "Funk You, Rosenthaler Straße 23, Berlin",
+     "url": "https://funkyou.coffee/de/menu"
+    }
+   ],
    "natt": [
     {
      "typ": "kvall",
@@ -4989,7 +5385,7 @@
      "typ": "tolv",
      "kl": "insläpp från 20",
      "rubrik": "Brandenburger Tor med biljett",
-     "text": "Fler gratisbiljetter släpps 28 december kl. 10 på arrangörens sida. Festen är på torgets västra sida, Platz des 18. März, från kl. 21. Ta med legitimation.",
+     "text": "Nya gratisbiljetter släpps 28 december kl. 10. Ingången är vid Yitzhak-Rabin-Straße, kom före kl. 23. Ta med legitimation och lämna ryggsäck, glas och alkohol hemma.",
      "pris": "gratis, biljett krävs",
      "plats": "Platz des 18. März, Berlin",
      "url": "https://kulturprojekte.berlin/projekte/yeah-27/"
@@ -5816,6 +6212,56 @@
     }
    ],
    "pos": "55.6789,12.5798",
+   "mat": [
+    {
+     "typ": "ratt",
+     "rubrik": "Kransekage och champagne vid tolvslaget",
+     "text": "Danskarna äter mandelkakan kransekage och skålar i champagne vid midnatt. Cakenhagen vid Tivoli lämnar ut förbeställda kakor den 31 december. Kolla att beställningen fortfarande är öppen.",
+     "plats": "Cakenhagen, Vesterbrogade 3, København",
+     "boka": true,
+     "url": "https://www.tivoli.dk/en/the-gardens/new-years-eve-in-tivoli-gardens/new-years-menus"
+    },
+    {
+     "typ": "enkelt",
+     "kl": "10–15",
+     "rubrik": "Torvehallerne före klockan 15",
+     "text": "Saluhallen vid Nørreport har öppet 10–15 på nyårsafton och stängt på nyårsdagen. Du behöver inte boka. Det är drygt 1 km till Rådhuspladsen.",
+     "plats": "Torvehallerne, Frederiksborggade 21, København",
+     "url": "https://torvehallernekbh.dk/om-os/aabningstider"
+    },
+    {
+     "typ": "enkelt",
+     "kl": "11–16",
+     "rubrik": "Malmö Saluhall om ni bor i Malmö",
+     "text": "Saluhallen nära Malmö C har öppet 11–16 på nyårsafton och stängt på nyårsdagen. Ät här innan ni tar tåget över bron. Vissa handlare har egna tider.",
+     "plats": "Malmö Saluhall, Gibraltargatan 6, Malmö",
+     "url": "https://malmosaluhall.se/"
+    },
+    {
+     "typ": "middag",
+     "kl": "17–19.30 eller 19.45–23.45",
+     "rubrik": "Italiensk nyårsmeny på Amalfi",
+     "text": "Tidig sittning 17–19.30 kostar 749 DKK, sen sittning 19.45–23.45 kostar 899 DKK. Hummersoppa, ravioli, oxfilé, tiramisu och ett glas prosecco ingår. Sidan säger inget om fullt.",
+     "pris": "749–899 DKK",
+     "plats": "Restaurant Amalfi, Gråbrødretorv 21, København",
+     "boka": true,
+     "url": "https://restaurant-amalfi.dk/en/new-years-eve-at-restaurant-amalfi/"
+    },
+    {
+     "typ": "skal",
+     "kl": "butiker till 15",
+     "rubrik": "Handla före 15",
+     "text": "De flesta butiker måste stänga 15 på nyårsafton och hålla stängt på nyårsdagen. Små livsmedelsbutiker får ha öppet. Inget alkoholförbud är hittat för Rådhuspladsen, men följ skyltarna på plats.",
+     "url": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/november/andringer-i-lukkeloven-vedtaget-det-skal-du-vide/"
+    },
+    {
+     "typ": "frukost",
+     "rubrik": "Café Coco på Vesterbro",
+     "text": "Kaféet serverar frukost utan bokning före 10.30. Vanlig fredagstid är 7.30–24, men sidan säger inget om nyårsdagen. Kolla öppettiden innan ni går dit.",
+     "plats": "Café Coco, Vesterbrogade 41, København",
+     "url": "https://coco-hotel.com/cafecoco/"
+    }
+   ],
    "natt": [
     {
      "typ": "kvall",
@@ -7781,10 +8227,10 @@
    "namn": "Tallinn",
    "land": "Estland",
    "betyg": 4,
-   "fyrverkeri": "show",
+   "fyrverkeri": "ja",
    "gratis": true,
    "bekraftat": true,
-   "text": "Gratis konsert på Frihetstorget från 22:00 med Getter Jaani, NOËP och Smilers. I stället för fyrverkeri blir det koreograferade pyroeffekter och scenshow.",
+   "text": "Gratis konsert på Frihetstorget från 22:00 med Getter Jaani, NOËP och Smilers. Vid midnatt blir det pyroshow och ett stort men tyst fyrverkeri.",
    "kalla": {
     "namn": "MuusikaPlaneet 24 dec 2026",
     "url": "https://muusikaplaneet.ee/2026/12/24/aastavahetus2627/"
@@ -7813,13 +8259,114 @@
     }
    ],
    "pos": "59.4387,24.7556",
+   "mat": [
+    {
+     "typ": "ratt",
+     "rubrik": "Blodkorv och surkål på julmarknaden",
+     "text": "Korv och bröd hör till det gamla estniska nyårsbordet. Julmarknadens matstånd har öppet under nyårskvällen. Förra året kostade blodkorv med surkål och potatis 16 €.",
+     "plats": "Tallinna Jõuluturg, Raekoja plats, Tallinn",
+     "url": "https://christmasmarket.ee/en/"
+    },
+    {
+     "typ": "enkelt",
+     "kl": "9–17",
+     "rubrik": "Saluhallen vid Balti jaam",
+     "text": "Saluhall med många matstånd intill järnvägsstationen, precis utanför Gamla stan. Stänger 17 på nyårsafton. Efter det är julmarknaden på Rådhustorget enklast.",
+     "plats": "Balti Jaama Turg, Kopli 1, Tallinn",
+     "url": "https://www.astri.ee/bjt/en/"
+    },
+    {
+     "typ": "middag",
+     "kl": "17–19.30",
+     "rubrik": "Tre rätter på Moon i Telliskivi",
+     "text": "Välkomstdrink, räktartar, lax eller oxfilé och citrontarte, med elviolin. Tidiga sittningen hade platser kvar, den sena är slutsåld. Förskott krävs. Ca 1,5 km från Frihetstorget.",
+     "pris": "80 €",
+     "plats": "Restoran Moon, Telliskivi 60/4, Tallinn",
+     "boka": true,
+     "url": "https://restoranmoon.ee/en/new-years-eve/"
+    },
+    {
+     "typ": "skal",
+     "kl": "10–22",
+     "rubrik": "Alkohol säljs 10–22, inget glas på torget",
+     "text": "Butiker får sälja 10–22, men många stänger 20 eller 21. Att dricka ute är förbjudet, utom där staden tillåter servering. Glasflaskor får inte tas med till festen på Frihetstorget.",
+     "url": "https://estlex.ee/oigusakt/alkoholiseadus"
+    },
+    {
+     "typ": "frukost",
+     "kl": "11–17",
+     "rubrik": "Sen frukost på Kohvik Kringel",
+     "text": "Kafé med frukost, kringlor och smörgåsar i Uus Maailm. Öppet 11–17 på nyårsdagen. Ca 1,5 km från Frihetstorget.",
+     "plats": "Kohvik Kringel, Koidu 101, Tallinn",
+     "url": "https://www.kringelkohvik.ee/"
+    }
+   ],
    "natt": [
     {
-     "typ": "efter",
-     "rubrik": "Dj på julmarknaden från kl. 01",
-     "text": "När konserten på Frihetstorget är slut går det vidare på Rådhustorget. Räkna med taxi hem, nattbussar är osäkra.",
+     "typ": "kvall",
+     "kl": "till midnatt",
+     "rubrik": "Julmarknaden visar konserten på skärm",
+     "text": "Rådhustorgets julmarknad håller mat- och dryckesstånden öppna på nyårsafton och sänder konserten från Frihetstorget på scenen. Ingen bokning. Fem minuters promenad till Frihetstorget.",
      "pris": "gratis",
+     "plats": "Raekoja plats, Tallinn",
      "url": "https://christmasmarket.ee/en/"
+    },
+    {
+     "typ": "kvall",
+     "kl": "till 19",
+     "rubrik": "Bastu på Kalev Spa före festen",
+     "text": "Badhuset vid gamla stan har öppet till kl. 19 på nyårsafton. Sista insläpp är 17.30. Bastuavdelningen Sauna Oasis har åldersgräns 18 år.",
+     "plats": "Kalev Spa, Aia 18, Tallinn",
+     "url": "https://www.kalevspa.ee/en/waterpark/general-information/"
+    },
+    {
+     "typ": "tolv",
+     "kl": "från 22",
+     "rubrik": "Frihetstorget framför scenen",
+     "text": "NOËP spelar från 23 och Smilers från midnatt, till kl. 01. Vid tolvslaget kommer ett stort men tyst fyrverkeri. Glasflaskor, egna fyrverkerier och husdjur är förbjudna på torget.",
+     "pris": "gratis",
+     "plats": "Vabaduse väljak, Tallinn",
+     "url": "https://huvi.tallinn.ee/sundmus/tallinna-aastavahetus-2026?occurrence=314387"
+    },
+    {
+     "typ": "alternativ",
+     "kl": "dygnet runt",
+     "rubrik": "Utsikten från Patkuli på Domberget",
+     "text": "Plattformen är alltid öppen och har vy över ringmuren, tornen och hamnen. Härifrån ser du folks egna raketer över stan, inte showen på Frihetstorget. Trapporna kan vara isiga.",
+     "pris": "gratis",
+     "plats": "Patkuli vaateplatvorm, Rahukohtu 3, Tallinn",
+     "url": "https://eestimuuseumid.ee/en/new-years-eve-tallinn-2026/"
+    },
+    {
+     "typ": "efter",
+     "kl": "23–03",
+     "rubrik": "Pianobar på Veino i gamla stan",
+     "text": "Vinbar nära Rådhustorget där Rene Paul spelar piano från kl. 23 och igen efter tolvslaget. Fritt inträde. Borden delas med andra, boka gärna plats på nätet.",
+     "pris": "gratis",
+     "plats": "Veino, Rataskaevu 6, Tallinn",
+     "url": "https://renepaul.ee/1117/new-year-s-eve-veino-with-rene-paul-friends"
+    },
+    {
+     "typ": "efter",
+     "kl": "från 23.59",
+     "rubrik": "Nattklubben Café Amigo",
+     "text": "Klubb i Hotell Virus hus, i kanten av gamla stan. Dj:arna Kert Allas och Uibusaar spelar. Åldersgräns 18 år. Biljetten är billigast i förköp, och ryggsäckar får inte tas in.",
+     "pris": "15 € i förköp",
+     "plats": "Café Amigo, Viru väljak 4, Tallinn",
+     "url": "https://www.ticketer.ee/aastavahetus-amigos"
+    },
+    {
+     "typ": "sed",
+     "kl": "efter midnatt",
+     "rubrik": "Gå ut och lyssna efter framtiden",
+     "text": "I estnisk folktro spår ljuden du hör utomhus efter midnatt det nya året. Kyrkklockor betyder bröllop och barngråt betyder tillökning. Att sova bort nyårsnatten ansågs inte värt det.",
+     "url": "https://evm.ee/about/folk-calendar/winter"
+    },
+    {
+     "typ": "hem",
+     "rubrik": "Kolla om nattbussarna går i år",
+     "text": "Förra nyår gick stadens huvudlinjer till ungefär kl. 03. Årets tider var inte publicerade före jul, så kolla innan ni går ut eller räkna med taxi.",
+     "url": "https://www.postimees.ee/8387946/"
     }
    ],
    "bild": {
@@ -8761,7 +9308,95 @@
     }
    ],
    "pos": "50.0629,19.9366",
+   "mat": [
+    {
+     "typ": "enkelt",
+     "kl": "brukar 10–20",
+     "rubrik": "Matstånden på Rynek Główny",
+     "text": "Julmarknaden har pierogi, korv och ost till och med 1 januari. Tiderna för nyårsafton är inte publicerade, så ät i god tid. Reserv: pizzerian Tre Sorelle, Wiślna 5, har öppet till 23.",
+     "plats": "Rynek Główny, Kraków",
+     "url": "https://pik.krakow.pl/jarmark-bozonarodzeniowy-w-krakowie/"
+    },
+    {
+     "typ": "middag",
+     "kl": "20–00.30",
+     "rubrik": "Fyrarätters hos Piwnica pod Kominkiem",
+     "text": "Fyra rätter, kött eller vegetariskt. En flaska vin eller vodka på två personer ingår, liksom kaffe och läsk. Källaren ligger nära torget. Ring 12 430 21 30 och fråga om det finns plats.",
+     "pris": "440 zł",
+     "plats": "Piwnica pod Kominkiem, Bracka 13, Kraków",
+     "boka": true,
+     "url": "https://pik.krakow.pl/sylwester-w-krakowie-w-restauracji-piwnica-pod-kominkiem/"
+    },
+    {
+     "typ": "skal",
+     "kl": "köp före 22",
+     "rubrik": "Köp bubblet före 22",
+     "text": "Butiker och mackar får inte sälja alkohol 22–06 i hela Kraków. Lidl stänger 20, Biedronka 21. Barer serverar som vanligt. Att dricka ute är förbjudet och kan ge böter, även på torget.",
+     "url": "https://krakow.pl/getPdf?dok_id=335147"
+    },
+    {
+     "typ": "frukost",
+     "kl": "9–17",
+     "rubrik": "Frukost på MO-JA Café",
+     "text": "Kaféet serverar frukost hela dagen och öppnar redan 9 på nyårsdagen. Det ligger mellan gamla stan och Kazimierz.",
+     "plats": "MO-JA Café, Starowiślna 14, Kraków",
+     "url": "https://bestrestaurantskrakow.com/guides/open-christmas-new-year-krakow"
+    }
+   ],
    "natt": [
+    {
+     "typ": "kvall",
+     "kl": "17 eller 21.30",
+     "rubrik": "Nyårskonsert i filharmonin",
+     "text": "Två konserter på nyårsafton, kl. 17 och 21.30, några minuter från stora torget. Köp biljett på nätet i förväg. Båda var till salu när sidan kollades i december.",
+     "plats": "Filharmonia Krakowska, Zwierzyniecka 1, Kraków",
+     "url": "https://filharmoniakrakow.pl/public/program"
+    },
+    {
+     "typ": "tolv",
+     "kl": "kl. 24",
+     "rubrik": "Rynek Główny framför Mariakyrkan",
+     "text": "Folk samlas här, men staden har ingen scen och ingen show. Trumpetsignalen hejnał hörs från tornet varje heltimme, även kl. 24. Håll avstånd till privata raketer.",
+     "pris": "gratis",
+     "plats": "Bazylika Mariacka, plac Mariacki 5, Kraków",
+     "url": "https://loudavymkrokem.cz/pl/sylwester-w-krakowie-2026/"
+    },
+    {
+     "typ": "alternativ",
+     "kl": "från 20",
+     "rubrik": "Fest med utsikt mot Wawel",
+     "text": "Forum Horyzonty ligger inomhus vid Wisła, med livemusik och dj. 79 zł till 30 december. På nyårsafton säljs biljetter bara på plats, om det finns kvar.",
+     "pris": "79 zł i förköp",
+     "plats": "Forum Horyzonty, Marii Konopnickiej 28, Kraków",
+     "url": "https://allevents.in/krakow/sylwester-nad-wis%C5%81%C4%84-wst%C4%99p-od-49-z%C5%82-krak%C3%B3w-forum-horyzonty/200031111784953"
+    },
+    {
+     "typ": "efter",
+     "kl": "20–06",
+     "rubrik": "Karaoke på Chicago",
+     "text": "Ligger 300 meter från torget. 30 zł utan garanterad sittplats, 70 zł med plats. Hamburgare serveras till kl. 05.",
+     "pris": "30 zł",
+     "plats": "Chicago, Sławkowska 11, Kraków",
+     "url": "https://allevents.in/krakow/chicago-karaoke-night-sylwester-2026-2027/200031296066444"
+    },
+    {
+     "typ": "efter",
+     "kl": "från 21",
+     "rubrik": "Klubben Prozak 2.0",
+     "text": "Kväll och efterfest kostar 119 zł, bara efterfesten 99 zł. Insläppet till efterfesten anges som kl. 02 på en sida och kl. 03 på en annan, så kolla innan.",
+     "pris": "99–119 zł",
+     "plats": "Prozak 2.0, plac Dominikański 6, Kraków",
+     "url": "https://allevents.in/krakow/24-h-new-years-eve-2027-party-afterhours-prozak-20/200031259974321"
+    },
+    {
+     "typ": "sed",
+     "kl": "11.30–13",
+     "rubrik": "Nyårsloppet i maskeraddräkt",
+     "text": "Utklädda löpare startar och går i mål på torget: 10 km kl. 11.30 och 5 km kl. 12 på nyårsafton. Bästa dräkt får pris. Det är gratis att titta på.",
+     "pris": "gratis",
+     "plats": "Rynek Główny, Kraków",
+     "url": "https://loudavymkrokem.cz/pl/sylwester-w-krakowie-2026/"
+    },
     {
      "typ": "hem",
      "rubrik": "Spårvagnar till kl. 05",
@@ -9911,7 +10546,92 @@
     }
    ],
    "pos": "59.9132,10.7388",
+   "mat": [
+    {
+     "typ": "ratt",
+     "rubrik": "Kransekake till nyår",
+     "text": "Kransekake är en norsk festkaka av mandel som bagerierna säljer till nyår. Baker Hansen har den med 10 ringar. Kolla vilka dagar de levererar eller lämnar ut den.",
+     "pris": "360 NOK",
+     "boka": true,
+     "url": "https://www.bakerhansen.no/produkt/kransekake/"
+    },
+    {
+     "typ": "enkelt",
+     "kl": "11–18",
+     "rubrik": "Matstånd på Jul i Vinterland",
+     "text": "Julmarknaden i Spikersuppa har öppet 11–18 på nyårsafton och 12–20 på nyårsdagen. Inträdet är gratis och du behöver inte boka. Rådhusplassen ligger några minuter bort till fots.",
+     "plats": "Jul i Vinterland, Spikersuppa, Karl Johans gate, Oslo",
+     "url": "https://julivinterland.no/info/hva-er-apningstidene-pa-jul-i-vinterland"
+    },
+    {
+     "typ": "middag",
+     "kl": "12–01",
+     "rubrik": "Olivia på Aker Brygge",
+     "text": "Italiensk restaurang nära Rådhusplassen. Sidan anger 12–01 på nyårsafton men inte vilket år, så kolla när ni bokar. Några bord sparas för gäster utan bokning.",
+     "plats": "Olivia Aker Brygge, Stranden 3, Oslo",
+     "boka": true,
+     "url": "https://oliviarestauranter.no/restauranter/aker-brygge/"
+    },
+    {
+     "typ": "skal",
+     "kl": "vin till 15, öl till 18",
+     "rubrik": "Vin till 15, öl till 18, inget ute",
+     "text": "Vinmonopolet Oslo City har öppet 10–15. Öl får säljas i matbutiker till 18, men en del butiker stänger tidigare. Det är förbjudet att dricka alkohol på gator och torg, även Rådhusplassen.",
+     "plats": "Vinmonopolet Oslo City, Stenersgata 1, Oslo",
+     "url": "https://www.vinmonopolet.no/butikk/143"
+    },
+    {
+     "typ": "frukost",
+     "kl": "7.30–21",
+     "rubrik": "Espresso House på Oslo S",
+     "text": "Kaféet i centralstationens huvudhall har öppet 7.30–21 på nyårsdagen. Det är praktiskt före tåget hem.",
+     "plats": "Espresso House Oslo S, Jernbanetorget 1, Oslo",
+     "url": "https://no.espressohouse.com/find-us/oslo-s-hovedhallen"
+    }
+   ],
    "natt": [
+    {
+     "typ": "kvall",
+     "kl": "till 18",
+     "rubrik": "Jul i Vinterland i Spikersuppa",
+     "text": "Julmarknad, pariserhjul och isbana mitt på Karl Johan, öppet 11–18 på nyårsafton. Börja kvällen där, för butiker och de flesta museer har redan stängt.",
+     "pris": "gratis entré",
+     "plats": "Spikersuppa, Karl Johans gate, Oslo",
+     "url": "https://www.julivinterland.no/en/news/opening-hours-for-jul-i-vinterland-2026"
+    },
+    {
+     "typ": "tolv",
+     "kl": "från ca 23.15",
+     "rubrik": "Utsikten från Ekeberg",
+     "text": "Ställ dig i sluttningen mot stan. Raketer är förbjudna i centrum, så här ser du dem runt om. Spårvagn 13 eller 19 till Ekebergparken. Brant och mörkt, ta skor med grepp.",
+     "pris": "gratis",
+     "plats": "Ekebergparken, Kongsveien, Oslo",
+     "url": "https://www.aktivioslo.no/guide/nyttar/"
+    },
+    {
+     "typ": "alternativ",
+     "kl": "kring 24",
+     "rubrik": "Kajen vid Aker Brygge och Tjuvholmen",
+     "text": "Öppen utsikt över fjorden, nära barer och kollektivtrafik. Räkna inte med någon show: kommunen ordnar inget, och privata raketer är förbjudna innanför Ring 2.",
+     "pris": "gratis",
+     "plats": "Tjuvholmen, Oslo",
+     "url": "https://www.aktivioslo.no/guide/nyttar/"
+    },
+    {
+     "typ": "efter",
+     "kl": "20–03",
+     "rubrik": "Jaeger på Grensen",
+     "text": "Klubb i centrum med dj:er i två rum från kl. 22. Öppet till kl. 03. Biljett säljs via klubbens sida, priset står i biljettbutiken. Åldersgräns 20 år.",
+     "plats": "Jaeger, Grensen 9, Oslo",
+     "url": "https://jaegeroslo.no/events/thursday-new-years-eve-x-det-gode-selskab-chsir-solaris-emma-magdalena-ronya/"
+    },
+    {
+     "typ": "sed",
+     "kl": "på kvällen",
+     "rubrik": "Räkna stjärnorna",
+     "text": "Enligt gammal norsk folktro ger många stjärnor på nyårsnatten ett bra hjortronår. Titta upp på väg till utsikten, och undvik att vara tretton vid middagsbordet.",
+     "url": "https://snl.no/nyttårsaften"
+    },
     {
      "typ": "hem",
      "rubrik": "T-bana till ca kl. 02",
@@ -11659,7 +12379,92 @@
     }
    ],
    "pos": "52.4081,16.9343",
+   "mat": [
+    {
+     "typ": "ratt",
+     "kl": "brukar 10–04",
+     "rubrik": "Sill och vodka på Pijalnia",
+     "text": "Sill är en klassiker på polska nyårsbord. Den här billiga baren vid torget serverar sill, råbiff och varma mackor. Den brukar ha öppet till 03 eller senare. Kolla öppettiden på nyårsafton.",
+     "plats": "Pijalnia Wódki i Piwa, Stary Rynek 85, Poznań",
+     "url": "https://gdziezjescpoznan.com/miejsca/pijalnia-wodki-i-piwa-stary-rynek-85/"
+    },
+    {
+     "typ": "enkelt",
+     "kl": "brukar 11–21",
+     "rubrik": "Matstånden på Stary Rynek",
+     "text": "Julmarknaden Betlejem Poznańskie står kvar på torget till 6 januari, med mat och glögg. Nyårsafton 2024 hade den öppet 11–21. Årets tider är inte publicerade.",
+     "plats": "Stary Rynek, Poznań",
+     "url": "https://www.poznan.pl/mim/info/news/betlejem-poznanskie-mozna-odwiedzic-takze-w-swieta,244182.html"
+    },
+    {
+     "typ": "middag",
+     "kl": "från 20",
+     "rubrik": "Middag och dans på Młyńska 12",
+     "text": "Trerätters, välkomstdrink, dj, latinsk dansshow och trummor. Övrig dryck kostar extra. Ligger i centrum. Sidan säger inget om lediga platser, så hör av er först.",
+     "pris": "419 zł",
+     "plats": "Młyńska 12, Poznań",
+     "boka": true,
+     "url": "https://pik.poznan.pl/sylwester-w-poznaniu-w-mlynska-12/"
+    },
+    {
+     "typ": "skal",
+     "kl": "köp före 22",
+     "rubrik": "Köp bubblet före 22",
+     "text": "Butiker i gamla stan får inte sälja alkohol 22–06. Från 1 januari gäller det hela Poznań. Lidl stänger 20, Biedronka 21. Barer serverar som vanligt. Att dricka ute ger 100 zł i böter.",
+     "url": "https://tenpoznan.pl/zakaz-nocnej-sprzedazy-alkoholu-obejmie-caly-poznan-od-stycznia-2027"
+    }
+   ],
    "natt": [
+    {
+     "typ": "kvall",
+     "kl": "från 17",
+     "rubrik": "Julmarknader, isbana och pariserhjul",
+     "text": "Marknaderna på Stary Rynek och Plac Wolności har öppet på nyårsafton. Isbanan finns på Stary Rynek, pariserhjulet från 1946 på Plac Wolności. Stängningstiden är inte bekräftad.",
+     "plats": "Plac Wolności, Poznań",
+     "url": "https://www.inyourpocket.com/poland/poznan/articles/poznan-christmas-markets-winter-holiday-season"
+    },
+    {
+     "typ": "tolv",
+     "kl": "kl. 24",
+     "rubrik": "Stary Rynek vid rådhuset",
+     "text": "Staden ordnar ingen fest och har ingen scen, men torget är den naturliga samlingsplatsen vid tolvslaget. Ingen biljett. Håll avstånd till privata raketer.",
+     "pris": "gratis",
+     "plats": "Ratusz, Stary Rynek 1, Poznań",
+     "url": "https://www.inyourpocket.com/poland/poznan/articles/poznan-christmas-markets-winter-holiday-season"
+    },
+    {
+     "typ": "alternativ",
+     "kl": "21–05",
+     "rubrik": "Nyårsfest inomhus i Iglica",
+     "text": "Festen ODLOT 2027 på mässområdet nära centralstationen, med gemensam nedräkning vid midnatt. Köp biljett i förväg.",
+     "pris": "från 99 zł",
+     "plats": "Iglica MTP, Głogowska 14, Poznań",
+     "url": "https://allevents.in/poznan/odlot-2027-%C2%B7-sylwester-w-iglicy-%C3%97-nocny-targ-towarzyski/200031135497258"
+    },
+    {
+     "typ": "efter",
+     "kl": "21–06",
+     "rubrik": "Baren Przelot på torget",
+     "text": "Baren öppnar igen just den här natten, mitt på Stary Rynek. I inträdet ingår en Aperol.",
+     "pris": "50 zł",
+     "plats": "Przelot, Stary Rynek 6, Poznań",
+     "url": "https://allevents.in/poznan/otwieramy-przelot-30-sylwester-w-przelocie/200031371310133"
+    },
+    {
+     "typ": "efter",
+     "kl": "från 20",
+     "rubrik": "Klubben HAH nära torget",
+     "text": "Fem minuters promenad från Stary Rynek. 69 zł på nyårsafton och 49 zł efter kl. 02. Stängningstid anges inte.",
+     "pris": "49–69 zł",
+     "plats": "HAH, Małe Garbary 6, Poznań",
+     "url": "https://allevents.in/poznan/sylwester-w-hah/200031371222302"
+    },
+    {
+     "typ": "sed",
+     "rubrik": "Spå året i bubblorna",
+     "text": "Titta på bubblorna i glaset vid skålen. Stora bubblor betyder ett år av förändring och romanser. Små i jämna rader betyder hälsa och glada dagar med familjen.",
+     "url": "https://powroty.gov.pl/z-hukiem-w-nowy-rok/"
+    },
     {
      "typ": "hem",
      "rubrik": "Nattbussar från kl. 21",
@@ -11976,12 +12781,65 @@
     }
    ],
    "pos": "45.4643,9.1885",
+   "mat": [
+    {
+     "typ": "ratt",
+     "kl": "till 17",
+     "rubrik": "Cotechino med linser från Peck",
+     "text": "Vid tolvslaget äter man kokt korv, cotechino eller zampone, med linser. Delikatessbutiken Peck nära Duomo säljer nyårsmaten över disk 30 och 31 december och stänger 17 den 31:a.",
+     "plats": "Peck, Via Spadari 9, Milano",
+     "url": "https://peck.it/capodanno-peck-2026/"
+    },
+    {
+     "typ": "enkelt",
+     "kl": "9–21",
+     "rubrik": "Mercato Centrale vid centralstationen",
+     "text": "Stor mathall med pizza, pasta, bakverk och öl. Nyårsafton har den öppet 9–21 med dj hela dagen. Fri entré, men sajten vill att du anmäler dig. Ät här före 21. 3 km från Duomo, metro M3.",
+     "plats": "Mercato Centrale Milano, Via Giovanni Battista Sammartini 2, Milano",
+     "url": "https://www.mercatocentrale.it/news/giovedi-31-dicembre-dalle-9-alle-21-capodanno-al-mercato/"
+    },
+    {
+     "typ": "middag",
+     "rubrik": "Nyårsmeny på Osteria Arnaldo",
+     "text": "Fem rätter: porciniflan, polenta med ossobuco, två pastarätter, oxfilé och pandoro. Vatten, kaffe och en flaska vin på tre ingår. Bubbel, cotechino och linser vid tolv. 3–4 km norr om Duomo.",
+     "pris": "75 €",
+     "plats": "Osteria Arnaldo, Via Arnaldo da Brescia 1, Milano",
+     "boka": true,
+     "url": "https://www.osteriarnaldo.it/menu-delle-festivita/"
+    },
+    {
+     "typ": "skal",
+     "kl": "butik till 19.30",
+     "rubrik": "Prosecco, men inget glas vid Duomo",
+     "text": "Årets regler är inte ute än. Förra nyår var glas och burkar förbjudna vid Duomo 13–06, även att bära med sig. I innerstaden såldes inget i glas eller burk efter 18. Esselunga stänger 19.30.",
+     "url": "https://www.mentelocale.it/milano/105487-capodanno-2026-a-milano-stop-a-botti-fuochi-artificiali-spray-urticanti-e-alcol-in-vetro-le-zone-interessate.htm"
+    },
+    {
+     "typ": "frukost",
+     "kl": "12–17",
+     "rubrik": "Brunch på Bamboo Bar",
+     "text": "Baren på sjunde våningen i Armani Hotel serverar trerätters brunch med läsk och juice på nyårsdagen. Tio minuters promenad från Duomo. Dyrt ställe och priset står inte ute, så fråga när du ringer.",
+     "plats": "Armani/Bamboo Bar, Via Alessandro Manzoni 31, Milano",
+     "boka": true,
+     "url": "https://flawless.life/en/italy/milan/things-to-do-in-milan-on-new-years-day/"
+    }
+   ],
    "natt": [
+    {
+     "typ": "kvall",
+     "kl": "till 20",
+     "rubrik": "Isbana och julby vid Porta Venezia",
+     "text": "Milano Christmas Village i Giardini Indro Montanelli har skridskobana och julmarknad 10–20 på nyårsafton. Karusellerna stänger kl. 19. Tiderna kan ändras, så kolla samma dag.",
+     "pris": "fri entré, åkning kostar",
+     "plats": "Giardini Indro Montanelli, Corso Venezia, Milano",
+     "url": "https://www.parkingmycar.it/blog/villaggio-delle-meraviglie-milano/"
+    },
     {
      "typ": "kvall",
      "kl": "till 21",
      "rubrik": "Ät på Mercato Centrale vid stationen",
      "text": "Mathallen vid Centralstationen har öppet 9–21 på nyårsafton. Ingen bokning: köp mat i stånden och sätt dig där det är ledigt. Restaurangernas nyårsmenyer kräver oftast bokat bord.",
+     "plats": "Mercato Centrale Milano, Via Giovanni Battista Sammartini, 20125 Milano",
      "url": "https://www.mercatocentrale.it/milano/"
     },
     {
@@ -11990,14 +12848,16 @@
      "rubrik": "Piazza del Duomo med bokad QR-kod",
      "text": "Personlig QR-kod från TicketOne krävs, högst två platser per person. Albertino räknar ner från 23.30. Station Duomo stänger ca 17.30, så gå från en station intill. Ta inte med glasflaskor.",
      "pris": "gratis",
+     "plats": "Piazza del Duomo, Milano",
      "url": "https://www.capodannodimilano.it/concerto-capodanno-piazza-duomo-milano-fuochi/"
     },
     {
      "typ": "alternativ",
      "kl": "från 22",
      "rubrik": "Navigli och Darsena utan biljett",
-     "text": "Kanalkvarteret passar den som saknar biljett till Duomo: gå mellan barerna och skåla vid vattnet. Inget officiellt program eller fyrverkeri finns, och det blir trångt. Metro M2 till Porta Genova.",
+     "text": "Kanalkvarteret passar den som saknar biljett till Duomo: gå mellan barerna och skåla vid vattnet. Inget officiellt program eller fyrverkeri, och det blir trångt. Metro M2 Porta Genova.",
      "pris": "gratis",
+     "plats": "Darsena, Viale Gabriele D'Annunzio, Milano",
      "url": "https://www.conociendoitalia.com/milan-nochevieja-eventos/"
     },
     {
@@ -12006,6 +12866,7 @@
      "rubrik": "Bobino vid Porta Genova",
      "text": "Klubb vid Navigli med dans från 00.30. Du kan betala i dörren utan förköp, två drinkar ingår. Förköp på nätet kostar 40 € och ger förtur i kön.",
      "pris": "50 € i dörren",
+     "plats": "Bobino Milano, Piazzale Stazione Genova 4, Milano",
      "url": "https://www.mentelocale.it/milano/151343-capodanno-2027-al-bobino-di-milano-cenone-video-live-show-e-dj-set.htm"
     },
     {
@@ -12611,6 +13472,49 @@
    ],
    "pos": "47.4976,19.0557",
    "natt": [
+    {
+     "typ": "kvall",
+     "kl": "från 16.45",
+     "rubrik": "Ljusshow på Basilikan",
+     "text": "Kören Song Factory sjunger kl. 16.45. Från kl. 17.30 visas en ljusshow på Basilikans fasad, och den går om varje halvtimme. Det kostar inget att titta.",
+     "pris": "gratis",
+     "plats": "Szent István tér, Budapest",
+     "url": "https://adventbazilika.hu/"
+    },
+    {
+     "typ": "tolv",
+     "kl": "kring 24",
+     "rubrik": "Vörösmarty tér",
+     "text": "Stånden har öppet till kl. 03 och torget görs om till nyårsfest, men programmet är inte publicerat. Tunnelbana 1 stannar på torget och går hela natten.",
+     "pris": "gratis",
+     "plats": "Vörösmarty tér, Budapest",
+     "url": "https://twice.hu/hirek/budapesti-karacsonyi-vasarok-2026-nyitas-program"
+    },
+    {
+     "typ": "alternativ",
+     "kl": "kring 24",
+     "rubrik": "Fiskarbastionen med utsikt över Donau",
+     "text": "De nedre terrasserna är öppna dygnet runt och ger fri sikt mot parlamentet. Buss 16 går hit från Deák Ferenc tér hela natten. En del av terrassen är abonnerad för fest.",
+     "pris": "gratis",
+     "plats": "Halászbástya, Szentháromság tér, Budapest",
+     "url": "https://hungaryunlocked.com/fishermans-bastion-budapest-guide/"
+    },
+    {
+     "typ": "efter",
+     "kl": "20–06",
+     "rubrik": "Instant-Fogas i ruinbarskvarteren",
+     "text": "Klubb i sjunde distriktet. Biljett i dörren kostar 20 000 HUF, efter kl. 04 8 500 HUF. Går du ut kommer du inte in igen. Szimpla Kert har stängt på nyårsafton.",
+     "pris": "16 000–20 000 HUF",
+     "plats": "Instant-Fogas, Akácfa utca 49, Budapest",
+     "url": "https://hungaryunlocked.com/de/silvester-ruinbars-budapest/"
+    },
+    {
+     "typ": "sed",
+     "kl": "24",
+     "rubrik": "Sjung med i nationalsången",
+     "text": "Vid midnatt spelas Himnusz, och många ungrare sjunger med. Sedan önskar alla varandra BÚÉK, gott nytt år. Linssoppa efter midnatt ska ge pengar.",
+     "url": "https://www.inyourpocket.com/budapest/budapest-new-years-eve_31701e"
+    },
     {
      "typ": "hem",
      "rubrik": "Metro och spårvagn hela natten",
@@ -13265,7 +14169,85 @@
     }
    ],
    "pos": "51.5072,-0.1280",
+   "mat": [
+    {
+     "typ": "enkelt",
+     "kl": "till 01",
+     "rubrik": "Dishoom har öppet till 01 på nyårsafton",
+     "text": "Indisk mat som man delar på. Drop-in för små sällskap mellan 18 och 21.30, räkna med kö. Köket tar beställningar till midnatt. Cirka 15 minuters gång till Themsen.",
+     "plats": "Dishoom Covent Garden, 12 Upper St Martin's Lane, London",
+     "url": "https://www.dishoom.com/covent-garden/"
+    },
+    {
+     "typ": "middag",
+     "kl": "sista bokning 20",
+     "rubrik": "Bubala: tidig vegetarisk nyårsmeny",
+     "text": "Meny från Mellanöstern att dela på. Sista bokningen är kl 20, så den passar som tidig middag. Boka på bubala.co.uk eller OpenTable. Avbokning senare än 7 dagar före kostar full meny.",
+     "pris": "55 £",
+     "plats": "Bubala Covent Garden, 14 Garrick Street, London",
+     "boka": true,
+     "url": "https://hot-dinners.com/Features/Hot-Dinners-recommends/the-best-restaurants-open-for-dinner-in-london-on-new-years-eve"
+    },
+    {
+     "typ": "skal",
+     "kl": "insläpp 20–22.30",
+     "rubrik": "Inget glas in till fyrverkeriet",
+     "text": "Biljettområdet förbjuder glasflaskor och ryggsäckar men säljer mat och dryck. Alkohol är förbjuden på tunnelbana och buss. Stora Tesco stänger ofta 19, Tesco Express 22.",
+     "url": "https://www.london.gov.uk/events/london-new-years-eve-2026/london-new-years-eve-terms-and-conditions"
+    },
+    {
+     "typ": "frukost",
+     "kl": "från 8",
+     "rubrik": "Baconnaan på Dishoom på nyårsdagen",
+     "text": "Dishoom har vanliga tider den 1 januari och öppnar kl 8. Frukosten serveras till 11.45. Du behöver inte boka.",
+     "pris": "baconnaan 11,70 £",
+     "plats": "Dishoom Covent Garden, 12 Upper St Martin's Lane, London",
+     "url": "https://dishoom.com/christmas-at-dishoom"
+    }
+   ],
    "natt": [
+    {
+     "typ": "kvall",
+     "kl": "till 23",
+     "rubrik": "Se julbelysningen på Regent Street",
+     "text": "Ljusen är tända 15–23 varje dag till 5 januari. Gå vidare till Covent Garden, där julbelysningen hänger kvar till 1 januari.",
+     "pris": "gratis",
+     "plats": "Regent Street, London",
+     "url": "https://www.timeout.com/london/things-to-do/christmas-lights-in-london"
+    },
+    {
+     "typ": "tolv",
+     "kl": "in 20–22.30",
+     "rubrik": "Med biljett: vid Themsen före 22.30",
+     "text": "Gå in genom grinden som står på biljetten. Ta med legitimation. Glas, ryggsäck, stol och fyrverkerier är förbjudna, och den som går ut släpps inte in igen.",
+     "pris": "£40–55 plus avgift",
+     "plats": "Victoria Embankment, London",
+     "url": "https://www.london.gov.uk/events/london-new-years-eve-2026"
+    },
+    {
+     "typ": "alternativ",
+     "rubrik": "Utan biljett: Parliament Hill",
+     "text": "Kulle på Hampstead Heath med utsikt över stan. Du ser fyrverkeriet på långt håll. Primrose Hill och Greenwich Park är stängda i år, så gå inte dit.",
+     "pris": "gratis",
+     "plats": "Parliament Hill, Hampstead Heath, London",
+     "url": "https://www.timeout.com/london/news/new-years-eve-2026-best-places-to-watch-london-without-ticket-122326"
+    },
+    {
+     "typ": "efter",
+     "kl": "till 02",
+     "rubrik": "The Barley Mow i Westminster",
+     "text": "Pub med öppet 19–02 och fri entré hela kvällen. Sidan säger inget om sista insläpp, så hör av er till puben före.",
+     "pris": "gratis entré",
+     "plats": "The Barley Mow, 104 Horseferry Road, London",
+     "url": "https://www.designmynight.com/london/pubs/westminster/the-barley-mow/new-years-eve-at-the-barley-mow-westminster"
+    },
+    {
+     "typ": "sed",
+     "kl": "strax efter 24",
+     "rubrik": "Sjung Auld Lang Syne",
+     "text": "När Big Ben har slagit tolv brukar många sjunga Auld Lang Syne, efter en dikt av skotten Robert Burns. Lär er första versen före.",
+     "url": "https://www.timeanddate.com/holidays/uk/new-year-eve"
+    },
     {
      "typ": "hem",
      "rubrik": "Tunnelbanan går hela natten",
@@ -13815,7 +14797,7 @@
    "fyrverkeri": "ja",
    "gratis": true,
    "bekraftat": true,
-   "text": "Gratis fyrverkerishow på Museumplein vid midnatt, med insläpp från 22:00 och livemusik från 23:00. Kollektivtrafiken brukar stå still cirka 20–01, så bo på gångavstånd.",
+   "text": "Gratis fyrverkerishow på Museumplein vid midnatt, med insläpp bara 22:00–23:00 och livemusik från 23:00. Kollektivtrafiken brukar stå still cirka 20–01, så bo på gångavstånd.",
    "kalla": {
     "namn": "Oud en Nieuw met Kids, 21 dec 2026",
     "url": "https://oudennieuwmetkids.nl/vuurwerkshows-oud-en-nieuw-2026-2027/"
@@ -13844,7 +14826,96 @@
     }
    ],
    "pos": "52.3728,4.8936",
+   "mat": [
+    {
+     "typ": "ratt",
+     "kl": "12–20",
+     "rubrik": "Oliebollen på Leidseplein",
+     "text": "Friterade degbullar med florsocker, som holländarna äter på nyårsafton. Vintermarknaden har ett eget stånd och stänger kl 20. Gå tidigt, köerna växer under dagen. Nära Museumplein.",
+     "plats": "Leidseplein, Amsterdam",
+     "url": "https://winterfestivalamsterdam.com/event/winter-market-leidseplein-amsterdam/"
+    },
+    {
+     "typ": "enkelt",
+     "kl": "12–20",
+     "rubrik": "Foodhallen: ät innan de stänger kl 20",
+     "text": "Saluhall med 19 kök, bland annat burgare, dim sum, tacos och pizza. Ingen mat säljs på Museumplein, så ät här först. Cirka 25 minuters gång till torget.",
+     "plats": "Foodhallen, Hannie Dankbaarpassage 16, Amsterdam",
+     "url": "https://foodhallen.nl/amsterdam?lang=en"
+    },
+    {
+     "typ": "middag",
+     "rubrik": "Chez van Rijn: fyra rätter och livejazz",
+     "text": "Nyårsmiddag vid Rembrandtplein. Första sittningen kostar 85 €, den andra 110 € och går över midnatt. Handpenning krävs. Boka på chezvanrijn.nl. Cirka 25 minuters gång till Museumplein.",
+     "pris": "85 €",
+     "plats": "Chez van Rijn, Rembrandtplein 17, Amsterdam",
+     "boka": true,
+     "url": "https://www.amsterdampopups.com/new-years-eve/"
+    },
+    {
+     "typ": "skal",
+     "rubrik": "Ta med egen dryck, men inget glas",
+     "text": "Museumplein säljer ingen dryck. Du får ta med egen, men inga glasflaskor eller ölbackar. Runt Leidseplein och i gamla centrum är det förbjudet att dricka på gatan. Butiker stänger ofta 18–19.",
+     "url": "https://electricfireworks.nl/"
+    },
+    {
+     "typ": "frukost",
+     "kl": "från 11",
+     "rubrik": "Nyårsbrunch på Arie i De Pijp",
+     "text": "Kvarterskafé som öppnar kl 11 på nyårsdagen. Ligger i De Pijp, ungefär en kvarts gång från Museumplein.",
+     "plats": "Arie, Ferdinand Bolstraat 24, Amsterdam",
+     "url": "https://www.yourlittleblackbook.me/en/cafes-in-amsterdam-1-januari-open/"
+    }
+   ],
    "natt": [
+    {
+     "typ": "kvall",
+     "kl": "16.30–21",
+     "rubrik": "Ljuskonsten, släcks 21 på nyårsafton",
+     "text": "Amsterdam Light Festival stänger två timmar tidigare än vanligt den 31 december. Gå rutten före 21 och fortsätt sedan till Museumplein till fots.",
+     "plats": "Amstel 1, Amsterdam",
+     "url": "https://amsterdamlightfestival.com/en/faq-general"
+    },
+    {
+     "typ": "kvall",
+     "kl": "18.30–19.10",
+     "rubrik": "Tidig show på Museumplein",
+     "text": "Familjeversionen av kvällens show börjar kl. 19 och tar tio minuter. Insläpp från 18.30, ingen biljett. Passar den som vill slippa trängseln vid midnatt.",
+     "pris": "gratis",
+     "plats": "Museumplein, Amsterdam",
+     "url": "https://electricfireworks.nl/"
+    },
+    {
+     "typ": "tolv",
+     "kl": "in 22–23",
+     "rubrik": "Museumplein: insläppet stänger 23",
+     "text": "Nedräkning 23.55, show 00.00–00.10 och musik till 00.30. Ta med egen mat och dryck, inget säljs där. Glas, ölbackar och egna fyrverkerier är förbjudna.",
+     "pris": "gratis",
+     "plats": "Museumplein, Amsterdam",
+     "url": "https://electricfireworks.nl/"
+    },
+    {
+     "typ": "alternativ",
+     "rubrik": "Ljusshow på Dam",
+     "text": "Kommunen ordnar en show med ljus och musik på torget, utan biljett. Tiden var inte publicerad den 27 december, så kolla före.",
+     "plats": "Dam, Amsterdam",
+     "url": "https://oudennieuwmetkids.nl/vuurwerkshows-oud-en-nieuw-2026-2027/"
+    },
+    {
+     "typ": "efter",
+     "kl": "från 22",
+     "rubrik": "Encore på Melkweg",
+     "text": "Klubbnatt vid Leidseplein, på gångavstånd från Museumplein. Åldersgräns 18 och legitimation krävs. Köp biljett före. Sluttiden står inte på sidan.",
+     "pris": "från 40,25 €",
+     "plats": "Melkweg, Lijnbaansgracht 234A, Amsterdam",
+     "url": "https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing/encore-new-years-eve-2026"
+    },
+    {
+     "typ": "sed",
+     "rubrik": "Ät oliebollar",
+     "text": "Holländare brukar äta oliebollen på nyårsafton, friterade degbollar med florsocker, och dricka bubbel till. Köp dem på dagen och ta med till Museumplein.",
+     "url": "https://www.iamsterdam.com/en/whats-on/new-years-eve-tips"
+    },
     {
      "typ": "hem",
      "rubrik": "Ingen trafik kl. 20–01.30",
@@ -14147,7 +15218,96 @@
     }
    ],
    "pos": "41.8990,12.4770",
+   "mat": [
+    {
+     "typ": "ratt",
+     "rubrik": "Cotechino och linser vid Campo de' Fiori",
+     "text": "Cotechino, en kokt korv, med linser är nyårsrätten i Italien. Familjekrogen Verso Sera avslutar sin fasta nyårsmeny med den, efter bubbel, romerska förrätter och hemgjord pasta.",
+     "pris": "90 €",
+     "plats": "Verso Sera, Piazza del Biscione 84, Roma",
+     "boka": true,
+     "url": "https://www.ristoranteversosera.it/"
+    },
+    {
+     "typ": "enkelt",
+     "kl": "10–21.30",
+     "rubrik": "Pizza i bit hos Ruver på Aventinen",
+     "text": "Pizza al taglio i stadsdelen intill Circo Massimo. Öppet på nyårsafton, på torsdagar normalt till 21.30. Bra att fylla på med före konserten som börjar 21. Kolla tiden samma dag.",
+     "plats": "Ruver Teglia Frazionata, Aventino, Roma",
+     "url": "https://katieparla.com/where-to-eat-in-rome-christmas-new-year/"
+    },
+    {
+     "typ": "middag",
+     "kl": "från 19.30",
+     "rubrik": "Romersk meny på Velavevodetto",
+     "text": "Carbonara, cacio e pepe, oxsvans och tiramisu i Testaccio, 20 minuters promenad från Circo Massimo. En rätt per omgång. Dryck kostar extra, men huset bjuder på skålen om ni stannar till tolv.",
+     "pris": "80 €",
+     "plats": "Flavio al Velavevodetto, Via di Monte Testaccio 97, Roma",
+     "boka": true,
+     "url": "https://www.ristorantevelavevodetto.it/capodanno-2027/"
+    },
+    {
+     "typ": "skal",
+     "kl": "glasförbud 18–07",
+     "rubrik": "Prosecco utan glas vid Circo Massimo",
+     "text": "Glasflaskor är förbjudna runt Circo Massimo 18–07, både att bära och köpa med sig. Stadens regler stoppar också avhämtad alkohol efter 22 och drickande på gatan efter 23. Handla före 18.",
+     "url": "https://prefettura.interno.gov.it/it/prefetture/roma/comunicazioni/ordinanza-prefettizia-divieto-vetro-concerto-capodanno-circo-massimo"
+    },
+    {
+     "typ": "frukost",
+     "kl": "8–24",
+     "rubrik": "Frukost på Mercato Centrale, Termini",
+     "text": "Mathallen i stationen öppnar 8 på nyårsdagen när de flesta bagerier har stängt. Kaffe, bakverk, pizza och pasta till midnatt. Två stopp med metro B från Circo Massimo. Ingen bokning.",
+     "plats": "Mercato Centrale Roma, Via Giovanni Giolitti 36, Roma",
+     "url": "https://www.mercatocentrale.it/news/le-feste-hanno-piu-gusto-al-mercato-centrale-roma/"
+    }
+   ],
    "natt": [
+    {
+     "typ": "kvall",
+     "kl": "från 17",
+     "rubrik": "Krubban och granen på Petersplatsen",
+     "text": "Krubban och den tända granen står på torget till 10 januari. Kl. 17 leder påven årets sista gudstjänst, Te Deum, i Peterskyrkan. Kolla om det krävs biljett till kyrkan.",
+     "pris": "gratis",
+     "plats": "Piazza San Pietro, Città del Vaticano",
+     "url": "https://infovaticana.com/it/2026/11/25/natale-te-deum-e-battesimi-nella-sistina-cosi-sara-il-natale-di-papa-leone-xiv/"
+    },
+    {
+     "typ": "tolv",
+     "kl": "från 21",
+     "rubrik": "Circo Massimo före midnatt",
+     "text": "Ingen biljett, men insläppet stoppas när det är fullt, så kom i god tid. Glasflaskor, hårda burkar och fyrverkerier är förbjudna. Om metrostationen stänger, gå till Colosseo eller Piramide.",
+     "pris": "gratis",
+     "plats": "Circo Massimo, Via del Circo Massimo, Roma",
+     "url": "https://www.sbircialanotizia.it/articoli/2026/12/18/capodanno-roma-2027-circo-massimo-cast-orari-metro-k8m3v/"
+    },
+    {
+     "typ": "alternativ",
+     "kl": "från 23.30",
+     "rubrik": "Utsikt från Gianicolo",
+     "text": "Stor öppen terrass ovanför Trastevere. Från midnatt syns privata raketer över hela Rom i ungefär en kvart. Inget officiellt fyrverkeri, och det brukar vara mycket folk och kallt.",
+     "pris": "gratis",
+     "plats": "Piazzale Giuseppe Garibaldi, Roma",
+     "url": "https://www.romewise.com/rome-new-years-eve.html"
+    },
+    {
+     "typ": "efter",
+     "kl": "insläpp till 01",
+     "rubrik": "Caffè Latino i Testaccio",
+     "text": "Klubb med reggaeton och r&b, en promenad från Circo Massimo. En drink ingår. Dörrarna öppnar kl. 23, och efter 23.30 kommer bara den in som har köpt biljett i förväg.",
+     "pris": "25 €",
+     "plats": "Caffè Latino, Via di Monte Testaccio 96, Roma",
+     "url": "https://www.discotecheroma.com/capodanno/caffe-latino/"
+    },
+    {
+     "typ": "sed",
+     "kl": "1 jan kl. 12",
+     "rubrik": "Dyket i Tibern från Ponte Cavour",
+     "text": "Mitt på dagen på nyårsdagen dyker några vana romare 18 meter från bron ner i Tibern. Seden är från 1945. Du tittar från bron eller kajen. Årets dyk är inte bekräftat.",
+     "pris": "gratis",
+     "plats": "Ponte Cavour, Roma",
+     "url": "https://wantedinrome.com/news/romes-mister-ok-keeps-new-years-day-tradition-alive-with-tiber-dive.html"
+    },
     {
      "typ": "hem",
      "rubrik": "Metro till 02.30",
@@ -14684,6 +15844,39 @@
    ],
    "pos": "48.8570,2.3514",
    "natt": [
+    {
+     "typ": "kvall",
+     "rubrik": "Konsert i Sainte-Chapelle",
+     "text": "Les Solistes Français spelar i kapellet med de målade fönstren på nyårsafton. Boka före och kolla starttiden, så att ni hinner till Champs-Élysées före 22.",
+     "plats": "Sainte-Chapelle, 10 Boulevard du Palais, Paris",
+     "url": "https://www.songkick.com/venues/4347939-la-saintechapelle"
+    },
+    {
+     "typ": "tolv",
+     "kl": "på plats före 22",
+     "rubrik": "Champs-Élysées, in från Concorde",
+     "text": "Avenyn öppnar 19. Gå in från Place de la Concorde och kom före 22 för en bra plats. Alla kontrolleras. Glas, alkohol, smällare och sprejburkar är förbjudna.",
+     "pris": "gratis",
+     "plats": "Avenue des Champs-Élysées, Paris",
+     "url": "https://www.letourismeaparis.fr/guides/31-decembre-paris/"
+    },
+    {
+     "typ": "alternativ",
+     "rubrik": "Trappan vid Sacré-Cœur",
+     "text": "Från Montmartre brukar fyrverkeriet synas lågt vid horisonten. Där finns ingen avspärrning, men det brukar bli trångt.",
+     "pris": "gratis",
+     "plats": "Sacré-Cœur, Paris",
+     "url": "https://www.paristravelguide.org/fr/reveillon-nouvel-an-paris/"
+    },
+    {
+     "typ": "efter",
+     "kl": "01–05",
+     "rubrik": "Dans på New Morning",
+     "text": "Klubben släpper in till dj-delen kl. 01–05. En dryck ingår. Boka gärna före. Hela kvällen med konsert från 21 kostar 60 €.",
+     "pris": "30 € plus avgift",
+     "plats": "New Morning, 9 Rue des Petites Écuries, Paris",
+     "url": "https://www.paris.fr/evenements/reveillon-2027-au-new-morning-concert-live-et-soiree-dj-s-126794"
+    },
     {
      "typ": "hem",
      "rubrik": "Gratis metro hela natten",
@@ -15223,7 +16416,106 @@
     }
    ],
    "pos": "55.9482,-3.1935",
+   "mat": [
+    {
+     "typ": "ratt",
+     "rubrik": "Steak pie, skottarnas nyårsrätt",
+     "text": "Köttpaj som skottar äter på nyårsdagen. Köp en hos slaktaren Crombies den 31 december och värm i lägenheten, eller leta efter den på en pub. Kolla öppettiden.",
+     "plats": "Crombies of Edinburgh, 97 Broughton Street, Edinburgh",
+     "url": "https://www.scottishnews.com/articles/6-best-edinburgh-butchers-for-your-2027-new-year-steak-pie"
+    },
+    {
+     "typ": "enkelt",
+     "kl": "10–17",
+     "rubrik": "Julmarknaden vid Princes Street",
+     "text": "Pajer, burgare, korv och varmt vin utan bokning och utan inträde. Stänger redan kl 17 på nyårsafton. Den öppnar igen kl 12 på nyårsdagen.",
+     "plats": "East Princes Street Gardens, Edinburgh",
+     "url": "https://edwinterfest.com/whats-on/traditional-christmas-markets"
+    },
+    {
+     "typ": "middag",
+     "kl": "17.15–22.30",
+     "rubrik": "Howies: skotsk nyårsmeny före gatufesten",
+     "text": "Nyårsmeny med ett glas prosecco. Bord från 17.15, sista bokning kl 20 och stängning 22.30. Du hinner till gatufesten, som släpper in till 23. Boka på howies.uk.com.",
+     "pris": "70 £",
+     "plats": "Howies Waterloo Place, 29 Waterloo Place, Edinburgh",
+     "boka": true,
+     "url": "https://www.howies.uk.com/whats-on/celebrate-nye-with-a-howies-hogmanay"
+    },
+    {
+     "typ": "skal",
+     "kl": "10–22",
+     "rubrik": "Köp whiskyn före kl 22",
+     "text": "Skotska butiker säljer alkohol bara 10–22, och många stänger 18–19. Till gatufesten får du ta fyra burkar eller plastflaskor på högst 50 cl, inget glas. På andra gator kan polisen säga stopp.",
+     "url": "https://edwinterfest.com/hogmanay/faqs"
+    },
+    {
+     "typ": "frukost",
+     "kl": "från 8",
+     "rubrik": "Naan och chai nära Princes Street",
+     "text": "Dishoom har vanliga tider på nyårsdagen och öppnar kl 8. Du behöver inte boka, och på morgonen är kön oftast kort. Fem minuters gång från Princes Street.",
+     "plats": "Dishoom Edinburgh, 3a St Andrew Square, Edinburgh",
+     "url": "https://dishoom.com/christmas-at-dishoom"
+    }
+   ],
    "natt": [
+    {
+     "typ": "kvall",
+     "kl": "18",
+     "rubrik": "Konsert i levande ljus i St Giles'",
+     "text": "Katedralen på Royal Mile har nyårskonsert kl. 18, så ni hinner till gatufesten efteråt. Pris och lediga platser står inte på sidan, så kolla med kyrkan.",
+     "plats": "St Giles' Cathedral, High Street, Edinburgh",
+     "url": "https://www.stgilescathedral.org.uk/events"
+    },
+    {
+     "typ": "kvall",
+     "kl": "21–00.30",
+     "rubrik": "Dansa ceilidh på The Counting House",
+     "text": "Skotsk folkdans med liveband över tolvslaget. Dörrarna öppnar 20.30. Några få biljetter säljs i dörren. Bara kortbetalning. Välj det här i stället för gatufesten.",
+     "pris": "£32",
+     "plats": "The Counting House, 38 West Nicolson Street, Edinburgh",
+     "url": "https://www.ents24.com/edinburgh-events/the-counting-house/annasachs-hogmanay-ceilidh/7535356"
+    },
+    {
+     "typ": "tolv",
+     "kl": "in 20–23",
+     "rubrik": "Med biljett: gatufesten, in före 23",
+     "text": "Er grind står på biljetten. Går ni ut släpps ni inte in igen. Glas, paraply och väska större än A3 är förbjudet. Egen dryck: högst 4 burkar eller plastflaskor under 500 ml.",
+     "plats": "Princes Street, Edinburgh",
+     "url": "https://edwinterfest.com/hogmanay/street-party-information"
+    },
+    {
+     "typ": "alternativ",
+     "rubrik": "Utan biljett: Calton Hill",
+     "text": "Gratis utsikt mot slottet och fyrverkeriet. Kom tidigt, det blir fullt. Kullen kan stängas, så kolla samma dag. I Inverleith Park är det färre människor, men längre till slottet.",
+     "pris": "gratis",
+     "plats": "Calton Hill, Edinburgh",
+     "url": "https://tourli.com/guides/scotland/edinburgh/hogmanay-guide"
+    },
+    {
+     "typ": "efter",
+     "kl": "00.15–04",
+     "rubrik": "Efterfest på Ghillie Dhu",
+     "text": "Livemusik 00.30–02 och sedan dj till 04, vid Princes Streets västra ände. Biljetter säljs via Universe. Priset står inte på sidan.",
+     "plats": "Ghillie Dhu, 2 Rutland Place, Edinburgh",
+     "url": "https://www.ents24.com/edinburgh-events/ghillie-dhu/post-bells-main-bar-after-party/7563370"
+    },
+    {
+     "typ": "efter",
+     "kl": "till 03",
+     "rubrik": "Malones, irländsk pub utan biljett",
+     "text": "Livemusik i alla rum från kl. 19 till 03. Fri entré och ingen biljett behövs, men det kan bli fullt.",
+     "pris": "gratis entré",
+     "plats": "Malones, 242 Morrison Street, Edinburgh",
+     "url": "https://edinburgh.org/blog/hogmanay-events-in-edinburgh/"
+    },
+    {
+     "typ": "sed",
+     "kl": "efter 24",
+     "rubrik": "First-footing: ha med en gåva",
+     "text": "Skottar brukar hälsa på vänner och grannar efter midnatt med whisky, kol eller mördegskakor, för lyckans skull. Köp ett paket shortbread och bjud dem ni möter.",
+     "url": "https://www.visitscotland.com/things-to-do/events/christmas-winter-festivals/hogmanay"
+    },
     {
      "typ": "hem",
      "rubrik": "Spårvagn och buss efter midnatt",
@@ -15505,7 +16797,97 @@
     }
    ],
    "pos": "50.0874,14.4208",
+   "mat": [
+    {
+     "typ": "ratt",
+     "kl": "från 20",
+     "rubrik": "Nyårslinser med rökt fläsk",
+     "text": "Tjeckerna äter linser vid nyår. U Pinkasů serverar dem med rökt karré vid midnatt. Buffé, fri dryck och ett glas bubbel ingår i kvällen, som börjar 20. Biljetten köps på plats.",
+     "pris": "2 999 CZK",
+     "plats": "U Pinkasů, Jungmannovo náměstí 15/16, Praha",
+     "boka": true,
+     "url": "https://upinkasu.cz/praha-nejlepsi-pivo/akce_12_silvestr.phtml"
+    },
+    {
+     "typ": "enkelt",
+     "kl": "till 22",
+     "rubrik": "Matstånden på Gamla stans torg",
+     "text": "Julmarknaden står kvar till 6 januari och har öppet 10–22 varje dag. Du äter alltså på festplatsen utan att boka. Sidan nämner inga egna tider för nyårsafton.",
+     "plats": "Staroměstské náměstí, Praha",
+     "url": "https://prague.eu/cs/akce/vanocni-trhy-staromestske-namesti/"
+    },
+    {
+     "typ": "middag",
+     "kl": "14–24",
+     "rubrik": "Nyårsmeny på Isaac's BBQ",
+     "text": "Amerikansk grill i centrum med särskild nyårsmeny från 14 till midnatt. Boka i förväg. Det är ungefär 1 km till Gamla stans torg.",
+     "pris": "1 950 CZK",
+     "plats": "Isaac's BBQ, Jungmannova 10, Praha",
+     "boka": true,
+     "url": "https://www.praguest.com/cz/silvestr-v-praze"
+    },
+    {
+     "typ": "skal",
+     "kl": "butiker till 17–18",
+     "rubrik": "Tillåtet att skåla ute på nyår",
+     "text": "Prag förbjuder normalt alkohol på Gamla stans torg, men förbudet gäller inte nyårsfirandet 31 december och 1 januari. Lidl och Billa stänger 17, Kaufland 18. Stora butiker har stängt nyårsdagen.",
+     "url": "https://www.centrumprahy.cz/wp-content/uploads/2026/03/vyhlaska-c.-10-2022.pdf"
+    },
+    {
+     "typ": "frukost",
+     "kl": "12–14.30",
+     "rubrik": "Nyårsbrunch på Občanská plovárna",
+     "text": "Brunch vid Vltava med nyårslinser på nyårsdagen. Boka i förväg.",
+     "pris": "1 290 CZK",
+     "plats": "Občanská plovárna, U Plovárny 8, Praha",
+     "boka": true,
+     "url": "https://www.praguest.com/cz/silvestr-v-praze"
+    }
+   ],
    "natt": [
+    {
+     "typ": "kvall",
+     "kl": "9–18",
+     "rubrik": "Skridskor på Václavplatsen",
+     "text": "Isbanan stänger kl. 18 på nyårsafton, annars kl. 22. Priset gäller två timmar. Gå sedan till Gamla stans torg, ca tio minuter bort, där musiken börjar kl. 19.",
+     "pris": "200 CZK",
+     "plats": "Václavské náměstí, Praha",
+     "url": "https://prague.eu/cs/akce/kluziste-vaclavske-namesti/"
+    },
+    {
+     "typ": "tolv",
+     "kl": "19–24",
+     "rubrik": "Scenen på Gamla stans torg",
+     "text": "Bandet So Fine och dj Jan Meruna turas om fram till tolvslaget. Kom i god tid om du vill stå nära scenen. Polisen letar efter raketer, som är förbjudna i centrum.",
+     "pris": "gratis",
+     "plats": "Staroměstské náměstí, Praha",
+     "url": "https://prague.eu/en/akce/new-years-eve-at-old-town-square-2"
+    },
+    {
+     "typ": "alternativ",
+     "kl": "kring 24",
+     "rubrik": "Letnáparken ovanför floden",
+     "text": "Utsikt över Gamla stan och broarna, med plats att röra sig. Det finns inget program och du får inte skjuta egna raketer där. Klä dig varmt och ta med ficklampa.",
+     "pris": "gratis",
+     "plats": "Metronom, Letenské sady, Praha",
+     "url": "https://www.hotel-golf.cz/silvestr-v-praze/"
+    },
+    {
+     "typ": "efter",
+     "kl": "till 04",
+     "rubrik": "Zlatý Strom vid Karlsbron",
+     "text": "Klubb och bar under jord, nära Karlsbron. Biljett säljs i dörren för 1 000 CZK, eller för 700 CZK på nätet fram till kl. 18 på nyårsafton. 18 år.",
+     "pris": "700–1 000 CZK",
+     "plats": "Zlatý Strom, Karlova 6, Praha",
+     "url": "https://zlatystrom.com/en/new-years-eve-party"
+    },
+    {
+     "typ": "sed",
+     "kl": "1 jan",
+     "rubrik": "Linser ger pengar",
+     "text": "Tjeckerna äter linser på nyårsdagen, eftersom de liknar mynt. Fågel undviks, för då flyger lyckan sin väg. Många tömmer också soporna på nyårsafton.",
+     "url": "https://www.blesk.cz/clanek/bydleni-hobby/629407/silvestrovske-a-novorocni-zvyky-a-tradice-co-ne-delat-abyste-meli-skvely-rok.html"
+    },
     {
      "typ": "hem",
      "rubrik": "Metro till kl. 2, sedan spårvagn",
@@ -16096,6 +17478,49 @@
    "pos": "48.2086,16.3730",
    "natt": [
     {
+     "typ": "kvall",
+     "kl": "från 14",
+     "rubrik": "Lär dig vals på Graben",
+     "text": "Dansskolan Schwebach håller korta valskurser på gatan, och vem som helst får vara med. Öva här före midnatt. Musiken på Graben håller på till kl. 02.",
+     "pris": "gratis",
+     "plats": "Graben, Wien",
+     "url": "https://www.vienna.at/programm-und-buehnen-beim-wiener-silvesterpfad-2026/11694029"
+    },
+    {
+     "typ": "tolv",
+     "kl": "i god tid före 24",
+     "rubrik": "Vals vid Stephansplatz",
+     "text": "Domklockan slår tolv slag, sedan spelas Donauvalsen. Förra nyår stängdes området strax före midnatt när det blev fullt. Då var ryggsäckar, flaskor och burkar förbjudna.",
+     "pris": "gratis",
+     "plats": "Stephansplatz, Wien",
+     "url": "https://www.vienna.at/programm-und-buehnen-beim-wiener-silvesterpfad-2026/11694029"
+    },
+    {
+     "typ": "alternativ",
+     "kl": "12–02",
+     "rubrik": "Vintermarknaden vid pariserhjulet",
+     "text": "Silvesterpfads scen i Pratern, utanför trängseln i innerstan. Dj från kl. 20 och livemusik från kl. 22, med mat och dryck i stånden. U-Bahn till Praterstern.",
+     "pris": "gratis",
+     "plats": "Riesenradplatz, Wien",
+     "url": "https://www.wien.info/de/aktuell/veranstaltungen/wintermarkt-am-riesenradplatz-1135284"
+    },
+    {
+     "typ": "efter",
+     "kl": "23–06",
+     "rubrik": "Zirkus Neujahr på WUK",
+     "text": "Fest i kulturhuset WUK i nionde distriktet, öppen till kl. 06. Ingång C. Köp biljett i förväg, sidan säger inget om försäljning i dörren.",
+     "pris": "från 25 €",
+     "plats": "WUK, Währinger Straße 59, Wien",
+     "url": "https://www.wien.gv.at/veranstaltungen/zirkus-neujahr-wuk"
+    },
+    {
+     "typ": "sed",
+     "kl": "på kvällen",
+     "rubrik": "Ät lyckofisken från fenan",
+     "text": "Wienarna äter små fiskformade kex på nyårsafton. Börja med fenan, annars simmar lyckan i väg. Manner säljer dem som Glücksfische.",
+     "url": "https://www.wien.info/de/aktuell/weihnachten/silvester-wienerisch-358912"
+    },
+    {
      "typ": "hem",
      "rubrik": "Tunnelbana hela natten",
      "text": "Alla U-Bahn-linjer och många spårvagnar går hela natten. Stationen Stephansplatz är stängd från kl. 21.",
@@ -16454,6 +17879,58 @@
    "pos": "41.3871,2.1705",
    "natt": [
     {
+     "typ": "kvall",
+     "kl": "18.30, 20.30, 22.30",
+     "rubrik": "Ljusshow i hamnen",
+     "text": "Ljus- och musikshow inspirerad av Gaudís mosaik på Moll de la Fusta, tre gånger varje kväll. Här finns också pariserhjul och isbana. Sidan nämner inga egna tider för nyårsafton.",
+     "pris": "gratis",
+     "plats": "Moll de la Fusta, Barcelona",
+     "url": "https://beteve.cat/agenda/fira-nadal-port-vell-barcelona/"
+    },
+    {
+     "typ": "kvall",
+     "kl": "från 17.15",
+     "rubrik": "Heja på Cursa dels Nassos",
+     "text": "Barcelonas nyårslopp på en mil startar i Poblenou i grupper 17.15–17.35. Löparna vänder vid Pla de Palau, nära hamnen, och målet stänger 19.10. Att titta kostar inget.",
+     "pris": "gratis",
+     "plats": "Pla de Palau, Barcelona",
+     "url": "https://barcelonaurbana.com/ca/blog/cursa-dels-nassos-2026-inscripcio-preu-recorregut-i-horari"
+    },
+    {
+     "typ": "tolv",
+     "kl": "före 23",
+     "rubrik": "Maria Cristina från Plaça d’Espanya",
+     "text": "Avenyn brukar fyllas före kl. 23. Förra nyår gick man in mellan de två tornen vid Plaça d’Espanya, och glasflaskor, burkar och elsparkcyklar stoppades. Årets regler är inte publicerade.",
+     "pris": "gratis",
+     "plats": "Avinguda de la Reina Maria Cristina, Barcelona",
+     "url": "https://ajuntament.barcelona.cat/premsa/2025/12/29/dispositiu-per-a-la-nit-de-cap-dany-6/"
+    },
+    {
+     "typ": "alternativ",
+     "kl": "22.30–06",
+     "rubrik": "Fest på Poble Espanyol",
+     "text": "Fest med flera scener ovanför Maria Cristina. Tre drinkar och tolv druvor ingår. Köp i förväg, förra årets fest blev slutsåld. Delar ligger utomhus, så klä dig varmt.",
+     "pris": "45–85 €",
+     "plats": "Poble Espanyol, Avinguda de Francesc Ferrer i Guàrdia 13, Barcelona",
+     "url": "https://thisisbarcelona.com/agenda/new-year-s-eve-at-poble-espanyol"
+    },
+    {
+     "typ": "efter",
+     "kl": "00.30–04",
+     "rubrik": "Heliogàbal i Gràcia",
+     "text": "Liten musikklubb i Gràcia med DJ Cobo och fri entré. Lokalen är liten, så räkna med kö. Metron går hela natten.",
+     "pris": "gratis",
+     "plats": "Heliogàbal, Carrer de Ramón y Cajal 80, Barcelona",
+     "url": "https://beteve.cat/agenda/cap-any-barcelona/"
+    },
+    {
+     "typ": "sed",
+     "kl": "00.00",
+     "rubrik": "Tolv druvor på tolv klockslag",
+     "text": "Spanjorer äter en druva för varje klockslag vid midnatt, en för varje månad. Hinner du alla ger det tur. Mataffären säljer färdiga paket med tolv druvor, även skalade och kärnfria.",
+     "url": "https://www.cbsnews.com/news/new-years-grapes-tradition-spain-under-table"
+    },
+    {
      "typ": "hem",
      "rubrik": "Metro hela natten",
      "text": "Metron går utan uppehåll hela nyårsnatten och nyårsdagen, fram till kl. 2 natten mot 2 januari.",
@@ -16701,7 +18178,74 @@
     }
    ],
    "pos": "52.2297,21.0122",
+   "mat": [
+    {
+     "typ": "skal",
+     "kl": "köp före 22",
+     "rubrik": "Köp bubblet före 22",
+     "text": "Butiker, kiosker och mackar får inte sälja alkohol 22–06 i hela Warszawa. Lidl stänger 20, Biedronka 21. Barer och restauranger serverar som vanligt. Att dricka ute är förbjudet.",
+     "url": "https://warszawa19115.pl/en/-/zakaz-nocnego-handlu-alkoholem"
+    }
+   ],
    "natt": [
+    {
+     "typ": "kvall",
+     "kl": "16–20",
+     "rubrik": "Ljusshow i fontänparken",
+     "text": "Ljus och musik varje heltimme kl. 16–20 även på nyårsafton, cirka 15 minuter per visning. Parken ligger nedanför gamla stan.",
+     "plats": "Multimedialny Park Fontann, Skwer I Dywizji Pancernej, Warszawa",
+     "url": "https://warszawa19115.pl/-/%C5%9Awi%C4%99ta-w-warszawie-2026"
+    },
+    {
+     "typ": "kvall",
+     "kl": "19–21",
+     "rubrik": "Isbanan på gamla torget",
+     "text": "Stadens isbana har öppet varje dag, med pass kl. 16–18 och 19–21. Särskilda tider för nyårsafton anges inte, så kolla innan.",
+     "plats": "Rynek Starego Miasta, Warszawa",
+     "url": "https://warszawa19115.pl/-/%C5%9Awi%C4%99ta-w-warszawie-2026"
+    },
+    {
+     "typ": "tolv",
+     "kl": "kl. 24",
+     "rubrik": "Plac Zamkowy vid slottet",
+     "text": "Staden ordnar ingen fest. Förra nyår samlades mycket folk här, och julgranen tog eld av en raket. Håll avstånd. Fyrverkerier får inte användas på stadens mark.",
+     "pris": "gratis",
+     "plats": "Plac Zamkowy, Warszawa",
+     "url": "https://www.se.pl/warszawa/puszczali-fajerwerki-podpalili-choinke-na-placu-zamkowym-strazacy-w-akcji-aa-RGoc-PZzv-i9ZZ.html"
+    },
+    {
+     "typ": "alternativ",
+     "kl": "23–01",
+     "rubrik": "Skåla på plan 19 i hotell NYX",
+     "text": "Baren Ether har utsikt över stan och öppnar särskilt för tolvslaget. Fritt inträde utan biljett, men boka bord på telefon 22 346 28 00.",
+     "pris": "gratis inträde",
+     "plats": "NYX Hotel Warsaw, Chmielna 71, Warszawa",
+     "url": "https://gojammin.com/pl-PL/blog/sylwester-warszawa"
+    },
+    {
+     "typ": "efter",
+     "kl": "från 20",
+     "rubrik": "Gratis karaoke i gamla stan",
+     "text": "Oki Doki Hostel bjuder in till karaoke med internationell publik och gratis bubbel, 500 meter från Plac Zamkowy. Sluttid anges inte, så kolla innan.",
+     "pris": "gratis",
+     "plats": "Długa 6, Warszawa",
+     "url": "https://allevents.in/warsaw/international-new-years-eve-karaoke/200031372320218"
+    },
+    {
+     "typ": "efter",
+     "kl": "från 20",
+     "rubrik": "Dansgolvet på BARdzo bardzo",
+     "text": "60 zł på nätet eller i dörren om det inte blir slutsålt. Efter midnatt säljs inträde i dörren i mån av plats. Stängningstid anges inte.",
+     "pris": "60 zł",
+     "plats": "BARdzo bardzo, Nowogrodzka 11, Warszawa",
+     "url": "https://allevents.in/warsaw/sylwester-w-bardzo-bardzo/200031337525037"
+    },
+    {
+     "typ": "sed",
+     "rubrik": "Bränn bekymren på rött papper",
+     "text": "Skriv ner årets bekymmer på rött papper och bränn det på nyårsnatten, så följer de inte med in i det nya året. Gör det utomhus och i något som tål eld.",
+     "url": "https://powroty.gov.pl/z-hukiem-w-nowy-rok/"
+    },
     {
      "typ": "hem",
      "rubrik": "Metron går hela natten",
@@ -17960,11 +19504,73 @@
    "pos": "46.2034,6.1479",
    "natt": [
     {
+     "typ": "kvall",
+     "kl": "från 20",
+     "rubrik": "Karusell och karaoke på kajen",
+     "text": "Kompaniet Titanos kör karusell, ett udda minitåg och jättekaraoke på festområdet vid sjön från kl. 20. Barerna och matvagnarna öppnar samtidigt.",
+     "pris": "fri entré",
+     "plats": "Quai Gustave-Ador, 1207 Genève",
+     "url": "https://www.geneve.com/en/events/reveillon-2026-au-bord-de-leau"
+    },
+    {
+     "typ": "kvall",
+     "kl": "eftermiddag",
+     "rubrik": "Bastu vid sjön på Bains des Pâquis",
+     "text": "Bastu på piren mitt emot festkajen, öppen från kl. 9. Förra nyårsafton stängde badet redan kl. 18, och årets tider är inte publicerade. Kolla före.",
+     "plats": "Bains des Pâquis, Quai du Mont-Blanc 30, Genève",
+     "url": "https://www.newlyswissed.com/geneva-between-christmas-and-new-year/"
+    },
+    {
+     "typ": "tolv",
+     "kl": "strax före 24",
+     "rubrik": "Quai Gustave-Ador vid Jet d’eau-scenen",
+     "text": "Nedräkningen börjar strax före midnatt. Fyrverkeriet skjuts vid hotellet Fairmont på andra sidan vattnet, så ställ dig vid kajkanten. Efter tolv spelar Hermeth vid Jet d’eau-scenen.",
+     "pris": "gratis",
+     "plats": "Quai Gustave-Ador, 1207 Genève",
+     "url": "https://www.geneve.com/en/events/reveillon-2026-au-bord-de-leau"
+    },
+    {
+     "typ": "alternativ",
+     "kl": "från 23.30",
+     "rubrik": "Fyrverkeriet från Quai Wilson",
+     "text": "Turistbyrån rekommenderar Quai Wilson, Quai du Mont-Blanc och bron Pont du Mont-Blanc för fyrverkeriet. Där är det mindre trångt än på festkajen. Förra nyår var gatorna avstängda för bilar.",
+     "pris": "gratis",
+     "plats": "Quai Wilson, Genève",
+     "url": "https://www.geneve.com/en/events/reveillon-2026-au-bord-de-leau"
+    },
+    {
+     "typ": "efter",
+     "kl": "22.30–03",
+     "rubrik": "Dans i Kiosque des Bastions",
+     "text": "Restaurangpaviljongen i Parc des Bastions har dans med dj och fri entré från 22.30. Ingen bokning behövs till dansen, bara till middagen. Bra inomhusplan om det regnar.",
+     "pris": "gratis",
+     "plats": "Kiosque des Bastions, Promenade des Bastions 1, Genève",
+     "url": "https://bastions.ch/evenements/la-sylvestre"
+    },
+    {
+     "typ": "efter",
+     "kl": "till 10",
+     "rubrik": "L’Usine för den som vill dansa länge",
+     "text": "Klubbhus vid Rhône med tre dansgolv. Le Rez stänger kl. 7, Le Zoo och Le Douze kl. 10. Du kan betala i dörren. Åldersgräns 18 år.",
+     "pris": "28 CHF, 15 före midnatt",
+     "plats": "L’Usine, Place des Volontaires 4, 1204 Genève",
+     "url": "https://www.usine.ch/evenements/nye-siamo-7u77i-2027-rez-zoo-douze"
+    },
+    {
+     "typ": "sed",
+     "kl": "31 dec, morgon",
+     "rubrik": "Kanonskott för republiken",
+     "text": "Den 31 december minns Genève friheten från Frankrike 1813 med kanonskott, ceremoni på Promenade de la Treille och förtäring för alla. Uppgifterna är från förra året, kolla tiden på ge.ch.",
+     "pris": "gratis",
+     "plats": "Promenade de la Treille, Genève",
+     "url": "https://www.bluewin.ch/fr/infos/suisse/gen-ve-va-comm-morer-la-restauration-de-la-r-publique-3015035.html"
+    },
+    {
      "typ": "hem",
-     "rubrik": "Nattbussar efter festen",
-     "text": "TPG kör nattlinjer natten till 1 januari. Tiderna är inte bekräftade, så sök resan på tpg.ch innan du går ut.",
-     "pris": "3 CHF, gratis med hotellets resekort",
-     "url": "https://www.tpg.ch/en/travel/more-lines/night-service"
+     "rubrik": "Nattnätet kör på nyårsnatten",
+     "text": "TPG kör nattlinjerna natten mot 1 januari med vanlig biljett. Buss 2 och 6 vänder vid Rive 21.30–02.30 och når inte festkajen, så gå till Rive. Sök avgångstiden på tpg.ch.",
+     "pris": "vanlig biljett",
+     "url": "https://geneve.evous.ch/fetes-et-festivals/sorties-du-nouvel-an/"
     }
    ],
    "bild": {
@@ -18332,10 +19938,44 @@
    "pos": "50.8467,4.3525",
    "natt": [
     {
+     "typ": "tolv",
+     "kl": "på plats 22–22.30",
+     "rubrik": "Framför Atomium",
+     "text": "En reseguide råder att komma 22–22.30. Ta metro 6 till Heysel. Lämna stor ryggsäck och glas hemma. Egna fyrverkerier är förbjudna i hela Bryssel.",
+     "pris": "gratis",
+     "plats": "Place de l'Atomium, Bryssel",
+     "url": "https://loudavymkrokem.cz/fr/nouvel-an-bruxelles-belgique/"
+    },
+    {
+     "typ": "alternativ",
+     "rubrik": "Utsikten från Place Poelaert",
+     "text": "Torg i centrum där Atomium brukar synas vid horisonten. Ingen källa säger hur bra fyrverkeriet syns så långt bort, så se det som en reserv.",
+     "pris": "gratis",
+     "plats": "Place Poelaert, Bryssel",
+     "url": "https://www.visit.brussels/en/visitors/what-to-do/the-best-views-in-brussels"
+    },
+    {
+     "typ": "efter",
+     "kl": "20–05",
+     "rubrik": "Sneakers Café vid Grand-Place",
+     "text": "Fest till kl. 5 i centrum. Bara inträde kostar 25 €. I förköpet för 75 € ingår fri bar. Metron dit från Heysel är gratis efter midnatt och går till 02.30.",
+     "pris": "25 €",
+     "plats": "The Sneakers Café, Petite Rue des Bouchers 6, Bryssel",
+     "url": "https://xceed.me/en/brussels/event/new-years-eve-a-volonte/251410"
+    },
+    {
+     "typ": "sed",
+     "rubrik": "Skål, kyss och nyårsbrev",
+     "text": "Belgare brukar äta länge, skåla och kyssas vid tolv. I Flandern läser barn upp nyårsbrev på vers den 1 januari och får mynt eller godis.",
+     "url": "https://loudavymkrokem.cz/fr/nouvel-an-bruxelles-belgique/"
+    },
+    {
      "typ": "hem",
-     "rubrik": "Ta tunnelbanan till Heysel",
-     "text": "Förra nyår var kollektivtrafiken gratis från midnatt till 05.30. Årets besked är inte hittat, så kolla stib-mivb.be.",
-     "url": "https://bx1.be/categories/news/nuit-du-nouvel-an-metros-trams-et-bus-prolonges-et-gratuits-jusqua-laube/"
+     "kl": "till 05",
+     "rubrik": "Gratis kollektivtrafik från midnatt",
+     "text": "Allt hos STIB är gratis 00–05. Metro och spårvagn går till 02.30, utom spårvagn 35. Nattbussarna Noctis och spårvagn 81 (Barrière–Montgomery) går till 05.",
+     "pris": "gratis",
+     "url": "https://www.stib-mivb.be/voyager/travaux/reveillon-a-bruxelles-votre-nouvel-an-avec-la-stib"
     }
    ],
    "bild": {
@@ -19960,7 +21600,73 @@
     }
    ],
    "pos": "50.2584,19.0275",
+   "mat": [
+    {
+     "typ": "enkelt",
+     "kl": "10–16, några till 02",
+     "rubrik": "Matstånden på Rynek",
+     "text": "Julmarknaden har smashburgare, raclette, korv och glögg. De flesta bodar stänger 16 på nyårsafton, men några håller öppet till 02. Torget ligger nära Spodek.",
+     "plats": "Rynek, Katowice",
+     "url": "https://pik.katowice.pl/jarmark-bozonarodzeniowy-w-katowicach/"
+    },
+    {
+     "typ": "skal",
+     "kl": "köp före 22",
+     "rubrik": "Ta inte med dryck till konserten",
+     "text": "Alkohol, flaskor och burkar är förbjudna på konsertområdet, men mat och dryck säljs där. Butiker i centrum får inte sälja alkohol 22–06. Lidl stänger 20, Biedronka 21.",
+     "url": "https://pik.katowice.pl/sylwester-z-dwojka-na-slasku/"
+    }
+   ],
    "natt": [
+    {
+     "typ": "kvall",
+     "kl": "16–22",
+     "rubrik": "Tidig nyårsdisco bredvid Spodek",
+     "text": "För dig som vill dansa före konserten. Klubben Królestwo ligger vid rondellen intill Spodek. Biljetterna började på 100 zł, så kolla priset innan.",
+     "pris": "från 100 zł",
+     "plats": "Królestwo, Rondo gen. Jerzego Ziętka 1, Katowice",
+     "url": "https://allevents.in/katowice/sylwester-za-starzy-na-techno-x-katowice-kr%C3%93lestwo/200031334513807"
+    },
+    {
+     "typ": "tolv",
+     "kl": "från 18",
+     "rubrik": "TV-konserten framför Spodek",
+     "text": "Gratis utan biljett, till kl. 01. Förra årets regler: ingång från Korfantego, Roździeńskiego och Chorzowska, ingen alkohol, inga raketer eller stora väskor.",
+     "pris": "gratis",
+     "plats": "Plac Sławika i Antalla, Katowice",
+     "url": "https://pik.katowice.pl/sylwester-z-dwojka-na-slasku/"
+    },
+    {
+     "typ": "alternativ",
+     "kl": "20.30–02.30",
+     "rubrik": "Filmnatt på Kino Kosmos",
+     "text": "Två filmer med snacks och paus för skål vid midnatt: nya Debiut och klassikern Mandomsprovet. Biografen ligger en kort promenad från Spodek. Köp biljett på nätet.",
+     "plats": "Kino Kosmos, Sokolska 66, Katowice",
+     "url": "https://allevents.in/katowice/filmowy-sylwester-2026-2027-w-kinie-kosmos/200031134880022"
+    },
+    {
+     "typ": "efter",
+     "kl": "21–09",
+     "rubrik": "Technoklubben CEL",
+     "text": "Öppet i tolv timmar, knappt en kilometer från Spodek. Inträde i dörren kostar 100 zł till kl. 04 och 50 zł därefter.",
+     "pris": "50–100 zł",
+     "plats": "CEL, Dworcowa 4, Katowice",
+     "url": "https://allevents.in/katowice/cel-12h-sylwester/200031185468824"
+    },
+    {
+     "typ": "efter",
+     "kl": "från 20",
+     "rubrik": "Dj på baren Wejście.główne",
+     "text": "Lugnare än klubben och också nära Spodek. Dj från kl. 20 och särskilda drinkar för natten, även alkoholfria. Inträde och stängningstid anges inte.",
+     "plats": "Wejście.główne, Dyrekcyjna 4, Katowice",
+     "url": "https://allevents.in/katowice/sylwester-w-wej%C5%9Bciu-dj-set-dyrekcyjna-4-katowice/200031213665015"
+    },
+    {
+     "typ": "sed",
+     "rubrik": "Karpfjäll i plånboken",
+     "text": "Många polacker lägger ett fjäll från julkarpen i plånboken den 31 december. Det ska dra till sig pengar under det nya året.",
+     "url": "https://zielonalinia.gov.pl/polskie-biale-swieta-i-wybuchowy-sylwester/"
+    },
     {
      "typ": "hem",
      "rubrik": "Gratis kollektivtrafik i tolv timmar",
