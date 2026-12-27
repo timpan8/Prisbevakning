@@ -2,7 +2,7 @@
  "om": "Nyårsresor 2026/27 från Stockholm (fliken Nyår). Priser per person när två delar rum. Insamlat för hand 2026-12-27 från Google Flights, Booking, Ryanair, Skåne Aviation, Reseguiden (TripX), SAS Holidays, Norwegian Holidays och Expedia; poängen räknas ut i nyar/poang.js; priserna på flyg och hotell kan läsas om med collector/nyar.js och nyar/uppdatera.mjs.",
  "hamtat": "2026-12-27T03:41:00+01:00",
  "mal": 1500,
- "paketHamtat": "2026-12-27T04:06:00+01:00",
+ "paketHamtat": "2026-12-27T04:12:00+01:00",
  "max": 3000,
  "paketMax": 6500,
  "stader": [
@@ -193,6 +193,20 @@
        "medlem": 1192,
        "url": "https://www.booking.com/hotel/lt/cozy-apartments-kaunas.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/612516390.jpg?k=90f1a92641fe053592fe3780c9578137e9d58d37012499e49184a91ec637e5be&o="
+      },
+      {
+       "namn": "Kauno apartamentai Big room king size bed",
+       "betyg": 8.3,
+       "antal": 33,
+       "km": 0.45,
+       "kmf": 2.1,
+       "omr": "",
+       "pris": 2504,
+       "medlem": 2281,
+       "url": "https://www.booking.com/hotel/lt/kauno-centre-kambarys-su-4-lovom.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/627084448.jpg?k=f5ad94aef2a385a440c761093be632e4e26288e3fc4eb0c90e1bc19f4d52c649&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
       }
      ],
      "pris": 2015
@@ -1065,6 +1079,20 @@
        "medlem": 2737,
        "url": "https://www.booking.com/hotel/lv/monika-centrum-hotels.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/178174131.jpg?k=09a9cf16daa7b746e5c213d3e8d5cedbce0b7ada308f304fa26922d861a89466&o="
+      },
+      {
+       "namn": "Balcia Residence",
+       "betyg": 9.2,
+       "antal": 269,
+       "km": 1.5,
+       "kmf": 1.6,
+       "omr": "",
+       "pris": 3371,
+       "medlem": 3050,
+       "url": "https://www.booking.com/hotel/lv/balcia-residence.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/799209733.jpg?k=64403f0027f3437dd416fdbc55608c107df18ea0200d36225cd45f15c29834ab&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 3023
@@ -1231,6 +1259,20 @@
        "pris": 3068,
        "url": "https://www.booking.com/hotel/lv/europa-royale-riga.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/831697863.jpg?k=1387e6a43bdf4ed0a58a628c8fbabd226f4dd8b9f3c71585d2cb8186db533a7b&o="
+      },
+      {
+       "namn": "Balcia Residence",
+       "betyg": 9.2,
+       "antal": 269,
+       "km": 1.5,
+       "kmf": 1.6,
+       "omr": "",
+       "pris": 4573,
+       "medlem": 4140,
+       "url": "https://www.booking.com/hotel/lv/balcia-residence.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/799209733.jpg?k=64403f0027f3437dd416fdbc55608c107df18ea0200d36225cd45f15c29834ab&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 3437
@@ -1826,6 +1868,19 @@
        "pris": 2729,
        "url": "https://www.booking.com/hotel/pl/the-brick-a-tribute-portfolio-hotel.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/916970428.jpg?k=6cb20fcd949c3e67e9c180315dbfa1e36157a3563c4f6125066aa53f00068cf7&o="
+      },
+      {
+       "namn": "Lunette Apartments",
+       "betyg": 8.6,
+       "antal": 2341,
+       "km": 0.4,
+       "kmf": 3.2,
+       "omr": "",
+       "pris": 2843,
+       "url": "https://www.booking.com/hotel/pl/apartamenty-baszta.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/612223033.jpg?k=dcd3acc70d60f67b449adbac2478a9e382b1befff9834e85c7b7a53bb1db4d25&o=",
+       "pers": 4,
+       "rum": "svit"
       }
      ],
      "pris": 1742
@@ -1889,6 +1944,33 @@
        "pris": 3417,
        "url": "https://www.booking.com/hotel/pl/bialaliliagdansk.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/118859310.jpg?k=d4520056fdf9028506e6e9a76c24a1fa5f68ebab5d5230755efdb6cf9fc14b8c&o="
+      },
+      {
+       "namn": "Nowoczesne Apartamnty Blisko Starego Miasta by Heyrent",
+       "betyg": 8.7,
+       "antal": 16,
+       "km": 1.9,
+       "kmf": 5,
+       "omr": "",
+       "pris": 3691,
+       "url": "https://www.booking.com/hotel/pl/attractive-studio-for-two-functional-interiors-remote-working-noclegi-renters.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/881448150.jpg?k=e0a8cf0385eba918cfa931581e23d1c1558556101aa7637a043584750a051854&o=",
+       "pers": 4,
+       "rum": "lägenhet"
+      },
+      {
+       "namn": "Mieszkanie, apartament z przepięknym widokiem, blisko starówki, plaży",
+       "betyg": 9.5,
+       "antal": 45,
+       "km": 2.2,
+       "kmf": 5.5,
+       "omr": "",
+       "pris": 3909,
+       "medlem": 3528,
+       "url": "https://www.booking.com/hotel/pl/mieszkanie-apartament-z-przepieknym-widokiem-blisko-starowki-plazy.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/480244063.jpg?k=0e2bf6de866f5933241b6a01b7bd8d8f11eb8bb94acfe3c3e9cd41a64dc2237e&o=",
+       "pers": 4,
+       "rum": "svit"
       }
      ],
      "pris": 2453
@@ -1940,6 +2022,19 @@
        "pris": 3759,
        "url": "https://www.booking.com/hotel/pl/one-room-apartment-on-ogarna-st-in-the-old-town.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/334320620.jpg?k=fd782f344956fb08c9b12841e62b1fcf8a868a874e8fc631dd046215a76bfa7a&o="
+      },
+      {
+       "namn": "Nowoczesne Apartamnty Blisko Starego Miasta by Heyrent",
+       "betyg": 8.7,
+       "antal": 16,
+       "km": 1.9,
+       "kmf": 5,
+       "omr": "",
+       "pris": 4788,
+       "url": "https://www.booking.com/hotel/pl/attractive-studio-for-two-functional-interiors-remote-working-noclegi-renters.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/881448150.jpg?k=e0a8cf0385eba918cfa931581e23d1c1558556101aa7637a043584750a051854&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 2806
@@ -2703,6 +2798,34 @@
        "medlem": 2342,
        "url": "https://www.booking.com/hotel/fi/ihana-huoneisto-meren-lahella-helsinki1.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/514389460.jpg?k=94f1cdc82bb85277ef2f4855f7ea7530bf3f3ef7755c7925302ab3ec430dd44a&o="
+      },
+      {
+       "namn": "MP Kallio Apartment Helsinki",
+       "betyg": 8.3,
+       "antal": 62,
+       "km": 2.1,
+       "kmf": 1.9,
+       "omr": "",
+       "pris": 4001,
+       "medlem": 3601,
+       "url": "https://www.booking.com/hotel/fi/mp-apartment.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/917765976.jpg?k=7bf3fdd854d376045ff9749c78b9936fb31ebed87e233a2483e010bc203cf59c&o=",
+       "pers": 4,
+       "rum": "lägenhet"
+      },
+      {
+       "namn": "Citybox Helsinki",
+       "betyg": 9,
+       "antal": 12122,
+       "st": 3,
+       "km": 1.3,
+       "kmf": 1.2,
+       "omr": "",
+       "pris": 4210,
+       "url": "https://www.booking.com/hotel/fi/citybox-helsinki.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/649673628.jpg?k=443a0f986a5bc7b5d5c326b3d741d684f53c7ea915596d0aa76bb0e86aff0ed6&o=",
+       "pers": 4,
+       "rum": "familjerum"
       }
      ],
      "pris": 2021,
@@ -2781,6 +2904,34 @@
        "pris": 2556,
        "url": "https://www.booking.com/hotel/fi/central-kamppi-micro-loft-quiet-courtyard.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/841961599.jpg?k=63eb7e4dc7482efddc7bfe8b3ee247e4b9ebfbe286e3b1b71e421ce5a1a1cdc7&o="
+      },
+      {
+       "namn": "Family home in Kallio beside metro w/ free parking",
+       "betyg": 8.8,
+       "antal": 38,
+       "km": 2.1,
+       "kmf": 2,
+       "omr": "",
+       "pris": 4116,
+       "medlem": 3819,
+       "url": "https://www.booking.com/hotel/fi/family-home-in-kallio-beside-metro-w-free-parking.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/528907269.jpg?k=ec678523945057379a4253f79da0ea9e7bef3e807bc99687dbbc8e70d6ff2973&o=",
+       "pers": 4,
+       "rum": "lägenhet"
+      },
+      {
+       "namn": "Citybox Helsinki",
+       "betyg": 9,
+       "antal": 12122,
+       "st": 3,
+       "km": 1.3,
+       "kmf": 1.2,
+       "omr": "",
+       "pris": 4165,
+       "url": "https://www.booking.com/hotel/fi/citybox-helsinki.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/649673628.jpg?k=443a0f986a5bc7b5d5c326b3d741d684f53c7ea915596d0aa76bb0e86aff0ed6&o=",
+       "pers": 4,
+       "rum": "familjerum"
       }
      ],
      "pris": 2140
@@ -2849,6 +3000,20 @@
        "medlem": 3546,
        "url": "https://www.booking.com/hotel/fi/citybox-helsinki.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/649673628.jpg?k=443a0f986a5bc7b5d5c326b3d741d684f53c7ea915596d0aa76bb0e86aff0ed6&o="
+      },
+      {
+       "namn": "Citybox Helsinki",
+       "betyg": 9,
+       "antal": 12122,
+       "st": 3,
+       "km": 1.3,
+       "kmf": 1.2,
+       "omr": "",
+       "pris": 5984,
+       "url": "https://www.booking.com/hotel/fi/citybox-helsinki.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/649673628.jpg?k=443a0f986a5bc7b5d5c326b3d741d684f53c7ea915596d0aa76bb0e86aff0ed6&o=",
+       "pers": 4,
+       "rum": "familjerum"
       }
      ],
      "pris": 2397
@@ -3091,6 +3256,34 @@
        "medlem": 2342,
        "url": "https://www.booking.com/hotel/fi/ihana-huoneisto-meren-lahella-helsinki1.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/514389460.jpg?k=94f1cdc82bb85277ef2f4855f7ea7530bf3f3ef7755c7925302ab3ec430dd44a&o="
+      },
+      {
+       "namn": "MP Kallio Apartment Helsinki",
+       "betyg": 8.3,
+       "antal": 62,
+       "km": 2.1,
+       "kmf": 1.9,
+       "omr": "",
+       "pris": 4001,
+       "medlem": 3601,
+       "url": "https://www.booking.com/hotel/fi/mp-apartment.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/917765976.jpg?k=7bf3fdd854d376045ff9749c78b9936fb31ebed87e233a2483e010bc203cf59c&o=",
+       "pers": 4,
+       "rum": "lägenhet"
+      },
+      {
+       "namn": "Citybox Helsinki",
+       "betyg": 9,
+       "antal": 12122,
+       "st": 3,
+       "km": 1.3,
+       "kmf": 1.2,
+       "omr": "",
+       "pris": 4210,
+       "url": "https://www.booking.com/hotel/fi/citybox-helsinki.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/649673628.jpg?k=443a0f986a5bc7b5d5c326b3d741d684f53c7ea915596d0aa76bb0e86aff0ed6&o=",
+       "pers": 4,
+       "rum": "familjerum"
       }
      ],
      "pris": 2935
@@ -3269,6 +3462,20 @@
        "medlem": 3546,
        "url": "https://www.booking.com/hotel/fi/citybox-helsinki.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/649673628.jpg?k=443a0f986a5bc7b5d5c326b3d741d684f53c7ea915596d0aa76bb0e86aff0ed6&o="
+      },
+      {
+       "namn": "Citybox Helsinki",
+       "betyg": 9,
+       "antal": 12122,
+       "st": 3,
+       "km": 1.3,
+       "kmf": 1.2,
+       "omr": "",
+       "pris": 5984,
+       "url": "https://www.booking.com/hotel/fi/citybox-helsinki.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/649673628.jpg?k=443a0f986a5bc7b5d5c326b3d741d684f53c7ea915596d0aa76bb0e86aff0ed6&o=",
+       "pers": 4,
+       "rum": "familjerum"
       }
      ],
      "pris": 3574
@@ -3373,6 +3580,20 @@
        "medlem": 4506,
        "url": "https://www.booking.com/hotel/fi/citybox-helsinki.sv.html?checkin=2026-12-30&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/649673628.jpg?k=443a0f986a5bc7b5d5c326b3d741d684f53c7ea915596d0aa76bb0e86aff0ed6&o="
+      },
+      {
+       "namn": "Citybox Helsinki",
+       "betyg": 9,
+       "antal": 12122,
+       "st": 3,
+       "km": 1.3,
+       "kmf": 1.2,
+       "omr": "",
+       "pris": 7511,
+       "url": "https://www.booking.com/hotel/fi/citybox-helsinki.sv.html?checkin=2026-12-30&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/649673628.jpg?k=443a0f986a5bc7b5d5c326b3d741d684f53c7ea915596d0aa76bb0e86aff0ed6&o=",
+       "pers": 4,
+       "rum": "familjerum"
       }
      ],
      "pris": 4040
@@ -3911,6 +4132,33 @@
        "pris": 1538,
        "url": "https://www.booking.com/hotel/de/motel-one-berlin-hauptbahnhof.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/819451564.jpg?k=5e974a67539df81436f4d35156167352984a2f72b776c86fc0f6a794ff2359e8&o="
+      },
+      {
+       "namn": "Coffee Inn Hostel Berlin",
+       "betyg": 8.1,
+       "antal": 2636,
+       "km": 2.7,
+       "kmf": 2.7,
+       "omr": "",
+       "pris": 1935,
+       "url": "https://www.booking.com/hotel/de/coffee-inn-hostel-berlin.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/623722418.jpg?k=68f65868e05520bb7f17c0bcfff310e7f295a2c4ffa45fe9f32a86061b0fb68b&o=",
+       "pers": 4,
+       "rum": "familjerum"
+      },
+      {
+       "namn": "aletto Hotel Potsdamer Platz",
+       "betyg": 8.8,
+       "antal": 8312,
+       "st": 3,
+       "km": 1.8,
+       "kmf": 1.8,
+       "omr": "",
+       "pris": 2326,
+       "url": "https://www.booking.com/hotel/de/aletto-potsdamer-platz.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/261249758.jpg?k=8d98682381775dd7f2f967c345eb8c964828339989a1e08755450b61ee0faf75&o=",
+       "pers": 4,
+       "rum": "familjerum"
       }
      ],
      "pris": 2316,
@@ -3977,6 +4225,33 @@
        "pris": 2727,
        "url": "https://www.booking.com/hotel/de/motel-one-berlin-hauptbahnhof.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/819451564.jpg?k=5e974a67539df81436f4d35156167352984a2f72b776c86fc0f6a794ff2359e8&o="
+      },
+      {
+       "namn": "Coffee Inn Hostel Berlin",
+       "betyg": 8.1,
+       "antal": 2636,
+       "km": 2.7,
+       "kmf": 2.7,
+       "omr": "",
+       "pris": 3621,
+       "url": "https://www.booking.com/hotel/de/coffee-inn-hostel-berlin.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/623722418.jpg?k=68f65868e05520bb7f17c0bcfff310e7f295a2c4ffa45fe9f32a86061b0fb68b&o=",
+       "pers": 4,
+       "rum": "familjerum"
+      },
+      {
+       "namn": "aletto Hotel Potsdamer Platz",
+       "betyg": 8.8,
+       "antal": 8312,
+       "st": 3,
+       "km": 1.8,
+       "kmf": 1.8,
+       "omr": "",
+       "pris": 3664,
+       "url": "https://www.booking.com/hotel/de/aletto-potsdamer-platz.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/261249758.jpg?k=8d98682381775dd7f2f967c345eb8c964828339989a1e08755450b61ee0faf75&o=",
+       "pers": 4,
+       "rum": "familjerum"
       }
      ],
      "pris": 2822,
@@ -4056,6 +4331,33 @@
        "pris": 1538,
        "url": "https://www.booking.com/hotel/de/motel-one-berlin-hauptbahnhof.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/819451564.jpg?k=5e974a67539df81436f4d35156167352984a2f72b776c86fc0f6a794ff2359e8&o="
+      },
+      {
+       "namn": "Coffee Inn Hostel Berlin",
+       "betyg": 8.1,
+       "antal": 2636,
+       "km": 2.7,
+       "kmf": 2.7,
+       "omr": "",
+       "pris": 1935,
+       "url": "https://www.booking.com/hotel/de/coffee-inn-hostel-berlin.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/623722418.jpg?k=68f65868e05520bb7f17c0bcfff310e7f295a2c4ffa45fe9f32a86061b0fb68b&o=",
+       "pers": 4,
+       "rum": "familjerum"
+      },
+      {
+       "namn": "aletto Hotel Potsdamer Platz",
+       "betyg": 8.8,
+       "antal": 8312,
+       "st": 3,
+       "km": 1.8,
+       "kmf": 1.8,
+       "omr": "",
+       "pris": 2326,
+       "url": "https://www.booking.com/hotel/de/aletto-potsdamer-platz.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/261249758.jpg?k=8d98682381775dd7f2f967c345eb8c964828339989a1e08755450b61ee0faf75&o=",
+       "pers": 4,
+       "rum": "familjerum"
       }
      ],
      "pris": 3640
@@ -4133,6 +4435,33 @@
        "pris": 3660,
        "url": "https://www.booking.com/hotel/de/flottwell-berlin-und-residenz-am-park.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/116815672.jpg?k=c76c57b97106a5a9be02cb207eb5e48694da4f5f4634108b206a506945dd10ad&o="
+      },
+      {
+       "namn": "Coffee Inn Hostel Berlin",
+       "betyg": 8.1,
+       "antal": 2636,
+       "km": 2.7,
+       "kmf": 2.7,
+       "omr": "",
+       "pris": 4861,
+       "url": "https://www.booking.com/hotel/de/coffee-inn-hostel-berlin.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/623722418.jpg?k=68f65868e05520bb7f17c0bcfff310e7f295a2c4ffa45fe9f32a86061b0fb68b&o=",
+       "pers": 4,
+       "rum": "familjerum"
+      },
+      {
+       "namn": "aletto Hotel Potsdamer Platz",
+       "betyg": 8.8,
+       "antal": 8312,
+       "st": 3,
+       "km": 1.8,
+       "kmf": 1.8,
+       "omr": "",
+       "pris": 4913,
+       "url": "https://www.booking.com/hotel/de/aletto-potsdamer-platz.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/261249758.jpg?k=8d98682381775dd7f2f967c345eb8c964828339989a1e08755450b61ee0faf75&o=",
+       "pers": 4,
+       "rum": "familjerum"
       }
      ],
      "pris": 4114,
@@ -4894,6 +5223,33 @@
        "pris": 3849,
        "url": "https://www.booking.com/hotel/dk/wakeup-copenhagen-borgergade.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/944799458.jpg?k=be61997e7f8dcc70fb015292ba06919275261fce9ad44256cd7945fa3e7cb1d4&o="
+      },
+      {
+       "namn": "Folk Copenhagen",
+       "betyg": 9.1,
+       "antal": 375,
+       "km": 2.9,
+       "kmf": 3.4,
+       "omr": "",
+       "pris": 6876,
+       "medlem": 6309,
+       "url": "https://www.booking.com/hotel/dk/folk-copenhagen.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/908197382.jpg?k=930d63de5b6620cea991696e3f51ad584ff712f161cb21f9ff22a1fdb545be5b&o=",
+       "pers": 4,
+       "rum": "lägenhet"
+      },
+      {
+       "namn": "Steel House Copenhagen",
+       "betyg": 8.4,
+       "antal": 23000,
+       "km": 1.3,
+       "kmf": 0.6,
+       "omr": "",
+       "pris": 6910,
+       "url": "https://www.booking.com/hotel/dk/steel-house-copenhagen.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/108490019.jpg?k=3ed0f90f42c168c4429c2c1267a7873db0b6e6f977ca352399abdefae1927a98&o=",
+       "pers": 4,
+       "rum": "eget rum med sex bäddar"
       }
      ],
      "pris": 3661
@@ -5035,6 +5391,33 @@
        "pris": 3849,
        "url": "https://www.booking.com/hotel/dk/wakeup-copenhagen-borgergade.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/944799458.jpg?k=be61997e7f8dcc70fb015292ba06919275261fce9ad44256cd7945fa3e7cb1d4&o="
+      },
+      {
+       "namn": "Folk Copenhagen",
+       "betyg": 9.1,
+       "antal": 375,
+       "km": 2.9,
+       "kmf": 3.4,
+       "omr": "",
+       "pris": 6876,
+       "medlem": 6309,
+       "url": "https://www.booking.com/hotel/dk/folk-copenhagen.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/908197382.jpg?k=930d63de5b6620cea991696e3f51ad584ff712f161cb21f9ff22a1fdb545be5b&o=",
+       "pers": 4,
+       "rum": "lägenhet"
+      },
+      {
+       "namn": "Steel House Copenhagen",
+       "betyg": 8.4,
+       "antal": 23000,
+       "km": 1.3,
+       "kmf": 0.6,
+       "omr": "",
+       "pris": 6910,
+       "url": "https://www.booking.com/hotel/dk/steel-house-copenhagen.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/108490019.jpg?k=3ed0f90f42c168c4429c2c1267a7873db0b6e6f977ca352399abdefae1927a98&o=",
+       "pers": 4,
+       "rum": "eget rum med sex bäddar"
       }
      ],
      "pris": 4197
@@ -5532,6 +5915,19 @@
        "pris": 8043,
        "url": "https://www.booking.com/hotel/dk/citizenm-copenhagen-radhuspladsen.sv.html?checkin=2026-12-30&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/772469059.jpg?k=8edc011ae72a1bf453fa03aa689db490038ade57faa89b9445668d472699cc8d&o="
+      },
+      {
+       "namn": "Steel House Copenhagen",
+       "betyg": 8.4,
+       "antal": 23000,
+       "km": 1.3,
+       "kmf": 0.6,
+       "omr": "",
+       "pris": 10414,
+       "url": "https://www.booking.com/hotel/dk/steel-house-copenhagen.sv.html?checkin=2026-12-30&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/108490019.jpg?k=3ed0f90f42c168c4429c2c1267a7873db0b6e6f977ca352399abdefae1927a98&o=",
+       "pers": 4,
+       "rum": "eget rum med sex bäddar"
       }
      ],
      "pris": 5410
@@ -5619,6 +6015,19 @@
        "pris": 5072,
        "url": "https://www.booking.com/hotel/dk/wakeup-copenhagen-borgergade.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/944799458.jpg?k=be61997e7f8dcc70fb015292ba06919275261fce9ad44256cd7945fa3e7cb1d4&o="
+      },
+      {
+       "namn": "Steel House Copenhagen",
+       "betyg": 8.4,
+       "antal": 23000,
+       "km": 1.3,
+       "kmf": 0.6,
+       "omr": "",
+       "pris": 8987,
+       "url": "https://www.booking.com/hotel/dk/steel-house-copenhagen.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/108490019.jpg?k=3ed0f90f42c168c4429c2c1267a7873db0b6e6f977ca352399abdefae1927a98&o=",
+       "pers": 4,
+       "rum": "eget rum med sex bäddar"
       }
      ],
      "pris": 5746
@@ -5883,6 +6292,19 @@
        "medlem": 2275,
        "url": "https://www.booking.com/hotel/ee/noor-apartment.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/876010876.jpg?k=4ce8cbdf59f13c1afed101eede7f8666429a3576e4b66de482927fff3c622cb4&o="
+      },
+      {
+       "namn": "Tallinn Airport - SPA Bath - Kids friendly",
+       "betyg": 8.9,
+       "antal": 22,
+       "km": 2.4,
+       "kmf": 2.8,
+       "omr": "",
+       "pris": 2934,
+       "url": "https://www.booking.com/hotel/ee/tallinn-airport-spa-bath-kids-friendly.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/585507177.jpg?k=2dd798d50dd39249d538d2a755cb566731f9c5422b6c73191f5912ff0634a359&o=",
+       "pers": 4,
+       "rum": "lägenhet med 2 sovrum"
       }
      ],
      "pris": 2317
@@ -5949,6 +6371,19 @@
        "medlem": 2275,
        "url": "https://www.booking.com/hotel/ee/noor-apartment.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/876010876.jpg?k=4ce8cbdf59f13c1afed101eede7f8666429a3576e4b66de482927fff3c622cb4&o="
+      },
+      {
+       "namn": "Tallinn Airport - SPA Bath - Kids friendly",
+       "betyg": 8.9,
+       "antal": 22,
+       "km": 2.4,
+       "kmf": 2.8,
+       "omr": "",
+       "pris": 2934,
+       "url": "https://www.booking.com/hotel/ee/tallinn-airport-spa-bath-kids-friendly.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/585507177.jpg?k=2dd798d50dd39249d538d2a755cb566731f9c5422b6c73191f5912ff0634a359&o=",
+       "pers": 4,
+       "rum": "lägenhet med 2 sovrum"
       }
      ],
      "pris": 2437
@@ -6218,6 +6653,32 @@
        "pris": 4131,
        "url": "https://www.booking.com/hotel/ee/city-centre-apartments.sv.html?checkin=2026-12-29&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/908302444.jpg?k=83bfc0b13318df5a4ba7ecd01e4e553bd4f5cbf21c34a88a4f16415cf88af2cd&o="
+      },
+      {
+       "namn": "El Castillo Apartments",
+       "betyg": 8.2,
+       "antal": 260,
+       "km": 2.2,
+       "kmf": 2.5,
+       "omr": "",
+       "pris": 5232,
+       "url": "https://www.booking.com/hotel/ee/el-castillo-apartments-tallinn.sv.html?checkin=2026-12-29&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/947267099.jpg?k=96b8cad89c2fbbb9e428e8caf64570130f0989e1d94169f2d4d3dfb2215a9e15&o=",
+       "pers": 4,
+       "rum": "lägenhet"
+      },
+      {
+       "namn": "Tallinn Airport - SPA Bath - Kids friendly",
+       "betyg": 8.9,
+       "antal": 22,
+       "km": 2.4,
+       "kmf": 2.8,
+       "omr": "",
+       "pris": 5562,
+       "url": "https://www.booking.com/hotel/ee/tallinn-airport-spa-bath-kids-friendly.sv.html?checkin=2026-12-29&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/585507177.jpg?k=2dd798d50dd39249d538d2a755cb566731f9c5422b6c73191f5912ff0634a359&o=",
+       "pers": 4,
+       "rum": "lägenhet med 2 sovrum"
       }
      ],
      "pris": 3139
@@ -6422,6 +6883,32 @@
        "pris": 4878,
        "url": "https://www.booking.com/hotel/ee/city-centre-apartments.sv.html?checkin=2026-12-29&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/908302444.jpg?k=83bfc0b13318df5a4ba7ecd01e4e553bd4f5cbf21c34a88a4f16415cf88af2cd&o="
+      },
+      {
+       "namn": "El Castillo Apartments",
+       "betyg": 8.2,
+       "antal": 260,
+       "km": 2.2,
+       "kmf": 2.5,
+       "omr": "",
+       "pris": 6264,
+       "url": "https://www.booking.com/hotel/ee/el-castillo-apartments-tallinn.sv.html?checkin=2026-12-29&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/947267099.jpg?k=96b8cad89c2fbbb9e428e8caf64570130f0989e1d94169f2d4d3dfb2215a9e15&o=",
+       "pers": 4,
+       "rum": "lägenhet"
+      },
+      {
+       "namn": "Tallinn Airport - SPA Bath - Kids friendly",
+       "betyg": 8.9,
+       "antal": 22,
+       "km": 2.4,
+       "kmf": 2.8,
+       "omr": "",
+       "pris": 6724,
+       "url": "https://www.booking.com/hotel/ee/tallinn-airport-spa-bath-kids-friendly.sv.html?checkin=2026-12-29&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/585507177.jpg?k=2dd798d50dd39249d538d2a755cb566731f9c5422b6c73191f5912ff0634a359&o=",
+       "pers": 4,
+       "rum": "lägenhet med 2 sovrum"
       }
      ],
      "pris": 3733
@@ -6488,6 +6975,19 @@
        "medlem": 2275,
        "url": "https://www.booking.com/hotel/ee/noor-apartment.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/876010876.jpg?k=4ce8cbdf59f13c1afed101eede7f8666429a3576e4b66de482927fff3c622cb4&o="
+      },
+      {
+       "namn": "Tallinn Airport - SPA Bath - Kids friendly",
+       "betyg": 8.9,
+       "antal": 22,
+       "km": 2.4,
+       "kmf": 2.8,
+       "omr": "",
+       "pris": 2934,
+       "url": "https://www.booking.com/hotel/ee/tallinn-airport-spa-bath-kids-friendly.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/585507177.jpg?k=2dd798d50dd39249d538d2a755cb566731f9c5422b6c73191f5912ff0634a359&o=",
+       "pers": 4,
+       "rum": "lägenhet med 2 sovrum"
       }
      ],
      "pris": 3737
@@ -6670,6 +7170,32 @@
        "pris": 3264,
        "url": "https://www.booking.com/hotel/pl/aparthotel-inspire-miodova-residence.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/304266482.jpg?k=5ceeed216aefc819b7486ed60678798e693f5d34261e46769f7421cc1a59aae4&o="
+      },
+      {
+       "namn": "Pensjonat Przy Błoniach",
+       "betyg": 8.2,
+       "antal": 845,
+       "km": 2.3,
+       "kmf": 2.3,
+       "omr": "",
+       "pris": 2754,
+       "url": "https://www.booking.com/hotel/pl/pensjonat-przy-baoniach.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/546933934.jpg?k=07895c715ba0c87e6aaa59ea33729b5fdf0065e8af645c21ccdaec9c2fb5180b&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
+      },
+      {
+       "namn": "Ariańska 16 Apartments I AC & Free Parking",
+       "betyg": 9.3,
+       "antal": 92,
+       "km": 1.3,
+       "kmf": 1.4,
+       "omr": "",
+       "pris": 3986,
+       "url": "https://www.booking.com/hotel/pl/old-town-ac-apartments-main-raiway-station.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/593350560.jpg?k=3f020bad7d705340470b4dc9bfd93aa26f67603a91b93a802fb26d82cc1fe33c&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 3043
@@ -6744,6 +7270,32 @@
        "pris": 3572,
        "url": "https://www.booking.com/hotel/pl/old-town-ac-apartments-main-raiway-station.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/593350560.jpg?k=3f020bad7d705340470b4dc9bfd93aa26f67603a91b93a802fb26d82cc1fe33c&o="
+      },
+      {
+       "namn": "Pensjonat Przy Błoniach",
+       "betyg": 8.2,
+       "antal": 845,
+       "km": 2.3,
+       "kmf": 2.3,
+       "omr": "",
+       "pris": 2754,
+       "url": "https://www.booking.com/hotel/pl/pensjonat-przy-baoniach.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/546933934.jpg?k=07895c715ba0c87e6aaa59ea33729b5fdf0065e8af645c21ccdaec9c2fb5180b&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
+      },
+      {
+       "namn": "Ariańska 16 Apartments I AC & Free Parking",
+       "betyg": 9.3,
+       "antal": 92,
+       "km": 1.3,
+       "kmf": 1.4,
+       "omr": "",
+       "pris": 3623,
+       "url": "https://www.booking.com/hotel/pl/old-town-ac-apartments-main-raiway-station.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/593350560.jpg?k=3f020bad7d705340470b4dc9bfd93aa26f67603a91b93a802fb26d82cc1fe33c&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 3332
@@ -6888,6 +7440,17 @@
        "kmf": 1,
        "pp": 3979,
        "url": "https://www.loveholidays.com/se/resor/l/?masterId=3130714&boardBasis=RO&departureAirports=ARN&nights=2&rooms=2&date=2026-12-31"
+      },
+      {
+       "namn": "Holiday Inn Kraków City Centre",
+       "betyg": 8.7,
+       "antal": 1353,
+       "st": 5,
+       "km": 0.6,
+       "kmf": 0.5,
+       "pp": 4729,
+       "url": "https://www.loveholidays.com/se/resor/l/?masterId=3155876&boardBasis=RO&departureAirports=ARN&nights=2&rooms=2&date=2026-12-31",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/266233016.jpg?k=90a4c89ed534ff639cf737f3f39673aedcc1cdb1c401817c0002a5066152bf55&o="
       }
      ],
      "pris": 3979
@@ -7123,6 +7686,19 @@
        "pris": 4346,
        "url": "https://www.booking.com/hotel/pl/old-town-ac-apartments-main-raiway-station.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/593350560.jpg?k=3f020bad7d705340470b4dc9bfd93aa26f67603a91b93a802fb26d82cc1fe33c&o="
+      },
+      {
+       "namn": "Ariańska 16 Apartments I AC & Free Parking",
+       "betyg": 9.3,
+       "antal": 92,
+       "km": 1.3,
+       "kmf": 1.4,
+       "omr": "",
+       "pris": 4422,
+       "url": "https://www.booking.com/hotel/pl/old-town-ac-apartments-main-raiway-station.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/593350560.jpg?k=3f020bad7d705340470b4dc9bfd93aa26f67603a91b93a802fb26d82cc1fe33c&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 4350
@@ -7623,6 +8199,33 @@
        "pris": 1471,
        "url": "https://www.booking.com/hotel/no/comfort-xpress-central-station.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/748501059.jpg?k=4bf6f5b708daf9ab488829c6b6872fbcc0141fca40eb3dd5798c7b00d865eece&o="
+      },
+      {
+       "namn": "Bunks at Rode",
+       "betyg": 8.6,
+       "antal": 7312,
+       "km": 2.2,
+       "kmf": 2.6,
+       "omr": "",
+       "pris": 1598,
+       "url": "https://www.booking.com/hotel/no/bunks-at-rode.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/857482522.jpg?k=dbfbdf7b226e4468f5393d39aa3fe07759e4d5341bbc34cc3bd4fdd6d1b215a8&o=",
+       "pers": 4,
+       "rum": "studio"
+      },
+      {
+       "namn": "Citybox Oslo",
+       "betyg": 8.1,
+       "antal": 23912,
+       "st": 3,
+       "km": 0.5,
+       "kmf": 0.8,
+       "omr": "",
+       "pris": 2285,
+       "url": "https://www.booking.com/hotel/no/citybox-oslo.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/388743441.jpg?k=254e4d71e1866ee634aeaca1a98aeed8cc1ae33e9720ec728c9471b5a44f9e00&o=",
+       "pers": 4,
+       "rum": "familjerum"
       }
      ],
      "pris": 1896,
@@ -7677,6 +8280,33 @@
        "pris": 1471,
        "url": "https://www.booking.com/hotel/no/comfort-xpress-central-station.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/748501059.jpg?k=4bf6f5b708daf9ab488829c6b6872fbcc0141fca40eb3dd5798c7b00d865eece&o="
+      },
+      {
+       "namn": "Bunks at Rode",
+       "betyg": 8.6,
+       "antal": 7312,
+       "km": 2.2,
+       "kmf": 2.6,
+       "omr": "",
+       "pris": 1598,
+       "url": "https://www.booking.com/hotel/no/bunks-at-rode.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/857482522.jpg?k=dbfbdf7b226e4468f5393d39aa3fe07759e4d5341bbc34cc3bd4fdd6d1b215a8&o=",
+       "pers": 4,
+       "rum": "studio"
+      },
+      {
+       "namn": "Citybox Oslo",
+       "betyg": 8.1,
+       "antal": 23912,
+       "st": 3,
+       "km": 0.5,
+       "kmf": 0.8,
+       "omr": "",
+       "pris": 2285,
+       "url": "https://www.booking.com/hotel/no/citybox-oslo.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/388743441.jpg?k=254e4d71e1866ee634aeaca1a98aeed8cc1ae33e9720ec728c9471b5a44f9e00&o=",
+       "pers": 4,
+       "rum": "familjerum"
       }
      ],
      "pris": 2008,
@@ -7811,6 +8441,34 @@
        "pris": 2845,
        "url": "https://www.booking.com/hotel/no/comfort-xpress-central-station.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/748501059.jpg?k=4bf6f5b708daf9ab488829c6b6872fbcc0141fca40eb3dd5798c7b00d865eece&o="
+      },
+      {
+       "namn": "Bunks at Rode",
+       "betyg": 8.6,
+       "antal": 7312,
+       "km": 2.2,
+       "kmf": 2.6,
+       "omr": "",
+       "pris": 3127,
+       "url": "https://www.booking.com/hotel/no/bunks-at-rode.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/857482522.jpg?k=dbfbdf7b226e4468f5393d39aa3fe07759e4d5341bbc34cc3bd4fdd6d1b215a8&o=",
+       "pers": 4,
+       "rum": "studio"
+      },
+      {
+       "namn": "Bob W Oslo Sentralen",
+       "betyg": 8.4,
+       "antal": 4191,
+       "st": 4,
+       "km": 0.4,
+       "kmf": 0.7,
+       "omr": "",
+       "pris": 5293,
+       "medlem": 4764,
+       "url": "https://www.booking.com/hotel/no/bob-w-sentralen.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/438288516.jpg?k=cda214f9069f1c31de450b9e86118bcf517f615d08da7db9f0e5a82a6be6de7b&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 2537
@@ -7919,6 +8577,33 @@
        "pris": 1471,
        "url": "https://www.booking.com/hotel/no/comfort-xpress-central-station.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/748501059.jpg?k=4bf6f5b708daf9ab488829c6b6872fbcc0141fca40eb3dd5798c7b00d865eece&o="
+      },
+      {
+       "namn": "Bunks at Rode",
+       "betyg": 8.6,
+       "antal": 7312,
+       "km": 2.2,
+       "kmf": 2.6,
+       "omr": "",
+       "pris": 1598,
+       "url": "https://www.booking.com/hotel/no/bunks-at-rode.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/857482522.jpg?k=dbfbdf7b226e4468f5393d39aa3fe07759e4d5341bbc34cc3bd4fdd6d1b215a8&o=",
+       "pers": 4,
+       "rum": "studio"
+      },
+      {
+       "namn": "Citybox Oslo",
+       "betyg": 8.1,
+       "antal": 23912,
+       "st": 3,
+       "km": 0.5,
+       "kmf": 0.8,
+       "omr": "",
+       "pris": 2285,
+       "url": "https://www.booking.com/hotel/no/citybox-oslo.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/388743441.jpg?k=254e4d71e1866ee634aeaca1a98aeed8cc1ae33e9720ec728c9471b5a44f9e00&o=",
+       "pers": 4,
+       "rum": "familjerum"
       }
      ],
      "pris": 3056
@@ -8010,6 +8695,34 @@
        "medlem": 3486,
        "url": "https://www.booking.com/hotel/no/citybox-oslo.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/388743441.jpg?k=254e4d71e1866ee634aeaca1a98aeed8cc1ae33e9720ec728c9471b5a44f9e00&o="
+      },
+      {
+       "namn": "Bunks at Rode",
+       "betyg": 8.6,
+       "antal": 7312,
+       "km": 2.2,
+       "kmf": 2.6,
+       "omr": "",
+       "pris": 4781,
+       "url": "https://www.booking.com/hotel/no/bunks-at-rode.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/857482522.jpg?k=dbfbdf7b226e4468f5393d39aa3fe07759e4d5341bbc34cc3bd4fdd6d1b215a8&o=",
+       "pers": 4,
+       "rum": "studio"
+      },
+      {
+       "namn": "Bob W Oslo Sentralen",
+       "betyg": 8.4,
+       "antal": 4191,
+       "st": 4,
+       "km": 0.4,
+       "kmf": 0.7,
+       "omr": "",
+       "pris": 7397,
+       "medlem": 6657,
+       "url": "https://www.booking.com/hotel/no/bob-w-sentralen.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/438288516.jpg?k=cda214f9069f1c31de450b9e86118bcf517f615d08da7db9f0e5a82a6be6de7b&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 3391
@@ -8477,6 +9190,33 @@
        "medlem": 4514,
        "url": "https://www.booking.com/hotel/no/citybox-oslo.sv.html?checkin=2026-12-30&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/388743441.jpg?k=254e4d71e1866ee634aeaca1a98aeed8cc1ae33e9720ec728c9471b5a44f9e00&o="
+      },
+      {
+       "namn": "Bunks at Rode",
+       "betyg": 8.6,
+       "antal": 7312,
+       "km": 2.2,
+       "kmf": 2.6,
+       "omr": "",
+       "pris": 6417,
+       "url": "https://www.booking.com/hotel/no/bunks-at-rode.sv.html?checkin=2026-12-30&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/857482522.jpg?k=dbfbdf7b226e4468f5393d39aa3fe07759e4d5341bbc34cc3bd4fdd6d1b215a8&o=",
+       "pers": 4,
+       "rum": "studio"
+      },
+      {
+       "namn": "Citybox Oslo",
+       "betyg": 8.1,
+       "antal": 23912,
+       "st": 3,
+       "km": 0.5,
+       "kmf": 0.8,
+       "omr": "",
+       "pris": 7932,
+       "url": "https://www.booking.com/hotel/no/citybox-oslo.sv.html?checkin=2026-12-30&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/388743441.jpg?k=254e4d71e1866ee634aeaca1a98aeed8cc1ae33e9720ec728c9471b5a44f9e00&o=",
+       "pers": 4,
+       "rum": "familjerum"
       }
      ],
      "pris": 4004
@@ -9098,6 +9838,19 @@
        "pris": 3255,
        "url": "https://www.booking.com/hotel/pl/tumski-apartments-24h-self-check-in.sv.html?checkin=2026-12-29&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/594569160.jpg?k=161444ff6dc81729dec29f28284a451f0e8e700f4e3aabe6d1b4c32f6364af0e&o="
+      },
+      {
+       "namn": "Tumski Apartments 24h self check-in",
+       "betyg": 8,
+       "antal": 2887,
+       "km": 0.9,
+       "kmf": 1,
+       "omr": "",
+       "pris": 4582,
+       "url": "https://www.booking.com/hotel/pl/tumski-apartments-24h-self-check-in.sv.html?checkin=2026-12-29&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/594569160.jpg?k=161444ff6dc81729dec29f28284a451f0e8e700f4e3aabe6d1b4c32f6364af0e&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 3001
@@ -9376,6 +10129,20 @@
        "pris": 3042,
        "url": "https://www.booking.com/hotel/it/america-milano.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/306161412.jpg?k=89504dcaff11503fb3ec3ec01bfebda5b28d3b3366759414eb88944431d4970e&o="
+      },
+      {
+       "namn": "Combo Milano",
+       "betyg": 8.8,
+       "antal": 3553,
+       "km": 2.4,
+       "kmf": 2.4,
+       "omr": "",
+       "pris": 4142,
+       "medlem": 3755,
+       "url": "https://www.booking.com/hotel/it/combo-milano.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/221447978.jpg?k=29eb7a1333260f31f22b48b6409e89bb5e4170b91bbcc494fb7787bc3f6f88bb&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
       }
      ],
      "pris": 3920
@@ -9440,6 +10207,20 @@
        "pris": 3224,
        "url": "https://www.booking.com/hotel/it/la-contessa-milano-appartamento-fondazione-prada-bocconi-villaggio-olimpico.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/851135628.jpg?k=ca4b811899218de2cd8b0e5d27d0107a1d0e400389e90f845d14e3e171cf5728&o="
+      },
+      {
+       "namn": "Italianway Easy - Col di Lana 6A C",
+       "betyg": 8.3,
+       "antal": 15,
+       "km": 1.4,
+       "kmf": 1.5,
+       "omr": "",
+       "pris": 4242,
+       "medlem": 3955,
+       "url": "https://www.booking.com/hotel/it/italianway-col-di-lana-6-47-a-c.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/920409413.jpg?k=a38942c3591cb40497fce590abc7825a79283bdc5ace69b83738b29d7b8918f6&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 4432
@@ -9505,6 +10286,20 @@
        "pris": 4483,
        "url": "https://www.booking.com/hotel/it/leaf-apartments-solari-tortona.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/517680194.jpg?k=952a71e657db58726fdd362d32f323886aad0e5c9c88b5f1a5a26e730ac1276d&o="
+      },
+      {
+       "namn": "Italianway Easy - Col di Lana 6A C",
+       "betyg": 8.3,
+       "antal": 15,
+       "km": 1.4,
+       "kmf": 1.5,
+       "omr": "",
+       "pris": 5681,
+       "medlem": 5270,
+       "url": "https://www.booking.com/hotel/it/italianway-col-di-lana-6-47-a-c.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/920409413.jpg?k=a38942c3591cb40497fce590abc7825a79283bdc5ace69b83738b29d7b8918f6&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 4512
@@ -9637,6 +10432,20 @@
        "pris": 3988,
        "url": "https://www.booking.com/hotel/it/golden-root-milano.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/840736002.jpg?k=f5d0603148a8ad3f821eb3c60d5ed094fd8cdee50238e22747010f349938acdf&o="
+      },
+      {
+       "namn": "Italianway Easy - Col di Lana 6A C",
+       "betyg": 8.3,
+       "antal": 15,
+       "km": 1.4,
+       "kmf": 1.5,
+       "omr": "",
+       "pris": 5428,
+       "medlem": 5043,
+       "url": "https://www.booking.com/hotel/it/italianway-col-di-lana-6-47-a-c.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/920409413.jpg?k=a38942c3591cb40497fce590abc7825a79283bdc5ace69b83738b29d7b8918f6&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 5006
@@ -9848,6 +10657,19 @@
        "pris": 3694,
        "url": "https://www.booking.com/hotel/hu/luxypano-apartment-i-luxury-panorama.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/743453169.jpg?k=e35be767a6e9444c7681da43da8caed12d78c5bf7df744f7bde4764340fe7009&o="
+      },
+      {
+       "namn": "Citystay",
+       "betyg": 8.5,
+       "antal": 1511,
+       "km": 1.1,
+       "kmf": 1.5,
+       "omr": "",
+       "pris": 4603,
+       "url": "https://www.booking.com/hotel/hu/citystay.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/573151115.jpg?k=9d65599655737ed436cd3fa151ec12f08975cb0190ea3de7305c13e76c807187&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 3971
@@ -9921,6 +10743,20 @@
        "pris": 5962,
        "url": "https://www.booking.com/hotel/hu/budapest-holidays-fashion.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/327506239.jpg?k=db1d1ac977d249f9f8483b0df5f1c750212ab692dcdddec78a365a082445ea9e&o="
+      },
+      {
+       "namn": "SWU Carrara Apartments",
+       "betyg": 8.6,
+       "antal": 1380,
+       "km": 1.5,
+       "kmf": 1.9,
+       "omr": "",
+       "pris": 7907,
+       "medlem": 7116,
+       "url": "https://www.booking.com/hotel/hu/smart-carrara-apartments.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/900630628.jpg?k=350e13dabc624b20ba432948e0ed2db193dcbbb4afb0d321e9806d3f55069da2&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 4568
@@ -9998,6 +10834,20 @@
        "medlem": 6398,
        "url": "https://www.booking.com/hotel/hu/oktogon-budapest12345.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/508085360.jpg?k=432d3f8a98cb7498302b53055043d4d9235d023cd8f59c6225071b0195f2700d&o="
+      },
+      {
+       "namn": "Milford Suites Budapest",
+       "betyg": 8.8,
+       "antal": 1337,
+       "km": 1.6,
+       "kmf": 1.3,
+       "omr": "",
+       "pris": 8391,
+       "frukost": true,
+       "url": "https://www.booking.com/hotel/hu/milford-suites-budapest.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/79009980.jpg?k=632a68bd9bf7bfb3c29387d7593a8741b721a88170ad0ee9e76ca92e6988b226&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 5196
@@ -10099,6 +10949,20 @@
        "medlem": 7095,
        "url": "https://www.booking.com/hotel/hu/buda-studio-apartments.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/705707153.jpg?k=c482c119175826596cf8c6f6e70707604b95b005714701b38b7033794349cea7&o="
+      },
+      {
+       "namn": "Urban Spirit Apartment",
+       "betyg": 9.3,
+       "antal": 90,
+       "km": 0.7,
+       "kmf": 0.9,
+       "omr": "",
+       "pris": 11526,
+       "medlem": 10373,
+       "url": "https://www.booking.com/hotel/hu/urban-spirit-apartments.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/45394455.jpg?k=5308e278673338107c4e35f51bf8efabf50fe8895377ba315f20df4b639ea682&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 5632
@@ -10150,6 +11014,34 @@
        "pris": 8356,
        "url": "https://www.booking.com/hotel/hu/budapest-holidays-fashion.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/327506239.jpg?k=db1d1ac977d249f9f8483b0df5f1c750212ab692dcdddec78a365a082445ea9e&o="
+      },
+      {
+       "namn": "Garam Apartman at Danube",
+       "betyg": 8.1,
+       "antal": 111,
+       "km": 2.7,
+       "kmf": 2.8,
+       "omr": "",
+       "pris": 9872,
+       "medlem": 8884,
+       "url": "https://www.booking.com/hotel/hu/garam-apartman-nearby-5-minutes-the-danube-river.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/665060559.jpg?k=eac666e2383aa8832bc5f7642794a7255830b4d15067d02aa282fa044e1a018f&o=",
+       "pers": 4,
+       "rum": "lägenhet"
+      },
+      {
+       "namn": "Urban Spirit Apartment",
+       "betyg": 9.3,
+       "antal": 90,
+       "km": 0.7,
+       "kmf": 0.9,
+       "omr": "",
+       "pris": 10704,
+       "medlem": 9634,
+       "url": "https://www.booking.com/hotel/hu/urban-spirit-apartments.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/45394455.jpg?k=5308e278673338107c4e35f51bf8efabf50fe8895377ba315f20df4b639ea682&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 6532
@@ -10330,6 +11222,32 @@
        "pris": 3812,
        "url": "https://www.booking.com/hotel/gb/bedford-greater-london.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/471559764.jpg?k=a4a913063269675568984a567e92fee51975c996c190822db5ea050081c8c63d&o="
+      },
+      {
+       "namn": "YHA London Central",
+       "betyg": 8.2,
+       "antal": 4056,
+       "km": 1.8,
+       "kmf": 2.5,
+       "omr": "",
+       "pris": 4294,
+       "url": "https://www.booking.com/hotel/gb/yha-london-central.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/160594424.jpg?k=303fa9d1b4997a8c9d25d1c3125983627a228f978f7f46093c0c0559ff6920d4&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
+      },
+      {
+       "namn": "Central White Piccadilly Apartment",
+       "betyg": 9,
+       "antal": 231,
+       "km": 0.7,
+       "kmf": 1.4,
+       "omr": "",
+       "pris": 5864,
+       "url": "https://www.booking.com/hotel/gb/white-piccadilly-luxury-flat.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/176265933.jpg?k=388b952e7b6c21b766f9ac96e1ee59505563f895667005a9f04270567c766754&o=",
+       "pers": 4,
+       "rum": "lägenhet med 2 sovrum"
       }
      ],
      "pris": 4349
@@ -10383,6 +11301,32 @@
        "pris": 6023,
        "url": "https://www.booking.com/hotel/gb/citizenm-london-bankside.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/772469646.jpg?k=1ba5ba98641cf98320c54cd0747aa9d909714668afd677e9c7409f26d457bd3b&o="
+      },
+      {
+       "namn": "Rathbone Residence",
+       "betyg": 8.3,
+       "antal": 118,
+       "km": 1.2,
+       "kmf": 1.9,
+       "omr": "",
+       "pris": 8642,
+       "url": "https://www.booking.com/hotel/gb/rathbone-residence.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/934427156.jpg?k=dc29dda76f07d5b19ac336417a45feb4be238ef7eb50137bb3773d077ea319fa&o=",
+       "pers": 4,
+       "rum": "lägenhet"
+      },
+      {
+       "namn": "Central White Piccadilly Apartment",
+       "betyg": 9,
+       "antal": 231,
+       "km": 0.7,
+       "kmf": 1.4,
+       "omr": "",
+       "pris": 9530,
+       "url": "https://www.booking.com/hotel/gb/white-piccadilly-luxury-flat.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/176265933.jpg?k=388b952e7b6c21b766f9ac96e1ee59505563f895667005a9f04270567c766754&o=",
+       "pers": 4,
+       "rum": "lägenhet med 2 sovrum"
       }
      ],
      "pris": 5692
@@ -10478,6 +11422,19 @@
        "pris": 4912,
        "url": "https://www.booking.com/hotel/gb/citadinesbarbican.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/244952729.jpg?k=c1070f97b296dbed6ffbb348f0eff5e5361ffcdb769d6c222f82b073df664ca8&o="
+      },
+      {
+       "namn": "YHA London Central",
+       "betyg": 8.2,
+       "antal": 4056,
+       "km": 1.8,
+       "kmf": 2.5,
+       "omr": "",
+       "pris": 7528,
+       "url": "https://www.booking.com/hotel/gb/yha-london-central.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/160594424.jpg?k=303fa9d1b4997a8c9d25d1c3125983627a228f978f7f46093c0c0559ff6920d4&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
       }
      ],
      "pris": 6017
@@ -10530,6 +11487,32 @@
        "pris": 8167,
        "url": "https://www.booking.com/hotel/gb/citizenm-london-bankside.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/772469646.jpg?k=1ba5ba98641cf98320c54cd0747aa9d909714668afd677e9c7409f26d457bd3b&o="
+      },
+      {
+       "namn": "YHA London Central",
+       "betyg": 8.2,
+       "antal": 4056,
+       "km": 1.8,
+       "kmf": 2.5,
+       "omr": "",
+       "pris": 10843,
+       "url": "https://www.booking.com/hotel/gb/yha-london-central.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/160594424.jpg?k=303fa9d1b4997a8c9d25d1c3125983627a228f978f7f46093c0c0559ff6920d4&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
+      },
+      {
+       "namn": "The Fitz Central Apartment",
+       "betyg": 8.9,
+       "antal": 44,
+       "km": 1.7,
+       "kmf": 2.5,
+       "omr": "",
+       "pris": 13420,
+       "url": "https://www.booking.com/hotel/gb/the-fitz-central-apartment.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/676917897.jpg?k=1fb09040164a6e32f7ae9727483b8e6f72d7dd2318afbedad020ad7d5bec7075&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 6771
@@ -10645,6 +11628,34 @@
        "pris": 8723,
        "url": "https://www.booking.com/hotel/gb/cannon-street-serviced-apartments-greater-london.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/624236091.jpg?k=5270f8e996437c4238a744aec94b176cc3b3cedea0ce4a1e1437233df8d3e509&o="
+      },
+      {
+       "namn": "Marylebone Inn",
+       "betyg": 8.1,
+       "antal": 2144,
+       "st": 3,
+       "km": 2.7,
+       "kmf": 3.5,
+       "omr": "",
+       "pris": 13008,
+       "medlem": 11707,
+       "url": "https://www.booking.com/hotel/gb/marylebone-inn.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/375899757.jpg?k=33ae766f65f96e5bcd4017708e5ed7a90330e1a71ee486f25baab019db17e64b&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
+      },
+      {
+       "namn": "Kabannas London St Pancras",
+       "betyg": 8.1,
+       "antal": 121,
+       "km": 2.4,
+       "kmf": 2.8,
+       "omr": "",
+       "pris": 13382,
+       "url": "https://www.booking.com/hotel/gb/kabannas-london-st-pancras.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/948068988.jpg?k=5b048cff7e3459de4c738c638ec0bb669afa0f2cfb5e90bd1c3b6f66b9ed0a34&o=",
+       "pers": 4,
+       "rum": "eget rum med sex bäddar"
       }
      ],
      "pris": 7373
@@ -10764,6 +11775,19 @@
        "pris": 3993,
        "url": "https://www.booking.com/hotel/nl/krisotel.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/258180729.jpg?k=8a1dcca1bf305fe7f8b012bdc9d4a8c6ecb8025ae3df8db3e8a202538af051a1&o="
+      },
+      {
+       "namn": "Stayokay Hostel Amsterdam Vondelpark",
+       "betyg": 8.4,
+       "antal": 5915,
+       "km": 1.7,
+       "kmf": 0.5,
+       "omr": "",
+       "pris": 5468,
+       "url": "https://www.booking.com/hotel/nl/stayokayamdamvond.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/918069578.jpg?k=fa28d1695c774e083fee2bc97937ad503708fde74da3de17ff06074f30495597&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
       }
      ],
      "pris": 5479
@@ -10829,6 +11853,19 @@
        "pris": 8569,
        "url": "https://www.booking.com/hotel/nl/bet-van-beeren.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/901220608.jpg?k=8a63147f6ffb45f02544334dd7ab52d705d916103de3700ca9062eba536a1186&o="
+      },
+      {
+       "namn": "Stayokay Hostel Amsterdam Vondelpark",
+       "betyg": 8.4,
+       "antal": 5915,
+       "km": 1.7,
+       "kmf": 0.5,
+       "omr": "",
+       "pris": 12412,
+       "url": "https://www.booking.com/hotel/nl/stayokayamdamvond.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/918069578.jpg?k=fa28d1695c774e083fee2bc97937ad503708fde74da3de17ff06074f30495597&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
       }
      ],
      "pris": 6867
@@ -10894,6 +11931,19 @@
        "pris": 6432,
        "url": "https://www.booking.com/hotel/nl/notting-hill.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/218924639.jpg?k=becdca6ada368323c74ab3f7147bc4f5e7d119540fedc0134d4363df822ffa59&o="
+      },
+      {
+       "namn": "Stayokay Hostel Amsterdam Vondelpark",
+       "betyg": 8.4,
+       "antal": 5915,
+       "km": 1.7,
+       "kmf": 0.5,
+       "omr": "",
+       "pris": 9552,
+       "url": "https://www.booking.com/hotel/nl/stayokayamdamvond.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/918069578.jpg?k=fa28d1695c774e083fee2bc97937ad503708fde74da3de17ff06074f30495597&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
       }
      ],
      "pris": 7406
@@ -11012,6 +12062,19 @@
        "medlem": 2173,
        "url": "https://www.booking.com/hotel/it/chocolat-inn.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/308754145.jpg?k=a46a9f2fca599297a7414f16bc35f7f0be4408cb3ea3f9e306ca9cfc7dab11ab&o="
+      },
+      {
+       "namn": "Just Chilling Suite",
+       "betyg": 8.8,
+       "antal": 1034,
+       "km": 1.4,
+       "kmf": 1.5,
+       "omr": "",
+       "pris": 3682,
+       "url": "https://www.booking.com/hotel/it/just-chilling-suite.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/151396420.jpg?k=8ea0afa3f77f7a782158a79444218e11370ff36b73a1f3065c1e6a73c3e62606&o=",
+       "pers": 4,
+       "rum": "familjerum"
       }
      ],
      "pris": 4812,
@@ -11129,6 +12192,33 @@
        "pris": 3856,
        "url": "https://www.booking.com/hotel/it/eliderome.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/251232441.jpg?k=46e8b58257053d2403f85886ff98480c88d066fc634072b3e31b933c4dad77a3&o="
+      },
+      {
+       "namn": "IL Sole",
+       "betyg": 8.1,
+       "antal": 2485,
+       "km": 1.9,
+       "kmf": 2.5,
+       "omr": "",
+       "pris": 5387,
+       "medlem": 4848,
+       "url": "https://www.booking.com/hotel/it/il-sole-roma.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/84253780.jpg?k=77f24565f90010a40c9feb2fc7307296c17fd61af863a77598bd2d3ba1b7d374&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
+      },
+      {
+       "namn": "Domus Napoleone",
+       "betyg": 9.1,
+       "antal": 149,
+       "km": 1.7,
+       "kmf": 1.8,
+       "omr": "",
+       "pris": 6122,
+       "url": "https://www.booking.com/hotel/it/domus-napoleone.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/444345037.jpg?k=6549e4dcbf8af3ebf9f006a4a8ad449cfaff560988c08fe897a5a71c683df6b4&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
       }
      ],
      "pris": 5937,
@@ -11452,6 +12542,34 @@
        "pris": 2695,
        "url": "https://www.booking.com/hotel/fr/beaubourg.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/61973904.jpg?k=426bbcfd080a9d46e5bf53bce3bc460ad11127f1fc85b1fba0727a10dca0c1e3&o="
+      },
+      {
+       "namn": "Hotel Terminus Lyon",
+       "betyg": 8.1,
+       "antal": 3629,
+       "st": 3,
+       "km": 1.9,
+       "kmf": 6.4,
+       "omr": "",
+       "pris": 3998,
+       "url": "https://www.booking.com/hotel/fr/hotelterminuslyon.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/566369481.jpg?k=87e2ee0bd14e810ebfcbee9e16cc5df4441fb3d53bb415cc2b96fe336fe6fbbc&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
+      },
+      {
+       "namn": "Mercure Paris Bercy Bibliothèque",
+       "betyg": 8.6,
+       "antal": 2344,
+       "st": 4,
+       "km": 2.7,
+       "kmf": 7,
+       "omr": "",
+       "pris": 4281,
+       "url": "https://www.booking.com/hotel/fr/mercure-paris-bercy-bibliotheque.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/53201711.jpg?k=87e3ba854bf5ac76e37e8f3c7aac95153f8cbd5fa075b047201ebc51e42b4a8c&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
       }
      ],
      "pris": 4295
@@ -11568,6 +12686,32 @@
        "pris": 4301,
        "url": "https://www.booking.com/hotel/fr/alhambra-paris.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/20502505.jpg?k=ba567678b7c8b5a812bc2e885d52d77a92d0398ce43ff4be50295ac092a1f95a&o="
+      },
+      {
+       "namn": "GuestReady - Confort et Élégance au Cœur de Paris",
+       "betyg": 8.5,
+       "antal": 25,
+       "km": 2.4,
+       "kmf": 6.9,
+       "omr": "",
+       "pris": 6710,
+       "url": "https://www.booking.com/hotel/fr/guestready-serene-escape-near-la-bastille.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/576371812.jpg?k=88d16f9e8982909f7ace151c889fdbcd69bde5ca7013cfb8682079ab828d718b&o=",
+       "pers": 4,
+       "rum": "lägenhet"
+      },
+      {
+       "namn": "Appartement design Paris 13eme",
+       "betyg": 9.2,
+       "antal": 36,
+       "km": 2.5,
+       "kmf": 6.3,
+       "omr": "",
+       "pris": 7964,
+       "url": "https://www.booking.com/hotel/fr/appartement-pres-de-la-place-d-italie.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/559596348.jpg?k=5fe9a0779b9c0b568179d25cf189fc9f0c21760c92d2d246a05592324056d5e5&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 4854
@@ -11661,6 +12805,19 @@
        "pris": 4857,
        "url": "https://www.booking.com/hotel/fr/ibis-paris-pa-re-lachaise.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/948455319.jpg?k=abd0f8dbf64acc19f8b93916ac2fa985d68aa79ba2da9e5926b34736b785052a&o="
+      },
+      {
+       "namn": "GuestReady - Confort et Élégance au Cœur de Paris",
+       "betyg": 8.5,
+       "antal": 25,
+       "km": 2.4,
+       "kmf": 6.9,
+       "omr": "",
+       "pris": 9470,
+       "url": "https://www.booking.com/hotel/fr/guestready-serene-escape-near-la-bastille.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/576371812.jpg?k=88d16f9e8982909f7ace151c889fdbcd69bde5ca7013cfb8682079ab828d718b&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 5885
@@ -11901,6 +13058,20 @@
        "medlem": 6631,
        "url": "https://www.booking.com/hotel/gb/apexcityhotel.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/46513586.jpg?k=8198df6a1c9e3e8e083be187c32fbd1021f1de47fcd350315c45121a98503916&o="
+      },
+      {
+       "namn": "Modern, City Centre 1 Bed, Ground Floor Apartment",
+       "betyg": 9.2,
+       "antal": 15,
+       "km": 1.4,
+       "kmf": 1.9,
+       "omr": "",
+       "pris": 9783,
+       "medlem": 8911,
+       "url": "https://www.booking.com/hotel/gb/modern-city-centre-1-bed-ground-floor-apartment.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/414170056.jpg?k=3fcbd3ed494850f32988b5352a9ad752a9b50dbf139b55b5c69d9c94ea26d42a&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 5931
@@ -11942,6 +13113,20 @@
        "pris": 8166,
        "url": "https://www.booking.com/hotel/gb/west-coates-mansion.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/792447933.jpg?k=e084f143adc85e3a0832b779533db03df0ea618b9bdb3a520803ca19e9b03288&o="
+      },
+      {
+       "namn": "Modern, City Centre 1 Bed, Ground Floor Apartment",
+       "betyg": 9.2,
+       "antal": 15,
+       "km": 1.4,
+       "kmf": 1.9,
+       "omr": "",
+       "pris": 15822,
+       "medlem": 14346,
+       "url": "https://www.booking.com/hotel/gb/modern-city-centre-1-bed-ground-floor-apartment.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/414170056.jpg?k=3fcbd3ed494850f32988b5352a9ad752a9b50dbf139b55b5c69d9c94ea26d42a&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 7644
@@ -11982,6 +13167,33 @@
        "pris": 6710,
        "url": "https://www.booking.com/hotel/gb/amaryllis-guest-house-edinburgh.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/308362043.jpg?k=8a14fcae4be5114c4cfdbbe40a18310394b8d6031ec95783d9875bb655dc2260&o="
+      },
+      {
+       "namn": "CarMichael",
+       "betyg": 8.4,
+       "antal": 130,
+       "km": 2.5,
+       "kmf": 2.7,
+       "omr": "",
+       "pris": 11756,
+       "url": "https://www.booking.com/hotel/gb/carmichael.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/855977847.jpg?k=f5e6a04c5308cde17a0fc16de9b57100097c92f453cd6997aca323fca34bf97b&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
+      },
+      {
+       "namn": "Staycity Aparthotels Edinburgh West End",
+       "betyg": 8.6,
+       "antal": 5692,
+       "st": 4,
+       "km": 1.3,
+       "kmf": 1.8,
+       "omr": "",
+       "pris": 12185,
+       "url": "https://www.booking.com/hotel/gb/stayedinburgh-west-end-apartments.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/613063644.jpg?k=aef80ea02bfaaef07eb78f1ed3fc9992bd1129013556485448bdc529a3fa560e&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 7857
@@ -12088,6 +13300,19 @@
        "medlem": 6929,
        "url": "https://www.booking.com/hotel/cz/nearcity-rooms.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/790113000.jpg?k=6f9e24da2fb0ad6874eca5b32a7f2b03c8e2b7f62816e66e6e488479e6447ff8&o="
+      },
+      {
+       "namn": "Cozy Atmos Apartments",
+       "betyg": 8.9,
+       "antal": 184,
+       "km": 2,
+       "kmf": 2,
+       "omr": "",
+       "pris": 8250,
+       "url": "https://www.booking.com/hotel/cz/prague-city-apartments-hlavni-mesto-praha.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/615153165.jpg?k=2426727f0be7c66ad4c18325d7d344bf33f529077028c664e69f8c62fff2c773&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 4606,
@@ -12166,6 +13391,32 @@
        "pris": 3924,
        "url": "https://www.booking.com/hotel/cz/botanique-hotel-prague.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/225611368.jpg?k=5eeeb3a6ff77f609394e7f6d222665f05c1eb12ac3fa8428cc5b04f62507bf85&o="
+      },
+      {
+       "namn": "Lengo Apartment Smichov",
+       "betyg": 9.2,
+       "antal": 34,
+       "km": 2.3,
+       "kmf": 2.3,
+       "omr": "",
+       "pris": 3899,
+       "url": "https://www.booking.com/hotel/cz/lengo-apartment-smichov.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/700186209.jpg?k=e2db506d20aee8ed851876a2fa6ebb0ad6463f65691a9d311d86fd082ff2282b&o=",
+       "pers": 4,
+       "rum": "lägenhet"
+      },
+      {
+       "namn": "Treetess City Centre Prague Apartments",
+       "betyg": 9,
+       "antal": 826,
+       "km": 1.2,
+       "kmf": 1.2,
+       "omr": "",
+       "pris": 4482,
+       "url": "https://www.booking.com/hotel/cz/boho-tel.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/575144339.jpg?k=43c0f3da03b8e20a709dc58cb08352c9e990019dbd2cab50dd4d23a2c09652d0&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 4687,
@@ -12302,6 +13553,32 @@
        "pris": 3924,
        "url": "https://www.booking.com/hotel/cz/botanique-hotel-prague.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/225611368.jpg?k=5eeeb3a6ff77f609394e7f6d222665f05c1eb12ac3fa8428cc5b04f62507bf85&o="
+      },
+      {
+       "namn": "Lengo Apartment Smichov",
+       "betyg": 9.2,
+       "antal": 34,
+       "km": 2.3,
+       "kmf": 2.3,
+       "omr": "",
+       "pris": 3899,
+       "url": "https://www.booking.com/hotel/cz/lengo-apartment-smichov.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/700186209.jpg?k=e2db506d20aee8ed851876a2fa6ebb0ad6463f65691a9d311d86fd082ff2282b&o=",
+       "pers": 4,
+       "rum": "lägenhet"
+      },
+      {
+       "namn": "Treetess City Centre Prague Apartments",
+       "betyg": 9,
+       "antal": 826,
+       "km": 1.2,
+       "kmf": 1.2,
+       "omr": "",
+       "pris": 4482,
+       "url": "https://www.booking.com/hotel/cz/boho-tel.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/575144339.jpg?k=43c0f3da03b8e20a709dc58cb08352c9e990019dbd2cab50dd4d23a2c09652d0&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 5355
@@ -12434,6 +13711,33 @@
        "medlem": 5513,
        "url": "https://www.booking.com/hotel/cz/old-town-blue-apartment.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/755717484.jpg?k=ce048e509a8bdb860d96a609902fc99a511483fcc36088fc0f8adb323239b543&o="
+      },
+      {
+       "namn": "Flat in Zizkov -104-",
+       "betyg": 8.8,
+       "antal": 58,
+       "km": 2.3,
+       "kmf": 2.3,
+       "omr": "",
+       "pris": 6150,
+       "medlem": 5570,
+       "url": "https://www.booking.com/hotel/cz/smart-studio-in-zizkov-near-tram.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/930219572.jpg?k=e96ef505c5a46a93e294f13040436edc0dd4d75b97fbc0a6245d206707cfb9d2&o=",
+       "pers": 4,
+       "rum": "lägenhet"
+      },
+      {
+       "namn": "Cozy Atmos Apartments",
+       "betyg": 8.9,
+       "antal": 184,
+       "km": 2,
+       "kmf": 2,
+       "omr": "",
+       "pris": 6991,
+       "url": "https://www.booking.com/hotel/cz/prague-city-apartments-hlavni-mesto-praha.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/615153165.jpg?k=2426727f0be7c66ad4c18325d7d344bf33f529077028c664e69f8c62fff2c773&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 6711,
@@ -12553,6 +13857,19 @@
        "medlem": 3441,
        "url": "https://www.booking.com/hotel/at/urbanauts-studios-fillgrader.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/482233844.jpg?k=887a172f271456ff61fc2c7ca3813e74999786d2294a814ce6469715aaeac502&o="
+      },
+      {
+       "namn": "Family & Friends Holiday Apartments Vienna",
+       "betyg": 9,
+       "antal": 21,
+       "km": 2.3,
+       "kmf": 2.4,
+       "omr": "",
+       "pris": 5238,
+       "url": "https://www.booking.com/hotel/at/family-amp-friends-holiday-apartments-vienna.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/943400842.jpg?k=3f14ab9351d44e14fdcbb044c371acb50a033d1a9fbbf714758daa116e54cbd3&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 4600
@@ -12608,6 +13925,33 @@
        "pris": 6062,
        "url": "https://www.booking.com/hotel/at/deutschmeister.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/581243423.jpg?k=a33511d333e0074b18e773e1c50bc092d25b7a2ed3ccab27782ba1e862711fbe&o="
+      },
+      {
+       "namn": "Family & Friends Holiday Apartments Vienna",
+       "betyg": 9,
+       "antal": 21,
+       "km": 2.3,
+       "kmf": 2.4,
+       "omr": "",
+       "pris": 9710,
+       "url": "https://www.booking.com/hotel/at/family-amp-friends-holiday-apartments-vienna.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/943400842.jpg?k=3f14ab9351d44e14fdcbb044c371acb50a033d1a9fbbf714758daa116e54cbd3&o=",
+       "pers": 4,
+       "rum": "lägenhet"
+      },
+      {
+       "namn": "The Weekend Hotel",
+       "betyg": 9,
+       "antal": 7644,
+       "st": 4,
+       "km": 2.4,
+       "kmf": 2.3,
+       "omr": "",
+       "pris": 10766,
+       "url": "https://www.booking.com/hotel/at/allalenz.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/499635567.jpg?k=031fed7206cf34d35c18620d52310d7c1deee1ad3d0c304c86f8dd669d551d61&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
       }
      ],
      "pris": 7180
@@ -12649,6 +13993,32 @@
        "pris": 7026,
        "url": "https://www.booking.com/hotel/at/st-martin-apartmant.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/569867604.jpg?k=9a81570e4cac8e84332fc0389c86176c9a8908a6f840c6acfe65f9064a5a3168&o="
+      },
+      {
+       "namn": "Family & Friends Holiday Apartments Vienna",
+       "betyg": 9,
+       "antal": 21,
+       "km": 2.3,
+       "kmf": 2.4,
+       "omr": "",
+       "pris": 12797,
+       "url": "https://www.booking.com/hotel/at/family-amp-friends-holiday-apartments-vienna.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/943400842.jpg?k=3f14ab9351d44e14fdcbb044c371acb50a033d1a9fbbf714758daa116e54cbd3&o=",
+       "pers": 4,
+       "rum": "lägenhet"
+      },
+      {
+       "namn": "Cozy City Apartments Augarten",
+       "betyg": 9,
+       "antal": 13,
+       "km": 2.1,
+       "kmf": 2.1,
+       "omr": "",
+       "pris": 13485,
+       "url": "https://www.booking.com/hotel/at/cozy-city-apartment-augarten.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/731191665.jpg?k=cc0120b04d77b604ef4b9ba91eaa8471c6b727df28a80c812f3ffc050917c39c&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 7920
@@ -12754,6 +14124,19 @@
        "pris": 4028,
        "url": "https://www.booking.com/hotel/es/praktik-bakery.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/138557661.jpg?k=d8d0d764c25097b7c6d10323a530371151485d9a5db299accfb4b63bb080d57f&o="
+      },
+      {
+       "namn": "Meeting Point Hostels",
+       "betyg": 8.3,
+       "antal": 1427,
+       "km": 2.9,
+       "kmf": 1.3,
+       "omr": "",
+       "pris": 5499,
+       "url": "https://www.booking.com/hotel/es/meeting-point-hostels.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/84267574.jpg?k=45c3d114fa17a81dff129ad3afab06f1266d9ec471679a15439e526b3c28dbfa&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
       }
      ],
      "pris": 6027
@@ -12807,6 +14190,19 @@
        "pris": 5907,
        "url": "https://www.booking.com/hotel/es/fashion-house.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/136709790.jpg?k=e1f508a067d902d552a5c02034246fe33a24f5485bdfc516d9c3dc21c60c8656&o="
+      },
+      {
+       "namn": "Meeting Point Hostels",
+       "betyg": 8.3,
+       "antal": 1427,
+       "km": 2.9,
+       "kmf": 1.3,
+       "omr": "",
+       "pris": 7552,
+       "url": "https://www.booking.com/hotel/es/meeting-point-hostels.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/84267574.jpg?k=45c3d114fa17a81dff129ad3afab06f1266d9ec471679a15439e526b3c28dbfa&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
       }
      ],
      "pris": 6915
@@ -12848,6 +14244,19 @@
        "pris": 5743,
        "url": "https://www.booking.com/hotel/es/hostal-europa.sv.html?checkin=2026-12-30&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/238509706.jpg?k=0d7379edcbafb26db9f6c570a98c26288f50b5cce6c04881ca0486aca5746d0d&o="
+      },
+      {
+       "namn": "Meeting Point Hostels",
+       "betyg": 8.3,
+       "antal": 1427,
+       "km": 2.9,
+       "kmf": 1.3,
+       "omr": "",
+       "pris": 9722,
+       "url": "https://www.booking.com/hotel/es/meeting-point-hostels.sv.html?checkin=2026-12-30&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/84267574.jpg?k=45c3d114fa17a81dff129ad3afab06f1266d9ec471679a15439e526b3c28dbfa&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
       }
      ],
      "pris": 7317
@@ -12977,6 +14386,33 @@
        "pris": 2665,
        "url": "https://www.booking.com/hotel/pl/novotelwarszawacentrumwarszawa.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/946553654.jpg?k=65c6ef7e37c4413a547d6716ff6ca922fda5fc52df3d7ecf166decdcfa278d79&o="
+      },
+      {
+       "namn": "a&o Warszawa Wola",
+       "betyg": 8.3,
+       "antal": 20447,
+       "km": 2.5,
+       "kmf": 3.5,
+       "omr": "",
+       "pris": 2479,
+       "url": "https://www.booking.com/hotel/pl/a-amp-o-warschau-wola.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/271364932.jpg?k=97ad1f5b7c10764dec480b5be98f791f7f36dc6a82583c64385a5339fee696f2&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
+      },
+      {
+       "namn": "Premium Family Apartment in the Center of Warsaw by NESTARO",
+       "betyg": 8.7,
+       "antal": 934,
+       "km": 0.6,
+       "kmf": 2.5,
+       "omr": "",
+       "pris": 2842,
+       "medlem": 2558,
+       "url": "https://www.booking.com/hotel/pl/luxury-design-apartments-poznanska-warsaw-city-center.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/696469188.jpg?k=c42d3e08141f02cd1bac2dca8e86d2388f43030d9c11c116c0355854367c454a&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 2293,
@@ -13043,6 +14479,20 @@
        "pris": 3305,
        "url": "https://www.booking.com/hotel/pl/ibis-styles-warszawa-centrum.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/904612908.jpg?k=657525e2dafa8692568e266c1a81848118d8cefe95ce336d7b7247939efc68dd&o="
+      },
+      {
+       "namn": "P&O Apartments Grzybowska I",
+       "betyg": 8.3,
+       "antal": 37,
+       "km": 2,
+       "kmf": 2.9,
+       "omr": "",
+       "pris": 3627,
+       "medlem": 3302,
+       "url": "https://www.booking.com/hotel/pl/p-amp-o-apartments-grzybowska-i.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/561417171.jpg?k=dc95d0aa4d33b272d4b7dd3b4821160b716e06af3f3bda9d103b13d16367cfb7&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 2696,
@@ -13237,6 +14687,33 @@
        "frukost": true,
        "url": "https://www.booking.com/hotel/pl/ibis-styles-warszawa-city.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/138217461.jpg?k=1e3076f52aa689c9e657652f0e3cb6c8accefd08a25ffee66c766ee1e07d0368&o="
+      },
+      {
+       "namn": "a&o Warszawa Wola",
+       "betyg": 8.3,
+       "antal": 20447,
+       "km": 2.5,
+       "kmf": 3.5,
+       "omr": "",
+       "pris": 4385,
+       "url": "https://www.booking.com/hotel/pl/a-amp-o-warschau-wola.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/271364932.jpg?k=97ad1f5b7c10764dec480b5be98f791f7f36dc6a82583c64385a5339fee696f2&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
+      },
+      {
+       "namn": "Old Town Kanonia Apartments",
+       "betyg": 8.5,
+       "antal": 1315,
+       "km": 2.2,
+       "kmf": 0.2,
+       "omr": "",
+       "pris": 5026,
+       "medlem": 4544,
+       "url": "https://www.booking.com/hotel/pl/old-town-kanonia-apartments.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/395831881.jpg?k=364605413e5a9dfc09298053ea4feb2cc022af5146f2e9e8941ffe655873f097&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 3747
@@ -13313,6 +14790,33 @@
        "frukost": true,
        "url": "https://www.booking.com/hotel/pl/ibis-styles-warszawa-city.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/138217461.jpg?k=1e3076f52aa689c9e657652f0e3cb6c8accefd08a25ffee66c766ee1e07d0368&o="
+      },
+      {
+       "namn": "a&o Warszawa Wola",
+       "betyg": 8.3,
+       "antal": 20447,
+       "km": 2.5,
+       "kmf": 3.5,
+       "omr": "",
+       "pris": 5533,
+       "url": "https://www.booking.com/hotel/pl/a-amp-o-warschau-wola.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/271364932.jpg?k=97ad1f5b7c10764dec480b5be98f791f7f36dc6a82583c64385a5339fee696f2&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
+      },
+      {
+       "namn": "Franciszkańska Cozy&Comfy studio next to the Old Town by StayFirst",
+       "betyg": 9.2,
+       "antal": 33,
+       "km": 2.6,
+       "kmf": 0.8,
+       "omr": "",
+       "pris": 6090,
+       "medlem": 5522,
+       "url": "https://www.booking.com/hotel/pl/cozy-bright-comfy-studio-next-to-the-old-town.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/513016305.jpg?k=eb16317173351d73f8582dbee21a53603ddccd59ed7eac3816d2fd85248bfa90&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 3878
@@ -13390,6 +14894,20 @@
        "frukost": true,
        "url": "https://www.booking.com/hotel/pl/ibis-styles-warszawa-city.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/138217461.jpg?k=1e3076f52aa689c9e657652f0e3cb6c8accefd08a25ffee66c766ee1e07d0368&o="
+      },
+      {
+       "namn": "Central Apartment Solec Wilanowska by Heyrent",
+       "betyg": 8.4,
+       "antal": 55,
+       "km": 2,
+       "kmf": 2.6,
+       "omr": "",
+       "pris": 5579,
+       "medlem": 5021,
+       "url": "https://www.booking.com/hotel/pl/central-apartment-solec-wilanowska-by-renters.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/369920583.jpg?k=bbdc92da00a35ad3691947b75fd6293ba4dad7c9843a431b2949ecb243a67a69&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 4172
@@ -13442,6 +14960,19 @@
        "pris": 4925,
        "url": "https://www.booking.com/hotel/pl/ibis-styles-warszawa-centrum.sv.html?checkin=2026-12-30&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/904612908.jpg?k=657525e2dafa8692568e266c1a81848118d8cefe95ce336d7b7247939efc68dd&o="
+      },
+      {
+       "namn": "City Apartments Jaktorowska",
+       "betyg": 8.2,
+       "antal": 36,
+       "km": 2.1,
+       "kmf": 2.8,
+       "omr": "",
+       "pris": 5524,
+       "url": "https://www.booking.com/hotel/pl/city-apartments-jaktorowska.sv.html?checkin=2026-12-30&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/510632706.jpg?k=67d64d1d3304ea7caf3eefd8788ef76f6ef5e3117e44f8d579a8dbabd84ecc81&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 4203
