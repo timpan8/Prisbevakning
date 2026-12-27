@@ -3,31 +3,43 @@
 // Rösterna har ingen server: de sparas i webbläsaren och följer med i länken man delar (#/nyar?r=…). Den som öppnar länken får allas
 // röster inlagda, och när hen delar vidare är de egna med. (ntfy.sh, som Stugor använder, tar sedan 2026-12-16 inte emot röster från webbsidor.)
 let NYAR = null;
-// val: { stad: { r: resans nummer, h: hotellets nummer } } när någon själv har valt. visa: 'alla' eller 'paket' (flyg och hotell i en bokning).
-const NY = { sort: 'poang', visa: 'alla', val: {}, oppen: new Set(), nya: null };
+// Filtren är av/på: sen = hem 2 eller 3 januari, paket = flyg och hotell i en bokning, direkt = inga byten. tak = högsta pris per person (0 = inget tak), fran = avreseflygplatsens kod ('' = alla). De sparas i webbläsaren.
+// val: { stad: { r: resan, h: hotellet } } när någon själv har valt. vy: 'kort' eller 'lista'. hotell och datum: städer där alla hotell respektive datum visas.
+const NY = { sort: 'poang', vy: 'kort', sen: false, paket: false, direkt: false, tak: 0, fran: '', val: {}, oppen: new Set(), hotell: new Set(), datum: new Set(), nya: null };
+const NY_FILTER = ['sen', 'paket', 'direkt'], NY_TAK = [0, 2500, 3000, 4000, 5000];
+try { const f = JSON.parse(localStorage.getItem('nyar-filter')); for (const k of NY_FILTER) NY[k] = f?.[k] === true; if (typeof f?.fran === 'string') NY.fran = f.fran; if (NY_TAK.includes(f?.tak)) NY.tak = f.tak; } catch (e) {}
+const nySparaFilter = () => { try { localStorage.setItem('nyar-filter', JSON.stringify(Object.fromEntries([...NY_FILTER, 'tak', 'fran'].map(k => [k, NY[k]])))); } catch (e) {} };
+const nyRensa = () => { for (const k of NY_FILTER) NY[k] = false; NY.fran = ''; NY.tak = 0; nySparaFilter(); };
+const NY_ALLT = {};
+// Avreseflygplatserna, i den ordning de visas. nyFran: de som har resor kvar. Med bara en visas inget val.
+const NY_FPL = { ARN: 'Arlanda', NYO: 'Skavsta', VST: 'Västerås', BMA: 'Bromma' };
+const nyFpl = k => NY_FPL[k] || k;
+const nyFran = () => { const m = new Set(NYAR.d.stader.flatMap(nyKvar).map(r => r.u.fran)); return [...Object.keys(NY_FPL).filter(k => m.has(k)), ...[...m].filter(k => !NY_FPL[k])]; };
 const NY_DAG = ['sön', 'mån', 'tis', 'ons', 'tor', 'fre', 'lör'];
 const nyDag = d => NY_DAG[new Date(d.slice(0, 10) + 'T12:00').getDay()] + ' ' + dm(d);
 const NY_VIA = { BEG: 'Belgrad', MUC: 'München', HEL: 'Helsingfors', ZRH: 'Zürich', WAW: 'Warszawa', AMS: 'Amsterdam' };
 const nyVia = v => String(v || '').split(',').map(x => NY_VIA[x] || x).join(' och ');
 const nyTal = n => String(n).replace('.', ',');
-// Resor vars utresa redan har gått visas inte. Övriga följer filtret Alla / Paket.
+// Resor vars utresa redan har gått visas inte. Övriga följer filtren (f), som är NY om inget annat sägs. NY_ALLT = inga filter.
 const nyKvar = s => s.resor.filter(r => new Date(r.u.avg) > new Date());
 const nyArPaket = r => r.typ === 'paket';
-const nyResor = (s, visa = NY.visa) => nyKvar(s).filter(r => visa !== 'paket' || nyArPaket(r));
-const nyStader = visa => NYAR.d.stader.filter(s => nyResor(s, visa).length);
+const nyMed = (r, f) => (!f.fran || r.u.fran === f.fran) && (!f.sen || r.hem > '2027-01-01') && (!f.paket || nyArPaket(r)) && (!f.direkt || !r.u.byten && !r.h.byten) && (!f.tak || r.hotell.some(h => nyPris(r, h) <= f.tak));
+const nyResor = (s, f = NY) => nyKvar(s).filter(r => nyMed(r, f));
+const nyStader = f => NYAR.d.stader.filter(s => nyResor(s, f).length);
+const nyBorta = () => NYAR.d.stader.filter(s => !nyKvar(s).length);
 // Alla sätt att resa till en stad: varje resa med vart och ett av sina hotell, med pris per person och poäng (nyar/poang.js)
-const nyKombo = (s, visa) => nyResor(s, visa).flatMap((r, ri) => r.hotell.map((h, hi) => ({ r, h, ri, hi, pris: nyPris(r, h), po: nyPoang(s, r, h) })));
+const nyKombo = (s, f = NY) => nyResor(s, f).flatMap(r => r.hotell.map((h, hi) => ({ r, h, hi, pris: nyPris(r, h), po: nyPoang(s, r, h) }))).filter(k => !f.tak || k.pris <= f.tak);
 const nyBast = l => [...l].sort((a, b) => b.po.tot - a.po.tot || a.pris - b.pris)[0];
 const nyBilligast = l => [...l].sort((a, b) => a.pris - b.pris || b.po.tot - a.po.tot)[0];
-const nyMin = (s, visa) => nyBilligast(nyKombo(s, visa)).pris;
-const nyMax = (s, visa) => nyBast(nyKombo(s, visa)).po.tot;
+const nyMin = (s, f) => nyBilligast(nyKombo(s, f)).pris;
+const nyMax = (s, f) => nyBast(nyKombo(s, f)).po.tot;
 // Det som kortet visar: eget val, annars billigaste resan (sorterat på pris) eller den med bäst poäng
 const nyValj = l => (NY.sort === 'pris' ? nyBilligast : nyBast)(l);
 function nyValt(s) {
   const l = nyKombo(s), v = NY.val[s.id], valj = nyValj;
   return (v && l.find(k => k.r === v.r && k.h === v.h)) || (v && valj(l.filter(k => k.r === v.r))) || valj(l);
 }
-const nySlut = () => !nyStader('alla').length;
+const nySlut = () => !nyStader(NY_ALLT).length;
 
 // Röster: { namn: { t: sekunder, r: { kaunas: 1, riga: -1 } } }. Den senaste versionen av en persons röster gäller.
 let NY_ROST = {}; try { NY_ROST = JSON.parse(localStorage.getItem('nyar-roster')) || {}; } catch (e) {}
@@ -86,17 +98,18 @@ const nySort = l => { const m = new Map(l.map(s => [s, { p: nyMin(s), po: nyMax(
 function nyFlyg(f, namn) {
   const nasta = f.avg.slice(0, 10) !== f.ank.slice(0, 10);
   const inre = `<b>${namn}</b><span class="ny-t"><span class="num">${nyDag(f.avg)} ${f.avg.slice(11)}–${f.ank.slice(11)}</span>${nasta ? ` <span class="mute">(${nyDag(f.ank)})</span>` : ''}
-    <span class="sub">${esc(f.bolag)} ${esc(f.fran)}–${esc(f.till)}${f.byten ? (f.via ? `, byte i ${esc(nyVia(f.via))}` : `, ${f.byten === 1 ? 'ett byte' : f.byten + ' byten'}`) : ', direkt'}</span></span>${f.pris ? `<span class="num">${kr(f.pris)}</span>` : ''}`;
+    <span class="sub">${esc(f.bolag)} ${esc(f.fran)}–${esc(f.till)}${f.byten ? (f.via ? `, byte i ${esc(nyVia(f.via))}` : `, ${f.byten === 1 ? 'ett byte' : f.byten + ' byten'}`) : ', direkt'}</span></span>${f.pris ? `<span class="num ny-hp">${kr(f.pris)}<span class="sub">per person</span></span>` : ''}`;
   return f.url ? `<a class="ny-rad" href="${esc(f.url)}" ${EXT}>${inre}</a>` : `<div class="ny-rad">${inre}</div>`;
 }
-// En hotellrad: cirkeln väljer hotellet (pris och poäng räknas om), namnet leder till bokningssidan
-function nyHotell(s, k, valt, min, varde) {
-  const h = k.h, id = esc(s.id), plus = k.pris - min.pris, km = h.km == null ? '' : nyTal(h.km < 1 ? Math.round(h.km * 1000) + ' m' : h.km + ' km') + ' från centrum';
+// En hotellrad: cirkeln väljer hotellet (pris och poäng räknas om), namnet leder till bokningssidan.
+// Priset är alltid per person: halva rummet, eller hela paketet med flyg. Datan har rummets pris (h.pris, h.medlem).
+function nyHotell(s, k, valt, varde) {
+  const h = k.h, id = esc(s.id), km = h.km == null ? '' : nyTal(h.km < 1 ? Math.round(h.km * 1000) + ' m' : h.km + ' km') + ' från centrum';
   const st = h.st ? `<span class="ny-st" role="img" aria-label="${nyTal(h.st)} ${h.st === 1 ? 'stjärna' : 'stjärnor'}">${'★'.repeat(Math.floor(h.st))}${h.st % 1 ? '½' : ''}</span>` : '';
-  const sub = [h.betyg ? `betyg ${nyTal(h.betyg.toFixed(1))}` : 'betyg saknas', km, h.omr && !h.km ? esc(h.omr) : '', h.frukost ? 'frukost ingår' : '', h.pris ? `rummet ${kr(h.pris)}` : '', h.medlem ? `${kr(h.medlem)} med gratis Booking-konto` : ''].filter(Boolean).join(' · ');
+  const sub = [h.betyg ? `betyg ${nyTal(h.betyg.toFixed(1))}` : 'betyg saknas', km, h.omr && !h.km ? esc(h.omr) : '', h.frukost ? 'frukost ingår' : '', h.medlem ? `${kr(Math.round(h.medlem / 2)).replace(/\s/g, "\u00a0")} med gratis Booking-konto` : ''].filter(Boolean).join(' · ');
   return `<div class="ny-rad ny-ho${valt ? ' on' : ''}"><button type="button" class="ny-pick" data-nyho="${k.hi}" data-id="${id}" aria-pressed="${valt}" aria-label="Räkna med ${esc(h.namn)}"></button>
     <span class="ny-t">${h.url ? `<a href="${esc(h.url)}" ${EXT}>${esc(h.namn)}</a>` : esc(h.namn)} ${st}${varde ? ' <span class="ny-varde">Mest för pengarna</span>' : ''}<span class="sub">${sub}</span></span>
-    <span class="num ny-hp">${plus > 0 ? '+' + kr(plus) : kr(k.pris)}<span class="sub">${plus > 0 ? 'per person' : 'allt, per person'}</span></span></div>`;
+    <span class="num ny-hp">${kr(h.pp ?? Math.round(h.pris / 2))}<span class="sub">per person${h.pp ? '<br>med flyg' : ''}</span></span></div>`;
 }
 // Poängen med uppdelning: vad resan får per kriterium och varför
 function nyPoangRuta(s, k) {
@@ -104,68 +117,98 @@ function nyPoangRuta(s, k) {
   return `<details class="ny-po" data-nypo="${id}"${NY.oppen.has(s.id) ? ' open' : ''}><summary><b class="num">${k.po.tot}</b><span>poäng av 100<span class="sub">Starkast: ${topp.slice(0, 2).map(d => d.namn.toLowerCase()).join(' och ')}. Svagast: ${svag.namn.toLowerCase()}.</span></span></summary>
     <ul>${l.map(d => `<li><span>${d.namn}</span><i style="--p:${Math.round(d.p / d.max * 100)}%"></i><span class="num">${nyTal(d.p)}/${d.max}</span><span class="sub">${esc(d.varfor)}</span></li>`).join('')}</ul></details>`;
 }
+// Datumen, grupperade efter hemresedag
+function nyDatum(s, k, alla) {
+  const rs = nyResor(s); if (rs.length < 2) return '';
+  const knapp = (x, n) => { const typ = [x.u.fran !== 'ARN' && !NY.fran ? 'från ' + nyFpl(x.u.fran) : '', nyArPaket(x) ? 'paket' : '', x.etikett ? x.etikett.toLowerCase().replace('malmö', 'Malmö') : '', x.natt ? 'nattflyg' : ''].filter(Boolean).join(', ');
+    return `<button type="button" data-nyval="${n}" data-id="${esc(s.id)}" aria-pressed="${x === k.r}">${dm(x.ut)} <b class="num">${kr(x === k.r ? k.pris : nyValj(alla.filter(y => y.r === x)).pris)}</b>${typ ? ` <span>${esc(typ)}</span>` : ''}</button>`; };
+  // Två utresor per hemresedag räcker för det mesta (de som sorteringen sätter överst, och den valda). Resten visas på begäran.
+  const alltid = NY.datum.has(s.id), hemma = d => rs.map((x, n) => [x, n]).filter(([x]) => x.hem === d), basta = l => { const m = new Map(l.map(([x]) => [x, nyValj(alla.filter(y => y.r === x))])), v = [...m].sort(([, a], [, b]) => nyValj([a, b]) === a ? -1 : 1).slice(0, 2).map(([x]) => x); return l.filter(([x]) => x === k.r || v.includes(x)); };
+  const dagar = [...new Set(rs.map(x => x.hem))].sort().map(d => [d, alltid ? hemma(d) : basta(hemma(d))]), dolda = rs.length - dagar.reduce((n, [, l]) => n + l.length, 0);
+  return `<div class="ny-dat">${dagar.map(([d, l]) => `<div role="group" aria-label="Hem ${dm(d)}, välj utresa"><span>Hem ${dm(d)}</span><div>${l.sort(([a], [b]) => a.ut.localeCompare(b.ut)).map(([x, n]) => knapp(x, n)).join('')}</div></div>`).join('')}${dolda || alltid ? `<button type="button" class="linkbtn ny-fler" data-nydatum data-id="${esc(s.id)}">${alltid ? 'Visa färre utresor' : `Visa ${dolda} ${dolda === 1 ? 'utresa' : 'utresor'} till`}</button>` : ''}</div>`;
+}
+// Tips för dagarna efter nyårsfirandet: visas när man håller musen över knappen eller trycker på den
+const nyTips = s => !s.tips?.length ? '' : `<div class="ny-tips"><button type="button" data-nytips aria-expanded="false" aria-controls="${esc(s.id)}-tips">Tips efter tolvslaget</button>
+  <ul id="${esc(s.id)}-tips" hidden>${s.tips.map(t => `<li><span class="ny-nar">${esc(t.nar)}</span><a href="${esc(t.url)}" ${EXT}>${esc(t.rubrik)}</a>${t.pris ? ` <span class="mute">${esc(t.pris)}</span>` : ''}<span class="sub">${esc(t.text)}</span></li>`).join('')}</ul></div>`;
 function nyKort(s) {
-  const M = NYAR.d.max, k = nyValt(s), r = k.r, alla = nyKombo(s), rs = nyResor(s), har = alla.filter(x => x.r === r).sort((a, b) => a.pris - b.pris), min = har[0], varde = [...har].sort((a, b) => nyVarde(b) - nyVarde(a))[0];
+  const M = NYAR.d.max, k = nyValt(s), r = k.r, alla = nyKombo(s), har = alla.filter(x => x.r === r).sort((a, b) => a.pris - b.pris), min = har[0], varde = [...har].sort((a, b) => nyVarde(b) - nyVarde(a))[0];
+  const syns = NY.hotell.has(s.id) || har.length < 4 ? har : har.filter(x => x.h === k.h || x === min || x === varde);
   const ner = nyNer(s), upp = nyUpp(s), jag = stNamn(), eN = ner.includes(jag), eU = upp.includes(jag), id = esc(s.id);
   const vote = `<div class="st-vote"><button type="button" class="upp${eU ? ' on' : ''}" data-nyrost="1" data-id="${id}" aria-pressed="${eU}" aria-label="Gilla ${esc(s.namn)}" title="${eU ? 'Du gillar den – tryck för att ångra' : 'Gilla'}"><span class="e">👍</span>${upp.length || ''}</button><button type="button" class="ner${eN ? ' on' : ''}" data-nyrost="-1" data-id="${id}" aria-pressed="${eN}" aria-label="Rösta ner ${esc(s.namn)}" title="${eN ? 'Du har röstat ner den – tryck för att ångra' : 'Rösta ner'}"><span class="e">👎</span>${ner.length || ''}</button></div>`;
-  const fyr = { ja: '🎆 Fyrverkeri', show: '🎆 Pyro- och lasershow', privat: '🎇 Privata raketer' }[s.fyrverkeri];
+  const fyr = { ja: '🎆 Fyrverkeri', show: '🎆 Pyroshow', privat: '🎇 Privata raketer' }[s.fyrverkeri];
   const tags = `<div class="st-tag">${k.pris <= M ? `<span class="ok">Under ${kr(M)}</span>` : ''}${fyr ? `<span>${fyr}</span>` : ''}</div>`;
   const gal = stGal({ bilder: [s.bild.url, k.h.bild].filter(Boolean), typ: 'Nyår', ort: s.namn }, s.bild.sida).replace('<div class="st-gal">', `<div class="st-gal">${tags}${vote}`);
-  return `<article class="st-card ny-kort${upp.length > ner.length ? ' gillad' : ''}${ner.length > upp.length ? ' ned' : ''}" id="${id}">${gal}
+  return `<article class="st-card ny-kort${upp.length > ner.length ? ' gillad' : ''}${ner.length > upp.length ? ' ned' : ''}" id="${id}" tabindex="-1">${gal}
     <div class="st-body"><div class="st-top"><div><strong>${esc(s.namn)}</strong><span class="sub">${esc(s.land)} · nyårsfest ${s.betyg} av 5</span></div>
-      <div class="st-pr"><b class="num${k.pris <= M ? ' good' : ''}">${kr(k.pris)}</b><span>per person${nyArPaket(r) ? ', paket' : ''}</span></div></div>
+      <div class="st-pr"><b class="num${k.pris <= M ? ' good' : ''}">${kr(k.pris)}</b><span>totalt per person</span></div></div>
       ${upp.length || ner.length ? `<div class="st-rost">${upp.length ? `<span class="st-namn-upp">👍 ${esc(upp.join(', '))}</span>` : ''}${ner.length ? `<span class="st-namn-ner">👎 ${esc(ner.join(', '))}</span>` : ''}</div>` : ''}
       ${nyPoangRuta(s, k)}
       <p class="ny-text">${esc(s.text)} <a href="${esc(s.kalla.url)}" ${EXT}>${esc(s.kalla.namn)}</a>${s.bekraftat ? '' : ' <span class="mute">(årets program är inte bekräftat av staden)</span>'}</p>
+      ${nyTips(s)}
       ${s.viktigt ? `<a class="ny-viktigt" href="${esc(s.viktigtUrl)}" ${EXT}>${esc(s.viktigt)}</a>` : ''}
-      ${rs.length > 1 ? `<div class="ny-dat" role="group" aria-label="Datum">${rs.map((x, n) => { const l = alla.filter(y => y.r === x), typ = [nyArPaket(x) ? 'paket' : '', x.etikett ? x.etikett.toLowerCase().replace('malmö', 'Malmö') : '', x.natt ? 'nattflyg' : ''].filter(Boolean).join(', ');
-        return `<button type="button" data-nyval="${n}" data-id="${id}" aria-pressed="${x === r}">${dm(x.ut)}–${dm(x.hem)} <b class="num">${kr(x === r ? k.pris : nyValj(l).pris)}</b>${typ ? ` <span>${esc(typ)}</span>` : ''}</button>`; }).join('')}</div>` : ''}
-      <div class="ny-resa">${nyFlyg(r.u, 'Ut')}${nyFlyg(r.h, 'Hem')}${har.map(x => nyHotell(s, x, x.h === k.h, min, har.length > 1 && x === varde)).join('')}</div>
-      <div class="st-not">${r.natter} ${r.natter === 1 ? 'hotellnatt' : 'hotellnätter'}.${r.natt ? ` Natten mot nyårsafton tillbringas på flygplatsen i ${esc(nyVia(r.u.via))}.` : ''}${!nyArPaket(r) && r.u.bolag !== r.h.bolag ? ' Flygen bokas var för sig.' : ''}${r.obs ? ' ' + esc(r.obs) : ''}</div>
+      ${nyDatum(s, k, alla)}
+      <div class="ny-resa">${nyFlyg(r.u, 'Ut')}${nyFlyg(r.h, 'Hem')}${syns.map(x => nyHotell(s, x, x.h === k.h, har.length > 1 && x === varde)).join('')}
+        <div class="ny-sum"><span>Totalt per person<span class="sub">flyg och ${r.natter} ${r.natter === 1 ? 'hotellnatt' : 'hotellnätter'}${nyArPaket(r) ? ' i samma paket' : ''}</span></span><b class="num">${kr(k.pris)}</b></div></div>
+      ${har.length > 3 && (syns.length < har.length || NY.hotell.has(s.id)) ? `<button type="button" class="linkbtn ny-fler" data-nyfler data-id="${id}">${syns.length < har.length ? `Visa ${har.length - syns.length} hotell till` : 'Visa färre hotell'}</button>` : ''}
+      <div class="st-not">${r.natt && r.u.via ? ` Natten mot ${dm(r.u.ank)} tillbringas på flygplatsen i ${esc(nyVia(r.u.via))}.` : ''}${!nyArPaket(r) && r.u.bolag !== r.h.bolag ? ' Flygen bokas var för sig.' : ''}${r.u.fran !== r.h.till ? ` Du flyger ut från ${esc(nyFpl(r.u.fran))} och landar på ${esc(nyFpl(r.h.till))}.` : ''}${r.obs ? ' ' + esc(r.obs) : ''}</div>
       ${nyArPaket(r) ? `<a class="ny-boka" href="${esc(k.h.url)}" ${EXT}>Se paketet hos ${esc(r.arr)}</a>` : ''}
     </div></article>`;
 }
+// Listan: en rad per stad att jämföra i. Ett tryck öppnar stadens kort.
+function nyLista(l) {
+  return `<div class="ny-lh"><span>Poäng</span><span>Stad</span><span>Totalt per person</span></div><ol class="ny-lista">${l.map(s => { const { r, h, pris, po } = nyValt(s), n = nyUpp(s).length, byten = Math.max(r.u.byten || 0, r.h.byten || 0);
+    const sub = [`${dm(r.ut)}–${dm(r.hem)}`, h.st ? `${nyTal(h.st)} ${h.st === 1 ? 'stjärna' : 'stjärnor'}` : '', h.betyg ? `betyg ${nyTal(h.betyg.toFixed(1))}` : '', `${byten ? 'byte' : 'direktflyg'}${r.u.fran === 'ARN' ? '' : ' från ' + esc(nyFpl(r.u.fran))}`, nyArPaket(r) ? 'paket' : ''].filter(Boolean).join(' · ');
+    return `<li><button type="button" data-nygo="${esc(s.id)}"><b class="num">${po.tot}</b><span class="ny-t"><strong>${esc(s.namn)}</strong>${n ? ` <span class="st-namn-upp">👍 ${n}</span>` : ''}<span class="sub">${sub}</span></span><span class="num${pris <= NYAR.d.max ? ' good' : ''}">${kr(pris)}</span></button></li>`; }).join('')}</ol>`;
+}
 function nyTopp() {
-  const l = nyStader('alla').filter(s => nyUpp(s).length).sort(nyRank).slice(0, 5);
-  if (!l.length) return '<div class="ny-topp tom">Ingen har röstat än. Tryck 👍 på de städer du vill till, så syns topplistan här.</div>';
-  return `<ol class="ny-topp">${l.map(s => `<li><button type="button" data-nygo="${esc(s.id)}"><strong>${esc(s.namn)}</strong> <span class="st-namn-upp">👍 ${nyUpp(s).length}</span>${nyNer(s).length ? ` <span class="st-namn-ner">👎 ${nyNer(s).length}</span>` : ''}<span class="sub">${esc(nyUpp(s).join(', '))} · från ${kr(nyMin(s, 'alla'))}</span></button></li>`).join('')}</ol>`;
+  const l = nyStader(NY_ALLT).filter(s => nyUpp(s).length).sort(nyRank).slice(0, 5);
+  if (!l.length) return '<div class="ny-topp tom">Tryck 👍 på de städer du vill till och dela sedan länken i gruppchatten. Rösterna följer med, och alla som öppnar den kan lägga till sina.</div>';
+  return `<ol class="ny-topp">${l.map(s => `<li><button type="button" data-nygo="${esc(s.id)}"><strong>${esc(s.namn)}</strong> <span class="st-namn-upp">👍 ${nyUpp(s).length}</span>${nyNer(s).length ? ` <span class="st-namn-ner">👎 ${nyNer(s).length}</span>` : ''}<span class="sub">${esc(nyUpp(s).join(', '))} · från ${kr(nyMin(s, NY_ALLT))}</span></button></li>`).join('')}</ol>`;
 }
 function renderNyar() {
   const el = $('nyar'); if (!el) return;
   if (!NYAR || NYAR.laddar) { el.innerHTML = '<p class="st-intro">Hämtar nyårsresorna …</p>'; return; }
   if (NYAR.fel) { el.innerHTML = '<p class="st-intro">Nyårsresorna kunde inte laddas just nu. Ladda om sidan om en stund.</p>'; return; }
-  const d = NYAR.d, alla = nySort(nyStader()), M = d.max;
+  const d = NYAR.d, M = d.max, fpl = nyFran(); if (NY.fran && !fpl.includes(NY.fran)) NY.fran = '';
+  const alla = nySort(nyStader());
   if (nySlut()) { el.innerHTML = '<p class="st-intro">Alla nyårsresor har avgått.</p>'; return; }
   // Behåll det som skrivs i namnfältet när sidan ritas om
   const f = $('ny-namn'), skriver = f && document.activeElement === f, namn = f ? f.value : stNamn();
-  const gal = l => `<div class="st-grid ny-grid">${l.map(nyKort).join('')}</div>`;
-  const under = alla.filter(s => nyMin(s) <= M), over = alla.filter(s => nyMin(s) > M);
-  const seg = [['poang', 'Bäst poäng'], ['pris', 'Billigast'], ['gillade', 'Mest gillade'], ['fest', 'Bäst nyårsfest']];
-  const kvar = nyStader('alla'), medPaket = nyStader('paket'), visa = [['alla', `Alla (${kvar.length})`], ['paket', `Paket med flyg och hotell (${medPaket.length})`]];
-  const utan = NY.visa === 'paket' ? kvar.filter(s => !s.resor.some(nyArPaket)).map(s => s.namn) : [];
-  const knapp = (namn, attr, l, vald) => `<div><span>${namn}</span><div class="seg" role="group" aria-label="${namn}">${l.map(([k, n]) => `<button type="button" ${attr}="${k}" aria-pressed="${vald === k}">${n}</button>`).join('')}</div></div>`;
+  const seg = (namn, attr, l, vald) => `<div class="seg" role="group" aria-label="${namn}">${l.map(([k, n]) => `<button type="button" ${attr}="${k}" aria-pressed="${vald === k}">${n}</button>`).join('')}</div>`;
+  const namnF = { sen: 'Hem 2 eller 3 januari', paket: 'Flyg och hotell i ett paket', direkt: 'Bara direktflyg' }, nagot = !!NY.fran || !!NY.tak || NY_FILTER.some(k => NY[k]);
+  const chip = k => { const n = nyStader({ ...NY, [k]: true }).length; return `<button type="button" data-nyf="${k}" aria-pressed="${NY[k]}"${n || NY[k] ? '' : ' disabled'}>${namnF[k]} <span class="num" title="${n} städer">${n}</span></button>`; };
+  const utan = nagot ? nyStader(NY_ALLT).filter(s => !alla.includes(s)).map(s => s.namn) : [], borta = nyBorta().map(s => s.namn), antal = alla.reduce((n, s) => n + nyResor(s).length, 0);
+  const om = { poang: 'Poängen väger ihop pris, nyårsfirande, boende, läge, dagar och flygtider. Öppna den på ett kort för att se varför.', pris: 'Varje stad visas med sin billigaste resa.', fest: 'Vår bedömning av årets program: fyrverkeri, stadsfest och om det är gratis.', gillade: 'Flest 👍 först.' }[NY.sort];
   const tid = h => `${+h.slice(8, 10)} ${MONTHS[+h.slice(5, 7) - 1]} kl. ${h.slice(11, 16)}`;
   el.innerHTML = `<h2 class="ny-h">Vart ska vi fira nyår?</h2>
-    <p class="st-intro">Flyg från Arlanda och hotell, <b>pris per person när två delar rum</b>. Ingen resa går hem före lunch på nyårsdagen, och alla är framme senast kl. 15 på nyårsafton. Priserna lästes av ${tid(d.hamtat)}${d.paketHamtat ? ` (paketen ${tid(d.paketHamtat)})` : ''} och ändras snabbt. Handbagage ingår, större väskor kostar extra.</p>
+    <p class="st-intro">Flyg från ${esc(fpl.map(nyFpl).join(', ').replace(/, ([^,]*)$/, ' eller $1'))} och hotell, <b>totalpris per person när två delar rum</b>. Priserna lästes av ${tid(d.hamtat)}${d.paketHamtat ? ` (paketen ${tid(d.paketHamtat)})` : ''} och ändras snabbt.</p>
+    <details class="ny-info"><summary>Så har vi valt och räknat</summary><ul>
+      <li>Alla resor är framme senast kl. 15 på nyårsafton, och ingen går hem före lunch på nyårsdagen.</li>
+      <li>Räkna med att bara en liten väska som får plats under sätet ingår på flyget. Kabinväska och incheckat bagage kostar ofta extra.</li>
+      ${fpl.some(k => k !== 'ARN') ? '<li>Resan till flygplatsen ingår inte. Flygbussen till Skavsta och Västerås kostar från 229 kr och tar 80 minuter. Till Bromma går tunnelbana och tvärbana för 43 kr.</li>' : ''}
+      <li>Alla priser på sidan är per person. Booking visar priset för hela rummet, alltså det dubbla.</li>
+      <li>100 poäng fördelas på pris 35, nyårsfirande 17, boende 14, läge 13, dagar 12 och flygtider 9. Hemresa 2 eller 3 januari ger fler poäng än 1 januari.</li>
+      <li><b>Mest för pengarna</b> är hotellet som ger mest standard och bäst läge för priset, till exempel när fyra eller fem stjärnor bara kostar lite mer än tre.</li>
+      <li>Paket är flyg och hotell i samma bokning, högst ${kr(d.paketMax)} per person.</li></ul></details>
     <div class="ny-bar"><label for="ny-namn">Ditt namn</label><input id="ny-namn" type="text" maxlength="40" autocomplete="given-name" placeholder="Syns när du röstar" value="${esc(namn)}"><button type="button" class="ny-dela" data-nydela>Dela med kompisar</button></div>
-    <p class="hint">Rösterna följer med i länken. Tryck 👍 eller 👎, dela sedan länken i gruppchatten. Den som öppnar den ser allas röster och kan lägga till sina.</p>
     ${NY.nya ? `<div class="ny-nya" role="status">Röster från ${esc(NY.nya.join(', '))} är inlagda.</div>` : ''}
     ${nyTopp()}
-    <div class="rs-filt">${knapp('Visa', 'data-nyvisa', visa, NY.visa)}${knapp('Sortera', 'data-nysort', seg, NY.sort)}</div>
-    <p class="hint">${NY.visa === 'paket' ? `Flyg och hotell i samma bokning, högst ${kr(d.paketMax)} per person.${utan.length ? ` Inget sådant paket hittades till ${esc(utan.join(', '))}.` : ''} ` : ''}<b>Mest för pengarna</b> är hotellet som ger mest standard och bäst läge för priset, till exempel när fyra eller fem stjärnor bara kostar lite mer än tre.</p>
-    ${alla.length ? '' : '<p class="st-intro">Alla paket har avgått.</p>'}
-    ${NY.sort === 'poang' ? `<section class="rs-sec"><div class="rs-h"><h2>Bäst poäng</h2><span class="mal">${alla.length} städer</span></div><p class="hint">Varje stad visas med sin bästa resa. 100 poäng fördelas på pris 30, nyårsfirande 20, boende 15, läge 15, flygtider 12 och antal dagar 8. Öppna poängen på kortet för att se varför.</p>${gal(alla)}</section>`
-    : NY.sort === 'fest' ? `<section class="rs-sec"><div class="rs-h"><h2>Bästa nyårsstäderna i Europa</h2></div><p class="hint">Vår bedömning av årets program: fyrverkeri, stadsfest och om det är gratis.</p>${gal(alla)}</section>`
-    : NY.sort === 'gillade' ? `<section class="rs-sec"><div class="rs-h"><h2>Mest gillade</h2><span class="mal">${alla.length} städer</span></div>${gal(alla)}</section>`
-    : `${under.length ? `<section class="rs-sec"><div class="rs-h"><h2>Under ${kr(M)}</h2><span class="mal">${under.length} städer</span></div>${gal(under)}</section>` : ''}
-    ${over.length ? `<section class="rs-sec"><div class="rs-h"><h2>Över ${kr(M)}</h2><span class="mal">${over.length} städer</span></div>${gal(over)}</section>` : ''}`}
-    <div class="rs-fot">Stadsbilder från Wikimedia Commons: ${alla.map(s => `<a href="${esc(s.bild.sida)}" ${EXT}>${esc(s.namn)}</a> (${esc(s.bild.av)}, ${esc(s.bild.lic)})`).join(', ')}.</div>
+    <div class="ny-filt"><div class="ny-chips" role="group" aria-label="Visa bara">${NY_FILTER.map(chip).join('')}</div>
+      <div class="ny-sort"><span>Högst per person</span>${seg('Högsta pris per person', 'data-nytak', NY_TAK.map(t => [String(t), t ? `${kr(t)}` : 'Alla']), String(NY.tak))}</div>
+      ${fpl.length > 1 ? `<div class="ny-sort"><span>Flyg från</span>${seg('Flyg från', 'data-nyfran', [['', 'Alla'], ...fpl.map(k => [esc(k), `${esc(nyFpl(k))} <span class="num">${nyStader({ ...NY, fran: k }).length}</span>`])], NY.fran)}</div>` : ''}
+      <div class="ny-sort"><span>Sortera efter</span>${seg('Sortera efter', 'data-nysort', [['poang', 'Poäng'], ['pris', 'Pris'], ['fest', 'Nyårsfest'], ['gillade', 'Gillade']], NY.sort)}</div></div>
+    <div class="ny-res"><h3>${alla.length} ${alla.length === 1 ? 'stad' : 'städer'}<span>, ${antal} ${antal === 1 ? 'resa' : 'resor'}</span></h3>${nagot ? '<button type="button" class="linkbtn" data-nyrensa>Rensa filter</button>' : ''}${seg('Visa som', 'data-nyvy', [['kort', 'Kort'], ['lista', 'Lista']], NY.vy)}</div>
+    <p class="hint ny-om">${alla.length ? om : 'Inga resor passar alla valen. Stäng av något av filtren.'}</p>
+    ${!alla.length ? '' : NY.vy === 'lista' ? nyLista(alla) : `<div class="st-grid ny-grid">${alla.map(nyKort).join('')}</div>`}
+    ${utan.length && alla.length ? `<p class="hint ny-om">Inget som passar valen till ${esc(utan.join(', '))}.</p>` : ''}
+    ${borta.length ? `<p class="hint ny-om">Resorna till ${esc(borta.join(', '))} har redan avgått.</p>` : ''}
+    <div class="rs-fot">Stadsbilder från Wikimedia Commons: ${nyStader(NY_ALLT).map(s => `<a href="${esc(s.bild.sida)}" ${EXT}>${esc(s.namn)}</a> (${esc(s.bild.av)}, ${esc(s.bild.lic)})`).join(', ')}.</div>
     ${nyOskickat() ? '<div class="ny-skicka"><span>De andra ser inte dina röster förrän du delar länken.</span><button type="button" class="ny-dela" data-nydela>Skicka mina röster</button></div>' : ''}`;
   if (skriver) { const n = $('ny-namn'); n.focus(); n.setSelectionRange(n.value.length, n.value.length); }
 }
 const nySparaNamn = () => { const n = ($('ny-namn')?.value || '').trim().slice(0, 40); if (n) try { localStorage.setItem('st-namn', n); } catch (e) {} return n; };
 async function nyDela(b) {
-  const url = nyUrl(), n = stNamn(), mina = v => nyStader('alla').filter(s => NY_ROST[n]?.r[nyKod(s)] === v).map(s => s.namn).join(', ');
+  const url = nyUrl(), n = stNamn(), mina = v => nyStader(NY_ALLT).filter(s => NY_ROST[n]?.r[nyKod(s)] === v).map(s => s.namn).join(', ');
   const upp = mina(1), ner = mina(-1), klar = () => { try { localStorage.setItem('nyar-skickat', NY_ROST[n]?.t || nyNu()); } catch (e) {} };
   const text = 'Vart ska vi fira nyår?' + (upp ? ` ${n} gillar ${upp}.` : '') + (ner ? ` ${upp ? 'Inte' : n + ' vill inte till'} ${ner}.` : '') + ' Öppna länken, rösta och skicka den vidare:';
   try {
@@ -173,7 +216,17 @@ async function nyDela(b) {
     else { await navigator.clipboard.writeText(text + ' ' + url); klar(); b.textContent = '✓ Kopierat – klistra in i chatten'; setTimeout(renderNyar, 2500); }
   } catch (e) { if (e.name !== 'AbortError') { prompt('Kopiera länken:', url); klar(); renderNyar(); } }
 }
+const nyRitaOm = fokus => { renderNyar(); $('nyar').querySelector(fokus)?.focus({ preventScroll: true }); };
+// Tipsrutan: en i taget. Musen öppnar den, ett tryck låser den öppen (dataset.fast), Esc eller ett tryck utanför stänger.
+function nyTipsVisa(t) {
+  for (const x of document.querySelectorAll('.ny-tips')) { const pa = x === t; x.classList.toggle('on', pa); x.lastElementChild.hidden = !pa; x.firstElementChild.setAttribute('aria-expanded', pa); if (!pa) delete x.dataset.fast; }
+}
+let nyTipsTid;
+$('v-nyar').addEventListener('pointerover', e => { const t = e.pointerType === 'mouse' && e.target.closest('.ny-tips'); if (!t) return; clearTimeout(nyTipsTid); if (!t.classList.contains('on')) nyTipsTid = setTimeout(() => nyTipsVisa(t), 150); });
+$('v-nyar').addEventListener('pointerout', e => { const t = e.pointerType === 'mouse' && e.target.closest('.ny-tips'); if (!t || t.contains(e.relatedTarget)) return; clearTimeout(nyTipsTid); if (t.classList.contains('on') && !t.dataset.fast) nyTipsTid = setTimeout(() => nyTipsVisa(null), 250); });
+$('v-nyar').addEventListener('keydown', e => { const t = e.key === 'Escape' && document.querySelector('.ny-tips.on'); if (t) { nyTipsVisa(null); t.firstElementChild.focus(); } });
 $('v-nyar').addEventListener('click', e => {
+  if (!e.target.closest('.ny-tips') && document.querySelector('.ny-tips.on')) nyTipsVisa(null);
   const nav = e.target.closest('button[data-stnav]');
   if (nav) { const s = nav.parentElement.querySelector('.st-strip'); s?.scrollBy({ left: +nav.dataset.stnav * s.clientWidth, behavior: 'smooth' }); return; }
   const b = e.target.closest('button'); if (!b) return;
@@ -186,9 +239,21 @@ $('v-nyar').addEventListener('click', e => {
     NY.val[s.id] = { r, h: b.dataset.nyho ? r.hotell[+b.dataset.nyho] : null }; renderNyar();
     $(s.id).querySelector(b.dataset.nyval ? `[data-nyval="${b.dataset.nyval}"]` : `[data-nyho="${b.dataset.nyho}"]`)?.focus({ preventScroll: true });
   }
-  else if (b.dataset.nyvisa) { NY.visa = b.dataset.nyvisa; renderNyar(); $('nyar').querySelector(`[data-nyvisa="${NY.visa}"]`)?.focus({ preventScroll: true }); }
-  else if (b.dataset.nysort) { NY.sort = b.dataset.nysort; NY.val = {}; renderNyar(); $('nyar').querySelector(`[data-nysort="${NY.sort}"]`)?.focus({ preventScroll: true }); }
-  else if (b.dataset.nygo) { if (!$(b.dataset.nygo)) { NY.visa = 'alla'; renderNyar(); } $(b.dataset.nygo)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  else if ('nyfler' in b.dataset || 'nydatum' in b.dataset) { const id = b.dataset.id, [m, a] = 'nyfler' in b.dataset ? [NY.hotell, '[data-nyfler]'] : [NY.datum, '[data-nydatum]']; m[m.has(id) ? 'delete' : 'add'](id); renderNyar(); $(id).querySelector(a)?.focus({ preventScroll: true }); }
+  else if (b.dataset.nyf) { const k = b.dataset.nyf; NY[k] = !NY[k]; nySparaFilter(); nyRitaOm(`[data-nyf="${k}"]`); }
+  else if (b.dataset.nytak) { NY.tak = +b.dataset.nytak; nySparaFilter(); nyRitaOm(`[data-nytak="${NY.tak}"]`); }
+  else if ('nyfran' in b.dataset) { NY.fran = b.dataset.nyfran; nySparaFilter(); nyRitaOm(`[data-nyfran="${NY.fran}"]`); }
+  else if ('nyrensa' in b.dataset) { nyRensa(); nyRitaOm('[data-nyf]'); }
+  else if (b.dataset.nysort) { NY.sort = b.dataset.nysort; NY.val = {}; nyRitaOm(`[data-nysort="${NY.sort}"]`); }
+  else if (b.dataset.nyvy) { NY.vy = b.dataset.nyvy; nyRitaOm(`[data-nyvy="${NY.vy}"]`); }
+  else if (b.dataset.nygo) {
+    const id = b.dataset.nygo, stad = NYAR.d.stader.find(x => x.id === id);
+    for (const k of ['direkt', 'paket', 'tak', 'sen']) if (!nyKombo(stad).length) NY[k] = k === 'tak' ? 0 : false;
+    if (!nyKombo(stad).length) NY.fran = '';
+    if (NY.vy !== 'kort' || !$(id)) { NY.vy = 'kort'; renderNyar(); }
+    $(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); $(id)?.focus({ preventScroll: true });
+  }
+  else if ('nytips' in b.dataset) { const t = b.parentElement, fast = t.dataset.fast; nyTipsVisa(fast ? null : t); if (!fast) t.dataset.fast = 1; }
   else if ('nydela' in b.dataset) nyDela(b);
 });
 // Rita om först efter en stund: fältet tappar fokus när man trycker på en röstknapp, och ritades sidan om direkt skulle klicket gå förlorat
@@ -202,13 +267,13 @@ $('v-nyar').addEventListener('scroll', e => {
 // Kortet på översikten
 function nyarKort() {
   const el = $('ov-nyar'); if (!el || !NYAR?.d || nySlut()) return;
-  const l = nyStader('alla'), min = [...l].sort((a, b) => nyMin(a, 'alla') - nyMin(b, 'alla'))[0], po = [...l].sort((a, b) => nyMax(b, 'alla') - nyMax(a, 'alla'))[0], topp = l.filter(s => nyUpp(s).length).sort(nyRank)[0];
+  const l = nyStader(NY_ALLT), min = [...l].sort((a, b) => nyMin(a, NY_ALLT) - nyMin(b, NY_ALLT))[0], po = [...l].sort((a, b) => nyMax(b, NY_ALLT) - nyMax(a, NY_ALLT))[0], topp = l.filter(s => nyUpp(s).length).sort(nyRank)[0];
   $('n-nyar').textContent = l.length;
   el.innerHTML = `<h3>Nyår<span>${l.length} städer →</span></h3>
-    <div class="big num">${kr(nyMin(min, 'alla'))}</div>
-    <div class="row"><span>Billigast: ${esc(min.namn)} · per person</span></div>
-    <div class="row"><span>Under ${kr(NYAR.d.max)}</span><b>${l.filter(s => nyMin(s, 'alla') <= NYAR.d.max).length}</b></div>
-    <div class="row"><span>Bäst poäng</span><b>${esc(po.namn)} · ${nyMax(po, 'alla')} av 100</b></div>
+    <div class="big num">${kr(nyMin(min, NY_ALLT))}</div>
+    <div class="row"><span>Billigast: ${esc(min.namn)} · totalt per person</span></div>
+    <div class="row"><span>Under ${kr(NYAR.d.max)}</span><b>${l.filter(s => nyMin(s, NY_ALLT) <= NYAR.d.max).length}</b></div>
+    <div class="row"><span>Bäst poäng</span><b>${esc(po.namn)} · ${nyMax(po, NY_ALLT)} av 100</b></div>
     <div class="row"><span>Leder omröstningen</span><b>${topp ? `${esc(topp.namn)} 👍 ${nyUpp(topp).length}` : '–'}</b></div>`;
 }
 window.nyTaEmot();

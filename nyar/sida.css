@@ -25,11 +25,15 @@
 .ny-text{margin:0;font-size:14px}
 .ny-text a{color:var(--mute);font-size:12px;white-space:nowrap}
 .ny-viktigt{font-size:13px;font-weight:600;background:var(--ever-bg);color:var(--ever-ink);border-radius:6px;padding:7px 11px}
-.ny-dat{display:flex;flex-wrap:wrap;gap:5px}
-.ny-dat button{font:inherit;font-size:12px;color:inherit;background:none;border:1px solid var(--line);border-radius:6px;padding:6px 9px;cursor:pointer}
-.ny-dat button:hover{border-color:var(--ink)}
+.ny-dat{display:grid;gap:6px;font-size:12px}
+.ny-dat>div{display:grid;grid-template-columns:56px minmax(0,1fr);gap:6px;align-items:baseline}
+.ny-dat>div>span{font-weight:600;color:var(--mute)}
+.ny-dat .linkbtn{justify-self:start;border:0;padding:2px 0}
+.ny-dat>div>div{display:flex;flex-wrap:wrap;gap:5px}
+.ny-dat div button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:6px;padding:6px 8px;cursor:pointer}
+.ny-dat div button:hover{border-color:var(--ink)}
 .ny-dat button[aria-pressed="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
-.ny-dat span{color:var(--mute)}
+.ny-dat button span{color:var(--mute)}
 .ny-resa{border-top:1px solid var(--line)}
 .ny-rad{display:grid;grid-template-columns:38px minmax(0,1fr) auto;gap:8px;align-items:baseline;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px;text-decoration:none}
 .ny-rad>b{font-size:12px;font-weight:600;color:var(--mute)}
@@ -37,7 +41,6 @@
 .ny-t{min-width:0;overflow-wrap:anywhere}
 .ny-t .sub{display:block}
 a.ny-rad:hover .ny-t{text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
-.ny-bar+.hint{margin:8px 0 0;max-width:68ch}
 .ny-nya{margin:14px 0 0;padding:10px 14px;border-radius:8px;background:var(--soft);font-size:14px;font-weight:600}
 .ny-skicka{position:sticky;bottom:12px;z-index:5;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:20px 0 0;padding:12px 14px;border:1px solid var(--ink);border-radius:8px;background:var(--surface);font-size:14px;box-shadow:0 6px 24px rgba(0,0,0,.18)}
 .ny-skicka span{flex:1 1 200px}
@@ -61,6 +64,49 @@ a.ny-rad:hover .ny-t{text-decoration:underline;text-underline-offset:3px;text-de
 .ny-varde{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:4px;background:var(--ever-bg);color:var(--ever-ink);white-space:nowrap}
 .ny-hp{text-align:right;white-space:nowrap}
 .ny-hp .sub{display:block}
+.ny-sum{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0 4px;border-top:2px solid var(--ink);margin-top:-1px;font-size:15px;font-weight:700}
+.ny-sum .sub{display:block;font-weight:400}
+.ny-sum b{font-size:22px;white-space:nowrap}
 .ny-rad a{color:inherit}
-.rs-filt+.hint{margin:10px 0 0;font-size:13px;color:var(--mute);max-width:80ch}
-@media (max-width:600px){.ny-dela{margin-left:0;flex:1 1 100%;padding:12px}.ny-bar input{flex:1 1 140px}.ny-dat button{padding:9px 11px}}
+.ny-info{margin:6px 0 0;font-size:14px;color:var(--mute);max-width:80ch}
+.ny-info summary{cursor:pointer;width:fit-content;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
+.ny-info ul{margin:8px 0 0;padding-left:18px;display:grid;gap:4px}
+.ny-filt{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between;margin:22px 0 0;padding:14px 0 0;border-top:1px solid var(--line)}
+.ny-chips{display:flex;flex-wrap:wrap;gap:6px}
+.ny-chips button{font:inherit;font-size:14px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 13px;cursor:pointer}
+.ny-chips button:hover{border-color:var(--ink)}
+.ny-chips button span{color:var(--mute);font-size:12px;margin-left:3px}
+.ny-chips button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--surface);font-weight:600}
+.ny-chips button[aria-pressed="true"] span{color:inherit;opacity:.75}
+.ny-chips button:disabled{opacity:.45;cursor:default;border-color:var(--line)}
+.ny-sort{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13px;color:var(--mute)}
+.ny-res{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:18px 0 0}
+.ny-res h3{margin:0;font-size:18px;font-weight:700}
+.ny-res h3 span{font-weight:400;color:var(--mute)}
+.ny-res .linkbtn{font-size:13px}
+.ny-res .seg{margin-left:auto}
+.ny-om{margin:4px 0 0;font-size:13px;color:var(--mute);max-width:80ch}
+.ny-lh,.ny-lista button{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:10px;align-items:center}
+.ny-lh{margin:14px 0 0;padding:0 14px 6px;font-size:12px;color:var(--mute)}
+.ny-lista{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:8px;background:var(--surface);overflow:hidden}
+.ny-lista li+li{border-top:1px solid var(--line)}
+.ny-lista button{width:100%;font:inherit;font-size:15px;text-align:left;color:inherit;background:none;border:0;padding:10px 14px;cursor:pointer}
+.ny-lista button:hover{background:var(--soft)}
+.ny-lista button>b{font-size:20px;font-weight:800}
+.ny-lista button>.num:last-child{font-weight:700}
+.ny-lista .good{color:var(--good)}
+.ny-lista .sub{font-size:12px;color:var(--mute)}
+.ny-kort .ny-fler{font-size:13px;align-self:flex-start;padding:2px 0}
+.st-card.ny-kort{overflow:visible}
+.ny-kort:focus{outline:none}
+.ny-kort .st-gal{border-radius:7px 7px 0 0}
+.ny-tips{position:relative;align-self:flex-start;max-width:100%}
+.ny-tips button{font:inherit;font-size:13px;font-weight:600;color:inherit;background:var(--soft);border:0;border-radius:6px;padding:7px 11px;cursor:pointer}
+.ny-tips ul{list-style:none;margin:0;padding:12px 14px;display:grid;gap:10px;font-size:13px}
+.ny-tips ul[hidden]{display:none}
+.ny-tips .sub{display:block;color:var(--mute)}
+.ny-nar{display:block;font-size:11px;font-weight:600;color:var(--mute)}
+@media (hover:hover){.ny-kort:has(.ny-tips.on){position:relative;z-index:4}
+  .ny-tips ul{position:absolute;z-index:4;top:calc(100% + 6px);left:0;width:min(330px,80vw);background:var(--surface);border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 28px rgba(0,0,0,.2)}}
+@media (hover:none){.ny-tips ul{padding:10px 0 2px}}
+@media (max-width:600px){.ny-dela{margin-left:0;flex:1 1 100%;padding:12px}.ny-bar input{flex:1 1 140px}.ny-dat div button{padding:9px 10px}.ny-chips button{padding:10px 13px}}
