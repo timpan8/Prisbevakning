@@ -17477,6 +17477,49 @@
     }
    ],
    "pos": "48.2086,16.3730",
+   "mat": [
+    {
+     "typ": "ratt",
+     "rubrik": "Lyckofiskar av kex från Manner",
+     "text": "Wienarna äter små kexfiskar på nyårsafton och börjar med fenan, så att turen inte simmar iväg. Manners butik vid Stephansplatz anger 10–21 dagligen. Kolla tiden för nyårsafton.",
+     "plats": "Manner Shop, Stephansplatz 7, Wien",
+     "url": "https://www.wien.info/de/aktuell/weihnachten/silvester-wienerisch-358912"
+    },
+    {
+     "typ": "enkelt",
+     "kl": "11–02",
+     "rubrik": "Matstånden längs Silvesterpfad",
+     "text": "Stånden på gatufesten öppnar 11 och festen pågår 14–02, bland annat på Stephansplatz och Graben. Du behöver inte boka. Korvkiosken Bitzinger vid Albertina anger 8–04 dagligen.",
+     "plats": "Stephansplatz, Wien",
+     "url": "https://www.wien.info/de/musik-buehne/silvester-358870"
+    },
+    {
+     "typ": "middag",
+     "kl": "från 18",
+     "rubrik": "Sex rätter på Vienna 1st",
+     "text": "Middagen börjar 18, några minuters promenad från Stephansplatz. Fiskmenyn kostar 89 € och köttmenyn 99 €. Boka i restaurangens biljettbutik. Vi vet inte om det finns platser kvar.",
+     "pris": "89–99 €",
+     "plats": "Vienna 1st, Judengasse 8, Wien",
+     "boka": true,
+     "url": "https://gastro.news/deal/silvesterdinner-mitten-in-wien/"
+    },
+    {
+     "typ": "skal",
+     "kl": "matbutiker till 18",
+     "rubrik": "Handla före 18, inga egna flaskor",
+     "text": "Matbutiker får ha öppet till 18 på nyårsafton och har stängt på nyårsdagen. Förra nyår var egen alkohol, glas, PET-flaskor och burkar förbjudna på Silvesterpfad. Där säljs dryck i pantmugg.",
+     "url": "https://www.wienersilvesterpfad.at/faq"
+    },
+    {
+     "typ": "frukost",
+     "kl": "10–23.30",
+     "rubrik": "Café Schwarzenberg vid Ringstrasse",
+     "text": "Det klassiska kaféet har öppet 10–23.30 på nyårsdagen. Boka gärna bord på kaféets sida. Det är ungefär 1 km från Stephansplatz.",
+     "plats": "Café Schwarzenberg, Kärntner Ring 17, Wien",
+     "boka": true,
+     "url": "https://www.cafe-schwarzenberg.at/kontakt/"
+    }
+   ],
    "natt": [
     {
      "typ": "kvall",
@@ -20724,6 +20767,56 @@
     }
    ],
    "pos": "41.3275,19.8187",
+   "natt": [
+    {
+     "typ": "kvall",
+     "kl": "förkväll",
+     "rubrik": "Julmarknaden på Skanderbegtorget",
+     "text": "Marknaden står på torget 6 december–10 januari. Öppettiderna är inte publicerade. Blir det protest på torget, välj en annan plats.",
+     "pris": "gratis",
+     "plats": "Sheshi Skënderbej, Tirana",
+     "url": "https://albanianblogger.com/christmas-winter-tirana"
+    },
+    {
+     "typ": "tolv",
+     "kl": "från 22",
+     "rubrik": "Skanderbegtorget nära operan",
+     "text": "Förra nyår började konserten kl. 22, drönare flög från operans tak 23.30 och fyrverkeriet kom vid midnatt. Årets program är inte publicerat, så kolla kommunens kanaler före.",
+     "pris": "gratis",
+     "plats": "Sheshi Skënderbej, Tirana",
+     "url": "https://shqiptarja.com/lajm/festimet-e-vitit-te-ri-ne-sheshin-skenderbej-zbardhet-axhenda-e-bashkise-se-tiranes-koncerte-spektakel-me-drone-dhe-fishekzjarre-deri-ne-oret-e-para-te-mengjesit"
+    },
+    {
+     "typ": "alternativ",
+     "kl": "före midnatt",
+     "rubrik": "Utsikt från Tiranas pyramid",
+     "text": "Vita trappor på utsidan leder till toppen, med utsikt över staden. Tiderna på nyårsnatten är inte bekräftade. Är trapporna avstängda, stanna nedanför.",
+     "plats": "Piramida e Tiranës, Bulevardi Dëshmorët e Kombit, Tirana",
+     "url": "https://shqiptarja.com/lajm/lonely-planet-italia-tirana-kryeqyteti-i-ri-i-teknologjise-se-larte-i-evropes-lindore"
+    },
+    {
+     "typ": "efter",
+     "kl": "efter midnatt",
+     "rubrik": "Radio Bar i Blloku",
+     "text": "Cocktailbar i nöjeskvarteret Blloku. Torsdagar stänger den normalt kl. 1, och nyårstiden är inte bekräftad. Är den full eller stängd finns fler barer i kvarteret.",
+     "pris": "cocktail ca 650–900 lek",
+     "plats": "Radio Bar, Rruga Ismail Qemali 29, Tirana",
+     "url": "https://www.the-travel-bunny.com/?p=797"
+    },
+    {
+     "typ": "sed",
+     "rubrik": "Kalkon och baklava",
+     "text": "Albanska familjer äter kalkon med majsbrödsrätten përshesh och baklava som de börjar göra en vecka före. Efter midnatt går många ut och ser kommunens fyrverkeri.",
+     "url": "https://visit-tirana.com/?p=5624"
+    },
+    {
+     "typ": "hem",
+     "rubrik": "Gå eller ta taxi via app",
+     "text": "Busstider för nyårsnatten saknas. Uber och Bolt finns inte i Albanien, så ladda ner Clust eller Patoko före resan. En kort resa i centrum kostar normalt högst ca 1 000 lek.",
+     "pris": "ca 1 000 lek i centrum",
+     "url": "https://himara.net/sq/blog/uber-in-tirana-guide"
+    }
+   ],
    "bild": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Skanderbeg_square_from_the_Municipality_building_rooftop.jpeg/960px-Skanderbeg_square_from_the_Municipality_building_rooftop.jpeg",
     "av": "Leeturtle",
@@ -20974,9 +21067,77 @@
    "natt": [
     {
      "typ": "kvall",
+     "kl": "20",
      "rubrik": "Klassisk konsert i Johanneskyrkan",
-     "text": "Litauens nationalfilharmoni har en konsert listad kl. 20. Kontrollera datum och biljetter hos arrangören.",
+     "text": "Litauens nationalfilharmoni spelar bland annat Haydns Avskedssymfoni, cirka 1 timme och 15 minuter. Ni hinner till Katedraltorget före tolv. Kolla om det finns biljetter kvar.",
+     "plats": "Šv. Jonų bažnyčia, Šv. Jono g. 12, Vilnius",
+     "boka": true,
      "url": "https://filharmonija.lt/en/events/concerts/190/farewell-symphony/event-688"
+    },
+    {
+     "typ": "kvall",
+     "kl": "till 22",
+     "rubrik": "Skridskor på Rådhustorget",
+     "text": "Isbanan Vilniaus ledas har öppet 10–22 på nyårsafton. Ett pass är 45 minuter. Bredvid isen säljs varma drycker och tilltugg. Passen med fri entré gäller inte på helgdagar.",
+     "pris": "6 €, 8 € med hyrda skridskor",
+     "plats": "Vilniaus ledas, Rotušės aikštė, Vilnius",
+     "url": "https://vilniausledas.lt/"
+    },
+    {
+     "typ": "kvall",
+     "kl": "när du vill",
+     "rubrik": "Julpromenad på 3 km i egen takt",
+     "text": "Stadens ”långsammaste julmaraton” är en promenad med karta och uppdrag i mobilen. Ni registrerar er och delar er plats, men laddar inte ner något. Den kortaste rutten är 3 km.",
+     "pris": "gratis",
+     "plats": "Katedros aikštė, Vilnius",
+     "url": "https://www.govilnius.lt/kaledos-vilniuje-2026/maratonas"
+    },
+    {
+     "typ": "tolv",
+     "kl": "22–01",
+     "rubrik": "Katedraltorget vid klocktornet",
+     "text": "Ställ dig så att du ser klocktornet, där ljusbilderna visas från kl. 22. Staden skjuter inget fyrverkeri. Förra nyår stängdes gatorna intill för bilar 21–02, så gå dit till fots.",
+     "pris": "gratis",
+     "plats": "Katedros aikštė, Vilnius",
+     "url": "https://allevents.in/vilnius/nauj%C5%B3j%C5%B3-met%C5%B3-sutikimas-katedros-aik%C5%A1t%C4%97je/200031297098158"
+    },
+    {
+     "typ": "alternativ",
+     "rubrik": "Utsikten från Subačius",
+     "text": "Utsiktsplats med hela gamla stan och kyrktornen framför dig. Källan är en allmän sida som inte nämner nyår, så räkna inte med någon ordnad fest eller servering där.",
+     "plats": "Subačiaus apžvalgos aikštelė, Subačiaus g., Vilnius",
+     "url": "https://www.govilnius.lt/visit-vilnius/places/subacius-panoramic-viewpoint"
+    },
+    {
+     "typ": "efter",
+     "kl": "23.59–08",
+     "rubrik": "Dans på Briusly till kl. 08",
+     "text": "Lokala dj:ar spelar på andra våningen från midnatt till åtta på morgonen. Åldersgräns 18 år. Biljetter säljs på nätet. Om det går att betala i dörren står inte.",
+     "pris": "10 €",
+     "plats": "Briusly, Islandijos g. 4, Vilnius",
+     "url": "https://allevents.in/vilnius/nye-2027/200031355846600"
+    },
+    {
+     "typ": "efter",
+     "kl": "22–07",
+     "rubrik": "Rejv på Haze Pub till kl. 07",
+     "text": "Puben fyller tio år och håller öppet till sju på morgonen. Den ligger norr om floden Neris. Åldersgräns 20 år. Priset står inte på sidan, så fråga innan ni går dit.",
+     "plats": "Haze Pub, Konstitucijos pr. 12, Vilnius",
+     "url": "https://allevents.in/vilnius/haze-pub-10-years-and-new-year-rave/200031299895252"
+    },
+    {
+     "typ": "sed",
+     "kl": "vid tolvslaget",
+     "rubrik": "Snurra tre varv på mirakelplattan",
+     "text": "På Katedraltorget finns en platta med ordet ”Stebuklas”, mirakel. Staden uppmanar alla som firar nyår där att tänka ut en önskan och snurra tre varv på den.",
+     "plats": "Stebuklas, Katedros aikštė, Vilnius",
+     "url": "https://allevents.in/vilnius/nauj%C5%B3j%C5%B3-met%C5%B3-sutikimas-katedros-aik%C5%A1t%C4%97je/200031297098158"
+    },
+    {
+     "typ": "hem",
+     "rubrik": "Kolla nattbussarna på judu.lt",
+     "text": "Nyår 2024/25 var bussarna gratis kl. 20–04 och nattlinjer gick 23–02. I dag finns nattlinjerna N1–N9 med byte vid Islandijos. Årets besked för nyår saknas, så kolla judu.lt.",
+     "url": "https://www.lrt.lt/naujienos/eismas/7/2443958/per-sventes-vilniuje-bus-eismo-ribojimu-naujuju-nakti-ves-nemokamas-viesasis-transportas"
     }
    ],
    "bild": {
