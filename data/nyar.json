@@ -13472,6 +13472,52 @@
     }
    ],
    "pos": "47.4976,19.0557",
+   "mat": [
+    {
+     "typ": "ratt",
+     "kl": "musik från 18.30",
+     "rubrik": "Spädgris med linser på Marischka",
+     "text": "Ungrare äter linser och griskött vid nyår för pengar och tur. Marischka har spädgris med svarta linser på nyårsmenyn. Kom när ni vill. Det ligger på Budasidan, drygt 2 km från torget.",
+     "pris": "17 500 Ft för tre rätter",
+     "plats": "Marischka, Attila út 99, Budapest",
+     "boka": true,
+     "url": "https://infostart.hu/eletmod/2026/12/22/szilveszter-a-marischkaban-unnepi-fogasok-zene-es-kotetlen-evbucsuztatas-x"
+    },
+    {
+     "typ": "enkelt",
+     "kl": "in på natten",
+     "rubrik": "Lángos på Vörösmarty tér",
+     "text": "Julmarknaden på torget har sin sista dag 31 december och håller öppet in på natten. Lángos kostar 2 400 Ft och glühwein 1 500 Ft. Gulasch i bröd kostar nästan 6 000 Ft.",
+     "pris": "från 1 600 Ft",
+     "plats": "Vörösmarty tér, Budapest",
+     "url": "https://www.inyourpocket.com/budapest/budapest-christmas-markets_31699e"
+    },
+    {
+     "typ": "middag",
+     "kl": "17–22",
+     "rubrik": "Tre rätter på Kismező",
+     "text": "Nyårsmeny 17–22 med bland annat hjort, malpaprikás eller tryffelrisotto. 15 % serviceavgift tillkommer. Det är drygt 1 km till Vörösmarty tér. Kolla om det finns bord kvar.",
+     "pris": "24 900 Ft + 15 %",
+     "plats": "Kismező, Nagymező utca 19, Budapest",
+     "boka": true,
+     "url": "https://www.diningcity.hu/restaurant/52088-kismezo"
+    },
+    {
+     "typ": "skal",
+     "kl": "butiker till 16–18",
+     "rubrik": "Köp dryck före 16, drick inte på gatan",
+     "text": "Lidl, Aldi och Auchan stänger 16, Tesco 18. Butiker i centrum får oftast inte sälja alkohol 22–06. Att dricka på gatan är i regel förbjudet. Inget undantag för nyår är hittat.",
+     "url": "https://dailynewshungary.com/budapest-strict-alcohol-rules-for-foreigners/"
+    },
+    {
+     "typ": "frukost",
+     "kl": "10–17",
+     "rubrik": "Bageriet VAJ vid Basilikan",
+     "text": "Bageriet och kaféet på Sas utca har öppet 10–17 på nyårsdagen och 7–14 på nyårsafton. Det är några minuters promenad från Vörösmarty tér.",
+     "plats": "VAJ, Sas utca 2, Budapest",
+     "url": "https://hello.munch.eco/hu/hun/etterem-akciok/unnepi-nyitvatartas-budapest"
+    }
+   ],
    "natt": [
     {
      "typ": "kvall",
@@ -17497,7 +17543,7 @@
      "typ": "middag",
      "kl": "från 18",
      "rubrik": "Sex rätter på Vienna 1st",
-     "text": "Middagen börjar 18, några minuters promenad från Stephansplatz. Fiskmenyn kostar 89 € och köttmenyn 99 €. Boka i restaurangens biljettbutik. Vi vet inte om det finns platser kvar.",
+     "text": "Middagen börjar 18, några minuters promenad från Stephansplatz. Fiskmenyn kostar 89 € och köttmenyn 99 €. Boka i restaurangens biljettbutik. Kolla där om det finns platser kvar.",
      "pris": "89–99 €",
      "plats": "Vienna 1st, Judengasse 8, Wien",
      "boka": true,
@@ -19980,6 +20026,41 @@
     }
    ],
    "pos": "50.8467,4.3525",
+   "mat": [
+    {
+     "typ": "enkelt",
+     "kl": "12–18",
+     "rubrik": "Julmarknaden Plaisirs d'Hiver till kl 18",
+     "text": "Bodar med mat och varma drycker runt Grand-Place, Börsen och Sainte-Catherine. Ingen bokning. På nyårsafton stänger marknaden redan kl 18, annars kl 22.",
+     "plats": "Place Sainte-Catherine, Bruxelles",
+     "url": "https://www.winterwonders.be/en/practical"
+    },
+    {
+     "typ": "middag",
+     "kl": "från 19.30",
+     "rubrik": "Le Malte: middag, dryck och fest för 86 €",
+     "text": "Varmrätt, dessert och tre drycker ingår, sedan dansgolv till morgonen. Start 19.30, ligger söder om centrum. Handpenning 40 € som du inte får tillbaka. Platserna är begränsade.",
+     "pris": "86 €",
+     "plats": "Le Malte, Rue Berckmans 30, Bruxelles",
+     "boka": true,
+     "url": "https://www.lemalte.be/reservation/"
+    },
+    {
+     "typ": "skal",
+     "rubrik": "Drick inte på gatan i centrum",
+     "text": "Stora delar av centrum har alkoholförbud på gatan dygnet runt, med böter upp till 500 €. På uteserveringar går det bra. Reglerna vid Atomium är inte klara än, så lämna glas hemma.",
+     "url": "https://www.vrt.be/vrtnws/fr/2026/09/22/l-interdiction-de-consommation-d-alcool-dans-le-centre-de-la-vil/"
+    },
+    {
+     "typ": "frukost",
+     "rubrik": "Nyårsbrunch med bubbel vid Grand-Place",
+     "text": "Hotellet Warwick dukar upp brunch på nyårsdagen. Dyrt men mitt i centrum. Du betalar i förväg och bokar via mejl. Fråga om tiden, den står inte på sidan.",
+     "pris": "79 €",
+     "plats": "Warwick Brussels, Rue Duquesnoy 5, Bruxelles",
+     "boka": true,
+     "url": "https://www.warwickhotels.com/warwick-brussels/dining/end-of-year-celebrations"
+    }
+   ],
    "natt": [
     {
      "typ": "tolv",
