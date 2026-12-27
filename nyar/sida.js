@@ -117,6 +117,7 @@ async function loadNyar() {
   } catch (e) { NYAR = { fel: true }; }
   if (NYAR.d && nySlut()) document.querySelectorAll('[data-v="nyar"], #ov-nyar, #till-nyar').forEach(x => x.classList.add('hide'));
   nyarKort(); if (location.hash === '#/nyar') renderNyar();
+  if (NYAR.d && !nySlut()) nyVader();
 }
 
 // Sortering: flest gillningar, sedan minst nedröstningar, sedan vår egen ordning
@@ -163,9 +164,48 @@ function nyDatum(s, k, alla) {
   const dagar = [...new Set(rs.map(x => x.hem))].sort().map(d => [d, alltid ? hemma(d) : basta(hemma(d))]), dolda = rs.length - dagar.reduce((n, [, l]) => n + l.length, 0);
   return `<div class="ny-dat">${dagar.map(([d, l]) => `<div role="group" aria-label="Hem ${dm(d)}, välj utresa"><span>Hem ${dm(d)}</span><div>${l.sort(([a], [b]) => a.ut.localeCompare(b.ut)).map(([x, n]) => knapp(x, n)).join('')}</div></div>`).join('')}${dolda || alltid ? `<button type="button" class="linkbtn ny-fler" data-nydatum data-id="${esc(s.id)}">${alltid ? 'Visa färre utresor' : `Visa ${dolda} ${dolda === 1 ? 'utresa' : 'utresor'} till`}</button>` : ''}</div>`;
 }
-// Tips för dagarna efter nyårsfirandet: visas när man håller musen över knappen eller trycker på den
-const nyTips = s => !s.tips?.length ? '' : `<div class="ny-tips"><button type="button" data-nytips aria-expanded="false" aria-controls="${esc(s.id)}-tips">Tips efter tolvslaget</button>
-  <ul id="${esc(s.id)}-tips" hidden>${s.tips.map(t => `<li><span class="ny-nar">${esc(t.nar)}</span><a href="${esc(t.url)}" ${EXT}>${esc(t.rubrik)}</a>${t.pris ? ` <span class="mute">${esc(t.pris)}</span>` : ''}<span class="sub">${esc(t.text)}</span></li>`).join('')}</ul></div>`;
+// Nyårsguiden: en ruta per stad som följer kvällen från förkvällen till dagarna efter. Avsnitt: [rubrik, [typ, etikett] …] ur stadens natt och mat.
+const NY_GUIDE = [
+  ['Förkvällen', ['kvall', '']],
+  ['Mat och dryck', ['ratt', 'Det här äter man på nyår'], ['enkelt', 'Utan bokning'], ['middag', 'Nyårsmiddag'], ['skal', 'Att skåla med']],
+  ['Tolvslaget', ['tolv', 'Här ska ni stå'], ['alternativ', 'Plan B'], ['sed', 'Nyårssed']],
+  ['Efter midnatt', ['efter', 'Fortsätt här'], ['hem', 'Vägen hem']],
+];
+const NY_KARTA = 'https://www.google.com/maps/';
+const nyKarta = p => NY_KARTA + 'search/?api=1&query=' + encodeURIComponent(p);
+// Kvällens rutt i Google Maps: från det valda boendet via maten och festplatsen. Kartan i mobilen klarar högst tre stopp på vägen. Ligger festen långt bort visas kollektivtrafiken dit i stället.
+function nyRutt(s) {
+  const { h } = nyValt(s), hitta = t => [...(s.natt || []), ...(s.mat || [])].find(x => x.typ === t && x.plats)?.plats, tolv = hitta('tolv'); if (!tolv) return null;
+  const fran = h.pos ? 'origin=' + encodeURIComponent(h.pos) : '', lank = o => NY_KARTA + 'dir/?' + new URLSearchParams({ api: 1, ...o }) + (fran && '&' + fran);
+  if (h.kmf > 3.5) return h.pos ? { namn: 'Vägen från boendet till festen', url: lank({ destination: tolv, travelmode: 'transit' }) } : null;
+  const via = ['kvall', 'enkelt', 'tolv', 'efter'].map(hitta).filter((p, n, l) => p && l.indexOf(p) === n); if (via.length < 2) return null;
+  return { namn: 'Kvällens rutt på kartan', url: lank({ destination: via.pop(), waypoints: via.slice(-3).join('|'), travelmode: 'walking' }) };
+}
+// Prognosen för tolvslaget hämtas av besökarens webbläsare från Open-Meteo (gratis, utan nyckel). Bara städernas lägen skickas. Går det inte visas inget väder.
+const NY_VADER = {}, NY_WMO = [[0, 'klart'], [2, 'lätta moln'], [3, 'mulet'], [48, 'dimma'], [57, 'duggregn'], [67, 'regn'], [77, 'snö'], [82, 'regnskurar'], [86, 'snöbyar'], [99, 'åska']];
+async function nyVader() {
+  try {
+    const l = NYAR.d.stader.filter(s => s.pos), p = l.map(s => s.pos.split(',')), ar = +NYAR.d.hamtat.slice(0, 4) + 1, h = ar + '-01-01T00:00';
+    const v = await fetch('https://api.open-meteo.com/v1/forecast?' + new URLSearchParams({ latitude: p.map(x => x[0]).join(), longitude: p.map(x => x[1]).join(), hourly: 'temperature_2m,apparent_temperature,precipitation_probability,weather_code,wind_speed_10m', wind_speed_unit: 'ms', timezone: 'auto', start_hour: h, end_hour: h })).then(r => r.ok ? r.json() : null);
+    [v].flat().forEach((x, n) => { const q = k => x?.hourly?.[k]?.[0]; if (q('temperature_2m') != null) NY_VADER[l[n].id] = { t: Math.round(q('temperature_2m')), k: Math.round(q('apparent_temperature')), r: q('precipitation_probability'), v: Math.round(q('wind_speed_10m')), s: NY_WMO.find(([k]) => q('weather_code') <= k)?.[1] }; });
+    if (location.hash === '#/nyar') $('ny-ut') && ($('ny-ut').innerHTML = nyResultat());
+  } catch (e) {}
+}
+const nyGrad = t => (t < 0 ? '−' : '') + Math.abs(t) + '°';
+const nyGuidePost = (t, etikett) => `<li>${etikett || t.kl ? `<span class="ny-nar">${esc(nyStor([etikett, t.kl].filter(Boolean).join(', ')))}</span>` : ''}<a class="ny-g-r" href="${esc(t.url)}" ${EXT}>${esc(t.rubrik)}</a>${t.boka ? '<span class="ny-varde">Boka</span>' : ''}<p>${esc(t.text)}</p>${t.pris || t.plats ? `<span class="ny-g-m">${t.pris ? `<span>${esc(nyStor(t.pris))}</span>` : ''}${t.plats ? `<a href="${esc(nyKarta(t.plats))}" ${EXT} aria-label="${esc(t.rubrik)} på kartan">Karta</a>` : ''}</span>` : ''}</li>`;
+function nyGuide(s) {
+  const alla = [...(s.natt || []), ...(s.mat || [])], v = NY_VADER[s.id], rutt = nyRutt(s);
+  const del = (rubrik, rader, fore = '') => rader || fore ? `<section class="ny-g-del${rubrik === 'Tolvslaget' ? ' natt' : ''}"><h3>${rubrik}</h3><div>${fore}${rader ? `<ul>${rader}</ul>` : ''}</div></section>` : '';
+  const program = `<p class="ny-g-prog">${esc(s.text)} <a href="${esc(s.kalla.url)}" ${EXT}>${esc(s.kalla.namn)}</a>${s.bekraftat ? '' : ' (årets program är inte bekräftat av staden)'}</p>${s.viktigt ? `<a class="ny-viktigt" href="${esc(s.viktigtUrl)}" ${EXT}>${esc(s.viktigt)}</a>` : ''}`;
+  const vader = v ? `<p class="ny-g-vader"><b>${nyGrad(v.t)}</b><span>${esc(nyStor(v.s || 'okänt väder'))}, känns som ${nyGrad(v.k)}, vind ${v.v} m/s${v.r == null ? '' : v.r < 10 ? ' och troligen uppehåll' : ` och ${v.r} % risk för regn eller snö`}. <a href="https://open-meteo.com/" ${EXT}>Prognos kl. 00 från Open-Meteo</a></span></p>` : '';
+  return `<div class="ny-g-topp"><h2 id="ny-g-h">Nyår i ${esc(s.namn)}</h2><button type="button" class="ny-g-stang" data-nystang aria-label="Stäng guiden"></button></div>
+    ${rutt ? `<a class="ny-boka" href="${esc(rutt.url)}" ${EXT}>${rutt.namn}</a>` : ''}
+    ${NY_GUIDE.map(([rubrik, ...typer]) => del(rubrik, typer.flatMap(([typ, etikett]) => alla.filter(t => t.typ === typ).map(t => nyGuidePost(t, etikett))).join(''), rubrik === 'Tolvslaget' ? vader + program : '')).join('')}
+    ${del('Dagarna efter', alla.filter(t => t.typ === 'frukost').map(t => nyGuidePost(t, '1 jan')).join('') + (s.tips || []).map(t => nyGuidePost(t, t.nar)).join(''))}
+    <p class="ny-g-fot">Rubrikerna leder till källan. Kolla tiderna där innan ni går, för mycket ändras kring nyår.</p>`;
+}
+const nyGuideRuta = document.createElement('dialog'); nyGuideRuta.className = 'ny-guide'; nyGuideRuta.setAttribute('aria-labelledby', 'ny-g-h'); $('v-nyar').append(nyGuideRuta);
+const nyGuideKnapp = s => `<button type="button" class="ny-g-knapp" data-nyguide="${esc(s.id)}" aria-haspopup="dialog"><b>Nyårsguide</b><span>${!s.natt?.some(t => t.typ === 'tolv') ? 'Programmet, vädret och tips för dagarna efter' : s.mat ? 'Var ni ska stå, vad ni ska äta och vägen hem' : 'Var ni ska stå, vart ni går sen och vägen hem'}</span></button>`;
 function nyKort(s) {
   const M = NYAR.d.max, k = nyValt(s), r = k.r, alla = nyKombo(s), har = alla.filter(x => x.r === r).sort((a, b) => a.pris - b.pris), min = har[0], varde = [...har].sort((a, b) => nyVarde(b) - nyVarde(a))[0];
   const syns = NY.hotell.has(s.id) || har.length < 4 ? har : har.filter(x => x.h === k.h || x === min || x === varde);
@@ -175,12 +215,12 @@ function nyKort(s) {
   const tags = `<div class="st-tag">${k.pris <= M ? `<span class="ok">Under ${kr(M)}</span>` : ''}${fyr ? `<span>${fyr}</span>` : ''}</div>`;
   const gal = stGal({ bilder: [s.bild.url, k.h.bild].filter(Boolean), typ: 'Nyår', ort: s.namn }, s.bild.sida).replace('<div class="st-gal">', `<div class="st-gal">${tags}${vote}`);
   return `<article class="st-card ny-kort${upp.length > ner.length ? ' gillad' : ''}${ner.length > upp.length ? ' ned' : ''}" id="${id}" tabindex="-1">${gal}
-    <div class="st-body"><div class="st-top"><div><strong>${esc(s.namn)}</strong><span class="sub">${esc(s.land)} · nyårsfest ${s.betyg} av 5</span></div>
+    <div class="st-body"><div class="st-top"><div><strong>${esc(s.namn)}</strong><span class="sub">${esc(s.land)} · nyårsfest ${s.betyg} av 5${NY_VADER[s.id] ? `<br>${nyGrad(NY_VADER[s.id].t)} och ${NY_VADER[s.id].s || 'okänt väder'} vid tolvslaget` : ''}</span></div>
       <div class="st-pr"><b class="num${k.pris <= M ? ' good' : ''}">${kr(k.pris)}</b><span>totalt per person</span></div></div>
       ${upp.length || ner.length ? `<div class="st-rost">${upp.length ? `<span class="st-namn-upp">👍 ${esc(upp.join(', '))}</span>` : ''}${ner.length ? `<span class="st-namn-ner">👎 ${esc(ner.join(', '))}</span>` : ''}</div>` : ''}
       ${nyPoangRuta(s, k)}
       <p class="ny-text">${esc(s.text)} <a href="${esc(s.kalla.url)}" ${EXT}>${esc(s.kalla.namn)}</a>${s.bekraftat ? '' : ' <span class="mute">(årets program är inte bekräftat av staden)</span>'}</p>
-      ${nyTips(s)}
+      ${nyGuideKnapp(s)}
       ${s.viktigt ? `<a class="ny-viktigt" href="${esc(s.viktigtUrl)}" ${EXT}>${esc(s.viktigt)}</a>` : ''}
       ${nyDatum(s, k, alla)}
       <div class="ny-resa">${nyFlyg(r.u, 'Ut', k.h.pers === 4)}${nyFlyg(r.h, 'Hem', k.h.pers === 4)}${syns.map(x => nyHotell(s, x, x.h === k.h, har.length > 1 && x === varde)).join('')}${r.tillagg ? `<a class="ny-rad" href="${esc(r.tillagg.url)}" ${EXT}><b>Tåg</b><span class="ny-t">${esc(r.tillagg.text)}<span class="sub">${esc(r.tillagg.info)}</span></span><span class="num ny-hp">${kr(r.tillagg.pris)}<span class="sub">per person</span></span></a>` : ''}
@@ -303,16 +343,9 @@ async function nyDela(b) {
   } catch (e) { if (e.name !== 'AbortError') { prompt('Kopiera länken:', url); klar(); renderNyar(); } }
 }
 const nyRitaOm = fokus => { renderNyar(); $('nyar').querySelector(fokus)?.focus({ preventScroll: true }); };
-// Tipsrutan: en i taget. Musen öppnar den, ett tryck låser den öppen (dataset.fast), Esc eller ett tryck utanför stänger.
-function nyTipsVisa(t) {
-  for (const x of document.querySelectorAll('.ny-tips')) { const pa = x === t; x.classList.toggle('on', pa); x.lastElementChild.hidden = !pa; x.firstElementChild.setAttribute('aria-expanded', pa); if (!pa) delete x.dataset.fast; }
-}
-let nyTipsTid;
-$('v-nyar').addEventListener('pointerover', e => { const t = e.pointerType === 'mouse' && e.target.closest('.ny-tips'); if (!t) return; clearTimeout(nyTipsTid); if (!t.classList.contains('on')) nyTipsTid = setTimeout(() => nyTipsVisa(t), 150); });
-$('v-nyar').addEventListener('pointerout', e => { const t = e.pointerType === 'mouse' && e.target.closest('.ny-tips'); if (!t || t.contains(e.relatedTarget)) return; clearTimeout(nyTipsTid); if (t.classList.contains('on') && !t.dataset.fast) nyTipsTid = setTimeout(() => nyTipsVisa(null), 250); });
-$('v-nyar').addEventListener('keydown', e => { const t = e.key === 'Escape' && document.querySelector('.ny-tips.on'); if (t) { nyTipsVisa(null); t.firstElementChild.focus(); } });
+// Guiden stängs med krysset, Esc eller ett tryck utanför. Den ligger utanför #nyar och påverkas inte när sidan ritas om.
+nyGuideRuta.addEventListener('click', e => { if (e.target === nyGuideRuta || e.target.closest('[data-nystang]')) nyGuideRuta.close(); });
 $('v-nyar').addEventListener('click', e => {
-  if (!e.target.closest('.ny-tips') && document.querySelector('.ny-tips.on')) nyTipsVisa(null);
   const nav = e.target.closest('button[data-stnav]');
   if (nav) { const s = nav.parentElement.querySelector('.st-strip'); s?.scrollBy({ left: +nav.dataset.stnav * s.clientWidth, behavior: 'smooth' }); return; }
   const b = e.target.closest('button'); if (!b) return;
@@ -340,7 +373,7 @@ $('v-nyar').addEventListener('click', e => {
     if (NY.vy !== 'kort' || !$(id)) { NY.vy = 'kort'; renderNyar(); }
     $(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); $(id)?.focus({ preventScroll: true });
   }
-  else if ('nytips' in b.dataset) { const t = b.parentElement, fast = t.dataset.fast; nyTipsVisa(fast ? null : t); if (!fast) t.dataset.fast = 1; }
+  else if (b.dataset.nyguide) { nyGuideRuta.innerHTML = nyGuide(NYAR.d.stader.find(x => x.id === b.dataset.nyguide)); nyGuideRuta.showModal(); nyGuideRuta.scrollTop = 0; }
   else if ('nydela' in b.dataset) nyDela(b);
 });
 // Rita om först efter en stund: fältet tappar fokus när man trycker på en röstknapp, och ritades sidan om direkt skulle klicket gå förlorat
