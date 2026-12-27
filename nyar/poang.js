@@ -8,8 +8,9 @@ const nyMellan = (x, l) => { // rät linje mellan punkterna [värde, poäng]
 // Flygplatser långt från staden: avdrag och förklaring
 const NY_LANGT = { BVA: [2, 'lång buss från flygplatsen (Beauvais)'], BGY: [1, 'buss från Bergamo'], MXP: [1, 'tåg från Malpensa'], STN: [1, 'tåg från Stansted'], WMI: [1, 'buss från Modlin'], MMX: [3, 'tåg mellan Malmö och Köpenhamn'], NYO: [1, 'buss till Skavsta'], VST: [1, 'buss eller tåg till Västerås'] };
 // Pris per person med ett visst boende: paketets eget pris, annars flygen (och en eventuell anslutningsbuss, x.anslut) + rummet delat på två (h.pers = 4: på fyra)
-const nyResans = r => [r.u, r.h].reduce((n, x) => n + x.pris + (x.anslut?.pris || 0), 0);
-const nyPris = (r, h) => h.pp ?? Math.round(nyResans(r) + h.pris / (h.pers || 2));
+// x.pris4: per person när fyra delar en hytt på båten, räknas när boendet också är för fyra
+const nyResans = (r, pers) => [r.u, r.h].reduce((n, x) => n + (pers === 4 && x.pris4 || x.pris) + (x.anslut?.pris || 0), 0);
+const nyPris = (r, h) => h.pp ?? Math.round(nyResans(r, h.pers) + h.pris / (h.pers || 2));
 function nyPoang(s, r, h) {
   const kr = n => Math.round(n).toLocaleString('sv-SE') + ' kr', tal = n => String(n).replace('.', ','), delar = [];
   const lagg = (namn, max, p, varfor) => delar.push({ namn, max, p: Math.round(Math.max(0, Math.min(max, p)) * 10) / 10, varfor });

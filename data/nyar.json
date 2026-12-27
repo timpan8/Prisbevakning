@@ -1,5 +1,5 @@
 {
- "om": "Nyårsresor 2026/27 från Stockholm (fliken Nyår). Priser per person när två delar rum. Insamlat för hand 2026-12-27 från Google Flights, Booking, Ryanair, Skåne Aviation, Reseguiden (TripX), SAS Holidays, Norwegian Holidays och Expedia; poängen räknas ut i nyar/poang.js; priserna på flyg och hotell kan läsas om med collector/nyar.js och nyar/uppdatera.mjs.",
+ "om": "Nyårsresor 2026/27 från Stockholm (fliken Nyår). Priser per person när två delar rum. Insamlat för hand 2026-12-27 från Google Flights, Booking, Ryanair, Skåne Aviation, SJ, FlixBus, Tallink Silja, Viking Line, Airbnb, Reseguiden (TripX), SAS Holidays, Norwegian Holidays, Ticket, Solfaktor, Expedia med flera; poängen räknas ut i nyar/poang.js; priserna på flyg och hotell kan läsas om med collector/nyar.js och nyar/uppdatera.mjs.",
  "hamtat": "2026-12-27T03:41:00+01:00",
  "mal": 1500,
  "paketHamtat": "2026-12-27T04:21:00+01:00",
@@ -550,7 +550,7 @@
      "hotell": [
       {
        "namn": "Radisson Hotel Kaunas",
-       "betyg": 9,
+       "betyg": 8.6,
        "st": 4.5,
        "km": 0.5,
        "kmf": 2.2,
@@ -1878,6 +1878,15 @@
        "pp": 6162,
        "url": "https://www.apollo.se/booking-guide/core/list?departureAirportCode=ARN&travelAreaUri=der%3Atravelarea%3Adtno%3A520923&orderBy=Price&paxAges=18%2C18&searchProductCategoryCodes=FlightAndHotel&departureDate=2026-12-31&endDate=&duration=3&searchType=Uncached&paxConfig=0%2C1",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/947676829.jpg?k=4d98dc93c7fa1dab345b47766e23d3623c7315d3403934d394ac3e514279280b&o="
+      },
+      {
+       "namn": "Eurostars Metropole",
+       "betyg": 8.6,
+       "st": 4.5,
+       "km": 0.6,
+       "kmf": 0.6,
+       "pp": 6235,
+       "url": "https://www.apollo.se/booking-guide/core/list?departureAirportCode=ARN&travelAreaUri=der%3Atravelarea%3Adtno%3A520923&orderBy=Price&paxAges=18%2C18&searchProductCategoryCodes=FlightAndHotel&departureDate=2026-12-31&endDate=&duration=3&searchType=Uncached&paxConfig=0%2C1"
       }
      ],
      "pris": 6065
@@ -2331,7 +2340,7 @@
       },
       {
        "namn": "Mercure Gdansk Stare Miasto",
-       "betyg": 9.3,
+       "betyg": 8.4,
        "st": 4,
        "km": 0.6,
        "kmf": 3.9,
@@ -2398,6 +2407,15 @@
      },
      "hotell": [
       {
+       "namn": "Mercure Gdańsk Stare Miasto",
+       "betyg": 8.4,
+       "st": 4,
+       "km": 0.6,
+       "kmf": 3.9,
+       "pp": 3252,
+       "url": "https://www.ticket.se/deeplink.html?searchType=PACKAGE&channel=PACKAGE&startDate=2026-12-31&endDate=2027-01-02&outStartLocation=ARN&homeStartLocation=GDN&adultPaxCombination=2&childPaxCombination=&directFlight=false&source=TICKET"
+      },
+      {
        "namn": "B&B Hotel Gdańsk Old Town",
        "betyg": 9.1,
        "antal": 3616,
@@ -2409,7 +2427,7 @@
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/141446092.jpg?k=d11ca63d31eb18e70b6c13168c1502122c28bd44434e81b1889d6777e879b472&o="
       }
      ],
-     "pris": 3358
+     "pris": 3252
     },
     {
      "typ": "paket",
@@ -2674,7 +2692,7 @@
       },
       {
        "namn": "Mercure Gdansk Stare Miasto",
-       "betyg": 9.1,
+       "betyg": 8.4,
        "st": 4,
        "km": 0.6,
        "kmf": 3.9,
@@ -2834,7 +2852,7 @@
       },
       {
        "namn": "Mercure Gdansk Stare Miasto",
-       "betyg": 9,
+       "betyg": 8.4,
        "st": 4,
        "km": 0.6,
        "kmf": 3.9,
@@ -3074,6 +3092,113 @@
     },
     {
      "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-02",
+     "natter": 2,
+     "u": {
+      "satt": "båt",
+      "bolag": "Viking Line",
+      "fran": "Stockholm",
+      "till": "Helsingfors",
+      "avg": "2026-12-30T16:00",
+      "ank": "2026-12-31T10:10",
+      "byten": 0,
+      "pris": 465,
+      "url": "https://www.vikingline.se/ferry/swe/sv/select-ferry/?searchParams=eyJhIjoiT05FX1dBWSIsImIiOiIyMDI2LTEyLTMwIiwiYyI6IjIwMjYtMTItMzAiLCJkIjoiU1RPIiwiZSI6IkhFTCIsImYiOiIiLCJnIjoiIiwiaCI6MiwiaSI6W10sImoiOjIsImsiOltdLCJsIjpmYWxzZSwibSI6eyJBRFVMVCI6W10sIkNISUxEIjpbXSwiSU5GQU5UIjpbXSwiWU9VVEgiOltdfSwibiI6eyJBRFVMVCI6W10sIkNISUxEIjpbXSwiSU5GQU5UIjpbXSwiWU9VVEgiOltdfSwibyI6ZmFsc2UsInAiOnsiY29kZSI6Ik5PTkUiLCJxdWFudGl0eSI6MX0sInEiOnsiY29kZSI6Ik5PTkUiLCJxdWFudGl0eSI6MX0sInIiOmZhbHNlLCJzIjoiTk9ORSIsInQiOiIifQ%3D%3D",
+      "pris4": 340,
+      "url4": "https://www.vikingline.se/ferry/swe/sv/select-ferry/?searchParams=eyJhIjoiT05FX1dBWSIsImIiOiIyMDI2LTEyLTMwIiwiYyI6IjIwMjYtMTItMzAiLCJkIjoiU1RPIiwiZSI6IkhFTCIsImYiOiIiLCJnIjoiIiwiaCI6NCwiaSI6W10sImoiOjQsImsiOltdLCJsIjpmYWxzZSwibSI6eyJBRFVMVCI6W10sIkNISUxEIjpbXSwiSU5GQU5UIjpbXSwiWU9VVEgiOltdfSwibiI6eyJBRFVMVCI6W10sIkNISUxEIjpbXSwiSU5GQU5UIjpbXSwiWU9VVEgiOltdfSwibyI6ZmFsc2UsInAiOnsiY29kZSI6Ik5PTkUiLCJxdWFudGl0eSI6MX0sInEiOnsiY29kZSI6Ik5PTkUiLCJxdWFudGl0eSI6MX0sInIiOmZhbHNlLCJzIjoiTk9ORSIsInQiOiIifQ%3D%3D"
+     },
+     "h": {
+      "satt": "båt",
+      "bolag": "Tallink Silja",
+      "fran": "Helsingfors",
+      "till": "Stockholm",
+      "avg": "2027-01-02T16:45",
+      "ank": "2027-01-03T10:00",
+      "byten": 0,
+      "pris": 407,
+      "url": "https://booking.tallink.com/?locale=sv&country=SE&from=hel&to=sto&date=2027-01-02&adults=2&voyageType=ROUTETRIP",
+      "pris4": 297,
+      "url4": "https://booking.tallink.com/?locale=sv&country=SE&from=hel&to=sto&date=2027-01-02&adults=4&voyageType=ROUTETRIP"
+     },
+     "hotell": [
+      {
+       "namn": "Scandic Meilahti",
+       "betyg": 8.5,
+       "antal": 1127,
+       "st": 4,
+       "km": 2.8,
+       "kmf": 2.4,
+       "omr": "Meilahti",
+       "pris": 2212,
+       "url": "https://www.booking.com/hotel/fi/scandic-meilahti.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/654408388.jpg?k=65d32a2b91befc4f34192201f6c74b2d9ea3b56322d17fc413ce73deeaf700ee&o="
+      },
+      {
+       "namn": "Iso Roobertinkatu A - Picturesque Area in Helsinki Center Apartment",
+       "betyg": 8.4,
+       "antal": 78,
+       "km": 1.2,
+       "kmf": 1.6,
+       "omr": "Ullanlinna",
+       "pris": 2459,
+       "url": "https://www.booking.com/hotel/fi/picturesque-area-in-helsinki-center-apartment.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/803105388.jpg?k=2bdb86c68d5dc206cef9795f09c897c44ee3c4ed531c3f5ef0aa5d6a60eef50b&o="
+      },
+      {
+       "namn": "Töölö Sleephouse",
+       "betyg": 9.3,
+       "antal": 45,
+       "km": 1.9,
+       "kmf": 1.4,
+       "omr": "Bortre Tölö",
+       "pris": 2460,
+       "medlem": 2251,
+       "url": "https://www.booking.com/hotel/fi/toolo-sleephouse.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/727546144.jpg?k=6da35eb295e54a7dc01643a113b95027114194d060802a6d6a35e98e35f75a78&o="
+      },
+      {
+       "namn": "Central Kamppi Micro Loft, Quiet Courtyard",
+       "betyg": 8.9,
+       "antal": 29,
+       "km": 0.8,
+       "kmf": 0.8,
+       "omr": "Kampen",
+       "pris": 2556,
+       "url": "https://www.booking.com/hotel/fi/central-kamppi-micro-loft-quiet-courtyard.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/841961599.jpg?k=63eb7e4dc7482efddc7bfe8b3ee247e4b9ebfbe286e3b1b71e421ce5a1a1cdc7&o="
+      },
+      {
+       "namn": "Citybox Helsinki",
+       "betyg": 9.2,
+       "antal": 1179,
+       "km": 1.3,
+       "kmf": 1.2,
+       "omr": "",
+       "pris": 2574,
+       "url": "https://cityboxhotels.com/hotels/helsinki/helsinki?from=2026-12-31&to=2027-01-02#rooms",
+       "bild": null,
+       "sajt": "Citybox"
+      },
+      {
+       "namn": "Skönhet i utmärkt läge",
+       "betyg": 9.7,
+       "antal": 60,
+       "km": 1.5,
+       "kmf": 1,
+       "omr": "",
+       "pris": 3849,
+       "url": "https://www.airbnb.se/rooms/1419010669365662073?check_in=2026-12-31&check_out=2027-01-02&adults=4&currency=SEK",
+       "bild": "https://a0.muscache.com/im/pictures/miso/Hosting-1419010669365662073/original/50404a0a-5426-45b7-b162-5d85865df620.jpeg",
+       "sajt": "Airbnb",
+       "pers": 4,
+       "rum": "hela lägenheten"
+      }
+     ],
+     "pris": 1978
+    },
+    {
+     "typ": "flyg+hotell",
      "ut": "2026-12-29",
      "hem": "2027-01-01",
      "natter": 2,
@@ -3086,7 +3211,9 @@
       "ank": "2026-12-30T10:30",
       "byten": 0,
       "pris": 407,
-      "url": "https://booking.tallink.com/?locale=sv&country=SE&from=sto&to=hel&date=2026-12-29&adults=2&voyageType=ROUTETRIP"
+      "url": "https://booking.tallink.com/?locale=sv&country=SE&from=sto&to=hel&date=2026-12-29&adults=2&voyageType=ROUTETRIP",
+      "pris4": 297,
+      "url4": "https://booking.tallink.com/?locale=sv&country=SE&from=sto&to=hel&date=2026-12-29&adults=4&voyageType=ROUTETRIP"
      },
      "h": {
       "satt": "båt",
@@ -3097,7 +3224,9 @@
       "ank": "2027-01-02T10:00",
       "byten": 0,
       "pris": 502,
-      "url": "https://booking.tallink.com/?locale=sv&country=SE&from=hel&to=sto&date=2027-01-01&adults=2&voyageType=ROUTETRIP"
+      "url": "https://booking.tallink.com/?locale=sv&country=SE&from=hel&to=sto&date=2027-01-01&adults=2&voyageType=ROUTETRIP",
+      "pris4": 345,
+      "url4": "https://booking.tallink.com/?locale=sv&country=SE&from=hel&to=sto&date=2027-01-01&adults=4&voyageType=ROUTETRIP"
      },
      "hotell": [
       {
@@ -3152,7 +3281,7 @@
       },
       {
        "namn": "Citybox Helsinki",
-       "betyg": 9,
+       "betyg": 9.2,
        "antal": 12122,
        "st": 3,
        "km": 1.3,
@@ -3170,111 +3299,6 @@
     },
     {
      "typ": "flyg+hotell",
-     "ut": "2026-12-30",
-     "hem": "2027-01-02",
-     "natter": 2,
-     "u": {
-      "satt": "båt",
-      "bolag": "Tallink Silja",
-      "fran": "Stockholm",
-      "till": "Helsingfors",
-      "avg": "2026-12-30T16:30",
-      "ank": "2026-12-31T10:30",
-      "byten": 0,
-      "pris": 627,
-      "url": "https://booking.tallink.com/?locale=sv&country=SE&from=sto&to=hel&date=2026-12-30&adults=2&voyageType=ROUTETRIP"
-     },
-     "h": {
-      "satt": "båt",
-      "bolag": "Tallink Silja",
-      "fran": "Helsingfors",
-      "till": "Stockholm",
-      "avg": "2027-01-02T16:45",
-      "ank": "2027-01-03T10:00",
-      "byten": 0,
-      "pris": 407,
-      "url": "https://booking.tallink.com/?locale=sv&country=SE&from=hel&to=sto&date=2027-01-02&adults=2&voyageType=ROUTETRIP"
-     },
-     "hotell": [
-      {
-       "namn": "Scandic Meilahti",
-       "betyg": 8.5,
-       "antal": 1127,
-       "st": 4,
-       "km": 2.8,
-       "kmf": 2.4,
-       "omr": "Meilahti",
-       "pris": 2212,
-       "url": "https://www.booking.com/hotel/fi/scandic-meilahti.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/654408388.jpg?k=65d32a2b91befc4f34192201f6c74b2d9ea3b56322d17fc413ce73deeaf700ee&o="
-      },
-      {
-       "namn": "Iso Roobertinkatu A - Picturesque Area in Helsinki Center Apartment",
-       "betyg": 8.4,
-       "antal": 78,
-       "km": 1.2,
-       "kmf": 1.6,
-       "omr": "Ullanlinna",
-       "pris": 2459,
-       "url": "https://www.booking.com/hotel/fi/picturesque-area-in-helsinki-center-apartment.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/803105388.jpg?k=2bdb86c68d5dc206cef9795f09c897c44ee3c4ed531c3f5ef0aa5d6a60eef50b&o="
-      },
-      {
-       "namn": "Töölö Sleephouse",
-       "betyg": 9.3,
-       "antal": 45,
-       "km": 1.9,
-       "kmf": 1.4,
-       "omr": "Bortre Tölö",
-       "pris": 2460,
-       "medlem": 2251,
-       "url": "https://www.booking.com/hotel/fi/toolo-sleephouse.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/727546144.jpg?k=6da35eb295e54a7dc01643a113b95027114194d060802a6d6a35e98e35f75a78&o="
-      },
-      {
-       "namn": "Central Kamppi Micro Loft, Quiet Courtyard",
-       "betyg": 8.9,
-       "antal": 29,
-       "km": 0.8,
-       "kmf": 0.8,
-       "omr": "Kampen",
-       "pris": 2556,
-       "url": "https://www.booking.com/hotel/fi/central-kamppi-micro-loft-quiet-courtyard.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/841961599.jpg?k=63eb7e4dc7482efddc7bfe8b3ee247e4b9ebfbe286e3b1b71e421ce5a1a1cdc7&o="
-      },
-      {
-       "namn": "Family home in Kallio beside metro w/ free parking",
-       "betyg": 8.8,
-       "antal": 38,
-       "km": 2.1,
-       "kmf": 2,
-       "omr": "",
-       "pris": 4116,
-       "medlem": 3819,
-       "url": "https://www.booking.com/hotel/fi/family-home-in-kallio-beside-metro-w-free-parking.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/528907269.jpg?k=ec678523945057379a4253f79da0ea9e7bef3e807bc99687dbbc8e70d6ff2973&o=",
-       "pers": 4,
-       "rum": "lägenhet"
-      },
-      {
-       "namn": "Citybox Helsinki",
-       "betyg": 9,
-       "antal": 12122,
-       "st": 3,
-       "km": 1.3,
-       "kmf": 1.2,
-       "omr": "",
-       "pris": 4165,
-       "url": "https://www.booking.com/hotel/fi/citybox-helsinki.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/649673628.jpg?k=443a0f986a5bc7b5d5c326b3d741d684f53c7ea915596d0aa76bb0e86aff0ed6&o=",
-       "pers": 4,
-       "rum": "familjerum"
-      }
-     ],
-     "pris": 2140
-    },
-    {
-     "typ": "flyg+hotell",
      "ut": "2026-12-29",
      "hem": "2027-01-02",
      "natter": 3,
@@ -3287,7 +3311,9 @@
       "ank": "2026-12-30T10:30",
       "byten": 0,
       "pris": 407,
-      "url": "https://booking.tallink.com/?locale=sv&country=SE&from=sto&to=hel&date=2026-12-29&adults=2&voyageType=ROUTETRIP"
+      "url": "https://booking.tallink.com/?locale=sv&country=SE&from=sto&to=hel&date=2026-12-29&adults=2&voyageType=ROUTETRIP",
+      "pris4": 297,
+      "url4": "https://booking.tallink.com/?locale=sv&country=SE&from=sto&to=hel&date=2026-12-29&adults=4&voyageType=ROUTETRIP"
      },
      "h": {
       "satt": "båt",
@@ -3298,7 +3324,9 @@
       "ank": "2027-01-03T10:00",
       "byten": 0,
       "pris": 407,
-      "url": "https://booking.tallink.com/?locale=sv&country=SE&from=hel&to=sto&date=2027-01-02&adults=2&voyageType=ROUTETRIP"
+      "url": "https://booking.tallink.com/?locale=sv&country=SE&from=hel&to=sto&date=2027-01-02&adults=2&voyageType=ROUTETRIP",
+      "pris4": 297,
+      "url4": "https://booking.tallink.com/?locale=sv&country=SE&from=hel&to=sto&date=2027-01-02&adults=4&voyageType=ROUTETRIP"
      },
      "hotell": [
       {
@@ -3327,7 +3355,19 @@
       },
       {
        "namn": "Citybox Helsinki",
-       "betyg": 9,
+       "betyg": 9.2,
+       "antal": 1179,
+       "km": 1.3,
+       "kmf": 1.2,
+       "omr": "",
+       "pris": 3551,
+       "url": "https://cityboxhotels.com/hotels/helsinki/helsinki?from=2026-12-30&to=2027-01-02#rooms",
+       "bild": null,
+       "sajt": "Citybox"
+      },
+      {
+       "namn": "Citybox Helsinki",
+       "betyg": 9.2,
        "antal": 12122,
        "st": 3,
        "km": 1.3,
@@ -3339,18 +3379,18 @@
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/649673628.jpg?k=443a0f986a5bc7b5d5c326b3d741d684f53c7ea915596d0aa76bb0e86aff0ed6&o="
       },
       {
-       "namn": "Citybox Helsinki",
-       "betyg": 9,
-       "antal": 12122,
-       "st": 3,
-       "km": 1.3,
-       "kmf": 1.2,
+       "namn": "Skönhet i utmärkt läge",
+       "betyg": 9.7,
+       "antal": 60,
+       "km": 1.5,
+       "kmf": 1,
        "omr": "",
-       "pris": 5984,
-       "url": "https://www.booking.com/hotel/fi/citybox-helsinki.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/649673628.jpg?k=443a0f986a5bc7b5d5c326b3d741d684f53c7ea915596d0aa76bb0e86aff0ed6&o=",
+       "pris": 5210,
+       "url": "https://www.airbnb.se/rooms/1419010669365662073?check_in=2026-12-30&check_out=2027-01-02&adults=4&currency=SEK",
+       "bild": "https://a0.muscache.com/im/pictures/miso/Hosting-1419010669365662073/original/50404a0a-5426-45b7-b162-5d85865df620.jpeg",
+       "sajt": "Airbnb",
        "pers": 4,
-       "rum": "familjerum"
+       "rum": "hela lägenheten"
       }
      ],
      "pris": 2397
@@ -3381,6 +3421,45 @@
       "byten": 0
      },
      "hotell": [
+      {
+       "namn": "Scandic Park Helsinki",
+       "betyg": 8.4,
+       "antal": 6637,
+       "km": 1.2,
+       "kmf": 0.8,
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/292219190.jpg?k=403598d6608d667f18e5f40ec7e9cd7e5b8b5243c793a339451a9ff71b4788f8&o=",
+       "pp": 1752,
+       "pers": 4,
+       "rum": "familjerum",
+       "frukost": true,
+       "url": "https://booking.tallink.com/?locale=sv&country=SE&from=sto&to=hel&date=2026-12-30&adults=4&voyageType=HOTELROUTETRIP"
+      },
+      {
+       "namn": "Hotel AX",
+       "betyg": 9.1,
+       "antal": 4287,
+       "km": 2.1,
+       "kmf": 2.1,
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/381821567.jpg?k=4a5d020a140c85708a399f9112a257d9183067b8c66977465e4eeb36d980f7b8&o=",
+       "pp": 2189,
+       "pers": 4,
+       "rum": "två dubbelrum",
+       "frukost": true,
+       "url": "https://booking.tallink.com/?locale=sv&country=SE&from=sto&to=hel&date=2026-12-30&adults=4&voyageType=HOTELROUTETRIP"
+      },
+      {
+       "namn": "Scandic Park Helsinki",
+       "betyg": 8.4,
+       "antal": 6637,
+       "km": 1.2,
+       "kmf": 0.8,
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/292219190.jpg?k=403598d6608d667f18e5f40ec7e9cd7e5b8b5243c793a339451a9ff71b4788f8&o=",
+       "pp": 2274,
+       "pers": 4,
+       "rum": "två dubbelrum",
+       "frukost": true,
+       "url": "https://booking.tallink.com/?locale=sv&country=SE&from=sto&to=hel&date=2026-12-30&adults=4&voyageType=HOTELROUTETRIP"
+      },
       {
        "namn": "Hotel AX",
        "betyg": 9.1,
@@ -3610,7 +3689,7 @@
       },
       {
        "namn": "Citybox Helsinki",
-       "betyg": 9,
+       "betyg": 9.2,
        "antal": 12122,
        "st": 3,
        "km": 1.3,
@@ -3678,14 +3757,16 @@
      "natter": 3,
      "u": {
       "satt": "båt",
-      "bolag": "Tallink Silja",
+      "bolag": "Viking Line",
       "fran": "Stockholm",
       "till": "Helsingfors",
-      "avg": "2026-12-30T16:30",
-      "ank": "2026-12-31T10:30",
+      "avg": "2026-12-30T16:00",
+      "ank": "2026-12-31T10:10",
       "byten": 0,
-      "pris": 627,
-      "url": "https://booking.tallink.com/?locale=sv&country=SE&from=sto&to=hel&date=2026-12-30&adults=2&voyageType=ROUTETRIP"
+      "pris": 465,
+      "url": "https://www.vikingline.se/ferry/swe/sv/select-ferry/?searchParams=eyJhIjoiT05FX1dBWSIsImIiOiIyMDI2LTEyLTMwIiwiYyI6IjIwMjYtMTItMzAiLCJkIjoiU1RPIiwiZSI6IkhFTCIsImYiOiIiLCJnIjoiIiwiaCI6MiwiaSI6W10sImoiOjIsImsiOltdLCJsIjpmYWxzZSwibSI6eyJBRFVMVCI6W10sIkNISUxEIjpbXSwiSU5GQU5UIjpbXSwiWU9VVEgiOltdfSwibiI6eyJBRFVMVCI6W10sIkNISUxEIjpbXSwiSU5GQU5UIjpbXSwiWU9VVEgiOltdfSwibyI6ZmFsc2UsInAiOnsiY29kZSI6Ik5PTkUiLCJxdWFudGl0eSI6MX0sInEiOnsiY29kZSI6Ik5PTkUiLCJxdWFudGl0eSI6MX0sInIiOmZhbHNlLCJzIjoiTk9ORSIsInQiOiIifQ%3D%3D",
+      "pris4": 340,
+      "url4": "https://www.vikingline.se/ferry/swe/sv/select-ferry/?searchParams=eyJhIjoiT05FX1dBWSIsImIiOiIyMDI2LTEyLTMwIiwiYyI6IjIwMjYtMTItMzAiLCJkIjoiU1RPIiwiZSI6IkhFTCIsImYiOiIiLCJnIjoiIiwiaCI6NCwiaSI6W10sImoiOjQsImsiOltdLCJsIjpmYWxzZSwibSI6eyJBRFVMVCI6W10sIkNISUxEIjpbXSwiSU5GQU5UIjpbXSwiWU9VVEgiOltdfSwibiI6eyJBRFVMVCI6W10sIkNISUxEIjpbXSwiSU5GQU5UIjpbXSwiWU9VVEgiOltdfSwibyI6ZmFsc2UsInAiOnsiY29kZSI6Ik5PTkUiLCJxdWFudGl0eSI6MX0sInEiOnsiY29kZSI6Ik5PTkUiLCJxdWFudGl0eSI6MX0sInIiOmZhbHNlLCJzIjoiTk9ORSIsInQiOiIifQ%3D%3D"
      },
      "h": {
       "bolag": "Finnair",
@@ -3724,6 +3805,18 @@
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/442870069.jpg?k=1e0cf208d9419a50c313a83b0d170ec973fd25b68c300fc775025a1b879f2fdb&o="
       },
       {
+       "namn": "Citybox Helsinki",
+       "betyg": 9.2,
+       "antal": 1179,
+       "km": 1.3,
+       "kmf": 1.2,
+       "omr": "",
+       "pris": 3529,
+       "url": "https://cityboxhotels.com/hotels/helsinki/helsinki?from=2026-12-31&to=2027-01-03#rooms",
+       "bild": null,
+       "sajt": "Citybox"
+      },
+      {
        "namn": "Central Kamppi Micro Loft, Quiet Courtyard",
        "betyg": 8.9,
        "antal": 29,
@@ -3733,9 +3826,23 @@
        "pris": 3718,
        "url": "https://www.booking.com/hotel/fi/central-kamppi-micro-loft-quiet-courtyard.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/841961599.jpg?k=63eb7e4dc7482efddc7bfe8b3ee247e4b9ebfbe286e3b1b71e421ce5a1a1cdc7&o="
+      },
+      {
+       "namn": "Skönhet i utmärkt läge",
+       "betyg": 9.7,
+       "antal": 60,
+       "km": 1.5,
+       "kmf": 1,
+       "omr": "",
+       "pris": 5278,
+       "url": "https://www.airbnb.se/rooms/1419010669365662073?check_in=2026-12-31&check_out=2027-01-03&adults=4&currency=SEK",
+       "bild": "https://a0.muscache.com/im/pictures/miso/Hosting-1419010669365662073/original/50404a0a-5426-45b7-b162-5d85865df620.jpeg",
+       "sajt": "Airbnb",
+       "pers": 4,
+       "rum": "hela lägenheten"
       }
      ],
-     "pris": 3324
+     "pris": 3162
     },
     {
      "typ": "flyg+hotell",
@@ -3789,7 +3896,19 @@
       },
       {
        "namn": "Citybox Helsinki",
-       "betyg": 9,
+       "betyg": 9.2,
+       "antal": 1179,
+       "km": 1.3,
+       "kmf": 1.2,
+       "omr": "",
+       "pris": 3551,
+       "url": "https://cityboxhotels.com/hotels/helsinki/helsinki?from=2026-12-30&to=2027-01-02#rooms",
+       "bild": null,
+       "sajt": "Citybox"
+      },
+      {
+       "namn": "Citybox Helsinki",
+       "betyg": 9.2,
        "antal": 12122,
        "st": 3,
        "km": 1.3,
@@ -3801,18 +3920,18 @@
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/649673628.jpg?k=443a0f986a5bc7b5d5c326b3d741d684f53c7ea915596d0aa76bb0e86aff0ed6&o="
       },
       {
-       "namn": "Citybox Helsinki",
-       "betyg": 9,
-       "antal": 12122,
-       "st": 3,
-       "km": 1.3,
-       "kmf": 1.2,
+       "namn": "Skönhet i utmärkt läge",
+       "betyg": 9.7,
+       "antal": 60,
+       "km": 1.5,
+       "kmf": 1,
        "omr": "",
-       "pris": 5984,
-       "url": "https://www.booking.com/hotel/fi/citybox-helsinki.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/649673628.jpg?k=443a0f986a5bc7b5d5c326b3d741d684f53c7ea915596d0aa76bb0e86aff0ed6&o=",
+       "pris": 5210,
+       "url": "https://www.airbnb.se/rooms/1419010669365662073?check_in=2026-12-30&check_out=2027-01-02&adults=4&currency=SEK",
+       "bild": "https://a0.muscache.com/im/pictures/miso/Hosting-1419010669365662073/original/50404a0a-5426-45b7-b162-5d85865df620.jpeg",
+       "sajt": "Airbnb",
        "pers": 4,
-       "rum": "familjerum"
+       "rum": "hela lägenheten"
       }
      ],
      "pris": 3574
@@ -3843,7 +3962,7 @@
      "hotell": [
       {
        "namn": "Citybox Helsinki",
-       "betyg": 9,
+       "betyg": 9.2,
        "antal": 12122,
        "st": 3,
        "km": 1.3,
@@ -3891,7 +4010,7 @@
       },
       {
        "namn": "Citybox Helsinki",
-       "betyg": 9,
+       "betyg": 9.2,
        "antal": 12122,
        "st": 3,
        "km": 1.3,
@@ -3969,7 +4088,7 @@
       },
       {
        "namn": "Citybox Helsinki",
-       "betyg": 9,
+       "betyg": 9.2,
        "antal": 12122,
        "st": 3,
        "km": 1.3,
@@ -4032,6 +4151,18 @@
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/851627060.jpg?k=c3e2574ff7f14acaf8441dbc536e2c1d87d057cf01646654cfcd4c03abd150e6&o="
       },
       {
+       "namn": "Citybox Helsinki",
+       "betyg": 9.2,
+       "antal": 1179,
+       "km": 1.3,
+       "kmf": 1.2,
+       "omr": "",
+       "pris": 4506,
+       "url": "https://cityboxhotels.com/hotels/helsinki/helsinki?from=2026-12-30&to=2027-01-03#rooms",
+       "bild": null,
+       "sajt": "Citybox"
+      },
+      {
        "namn": "Central Kamppi Micro Loft, Quiet Courtyard",
        "betyg": 8.9,
        "antal": 29,
@@ -4044,7 +4175,7 @@
       },
       {
        "namn": "Citybox Helsinki",
-       "betyg": 9,
+       "betyg": 9.2,
        "antal": 12122,
        "st": 3,
        "km": 1.3,
@@ -4056,18 +4187,18 @@
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/649673628.jpg?k=443a0f986a5bc7b5d5c326b3d741d684f53c7ea915596d0aa76bb0e86aff0ed6&o="
       },
       {
-       "namn": "Citybox Helsinki",
-       "betyg": 9,
-       "antal": 12122,
-       "st": 3,
-       "km": 1.3,
-       "kmf": 1.2,
+       "namn": "Skönhet i utmärkt läge",
+       "betyg": 9.7,
+       "antal": 60,
+       "km": 1.5,
+       "kmf": 1,
        "omr": "",
-       "pris": 7511,
-       "url": "https://www.booking.com/hotel/fi/citybox-helsinki.sv.html?checkin=2026-12-30&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/649673628.jpg?k=443a0f986a5bc7b5d5c326b3d741d684f53c7ea915596d0aa76bb0e86aff0ed6&o=",
+       "pris": 6639,
+       "url": "https://www.airbnb.se/rooms/1419010669365662073?check_in=2026-12-30&check_out=2027-01-03&adults=4&currency=SEK",
+       "bild": "https://a0.muscache.com/im/pictures/miso/Hosting-1419010669365662073/original/50404a0a-5426-45b7-b162-5d85865df620.jpeg",
+       "sajt": "Airbnb",
        "pers": 4,
-       "rum": "familjerum"
+       "rum": "hela lägenheten"
       }
      ],
      "pris": 4040
@@ -4097,7 +4228,7 @@
      "hotell": [
       {
        "namn": "Citybox Helsinki",
-       "betyg": 9,
+       "betyg": 9.2,
        "antal": 12122,
        "st": 3,
        "km": 1.3,
@@ -4157,7 +4288,7 @@
      "hotell": [
       {
        "namn": "Citybox Helsinki",
-       "betyg": 9,
+       "betyg": 9.2,
        "antal": 12122,
        "st": 3,
        "km": 1.3,
@@ -4276,7 +4407,7 @@
      "hotell": [
       {
        "namn": "Citybox Helsinki",
-       "betyg": 9,
+       "betyg": 9.2,
        "antal": 12122,
        "st": 3,
        "km": 1.3,
@@ -4760,6 +4891,17 @@
      },
      "hotell": [
       {
+       "namn": "ibis budget Berlin Kurfürstendamm",
+       "betyg": 8.2,
+       "km": 2.6,
+       "kmf": 2.7,
+       "omr": "",
+       "pris": 1977,
+       "url": "https://all.accor.com/booking/en/accor/hotel/7968?compositions=2&dateIn=2026-12-31&nights=2",
+       "bild": null,
+       "sajt": "Accor"
+      },
+      {
        "namn": "One Way Apartment",
        "betyg": 8.1,
        "antal": 209,
@@ -4822,7 +4964,7 @@
        "rum": "familjerum"
       }
      ],
-     "pris": 2822,
+     "pris": 2744,
      "natt": true
     },
     {
@@ -4958,6 +5100,17 @@
      },
      "hotell": [
       {
+       "namn": "ibis budget Berlin Kurfürstendamm",
+       "betyg": 8.2,
+       "km": 2.6,
+       "kmf": 2.7,
+       "omr": "",
+       "pris": 2652,
+       "url": "https://all.accor.com/booking/en/accor/hotel/7968?compositions=2&dateIn=2026-12-31&nights=3",
+       "bild": null,
+       "sajt": "Accor"
+      },
+      {
        "namn": "One Way Apartment",
        "betyg": 8.1,
        "antal": 209,
@@ -5032,7 +5185,7 @@
        "rum": "familjerum"
       }
      ],
-     "pris": 4114,
+     "pris": 3868,
      "natt": true
     },
     {
@@ -5776,6 +5929,65 @@
     },
     {
      "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-03",
+     "natter": 3,
+     "etikett": "Bo i Malmö",
+     "u": {
+      "satt": "buss",
+      "bolag": "FlixBus",
+      "fran": "Cityterminalen",
+      "till": "Malmö",
+      "avg": "2026-12-30T23:25",
+      "ank": "2026-12-31T08:05",
+      "byten": 0,
+      "pris": 647,
+      "url": "https://shop.flixbus.se/search?departureCity=40dfdbe7-8646-11e6-9066-549f350fcb0c&arrivalCity=40dda2b5-8646-11e6-9066-549f350fcb0c&rideDate=30.12.2026&adult=2&_locale=sv"
+     },
+     "h": {
+      "satt": "buss",
+      "bolag": "FlixBus",
+      "fran": "Malmö",
+      "till": "Cityterminalen",
+      "avg": "2027-01-03T14:05",
+      "ank": "2027-01-03T22:05",
+      "byten": 0,
+      "pris": 577,
+      "url": "https://shop.flixbus.se/search?departureCity=40dda2b5-8646-11e6-9066-549f350fcb0c&arrivalCity=40dfdbe7-8646-11e6-9066-549f350fcb0c&rideDate=03.01.2027&adult=2&_locale=sv"
+     },
+     "hotell": [
+      {
+       "namn": "Hotel Royal Malmö",
+       "betyg": 8.1,
+       "antal": 5284,
+       "st": 4,
+       "km": 0.35,
+       "kmf": 27.9,
+       "omr": "Malmö",
+       "pris": 3263,
+       "medlem": 2936,
+       "frukost": true,
+       "url": "https://www.booking.com/hotel/se/best-western-royal.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/335174963.jpg?k=5fc98b15f33ddbcf5e7b4cdd8d0b4401cf05259ac238500e161eebd03abd906c&o="
+      },
+      {
+       "namn": "Unity Malmö - A Studio Hotel",
+       "betyg": 8.4,
+       "antal": 3331,
+       "km": 1.7,
+       "kmf": 29.9,
+       "omr": "Malmö",
+       "pris": 3484,
+       "medlem": 3136,
+       "url": "https://www.booking.com/hotel/se/unity-malmo.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/576769090.jpg?k=a7a65cd7d50dd9c0ea09e31a4d8fa5550ca8370cb65a6863b127d0500cfc69ac&o="
+      }
+     ],
+     "pris": 2856,
+     "obs": "Hotellet ligger i Malmö. Tåget över bron till Köpenhamn är inte inräknat – kolla nattågen innan ni bokar. Natten mot 31 december sover ni på bussen. Ta med giltigt id till gränsen."
+    },
+    {
+     "typ": "flyg+hotell",
      "ut": "2026-12-31",
      "hem": "2027-01-02",
      "natter": 2,
@@ -5817,6 +6029,64 @@
      ],
      "pris": 2969,
      "obs": "Tågpriset är från-pris för en resenär, så kolla att det gäller för er alla. Natten mot 3 januari sover ni på bussen. Ta med giltigt id till gränsen."
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-31",
+     "hem": "2027-01-03",
+     "natter": 3,
+     "etikett": "Bo i Malmö",
+     "u": {
+      "bolag": "Norwegian",
+      "fran": "ARN",
+      "till": "CPH",
+      "avg": "2026-12-31T07:00",
+      "ank": "2026-12-31T08:10",
+      "byten": 0,
+      "pris": 799,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVJOcgcIARIDQ1BIQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "satt": "buss",
+      "bolag": "FlixBus",
+      "fran": "Malmö",
+      "till": "Cityterminalen",
+      "avg": "2027-01-03T14:05",
+      "ank": "2027-01-03T22:05",
+      "byten": 0,
+      "pris": 577,
+      "url": "https://shop.flixbus.se/search?departureCity=40dda2b5-8646-11e6-9066-549f350fcb0c&arrivalCity=40dfdbe7-8646-11e6-9066-549f350fcb0c&rideDate=03.01.2027&adult=2&_locale=sv"
+     },
+     "hotell": [
+      {
+       "namn": "Hotel Royal Malmö",
+       "betyg": 8.1,
+       "antal": 5284,
+       "st": 4,
+       "km": 0.35,
+       "kmf": 27.9,
+       "omr": "Malmö",
+       "pris": 3263,
+       "medlem": 2936,
+       "frukost": true,
+       "url": "https://www.booking.com/hotel/se/best-western-royal.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/335174963.jpg?k=5fc98b15f33ddbcf5e7b4cdd8d0b4401cf05259ac238500e161eebd03abd906c&o="
+      },
+      {
+       "namn": "Unity Malmö - A Studio Hotel",
+       "betyg": 8.4,
+       "antal": 3331,
+       "km": 1.7,
+       "kmf": 29.9,
+       "omr": "Malmö",
+       "pris": 3484,
+       "medlem": 3136,
+       "url": "https://www.booking.com/hotel/se/unity-malmo.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/576769090.jpg?k=a7a65cd7d50dd9c0ea09e31a4d8fa5550ca8370cb65a6863b127d0500cfc69ac&o="
+      }
+     ],
+     "pris": 3008,
+     "obs": "Hotellet ligger i Malmö. Tåget över bron till Köpenhamn är inte inräknat – kolla nattågen innan ni bokar."
     },
     {
      "typ": "paket",
@@ -6386,7 +6656,7 @@
      "hotell": [
       {
        "namn": "Moment Hotels",
-       "betyg": 8.2,
+       "betyg": 7.6,
        "st": 3,
        "km": 27.6,
        "kmf": 28.2,
@@ -6591,7 +6861,7 @@
      "hotell": [
       {
        "namn": "Moment Hotels",
-       "betyg": 8.2,
+       "betyg": 7.6,
        "st": 3,
        "km": 27.6,
        "kmf": 28.2,
@@ -7217,7 +7487,9 @@
       "ank": "2026-12-30T11:00",
       "byten": 0,
       "pris": 593,
-      "url": "https://booking.tallink.com/?locale=sv&country=SE&from=sto&to=tal&date=2026-12-29&adults=2&voyageType=ROUTETRIP"
+      "url": "https://booking.tallink.com/?locale=sv&country=SE&from=sto&to=tal&date=2026-12-29&adults=2&voyageType=ROUTETRIP",
+      "pris4": 401,
+      "url4": "https://booking.tallink.com/?locale=sv&country=SE&from=sto&to=tal&date=2026-12-29&adults=4&voyageType=ROUTETRIP"
      },
      "h": {
       "satt": "båt",
@@ -7228,7 +7500,9 @@
       "ank": "2027-01-02T10:30",
       "byten": 0,
       "pris": 903,
-      "url": "https://booking.tallink.com/?locale=sv&country=SE&from=tal&to=sto&date=2027-01-01&adults=2&voyageType=ROUTETRIP"
+      "url": "https://booking.tallink.com/?locale=sv&country=SE&from=tal&to=sto&date=2027-01-01&adults=2&voyageType=ROUTETRIP",
+      "pris4": 556,
+      "url4": "https://booking.tallink.com/?locale=sv&country=SE&from=tal&to=sto&date=2027-01-01&adults=4&voyageType=ROUTETRIP"
      },
      "hotell": [
       {
@@ -7297,7 +7571,9 @@
       "ank": "2026-12-30T11:00",
       "byten": 0,
       "pris": 593,
-      "url": "https://booking.tallink.com/?locale=sv&country=SE&from=sto&to=tal&date=2026-12-29&adults=2&voyageType=ROUTETRIP"
+      "url": "https://booking.tallink.com/?locale=sv&country=SE&from=sto&to=tal&date=2026-12-29&adults=2&voyageType=ROUTETRIP",
+      "pris4": 401,
+      "url4": "https://booking.tallink.com/?locale=sv&country=SE&from=sto&to=tal&date=2026-12-29&adults=4&voyageType=ROUTETRIP"
      },
      "h": {
       "bolag": "SAS",
@@ -7376,7 +7652,9 @@
       "ank": "2026-12-30T11:00",
       "byten": 0,
       "pris": 593,
-      "url": "https://booking.tallink.com/?locale=sv&country=SE&from=sto&to=tal&date=2026-12-29&adults=2&voyageType=ROUTETRIP"
+      "url": "https://booking.tallink.com/?locale=sv&country=SE&from=sto&to=tal&date=2026-12-29&adults=2&voyageType=ROUTETRIP",
+      "pris4": 401,
+      "url4": "https://booking.tallink.com/?locale=sv&country=SE&from=sto&to=tal&date=2026-12-29&adults=4&voyageType=ROUTETRIP"
      },
      "h": {
       "bolag": "Ryanair",
@@ -7671,7 +7949,9 @@
       "ank": "2026-12-30T11:00",
       "byten": 0,
       "pris": 593,
-      "url": "https://booking.tallink.com/?locale=sv&country=SE&from=sto&to=tal&date=2026-12-29&adults=2&voyageType=ROUTETRIP"
+      "url": "https://booking.tallink.com/?locale=sv&country=SE&from=sto&to=tal&date=2026-12-29&adults=2&voyageType=ROUTETRIP",
+      "pris4": 401,
+      "url4": "https://booking.tallink.com/?locale=sv&country=SE&from=sto&to=tal&date=2026-12-29&adults=4&voyageType=ROUTETRIP"
      },
      "h": {
       "bolag": "Ryanair",
@@ -8554,6 +8834,24 @@
        "pp": 4406,
        "url": "https://www.ticket.se/deeplink.html?searchType=PACKAGE&channel=PACKAGE&startDate=2026-12-30&endDate=2027-01-02&outStartLocation=ARN&homeStartLocation=KRK&adultPaxCombination=2&childPaxCombination=&directFlight=false&source=TICKET",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/948563136.jpg?k=abd2b96fb3cdb4ef9597b0e618c16c925a4cc567498f8958bb51aba861053880&o="
+      },
+      {
+       "namn": "Plaza Boutique Hotel",
+       "betyg": 9,
+       "st": 4,
+       "km": 2.3,
+       "kmf": 2.1,
+       "pp": 4505,
+       "url": "https://www.ticket.se/deeplink.html?searchType=PACKAGE&channel=PACKAGE&startDate=2026-12-30&endDate=2027-01-02&outStartLocation=ARN&homeStartLocation=KRK&adultPaxCombination=2&childPaxCombination=&directFlight=false&source=TICKET"
+      },
+      {
+       "namn": "Niebieski Art Hotel & Spa",
+       "betyg": 8.6,
+       "st": 5,
+       "km": 1.8,
+       "kmf": 1.8,
+       "pp": 5078,
+       "url": "https://www.ticket.se/deeplink.html?searchType=PACKAGE&channel=PACKAGE&startDate=2026-12-30&endDate=2027-01-02&outStartLocation=ARN&homeStartLocation=KRK&adultPaxCombination=2&childPaxCombination=&directFlight=false&source=TICKET"
       }
      ],
      "pris": 4169
@@ -8606,7 +8904,8 @@
        "km": 2.3,
        "kmf": 2.1,
        "pp": 4979,
-       "url": "https://www.reseguiden.se/p/plaza-boutique-hotel-krakow-379119-b?last_minute=0&product_type=package_spec&building_id=379119&date=2026-12-29&month=12&lodging_id=2044677&price_id=dda95b2dff2e979b6d1fea5ce86410c1&departure_id=2673730"
+       "url": "https://www.reseguiden.se/p/plaza-boutique-hotel-krakow-379119-b?last_minute=0&product_type=package_spec&building_id=379119&date=2026-12-29&month=12&lodging_id=2044677&price_id=dda95b2dff2e979b6d1fea5ce86410c1&departure_id=2673730",
+       "betyg": 9
       }
      ],
      "pris": 4269
@@ -8811,7 +9110,8 @@
        "km": 2.3,
        "kmf": 2.1,
        "pp": 5069,
-       "url": "https://www.reseguiden.se/p/plaza-boutique-hotel-krakow-379119-b?last_minute=0&product_type=package_spec&building_id=379119&date=2026-12-30&month=12&lodging_id=2044677&price_id=d90be6562fd87d836f6cbdf6f6196a10&departure_id=2673730"
+       "url": "https://www.reseguiden.se/p/plaza-boutique-hotel-krakow-379119-b?last_minute=0&product_type=package_spec&building_id=379119&date=2026-12-30&month=12&lodging_id=2044677&price_id=d90be6562fd87d836f6cbdf6f6196a10&departure_id=2673730",
+       "betyg": 9
       },
       {
        "namn": "Park Inn by Radisson Krakow Hotel",
@@ -10074,7 +10374,7 @@
      "hotell": [
       {
        "namn": "Radisson RED Oslo Okern",
-       "betyg": 9.4,
+       "betyg": 8.9,
        "st": 4,
        "km": 3.9,
        "kmf": 4.3,
@@ -10257,7 +10557,7 @@
       },
       {
        "namn": "Scandic Holberg",
-       "betyg": 8.6,
+       "betyg": 8.3,
        "st": 4,
        "km": 0.8,
        "kmf": 0.9,
@@ -11602,7 +11902,7 @@
      "hotell": [
       {
        "namn": "Hotel Morfeo",
-       "betyg": 9.2,
+       "betyg": 9,
        "st": 4,
        "km": 4.4,
        "kmf": 4.6,
@@ -12561,7 +12861,7 @@
       },
       {
        "namn": "citizenM London Bankside hotel",
-       "betyg": 9.2,
+       "betyg": 8.6,
        "st": 4,
        "km": 2.1,
        "kmf": 1.3,
@@ -13930,17 +14230,18 @@
        "rum": "lägenhet"
       },
       {
-       "namn": "Appartement design Paris 13eme",
-       "betyg": 9.2,
-       "antal": 36,
-       "km": 2.5,
-       "kmf": 6.3,
+       "namn": "Rymlig lägenhet i centrala Paris – 3 rum",
+       "betyg": 9.9,
+       "antal": 16,
+       "km": 0.4,
+       "kmf": 4.6,
        "omr": "",
-       "pris": 7964,
-       "url": "https://www.booking.com/hotel/fr/appartement-pres-de-la-place-d-italie.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/559596348.jpg?k=5fe9a0779b9c0b568179d25cf189fc9f0c21760c92d2d246a05592324056d5e5&o=",
+       "pris": 7456,
+       "url": "https://www.airbnb.se/rooms/1360836186368657392?check_in=2026-12-31&check_out=2027-01-02&adults=4&currency=SEK",
+       "bild": "https://a0.muscache.com/im/pictures/miso/Hosting-1360836186368657392/original/c3c2a7d5-bd87-4f1a-b65b-dba72850b6ed.jpeg",
+       "sajt": "Airbnb",
        "pers": 4,
-       "rum": "lägenhet"
+       "rum": "hela lägenheten med 2 sovrum"
       }
      ],
      "pris": 4854
@@ -14542,6 +14843,20 @@
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/615153165.jpg?k=2426727f0be7c66ad4c18325d7d344bf33f529077028c664e69f8c62fff2c773&o=",
        "pers": 4,
        "rum": "lägenhet"
+      },
+      {
+       "namn": "Prag LÄGENHET 3 nära Karlsbron vid Michal&Friends",
+       "betyg": 9.8,
+       "antal": 456,
+       "km": 1.3,
+       "kmf": 1.4,
+       "omr": "",
+       "pris": 8578,
+       "url": "https://www.airbnb.se/rooms/22025344?check_in=2026-12-31&check_out=2027-01-03&adults=4&currency=SEK",
+       "bild": "https://a0.muscache.com/im/pictures/a5d16d86-7b5e-4c30-bf38-6d2e1f350249.jpg",
+       "sajt": "Airbnb",
+       "pers": 4,
+       "rum": "hela lägenheten"
       }
      ],
      "pris": 4606,
@@ -15131,6 +15446,17 @@
      },
      "hotell": [
       {
+       "namn": "ibis Wien Mariahilf",
+       "betyg": 8.2,
+       "km": 3,
+       "kmf": 3,
+       "omr": "",
+       "pris": 5439,
+       "url": "https://all.accor.com/booking/en/accor/hotel/0796?compositions=2&dateIn=2026-12-31&nights=2",
+       "bild": null,
+       "sajt": "Accor"
+      },
+      {
        "namn": "PLAZA INN Amedia Wien",
        "betyg": 8.3,
        "antal": 5495,
@@ -15183,7 +15509,7 @@
        "rum": "fyrbäddsrum"
       }
      ],
-     "pris": 7180
+     "pris": 7127
     },
     {
      "typ": "flyg+hotell",
@@ -15212,6 +15538,17 @@
       "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAyagcIARIDVklFcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
      },
      "hotell": [
+      {
+       "namn": "ibis Wien Mariahilf",
+       "betyg": 8.2,
+       "km": 3,
+       "kmf": 3,
+       "omr": "",
+       "pris": 6754,
+       "url": "https://all.accor.com/booking/en/accor/hotel/0796?compositions=2&dateIn=2026-12-30&nights=3",
+       "bild": null,
+       "sajt": "Accor"
+      },
       {
        "namn": "St Martin Apartment",
        "betyg": 9.1,
@@ -15250,7 +15587,47 @@
        "rum": "lägenhet"
       }
      ],
-     "pris": 7920
+     "pris": 7784
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-31",
+     "hem": "2027-01-03",
+     "natter": 3,
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "VIE",
+      "avg": "2026-12-31T10:15",
+      "ank": "2026-12-31T12:30",
+      "byten": 0,
+      "pris": 1752,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVJOcgcIARIDVklFQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Austrian",
+      "fran": "VIE",
+      "till": "ARN",
+      "avg": "2027-01-03T20:20",
+      "ank": "2027-01-03T22:35",
+      "byten": 0,
+      "pris": 2812,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAzagcIARIDVklFcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "ibis Wien Mariahilf",
+       "betyg": 8.2,
+       "km": 3,
+       "kmf": 3,
+       "omr": "",
+       "pris": 6473,
+       "url": "https://all.accor.com/booking/en/accor/hotel/0796?compositions=2&dateIn=2026-12-31&nights=3",
+       "bild": null,
+       "sajt": "Accor"
+      }
+     ],
+     "pris": 7801
     }
    ]
   },
@@ -16254,7 +16631,7 @@
       },
       {
        "namn": "ibis Styles Warszawa City",
-       "betyg": 9,
+       "betyg": 9.1,
        "antal": 8046,
        "st": 4,
        "km": 2.1,
@@ -16263,17 +16640,6 @@
        "frukost": true,
        "url": "https://www.ticket.se/charter/?departures=Stockholm+Arlanda&earliestDeparture=2026-12-31&latestDeparture=2026-12-31&duration=2-6&destinations=Warszawa%2C+Polen&maxPrice=6500&sortField=PRICE",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/904612908.jpg?k=657525e2dafa8692568e266c1a81848118d8cefe95ce336d7b7247939efc68dd&o="
-      },
-      {
-       "namn": "Mercure Warszawa Centrum",
-       "betyg": 8.9,
-       "antal": 6001,
-       "st": 4,
-       "km": 0.8,
-       "kmf": 2,
-       "pp": 4495,
-       "url": "https://www.ticket.se/charter/?departures=Stockholm+Arlanda&earliestDeparture=2026-12-31&latestDeparture=2026-12-31&duration=2-6&destinations=Warszawa%2C+Polen&maxPrice=6500&sortField=PRICE",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/667795123.jpg?k=39d7b9c2c94a912894e5b678112c8c7387a3c0c67701b098e5790c8f1b604de1&o="
       },
       {
        "namn": "Novotel Warszawa Centrum",
@@ -16285,6 +16651,26 @@
        "pp": 4683,
        "url": "https://www.ticket.se/charter/?departures=Stockholm+Arlanda&earliestDeparture=2026-12-31&latestDeparture=2026-12-31&duration=2-6&destinations=Warszawa%2C+Polen&maxPrice=6500&sortField=PRICE",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/946553654.jpg?k=65c6ef7e37c4413a547d6716ff6ca922fda5fc52df3d7ecf166decdcfa278d79&o="
+      },
+      {
+       "namn": "Mercure Warszawa Centrum",
+       "betyg": 8.9,
+       "antal": 6001,
+       "st": 4,
+       "km": 0.8,
+       "kmf": 2,
+       "pp": 4790,
+       "url": "https://www.ticket.se/charter/?departures=Stockholm+Arlanda&earliestDeparture=2026-12-31&latestDeparture=2026-12-31&duration=2-6&destinations=Warszawa%2C+Polen&maxPrice=6500&sortField=PRICE",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/667795123.jpg?k=39d7b9c2c94a912894e5b678112c8c7387a3c0c67701b098e5790c8f1b604de1&o="
+      },
+      {
+       "namn": "Polonia Palace",
+       "betyg": 9.2,
+       "st": 4,
+       "km": 0.1,
+       "kmf": 2,
+       "pp": 4902,
+       "url": "https://www.ticket.se/charter/?departures=Stockholm+Arlanda&earliestDeparture=2026-12-31&latestDeparture=2026-12-31&duration=2-6&destinations=Warszawa%2C+Polen&maxPrice=6500&sortField=PRICE"
       }
      ],
      "pris": 4242
@@ -17160,6 +17546,34 @@
        "medlem": 2691,
        "url": "https://www.booking.com/hotel/be/the-liman.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/703706052.jpg?k=8829a6818d229d54611f811271efe65c8f3d99e529d040632afbb064ecd0d714&o="
+      },
+      {
+       "namn": "Urban Yard Hotel Centre Midi Station",
+       "betyg": 8.2,
+       "antal": 6474,
+       "st": 3,
+       "km": 1.2,
+       "kmf": 6,
+       "omr": "",
+       "pris": 4688,
+       "url": "https://www.booking.com/hotel/be/ustel.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/323460893.jpg?k=7802c94c9380b5ac09ed119d5d246f77feac46901f9677737ea3f1cea705a5fa&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
+      },
+      {
+       "namn": "Hotel Du Congres",
+       "betyg": 8.6,
+       "antal": 4335,
+       "st": 3,
+       "km": 1.1,
+       "kmf": 5.4,
+       "omr": "",
+       "pris": 4767,
+       "url": "https://www.booking.com/hotel/be/ducongres.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/923592870.jpg?k=70fa6913c11242c3d74b8b8bd77758f011265f5b3e4112a5301b0bc94c560aa5&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
       }
      ],
      "pris": 3549,
@@ -17239,6 +17653,34 @@
        "medlem": 2691,
        "url": "https://www.booking.com/hotel/be/the-liman.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/703706052.jpg?k=8829a6818d229d54611f811271efe65c8f3d99e529d040632afbb064ecd0d714&o="
+      },
+      {
+       "namn": "Urban Yard Hotel Centre Midi Station",
+       "betyg": 8.2,
+       "antal": 6474,
+       "st": 3,
+       "km": 1.2,
+       "kmf": 6,
+       "omr": "",
+       "pris": 4688,
+       "url": "https://www.booking.com/hotel/be/ustel.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/323460893.jpg?k=7802c94c9380b5ac09ed119d5d246f77feac46901f9677737ea3f1cea705a5fa&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
+      },
+      {
+       "namn": "Hotel Du Congres",
+       "betyg": 8.6,
+       "antal": 4335,
+       "st": 3,
+       "km": 1.1,
+       "kmf": 5.4,
+       "omr": "",
+       "pris": 4767,
+       "url": "https://www.booking.com/hotel/be/ducongres.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/923592870.jpg?k=70fa6913c11242c3d74b8b8bd77758f011265f5b3e4112a5301b0bc94c560aa5&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
       }
      ],
      "pris": 3810
@@ -17456,7 +17898,7 @@
      "hotell": [
       {
        "namn": "B&B Hotel Brussels Centre Gare du Midi",
-       "betyg": 8.8,
+       "betyg": 8.2,
        "st": 3,
        "km": 1.4,
        "kmf": 6.5,
@@ -17538,6 +17980,33 @@
        "medlem": 5708,
        "url": "https://www.booking.com/hotel/be/the-liman.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/703706052.jpg?k=8829a6818d229d54611f811271efe65c8f3d99e529d040632afbb064ecd0d714&o="
+      },
+      {
+       "namn": "MEININGER Hotel Bruxelles Gare du Midi",
+       "betyg": 8.1,
+       "antal": 8940,
+       "km": 2,
+       "kmf": 6.6,
+       "omr": "",
+       "pris": 8347,
+       "url": "https://www.booking.com/hotel/be/meininger-brussels-gare-du-midi.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/371067372.jpg?k=32158af4677688b5b5022e716dd8d283839381628e67e5975367764519ef61e9&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
+      },
+      {
+       "namn": "MEININGER Hotels Bruxelles City Center",
+       "betyg": 8.3,
+       "antal": 3712,
+       "st": 3,
+       "km": 1.1,
+       "kmf": 4.9,
+       "omr": "",
+       "pris": 8539,
+       "url": "https://www.booking.com/hotel/be/meininger-bra1-4ssel-city-center.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/421661900.jpg?k=ff86c186ad7e9fd08d22d0e861a6f627b467c3990a70b7a7ede0f297ad6daaaa&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
       }
      ],
      "pris": 6232,
@@ -17640,6 +18109,33 @@
        "medlem": 5708,
        "url": "https://www.booking.com/hotel/be/the-liman.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/703706052.jpg?k=8829a6818d229d54611f811271efe65c8f3d99e529d040632afbb064ecd0d714&o="
+      },
+      {
+       "namn": "MEININGER Hotel Bruxelles Gare du Midi",
+       "betyg": 8.1,
+       "antal": 8940,
+       "km": 2,
+       "kmf": 6.6,
+       "omr": "",
+       "pris": 8347,
+       "url": "https://www.booking.com/hotel/be/meininger-brussels-gare-du-midi.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/371067372.jpg?k=32158af4677688b5b5022e716dd8d283839381628e67e5975367764519ef61e9&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
+      },
+      {
+       "namn": "MEININGER Hotels Bruxelles City Center",
+       "betyg": 8.3,
+       "antal": 3712,
+       "st": 3,
+       "km": 1.1,
+       "kmf": 4.9,
+       "omr": "",
+       "pris": 8539,
+       "url": "https://www.booking.com/hotel/be/meininger-bra1-4ssel-city-center.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/421661900.jpg?k=ff86c186ad7e9fd08d22d0e861a6f627b467c3990a70b7a7ede0f297ad6daaaa&o=",
+       "pers": 4,
+       "rum": "fyrbäddsrum"
       }
      ],
      "pris": 6493
@@ -17742,6 +18238,19 @@
        "pris": 370,
        "url": "https://www.booking.com/hotel/al/city-charm-and-comfort-apartment.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/844528912.jpg?k=4d74c3c6dc48a5b23be0bbbbbf8f9b86644de654bd7e209dcdab4ad1125e9a1d&o="
+      },
+      {
+       "namn": "Scutari Apartment",
+       "betyg": 9.4,
+       "antal": 37,
+       "km": 1.1,
+       "kmf": 1,
+       "omr": "",
+       "pris": 449,
+       "url": "https://www.booking.com/hotel/al/city-charm-and-comfort-apartment.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/844528912.jpg?k=4d74c3c6dc48a5b23be0bbbbbf8f9b86644de654bd7e209dcdab4ad1125e9a1d&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 3328
@@ -17793,6 +18302,19 @@
        "pris": 1111,
        "url": "https://www.booking.com/hotel/al/city-charm-and-comfort-apartment.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/844528912.jpg?k=4d74c3c6dc48a5b23be0bbbbbf8f9b86644de654bd7e209dcdab4ad1125e9a1d&o="
+      },
+      {
+       "namn": "Scutari Apartment",
+       "betyg": 9.4,
+       "antal": 37,
+       "km": 1.1,
+       "kmf": 1,
+       "omr": "",
+       "pris": 1347,
+       "url": "https://www.booking.com/hotel/al/city-charm-and-comfort-apartment.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/844528912.jpg?k=4d74c3c6dc48a5b23be0bbbbbf8f9b86644de654bd7e209dcdab4ad1125e9a1d&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 3608
@@ -17963,6 +18485,19 @@
        "pris": 1729,
        "url": "https://www.booking.com/hotel/lt/mai-ram-yoga-house.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/183274868.jpg?k=0a6784fe051e81275a1c1b3f0223934d99b5bc029cc2f80b57adf1341b79ed9f&o="
+      },
+      {
+       "namn": "Mine Soul Loft",
+       "betyg": 8.6,
+       "antal": 154,
+       "km": 1.6,
+       "kmf": 1.7,
+       "omr": "",
+       "pris": 2840,
+       "url": "https://www.booking.com/hotel/lt/mine-soul-loft.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/607807773.jpg?k=4291725a31d6879e882aeefaf0869b6281a42148801c2b2825328904da7e86d1&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 4050
@@ -18038,6 +18573,19 @@
        "pris": 2335,
        "url": "https://www.booking.com/hotel/lt/old-town-loft-vilnius3.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/751541903.jpg?k=537a358fc92fded9dc562406f3c252993bb107a6b4161eb98bd99be92d9c93a2&o="
+      },
+      {
+       "namn": "TopFloor Apartments",
+       "betyg": 9.4,
+       "antal": 720,
+       "km": 2.1,
+       "kmf": 2.1,
+       "omr": "",
+       "pris": 4184,
+       "url": "https://www.booking.com/hotel/lt/topfloor-apartments-vilnius.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/523592788.jpg?k=9a885b2c888ad4a619c43e41ac4e420fc1f7fdeea19066063b8f6a89a9636a3f&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 4348
@@ -18091,6 +18639,19 @@
        "pris": 2885,
        "url": "https://www.booking.com/hotel/lt/bed-amp-blues.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/945674976.jpg?k=9f8984456929e505d8cf0226eb4d0f32c0b061a02ead5b9236547c1f60e8b1ad&o="
+      },
+      {
+       "namn": "Zalgirio apartment",
+       "betyg": 9.5,
+       "antal": 56,
+       "km": 2,
+       "kmf": 2.1,
+       "omr": "",
+       "pris": 4816,
+       "url": "https://www.booking.com/hotel/lt/zalgirio-apartment.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/209550934.jpg?k=6755579c46a2f7be73cc8523ee46b2b194c64fe29a9741d9b789d87718c6cbfc&o=",
+       "pers": 4,
+       "rum": "lägenhet"
       }
      ],
      "pris": 4455
@@ -18327,6 +18888,594 @@
       }
      ],
      "pris": 5192
+    }
+   ]
+  },
+  {
+   "id": "nyar-katowice",
+   "ordning": 26,
+   "namn": "Katowice",
+   "land": "Polen",
+   "betyg": 4,
+   "fyrverkeri": "nej",
+   "gratis": true,
+   "bekraftat": true,
+   "text": "Tv-kanalen TVP:s stora nyårskonsert vid arenan Spodek, gratis utan biljett. Insläpp cirka kl. 18, musik till 01. Robbie Williams och cirka 30 polska artister. Inget fyrverkeri är utlyst.",
+   "kalla": {
+    "namn": "PIK Katowice",
+    "url": "https://pik.katowice.pl/sylwester-z-dwojka-na-slasku/"
+   },
+   "tips": [
+    {
+     "nar": "Nyårsnatten",
+     "rubrik": "Gratis kollektivtrafik i tolv timmar",
+     "text": "Gäller från kl. 18 på nyårsafton, men bara med en särskild kupong från Transport GZM. Hämta den i förväg.",
+     "pris": "gratis med kupong",
+     "url": "https://www.infokatowice.pl/2026/12/25/bezplatna-komunikacja-miejska-podczas-sylwestra-w-katowicach-bedzie-potrzebny-specjalny-kupon/"
+    },
+    {
+     "nar": "30 dec–3 jan",
+     "rubrik": "Julmarknaden på Rynek",
+     "text": "Öppen till 10 januari, kl. 10–20 måndag–torsdag och 10–21 fredag–söndag. Tiderna på nyårsdagen är inte bekräftade.",
+     "pris": "gratis",
+     "url": "https://www.dzieckowpodrozy.pl/jarmark-bozonarodzeniowy-katowice-otwarcie/"
+    }
+   ],
+   "bild": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/At_Katowice_2024_430_-_Spodek.jpg/960px-At_Katowice_2024_430_-_Spodek.jpg",
+    "av": "Photograph by Mike Peel (www.mikepeel.net)",
+    "lic": "CC BY-SA 4.0",
+    "sida": "https://commons.wikimedia.org/wiki/File:At_Katowice_2024_430_-_Spodek.jpg"
+   },
+   "fest": "Plac Sławika i Antalla vid Spodek",
+   "resor": [
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-01",
+     "natter": 2,
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "KRK",
+      "avg": "2026-12-30T20:35",
+      "ank": "2026-12-30T22:35",
+      "byten": 0,
+      "pris": 572,
+      "url": "https://www.ryanair.com/se/sv/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-30&isReturn=false&originIata=ARN&destinationIata=KRK",
+      "anslut": {
+       "bolag": "FlixBus",
+       "fran": "Kraków flygplats",
+       "till": "Katowice",
+       "avg": "2026-12-30T23:55",
+       "ank": "2026-12-31T00:50",
+       "pris": 157,
+       "url": "https://shop.flixbus.se/search?departureCity=12fb32b4-db51-4e59-9cae-7dc9d629934b&arrivalCity=40de7b94-8646-11e6-9066-549f350fcb0c&rideDate=30.12.2026&adult=2&_locale=sv"
+      }
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "KRK",
+      "till": "ARN",
+      "avg": "2027-01-01T16:25",
+      "ank": "2027-01-01T18:30",
+      "byten": 0,
+      "pris": 1130,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDS1JLcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se",
+      "anslut": {
+       "bolag": "FlixBus",
+       "fran": "Katowice",
+       "till": "Kraków flygplats",
+       "avg": "2027-01-01T12:40",
+       "ank": "2027-01-01T13:40",
+       "pris": 167,
+       "url": "https://shop.flixbus.se/search?departureCity=40de7b94-8646-11e6-9066-549f350fcb0c&arrivalCity=12fb32b4-db51-4e59-9cae-7dc9d629934b&rideDate=01.01.2027&adult=2&_locale=sv"
+      }
+     },
+     "hotell": [
+      {
+       "namn": "ibis budget Katowice Centrum",
+       "betyg": 8,
+       "antal": 4183,
+       "st": 1,
+       "km": 0.9,
+       "kmf": 0.8,
+       "omr": "",
+       "pris": 1805,
+       "url": "https://www.booking.com/hotel/pl/ibis-budget-katowice-centrum.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/949716883.jpg?k=7aa406d471adc9699f342539f6bc3168c2ec679e45b93ae473a74558d7a6bc20&o="
+      },
+      {
+       "namn": "Mario Apartments #1",
+       "betyg": 8.7,
+       "antal": 641,
+       "km": 0.5,
+       "kmf": 1.2,
+       "omr": "",
+       "pris": 2412,
+       "medlem": 2170,
+       "url": "https://www.booking.com/hotel/pl/mario-apartments-1-katowice.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/550645692.jpg?k=e9f1f8821a081733e6aa7130d2db5e19a49bbcca576393427d56bc013f8fb267&o="
+      },
+      {
+       "namn": "ApartHotel Katowice - Deluxe Rooms with King Beds, City Center, Free W",
+       "betyg": 8.7,
+       "antal": 1317,
+       "km": 0.6,
+       "kmf": 1.3,
+       "omr": "",
+       "pris": 2445,
+       "medlem": 2200,
+       "url": "https://www.booking.com/hotel/pl/aparthotel-katowice.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/533741054.jpg?k=9aa2220dfc58651953e7567449367c810d178d75ca5b9dfcd9fe7b898c4a103d&o="
+      },
+      {
+       "namn": "Dream Apartaments Katowice",
+       "betyg": 9.1,
+       "antal": 186,
+       "km": 0.2,
+       "kmf": 0.8,
+       "omr": "",
+       "pris": 2894,
+       "url": "https://www.booking.com/hotel/pl/dream-apartaments-katowice.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/635603733.jpg?k=832fa75dff44b03ab22bd7365d407c1679493e268beb6ad7798dae4a475af75f&o="
+      },
+      {
+       "namn": "Residence 1905",
+       "betyg": 9.2,
+       "antal": 887,
+       "km": 0.7,
+       "kmf": 1.4,
+       "omr": "",
+       "pris": 3754,
+       "url": "https://www.booking.com/hotel/pl/residence-1905.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/515978027.jpg?k=e8efe41e67a92f6da2c44d9d1c3e60d15356ae41e411494138bc0eab599789b9&o=",
+       "pers": 4,
+       "rum": "lägenhet"
+      }
+     ],
+     "pris": 2929
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-02",
+     "natter": 3,
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "KRK",
+      "avg": "2026-12-30T20:35",
+      "ank": "2026-12-30T22:35",
+      "byten": 0,
+      "pris": 572,
+      "url": "https://www.ryanair.com/se/sv/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-30&isReturn=false&originIata=ARN&destinationIata=KRK",
+      "anslut": {
+       "bolag": "FlixBus",
+       "fran": "Kraków flygplats",
+       "till": "Katowice",
+       "avg": "2026-12-30T23:55",
+       "ank": "2026-12-31T00:50",
+       "pris": 157,
+       "url": "https://shop.flixbus.se/search?departureCity=12fb32b4-db51-4e59-9cae-7dc9d629934b&arrivalCity=40de7b94-8646-11e6-9066-549f350fcb0c&rideDate=30.12.2026&adult=2&_locale=sv"
+      }
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "KRK",
+      "till": "ARN",
+      "avg": "2027-01-02T08:10",
+      "ank": "2027-01-02T10:15",
+      "byten": 0,
+      "pris": 1215,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAyagcIARIDS1JLcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se",
+      "anslut": {
+       "bolag": "FlixBus",
+       "fran": "Katowice",
+       "till": "Kraków flygplats",
+       "avg": "2027-01-02T05:15",
+       "ank": "2027-01-02T06:10",
+       "pris": 167,
+       "url": "https://shop.flixbus.se/search?departureCity=40de7b94-8646-11e6-9066-549f350fcb0c&arrivalCity=12fb32b4-db51-4e59-9cae-7dc9d629934b&rideDate=02.01.2027&adult=2&_locale=sv"
+      }
+     },
+     "hotell": [
+      {
+       "namn": "Great Polonia Silesian Quality Hotel",
+       "betyg": 8.2,
+       "antal": 2461,
+       "st": 3,
+       "km": 1.8,
+       "kmf": 2.3,
+       "omr": "",
+       "pris": 2409,
+       "url": "https://www.booking.com/hotel/pl/systempremiumkatowice.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/863656201.jpg?k=b45ddf67681f1f744977c2313e38f17738c4cf494eb2c51c38c16c68b192ebf0&o="
+      },
+      {
+       "namn": "Park Hotel Diament Katowice",
+       "betyg": 8.8,
+       "antal": 3271,
+       "st": 4,
+       "km": 1.6,
+       "kmf": 2.3,
+       "omr": "",
+       "pris": 2988,
+       "url": "https://www.booking.com/hotel/pl/parkhoteldiamentkatowice.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/775820398.jpg?k=390c9fcfea8fd52e39b57f2ce935844e7c36a8ac91c7a51376add6f8516b2bb0&o="
+      },
+      {
+       "namn": "ApartHotel Katowice - Deluxe Rooms with King Beds, City Center, Free W",
+       "betyg": 8.7,
+       "antal": 1317,
+       "km": 0.6,
+       "kmf": 1.3,
+       "omr": "",
+       "pris": 3244,
+       "medlem": 2920,
+       "url": "https://www.booking.com/hotel/pl/aparthotel-katowice.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/533741054.jpg?k=9aa2220dfc58651953e7567449367c810d178d75ca5b9dfcd9fe7b898c4a103d&o="
+      },
+      {
+       "namn": "HostLoop Aparthotel - Centrum Katowic, Dworzec PKP, Self Check-in",
+       "betyg": 8.8,
+       "antal": 161,
+       "km": 0.3,
+       "kmf": 0.7,
+       "omr": "",
+       "pris": 3268,
+       "medlem": 2941,
+       "url": "https://www.booking.com/hotel/pl/hostloop-aparthotel-chopina-6.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/906161444.jpg?k=9247d70c6704417f2137efa77949e1a95f1e148b368d5755f999f0bb923ef162&o="
+      },
+      {
+       "namn": "Holdek Apartamenty Ceglana",
+       "betyg": 8.7,
+       "antal": 1778,
+       "km": 1.8,
+       "kmf": 2.5,
+       "omr": "",
+       "pris": 4709,
+       "medlem": 4238,
+       "url": "https://www.booking.com/hotel/pl/holdek-apartamenty-ceglana.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/615328201.jpg?k=4d3fbc89c9b6cbf740a875f063c52bf8954cb75ce56c80470b4cc24d36a4ca22&o=",
+       "pers": 4,
+       "rum": "lägenhet"
+      },
+      {
+       "namn": "Parkcity Sokolska",
+       "betyg": 8,
+       "antal": 396,
+       "km": 0.6,
+       "kmf": 0.6,
+       "omr": "",
+       "pris": 4935,
+       "url": "https://www.booking.com/hotel/pl/parkcity-sokolska.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/476760873.jpg?k=2736dcaeaa0424d76e164d45d508168e3e943f1aa293498e8e30d081e713a349&o=",
+       "pers": 4,
+       "rum": "lägenhet"
+      }
+     ],
+     "pris": 3316
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-03",
+     "natter": 4,
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "KRK",
+      "avg": "2026-12-30T20:35",
+      "ank": "2026-12-30T22:35",
+      "byten": 0,
+      "pris": 572,
+      "url": "https://www.ryanair.com/se/sv/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-30&isReturn=false&originIata=ARN&destinationIata=KRK",
+      "anslut": {
+       "bolag": "FlixBus",
+       "fran": "Kraków flygplats",
+       "till": "Katowice",
+       "avg": "2026-12-30T23:55",
+       "ank": "2026-12-31T00:50",
+       "pris": 157,
+       "url": "https://shop.flixbus.se/search?departureCity=12fb32b4-db51-4e59-9cae-7dc9d629934b&arrivalCity=40de7b94-8646-11e6-9066-549f350fcb0c&rideDate=30.12.2026&adult=2&_locale=sv"
+      }
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "KRK",
+      "till": "ARN",
+      "avg": "2027-01-03T16:35",
+      "ank": "2027-01-03T18:40",
+      "byten": 0,
+      "pris": 1834,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAzagcIARIDS1JLcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se",
+      "anslut": {
+       "bolag": "FlixBus",
+       "fran": "Katowice",
+       "till": "Kraków flygplats",
+       "avg": "2027-01-03T12:40",
+       "ank": "2027-01-03T13:40",
+       "pris": 167,
+       "url": "https://shop.flixbus.se/search?departureCity=40de7b94-8646-11e6-9066-549f350fcb0c&arrivalCity=12fb32b4-db51-4e59-9cae-7dc9d629934b&rideDate=03.01.2027&adult=2&_locale=sv"
+      }
+     },
+     "hotell": [
+      {
+       "namn": "Great Polonia Silesian Quality Hotel",
+       "betyg": 8.2,
+       "antal": 2461,
+       "st": 3,
+       "km": 1.8,
+       "kmf": 2.3,
+       "omr": "",
+       "pris": 2993,
+       "url": "https://www.booking.com/hotel/pl/systempremiumkatowice.sv.html?checkin=2026-12-30&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/863656201.jpg?k=b45ddf67681f1f744977c2313e38f17738c4cf494eb2c51c38c16c68b192ebf0&o="
+      },
+      {
+       "namn": "Park Hotel Diament Katowice",
+       "betyg": 8.8,
+       "antal": 3271,
+       "st": 4,
+       "km": 1.6,
+       "kmf": 2.3,
+       "omr": "",
+       "pris": 3630,
+       "url": "https://www.booking.com/hotel/pl/parkhoteldiamentkatowice.sv.html?checkin=2026-12-30&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/775820398.jpg?k=390c9fcfea8fd52e39b57f2ce935844e7c36a8ac91c7a51376add6f8516b2bb0&o="
+      },
+      {
+       "namn": "ApartHotel Katowice - Deluxe Rooms with King Beds, City Center, Free W",
+       "betyg": 8.7,
+       "antal": 1317,
+       "km": 0.6,
+       "kmf": 1.3,
+       "omr": "",
+       "pris": 3861,
+       "medlem": 3475,
+       "url": "https://www.booking.com/hotel/pl/aparthotel-katowice.sv.html?checkin=2026-12-30&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/533741054.jpg?k=9aa2220dfc58651953e7567449367c810d178d75ca5b9dfcd9fe7b898c4a103d&o="
+      },
+      {
+       "namn": "HostLoop Aparthotel - Centrum Katowic, Dworzec PKP, Self Check-in",
+       "betyg": 8.8,
+       "antal": 161,
+       "km": 0.3,
+       "kmf": 0.7,
+       "omr": "",
+       "pris": 3911,
+       "medlem": 3520,
+       "url": "https://www.booking.com/hotel/pl/hostloop-aparthotel-chopina-6.sv.html?checkin=2026-12-30&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/906161444.jpg?k=9247d70c6704417f2137efa77949e1a95f1e148b368d5755f999f0bb923ef162&o="
+      },
+      {
+       "namn": "Holdek Apartamenty Ceglana",
+       "betyg": 8.7,
+       "antal": 1778,
+       "km": 1.8,
+       "kmf": 2.5,
+       "omr": "",
+       "pris": 5508,
+       "medlem": 4958,
+       "url": "https://www.booking.com/hotel/pl/holdek-apartamenty-ceglana.sv.html?checkin=2026-12-30&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/615328201.jpg?k=4d3fbc89c9b6cbf740a875f063c52bf8954cb75ce56c80470b4cc24d36a4ca22&o=",
+       "pers": 4,
+       "rum": "lägenhet"
+      },
+      {
+       "namn": "Parkcity Sokolska",
+       "betyg": 8,
+       "antal": 396,
+       "km": 0.6,
+       "kmf": 0.6,
+       "omr": "",
+       "pris": 5894,
+       "url": "https://www.booking.com/hotel/pl/parkcity-sokolska.sv.html?checkin=2026-12-30&checkout=2027-01-03&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/476760873.jpg?k=2736dcaeaa0424d76e164d45d508168e3e943f1aa293498e8e30d081e713a349&o=",
+       "pers": 4,
+       "rum": "lägenhet"
+      }
+     ],
+     "pris": 4227
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-01",
+     "natter": 2,
+     "u": {
+      "bolag": "LOT",
+      "fran": "ARN",
+      "till": "KTW",
+      "avg": "2026-12-30T19:30",
+      "ank": "2026-12-30T23:40",
+      "byten": 1,
+      "via": "WAW",
+      "pris": 2173,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQVJOcgcIARIDS1RXQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "LOT",
+      "fran": "KTW",
+      "till": "ARN",
+      "avg": "2027-01-01T15:10",
+      "ank": "2027-01-01T18:50",
+      "byten": 1,
+      "via": "WAW",
+      "pris": 1749,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDS1RXcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "ibis budget Katowice Centrum",
+       "betyg": 8,
+       "antal": 4183,
+       "st": 1,
+       "km": 0.9,
+       "kmf": 0.8,
+       "omr": "",
+       "pris": 1805,
+       "url": "https://www.booking.com/hotel/pl/ibis-budget-katowice-centrum.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/949716883.jpg?k=7aa406d471adc9699f342539f6bc3168c2ec679e45b93ae473a74558d7a6bc20&o="
+      },
+      {
+       "namn": "Mario Apartments #1",
+       "betyg": 8.7,
+       "antal": 641,
+       "km": 0.5,
+       "kmf": 1.2,
+       "omr": "",
+       "pris": 2412,
+       "medlem": 2170,
+       "url": "https://www.booking.com/hotel/pl/mario-apartments-1-katowice.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/550645692.jpg?k=e9f1f8821a081733e6aa7130d2db5e19a49bbcca576393427d56bc013f8fb267&o="
+      },
+      {
+       "namn": "ApartHotel Katowice - Deluxe Rooms with King Beds, City Center, Free W",
+       "betyg": 8.7,
+       "antal": 1317,
+       "km": 0.6,
+       "kmf": 1.3,
+       "omr": "",
+       "pris": 2445,
+       "medlem": 2200,
+       "url": "https://www.booking.com/hotel/pl/aparthotel-katowice.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/533741054.jpg?k=9aa2220dfc58651953e7567449367c810d178d75ca5b9dfcd9fe7b898c4a103d&o="
+      },
+      {
+       "namn": "Dream Apartaments Katowice",
+       "betyg": 9.1,
+       "antal": 186,
+       "km": 0.2,
+       "kmf": 0.8,
+       "omr": "",
+       "pris": 2894,
+       "url": "https://www.booking.com/hotel/pl/dream-apartaments-katowice.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/635603733.jpg?k=832fa75dff44b03ab22bd7365d407c1679493e268beb6ad7798dae4a475af75f&o="
+      },
+      {
+       "namn": "Residence 1905",
+       "betyg": 9.2,
+       "antal": 887,
+       "km": 0.7,
+       "kmf": 1.4,
+       "omr": "",
+       "pris": 3754,
+       "url": "https://www.booking.com/hotel/pl/residence-1905.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/515978027.jpg?k=e8efe41e67a92f6da2c44d9d1c3e60d15356ae41e411494138bc0eab599789b9&o=",
+       "pers": 4,
+       "rum": "lägenhet"
+      }
+     ],
+     "pris": 4825
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-02",
+     "natter": 3,
+     "u": {
+      "bolag": "LOT",
+      "fran": "ARN",
+      "till": "KTW",
+      "avg": "2026-12-30T19:30",
+      "ank": "2026-12-30T23:40",
+      "byten": 1,
+      "via": "WAW",
+      "pris": 2173,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQVJOcgcIARIDS1RXQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "LOT",
+      "fran": "KTW",
+      "till": "ARN",
+      "avg": "2027-01-02T05:45",
+      "ank": "2027-01-02T09:50",
+      "byten": 1,
+      "via": "WAW",
+      "pris": 1749,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAyagcIARIDS1RXcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Great Polonia Silesian Quality Hotel",
+       "betyg": 8.2,
+       "antal": 2461,
+       "st": 3,
+       "km": 1.8,
+       "kmf": 2.3,
+       "omr": "",
+       "pris": 2409,
+       "url": "https://www.booking.com/hotel/pl/systempremiumkatowice.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/863656201.jpg?k=b45ddf67681f1f744977c2313e38f17738c4cf494eb2c51c38c16c68b192ebf0&o="
+      },
+      {
+       "namn": "Park Hotel Diament Katowice",
+       "betyg": 8.8,
+       "antal": 3271,
+       "st": 4,
+       "km": 1.6,
+       "kmf": 2.3,
+       "omr": "",
+       "pris": 2988,
+       "url": "https://www.booking.com/hotel/pl/parkhoteldiamentkatowice.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/775820398.jpg?k=390c9fcfea8fd52e39b57f2ce935844e7c36a8ac91c7a51376add6f8516b2bb0&o="
+      },
+      {
+       "namn": "ApartHotel Katowice - Deluxe Rooms with King Beds, City Center, Free W",
+       "betyg": 8.7,
+       "antal": 1317,
+       "km": 0.6,
+       "kmf": 1.3,
+       "omr": "",
+       "pris": 3244,
+       "medlem": 2920,
+       "url": "https://www.booking.com/hotel/pl/aparthotel-katowice.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/533741054.jpg?k=9aa2220dfc58651953e7567449367c810d178d75ca5b9dfcd9fe7b898c4a103d&o="
+      },
+      {
+       "namn": "HostLoop Aparthotel - Centrum Katowic, Dworzec PKP, Self Check-in",
+       "betyg": 8.8,
+       "antal": 161,
+       "km": 0.3,
+       "kmf": 0.7,
+       "omr": "",
+       "pris": 3268,
+       "medlem": 2941,
+       "url": "https://www.booking.com/hotel/pl/hostloop-aparthotel-chopina-6.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/906161444.jpg?k=9247d70c6704417f2137efa77949e1a95f1e148b368d5755f999f0bb923ef162&o="
+      },
+      {
+       "namn": "Holdek Apartamenty Ceglana",
+       "betyg": 8.7,
+       "antal": 1778,
+       "km": 1.8,
+       "kmf": 2.5,
+       "omr": "",
+       "pris": 4709,
+       "medlem": 4238,
+       "url": "https://www.booking.com/hotel/pl/holdek-apartamenty-ceglana.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/615328201.jpg?k=4d3fbc89c9b6cbf740a875f063c52bf8954cb75ce56c80470b4cc24d36a4ca22&o=",
+       "pers": 4,
+       "rum": "lägenhet"
+      },
+      {
+       "namn": "Parkcity Sokolska",
+       "betyg": 8,
+       "antal": 396,
+       "km": 0.6,
+       "kmf": 0.6,
+       "omr": "",
+       "pris": 4935,
+       "url": "https://www.booking.com/hotel/pl/parkcity-sokolska.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/476760873.jpg?k=2736dcaeaa0424d76e164d45d508168e3e943f1aa293498e8e30d081e713a349&o=",
+       "pers": 4,
+       "rum": "lägenhet"
+      }
+     ],
+     "pris": 5127
     }
    ]
   }

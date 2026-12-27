@@ -124,10 +124,12 @@ const nyRank = (a, b) => nyUpp(b).length - nyUpp(a).length || nyNer(a).length - 
 const nySort = l => { const m = new Map(l.map(s => [s, { p: nyMin(s), po: nyMax(s) }])), g = s => m.get(s);
   return [...l].sort(NY.sort === 'pris' ? (a, b) => g(a).p - g(b).p : NY.sort === 'fest' ? (a, b) => b.betyg - a.betyg || g(b).po - g(a).po : NY.sort === 'poang' ? (a, b) => g(b).po - g(a).po || g(a).p - g(b).p : nyRank); };
 
-function nyFlyg(f, namn) {
+// fyra: boendet är för fyra, då räknas en hytt för fyra på båten (f.pris4) när den finns
+function nyFlyg(f0, namn, fyra) {
+  const f = fyra && f0.pris4 ? { ...f0, pris: f0.pris4, url: f0.url4 || f0.url } : f0;
   const nasta = f.avg.slice(0, 10) !== f.ank.slice(0, 10);
   const inre = `<b>${namn}</b><span class="ny-t"><span class="num">${nyDag(f.avg)} ${f.avg.slice(11)}–${f.ank.slice(11)}</span>${nasta ? ` <span class="mute">(${nyDag(f.ank)})</span>` : ''}
-    <span class="sub">${f.satt ? `${nyStor(esc(f.satt))} med ${esc(f.bolag)}, ` : esc(f.bolag) + ' '}${esc(f.fran)}–${esc(f.till)}${f.byten ? (f.via ? `, byte i ${esc(nyVia(f.via))}` : `, ${f.byten === 1 ? 'ett byte' : f.byten + ' byten'}`) : f.satt === 'båt' ? '' : ', direkt'}</span></span>${f.pris ? `<span class="num ny-hp">${kr(f.pris)}<span class="sub">per person</span></span>` : ''}`;
+    <span class="sub">${f.satt ? `${nyStor(esc(f.satt))} med ${esc(f.bolag)}, ` : esc(f.bolag) + ' '}${esc(f.fran)}–${esc(f.till)}${f.byten ? (f.via ? `, byte i ${esc(nyVia(f.via))}` : `, ${f.byten === 1 ? 'ett byte' : f.byten + ' byten'}`) : f.satt === 'båt' ? '' : ', direkt'}${f !== f0 ? ', en hytt för fyra' : ''}</span></span>${f.pris ? `<span class="num ny-hp">${kr(f.pris)}<span class="sub">per person</span></span>` : ''}`;
   const rad = f.url ? `<a class="ny-rad" href="${esc(f.url)}" ${EXT}>${inre}</a>` : `<div class="ny-rad">${inre}</div>`, a = f.anslut;
   // Anslutningsbussen mellan flygplatsen och staden, när flygplatsen ligger i en annan stad
   const buss = a ? `<a class="ny-rad" href="${esc(a.url)}" ${EXT}><b>Buss</b><span class="ny-t"><span class="num">${nyDag(a.avg)} ${a.avg.slice(11)}–${a.ank.slice(11)}</span><span class="sub">${esc(a.bolag)} ${esc(a.fran)}–${esc(a.till)}</span></span><span class="num ny-hp">${kr(a.pris)}<span class="sub">per person</span></span></a>` : '';
@@ -140,7 +142,7 @@ const nyBoka = h => NY.pers === 4 && !h.pers ? h.url.replace('group_adults=2&no_
 function nyHotell(s, k, valt, varde) {
   const h = k.h, r = k.r, id = esc(s.id), km = h.km == null ? '' : nyTal(h.km < 1 ? Math.round(h.km * 1000) + ' m' : h.km + ' km') + ' från centrum';
   const st = h.st ? `<span class="ny-st" role="img" aria-label="${nyTal(h.st)} ${h.st === 1 ? 'stjärna' : 'stjärnor'}">${'★'.repeat(Math.floor(h.st))}${h.st % 1 ? '½' : ''}</span>` : '';
-  const sub = [h.betyg ? `betyg ${nyTal(h.betyg.toFixed(1))}` : 'betyg saknas', km, h.omr && !h.km ? esc(h.omr) : '', h.rum ? esc(h.rum) : NY.pers === 4 ? 'två dubbelrum' : '', h.frukost ? 'frukost ingår' : '', h.medlem ? `${kr(Math.round(h.medlem / (h.pers || 2))).replace(/\s/g, "\u00a0")} med gratis Booking-konto` : ''].filter(Boolean).join(' · ');
+  const sub = [h.betyg ? `betyg ${nyTal(h.betyg.toFixed(1))}` : 'betyg saknas', km, h.omr && !h.km ? esc(h.omr) : '', h.rum ? esc(h.rum) : NY.pers === 4 ? 'två dubbelrum' : '', h.frukost ? 'frukost ingår' : '', h.sajt ? 'hos ' + esc(h.sajt) : '', h.medlem ? `${kr(Math.round(h.medlem / (h.pers || 2))).replace(/\s/g, "\u00a0")} med gratis Booking-konto` : ''].filter(Boolean).join(' · ');
   return `<div class="ny-rad ny-ho${valt ? ' on' : ''}"><button type="button" class="ny-pick" data-nyho="${k.hi}" data-id="${id}" aria-pressed="${valt}" aria-label="Räkna med ${esc(h.namn)}"></button>
     <span class="ny-t">${h.url ? `<a href="${esc(nyBoka(h))}" ${EXT}>${esc(h.namn)}</a>` : esc(h.namn)} ${st}${varde ? ' <span class="ny-varde">Mest för pengarna</span>' : ''}<span class="sub">${sub}</span></span>
     <span class="num ny-hp">${kr(h.pp ?? Math.round(h.pris / (h.pers || 2)))}<span class="sub">per person${h.pp ? '<br>med ' + nyLista2(nyFard(r)) : h.pers === 4 ? '<br>delat på fyra' : ''}</span></span></div>`;
@@ -181,10 +183,10 @@ function nyKort(s) {
       ${nyTips(s)}
       ${s.viktigt ? `<a class="ny-viktigt" href="${esc(s.viktigtUrl)}" ${EXT}>${esc(s.viktigt)}</a>` : ''}
       ${nyDatum(s, k, alla)}
-      <div class="ny-resa">${nyFlyg(r.u, 'Ut')}${nyFlyg(r.h, 'Hem')}${syns.map(x => nyHotell(s, x, x.h === k.h, har.length > 1 && x === varde)).join('')}
+      <div class="ny-resa">${nyFlyg(r.u, 'Ut', k.h.pers === 4)}${nyFlyg(r.h, 'Hem', k.h.pers === 4)}${syns.map(x => nyHotell(s, x, x.h === k.h, har.length > 1 && x === varde)).join('')}
         <div class="ny-sum"><span>Totalt per person<span class="sub">${nyLista2([...nyFard(r), `${r.natter} ${r.natter === 1 ? 'hotellnatt' : 'hotellnätter'}`])}${nyArPaket(r) ? ' i samma paket' : ''}</span></span><b class="num">${kr(k.pris)}</b></div></div>
       ${har.length > 3 && (syns.length < har.length || NY.hotell.has(s.id)) ? `<button type="button" class="linkbtn ny-fler" data-nyfler data-id="${id}">${syns.length < har.length ? `Visa ${har.length - syns.length} hotell till` : 'Visa färre hotell'}</button>` : ''}
-      <div class="st-not">${r.natt && r.u.via ? ` Natten mot ${dm(r.u.ank)} tillbringas på flygplatsen i ${esc(nyVia(r.u.via))}.` : ''}${!nyArPaket(r) && r.u.bolag !== r.h.bolag ? ` ${nyMark(r) ? 'Ut- och hemresan' : 'Flygen'} bokas var för sig.` : ''}${!nyMark(r) && r.u.fran !== r.h.till ? ` Du flyger ut från ${esc(nyFpl(r.u.fran))} och landar på ${esc(nyFpl(r.h.till))}.` : ''}${r.obs ? ' ' + esc(r.obs) : ''}${NY.pers === 4 && nyArPaket(r) ? ' Paketet gäller två personer, så boka två likadana.' : ''}</div>
+      <div class="st-not">${r.natt && r.u.via ? ` Natten mot ${dm(r.u.ank)} tillbringas på flygplatsen i ${esc(nyVia(r.u.via))}.` : ''}${!nyArPaket(r) && r.u.bolag !== r.h.bolag ? ` ${nyMark(r) ? 'Ut- och hemresan' : 'Flygen'} bokas var för sig.` : ''}${!nyMark(r) && r.u.fran !== r.h.till ? ` Du flyger ut från ${esc(nyFpl(r.u.fran))} och landar på ${esc(nyFpl(r.h.till))}.` : ''}${r.obs ? ' ' + esc(r.obs) : ''}${NY.pers === 4 && nyArPaket(r) && !k.h.pers ? ' Paketet gäller två personer, så boka två likadana.' : ''}</div>
       ${nyArPaket(r) ? `<a class="ny-boka" href="${esc(k.h.url)}" ${EXT}>Se paketet hos ${esc(r.arr)}</a>` : ''}
     </div></article>`;
 }
