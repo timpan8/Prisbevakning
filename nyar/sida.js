@@ -128,7 +128,10 @@ function nyFlyg(f, namn) {
   const nasta = f.avg.slice(0, 10) !== f.ank.slice(0, 10);
   const inre = `<b>${namn}</b><span class="ny-t"><span class="num">${nyDag(f.avg)} ${f.avg.slice(11)}–${f.ank.slice(11)}</span>${nasta ? ` <span class="mute">(${nyDag(f.ank)})</span>` : ''}
     <span class="sub">${f.satt ? `${nyStor(esc(f.satt))} med ${esc(f.bolag)}, ` : esc(f.bolag) + ' '}${esc(f.fran)}–${esc(f.till)}${f.byten ? (f.via ? `, byte i ${esc(nyVia(f.via))}` : `, ${f.byten === 1 ? 'ett byte' : f.byten + ' byten'}`) : f.satt === 'båt' ? '' : ', direkt'}</span></span>${f.pris ? `<span class="num ny-hp">${kr(f.pris)}<span class="sub">per person</span></span>` : ''}`;
-  return f.url ? `<a class="ny-rad" href="${esc(f.url)}" ${EXT}>${inre}</a>` : `<div class="ny-rad">${inre}</div>`;
+  const rad = f.url ? `<a class="ny-rad" href="${esc(f.url)}" ${EXT}>${inre}</a>` : `<div class="ny-rad">${inre}</div>`, a = f.anslut;
+  // Anslutningsbussen mellan flygplatsen och staden, när flygplatsen ligger i en annan stad
+  const buss = a ? `<a class="ny-rad" href="${esc(a.url)}" ${EXT}><b>Buss</b><span class="ny-t"><span class="num">${nyDag(a.avg)} ${a.avg.slice(11)}–${a.ank.slice(11)}</span><span class="sub">${esc(a.bolag)} ${esc(a.fran)}–${esc(a.till)}</span></span><span class="num ny-hp">${kr(a.pris)}<span class="sub">per person</span></span></a>` : '';
+  return namn === 'Hem' ? buss + rad : rad + buss;
 }
 // Bokningslänken: fyra personer i dubbelrum behöver två rum
 const nyBoka = h => NY.pers === 4 && !h.pers ? h.url.replace('group_adults=2&no_rooms=1', 'group_adults=4&no_rooms=2') : h.url;
