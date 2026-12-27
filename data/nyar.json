@@ -9311,6 +9311,14 @@
    "pos": "50.0629,19.9366",
    "mat": [
     {
+     "typ": "ratt",
+     "kl": "brukar 10.30–02",
+     "rubrik": "Sill på Ambasada Śledzia",
+     "text": "Sill är en klassiker på polska nyårsbord. Den billiga sillbaren nära torget har den i flera varianter, plus vitkorv och revben. Brukar ha öppet till 02. Kolla tiden på nyårsafton.",
+     "plats": "Ambasada Śledzia, Stolarska 8/10, Kraków",
+     "url": "https://gdziezjesckrakow.com/miejsca/ambasada-sledzia-stolarska-8-10/"
+    },
+    {
      "typ": "enkelt",
      "kl": "brukar 10–20",
      "rubrik": "Matstånden på Rynek Główny",
@@ -12413,6 +12421,14 @@
      "rubrik": "Köp bubblet före 22",
      "text": "Butiker i gamla stan får inte sälja alkohol 22–06. Från 1 januari gäller det hela Poznań. Lidl stänger 20, Biedronka 21. Barer serverar som vanligt. Att dricka ute ger 100 zł i böter.",
      "url": "https://tenpoznan.pl/zakaz-nocnej-sprzedazy-alkoholu-obejmie-caly-poznan-od-stycznia-2027"
+    },
+    {
+     "typ": "frukost",
+     "kl": "brukar 13–21",
+     "rubrik": "Sen fika på Stary Rynek",
+     "text": "Julmarknaden på torget öppnade 13 på nyårsdagen 2025 och står kvar till 6 januari i år. Kolla årets tid. Klockan 19 är det eldshow vid isbanan på torget.",
+     "plats": "Stary Rynek, Poznań",
+     "url": "https://www.poznan.pl/mim/info/news/betlejem-poznanskie-mozna-odwiedzic-takze-w-swieta,244182.html"
     }
    ],
    "natt": [
@@ -18270,11 +18286,46 @@
    "pos": "52.2297,21.0122",
    "mat": [
     {
+     "typ": "ratt",
+     "kl": "11–22",
+     "rubrik": "Bigos och barszcz på Gościniec",
+     "text": "Bigos och röd barszcz är klassiker på polska nyårsbord. Pierogistället nära Plac Zamkowy har båda på menyn. Öppet 11–22 både nyårsafton och nyårsdagen.",
+     "pris": "bigos ca 36 zł, barszcz ca 20 zł",
+     "plats": "Gościniec Polskie Pierogi, Podwale 19, Warszawa",
+     "url": "https://warsawfoodie.pl/2026/12/restauracje-otwarte-w-swieta-bozego-narodzenia-2026-sylwestra-i-nowy-rok-2027/"
+    },
+    {
+     "typ": "enkelt",
+     "kl": "11–21",
+     "rubrik": "Ölhallen Podwale 25",
+     "text": "Stor ölhall i gamla stan med fläsklägg, bigos och surdegssoppan żur. Stänger tidigt på nyårsafton, så ät före 21. Ring 22 635 63 14 om ni är fyra.",
+     "pris": "rätter ca 33–57 zł",
+     "plats": "Podwale 25 Kompania Piwna, Podwale 25, Warszawa",
+     "url": "https://warsawfoodie.pl/2026/12/restauracje-otwarte-w-swieta-bozego-narodzenia-2026-sylwestra-i-nowy-rok-2027/"
+    },
+    {
+     "typ": "middag",
+     "kl": "17–21.30",
+     "rubrik": "Tidig middag på Kieliszki na Próżnej",
+     "text": "Restaurang i Michelinguiden, öppen 17–21.30 på nyårsafton. Pris och meny för kvällen är inte publicerade, så fråga när ni bokar. Knappt 2 km från Plac Zamkowy.",
+     "plats": "Kieliszki na Próżnej, Próżna 12, Warszawa",
+     "boka": true,
+     "url": "https://warsawfoodie.pl/2026/12/restauracje-otwarte-w-swieta-bozego-narodzenia-2026-sylwestra-i-nowy-rok-2027/"
+    },
+    {
      "typ": "skal",
      "kl": "köp före 22",
      "rubrik": "Köp bubblet före 22",
      "text": "Butiker, kiosker och mackar får inte sälja alkohol 22–06 i hela Warszawa. Lidl stänger 20, Biedronka 21. Barer och restauranger serverar som vanligt. Att dricka ute är förbjudet.",
      "url": "https://warszawa19115.pl/en/-/zakaz-nocnego-handlu-alkoholem"
+    },
+    {
+     "typ": "frukost",
+     "kl": "10–00",
+     "rubrik": "Frukost på Charlotte",
+     "text": "Franskt bageri som serverar frukost ända till stängning. Öppnar 10 på nyårsdagen. Före 16 går det bra utan bokning om det finns bord. Cirka 3 km söder om Plac Zamkowy.",
+     "plats": "Charlotte, Aleja Wyzwolenia 18, Warszawa",
+     "url": "https://warsawfoodie.pl/2026/12/restauracje-otwarte-w-swieta-bozego-narodzenia-2026-sylwestra-i-nowy-rok-2027/"
     }
    ],
    "natt": [
@@ -21853,11 +21904,29 @@
      "url": "https://pik.katowice.pl/jarmark-bozonarodzeniowy-w-katowicach/"
     },
     {
+     "typ": "middag",
+     "kl": "19–00.15",
+     "rubrik": "Italiensk kväll på biografen Rialto",
+     "text": "Pasta, ost, chark, tiramisu och ett glas vin ingår, med film och italiensk konsert. Skål vid tolv, slut 00.15. Då missar ni konserten vid Spodek. Boka biljett i förväg.",
+     "pris": "280–300 zł",
+     "plats": "Kinoteatr Rialto, Świętego Jana 24, Katowice",
+     "boka": true,
+     "url": "https://pik.katowice.pl/sylwester-w-w-kinoteatrze-rialto-w-katowicach/"
+    },
+    {
      "typ": "skal",
      "kl": "köp före 22",
      "rubrik": "Ta inte med dryck till konserten",
      "text": "Alkohol, flaskor och burkar är förbjudna på konsertområdet, men mat och dryck säljs där. Butiker i centrum får inte sälja alkohol 22–06. Lidl stänger 20, Biedronka 21.",
      "url": "https://pik.katowice.pl/sylwester-z-dwojka-na-slasku/"
+    },
+    {
+     "typ": "frukost",
+     "kl": "12–20",
+     "rubrik": "Sen fika på julmarknaden",
+     "text": "Marknaden på Rynek öppnar 12 på nyårsdagen, med våfflor, smashburgare och varm choklad. Vill ni äta tidigare får ni ta hotellfrukost.",
+     "plats": "Rynek, Katowice",
+     "url": "https://pik.katowice.pl/jarmark-bozonarodzeniowy-w-katowicach/"
     }
    ],
    "natt": [
