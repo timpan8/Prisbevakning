@@ -1005,6 +1005,49 @@
     }
    ],
    "pos": "56.9492,24.1062",
+   "mat": [
+    {
+     "typ": "ratt",
+     "kl": "10–02",
+     "rubrik": "Gråärtor med fläsk på julmarknaden",
+     "text": "Den som äter ärtor på nyårsafton får gott om pengar nästa år, säger lettisk folktro. Julmarknaden på Domplatsen säljer gråärtor med fläsk. Förra året kostade de 6 €.",
+     "plats": "Vecrīgas Ziemassvētku tirdziņš, Doma laukums, Rīga",
+     "url": "https://www.liveriga.com/lv/2795-rigas-ziemassvetku-tirdzins"
+    },
+    {
+     "typ": "enkelt",
+     "kl": "12–20",
+     "rubrik": "Lettisk husmanskost på LIDO",
+     "text": "Självservering i Gamla stan, några minuter från Domplatsen. Köket stänger 20 på nyårsafton. Efter det finns maten på julmarknaden, som har öppet till 02.",
+     "plats": "LIDO Alus sēta, Krāmu iela 2, Rīga",
+     "url": "https://www.lido.lv/lv/kontakti/lido-alus-seta"
+    },
+    {
+     "typ": "middag",
+     "kl": "18–00",
+     "rubrik": "Tre rätter på Tapas Tapas",
+     "text": "Getost och räkor, piggvar eller hjort och dessert. Välkomstdrink och ett glas bubbel vid tolv ingår. I kanten av Gamla stan, knappt 1 km från Domplatsen. Boka per telefon eller mejl.",
+     "pris": "99 €",
+     "plats": "Tapas Tapas, Vaļņu iela 49, Rīga",
+     "boka": true,
+     "url": "https://www.wellton.com/lv/speciali-piedavajumi/ny-celebration"
+    },
+    {
+     "typ": "skal",
+     "kl": "10–20",
+     "rubrik": "Köp alkohol före 20",
+     "text": "Skåla i glögg eller svart balsam från julmarknaden. Butiker får sälja alkohol 10–20 enligt lag. Att dricka på gatan kan ge upp till 350 € i böter, utom där servering är tillåten.",
+     "url": "https://likumi.lv/ta/id/88009-alkoholisko-dzerienu-aprites-likums"
+    },
+    {
+     "typ": "frukost",
+     "kl": "från 12",
+     "rubrik": "Bakismat på Domplatsen från 12",
+     "text": "Julmarknaden öppnar 12 på nyårsdagen med gatumat, lettisk mat och varm dryck. Källorna säger olika om när den stänger, 20 eller 23. LIDO har stängt hela dagen.",
+     "plats": "Vecrīgas Ziemassvētku tirdziņš, Doma laukums, Rīga",
+     "url": "https://www.liveriga.com/lv/2795-rigas-ziemassvetku-tirdzins"
+    }
+   ],
    "natt": [
     {
      "typ": "kvall",
@@ -14245,7 +14288,7 @@
      "typ": "middag",
      "kl": "sista bokning 20",
      "rubrik": "Bubala: tidig vegetarisk nyårsmeny",
-     "text": "Meny från Mellanöstern att dela på. Sista bokningen är kl 20, så den passar som tidig middag. Boka på bubala.co.uk eller OpenTable. Avbokning senare än 7 dagar före kostar full meny.",
+     "text": "Meny från Mellanöstern att dela på. Sista bokningen är kl 20, så den passar som tidig middag. Boka på bubala.co.uk eller OpenTable. Avbokar ni nu kostar det full meny.",
      "pris": "55 £",
      "plats": "Bubala Covent Garden, 14 Garrick Street, London",
      "boka": true,
@@ -15906,6 +15949,47 @@
     }
    ],
    "pos": "48.8570,2.3514",
+   "mat": [
+    {
+     "typ": "ratt",
+     "kl": "till 20",
+     "rubrik": "Ostron, fransmännens festmat",
+     "text": "Ostron hör till jul och nyår i Frankrike. L'Écailler du Bistrot serverar lunch på nyårsafton och säljer för avhämtning till kl 20. Ligger i östra Paris, långt från Triumfbågen.",
+     "plats": "L'Écailler du Bistrot, 22 Rue Paul Bert, Paris",
+     "url": "https://wendy-lyn.com/city-guides/paris/restaurants/paris-restaurants-bars-open-christmas-new-years-eve/"
+    },
+    {
+     "typ": "enkelt",
+     "rubrik": "Bouillon Chartier: husmanskost för ca 25 €",
+     "text": "Klassisk matsal som lagar vanlig meny till vanliga priser på nyårsafton. Brukar släppa in utan bokning och stänga kl 22, så kom tidigt och räkna med kö. Kolla öppettiden.",
+     "pris": "ca 25 €",
+     "plats": "Bouillon Chartier Grands Boulevards, 7 Rue du Faubourg Montmartre, Paris",
+     "url": "https://www.parisgourmand.com/reveillons-du-nouvel-an-moins-de-100-euros/bouillon-chartier.html"
+    },
+    {
+     "typ": "middag",
+     "rubrik": "Bouillon Julien: tre rätter för 59 €",
+     "text": "Nyårsmeny i jugendmatsal, med ostron eller anklever till förrätt. Du har bordet i två timmar. Boka på bouillon-julien.com, handpenning 30 €. Det är för sent för att avboka gratis.",
+     "pris": "59 €",
+     "plats": "Bouillon Julien, 16 Rue du Faubourg Saint-Denis, Paris",
+     "boka": true,
+     "url": "https://www.sortiraparis.com/en/news/christmas-and-holidays/articles/45777-new-year-s-eve-2027-at-bouillon-julien-a-59-euro-menu-in-art-nouveau-decor"
+    },
+    {
+     "typ": "skal",
+     "kl": "förra året 16–04",
+     "rubrik": "Räkna med alkoholförbud vid Champs-Élysées",
+     "text": "Förra nyår var hämtköp av alkohol och drickande på gatan förbjudet där kl 16–04. Väskorna visiterades. Årets beslut är inte hittat, så kolla polisens sida. Drick på krog och lämna glas hemma.",
+     "url": "https://www.paristravelguide.org/fr/reveillon-nouvel-an-paris/"
+    },
+    {
+     "typ": "frukost",
+     "rubrik": "Kafé nära Triumfbågen på nyårsdagen",
+     "text": "Maurice Sfez Café vid Ternes har öppet för servering den 1 januari. Vardagar öppnar det 8.30, men tiden för nyårsdagen står inte. Ungefär tio minuters gång från Triumfbågen.",
+     "plats": "Maurice Sfez Café, 237 Rue du Faubourg Saint-Honoré, Paris",
+     "url": "https://wendy-lyn.com/city-guides/paris/restaurants/paris-restaurants-bars-open-christmas-new-years-eve/"
+    }
+   ],
    "natt": [
     {
      "typ": "kvall",
@@ -16509,7 +16593,7 @@
      "typ": "skal",
      "kl": "10–22",
      "rubrik": "Köp whiskyn före kl 22",
-     "text": "Skotska butiker säljer alkohol bara 10–22, och många stänger 18–19. Till gatufesten får du ta fyra burkar eller plastflaskor på högst 50 cl, inget glas. På andra gator kan polisen säga stopp.",
+     "text": "Skotska butiker säljer alkohol bara 10–22, och många stänger 18–19. Till gatufesten får du ta fyra burkar eller plastflaskor på högst 50 cl, inget glas.",
      "url": "https://edwinterfest.com/hogmanay/faqs"
     },
     {
@@ -21196,6 +21280,50 @@
     }
    ],
    "pos": "54.6858,25.2877",
+   "mat": [
+    {
+     "typ": "ratt",
+     "kl": "11–21",
+     "rubrik": "Sill i päls på Etno Dvaras",
+     "text": "Silkė pataluose är sill i lager med rödbeta, potatis, ägg och majonnäs. Den står på många litauiska festbord vid nyår. Etno Dvaras ligger nära Katedraltorget och har även cepelinai.",
+     "pris": "ca 8,75 €",
+     "plats": "Etno Dvaras, Pilies g. 16, Vilnius",
+     "url": "https://etnodvaras.lt/vaises/"
+    },
+    {
+     "typ": "enkelt",
+     "kl": "brukar vara 11–21",
+     "rubrik": "Mathallen i Paupys",
+     "text": "Mathall med många små kök. Den brukar ha öppet 11–21 på torsdagar, men tiden för nyårsafton är inte bekräftad. Kolla innan du går. Knappt 2 km från Katedraltorget.",
+     "plats": "Paupio turgus, Aukštaičių g. 7, Vilnius",
+     "url": "https://www.paupioturgus.lt/"
+    },
+    {
+     "typ": "middag",
+     "kl": "19–22",
+     "rubrik": "Fyra rätter på Winestone",
+     "text": "Med välkomstdrink, 10 minuters gång från Katedraltorget. Går inte att avboka. Valdovai på själva torget har tidig middag 18–19.30 för 59 €.",
+     "pris": "65 €",
+     "plats": "WINESTONE, Gedimino pr. 16, Vilnius",
+     "boka": true,
+     "url": "https://www.makaliauslietuva.lt/pramogos-lietuvoje/naujieji-metai-vilniuje-winestone/"
+    },
+    {
+     "typ": "skal",
+     "kl": "10–20",
+     "rubrik": "Köp alkohol före 20",
+     "text": "Butiker får sälja alkohol 10–20 enligt lag. Maxima har öppet till 21, men inte för alkohol. Att dricka på gator och torg kan ge 20–100 € i böter. Julmarknaden stänger redan 27 december.",
+     "url": "https://www.infolex.lt/ta/97832:str18"
+    },
+    {
+     "typ": "frukost",
+     "kl": "12–24",
+     "rubrik": "Lunch på Pilies-gatan på nyårsdagen",
+     "text": "Etno Dvaras öppnar 12 på nyårsdagen och har soppor, potatisplättar och cepelinai. Inget kafé med bekräftad öppettid tidigare på dagen hittades.",
+     "plats": "Etno Dvaras, Pilies g. 16, Vilnius",
+     "url": "https://etnodvaras.lt/restoranai/"
+    }
+   ],
    "natt": [
     {
      "typ": "kvall",
