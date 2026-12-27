@@ -7,8 +7,8 @@ const nyMellan = (x, l) => { // rät linje mellan punkterna [värde, poäng]
 };
 // Flygplatser långt från staden: avdrag och förklaring
 const NY_LANGT = { BVA: [2, 'lång buss från flygplatsen (Beauvais)'], BGY: [1, 'buss från Bergamo'], MXP: [1, 'tåg från Malpensa'], STN: [1, 'tåg från Stansted'], WMI: [1, 'buss från Modlin'], MMX: [3, 'tåg mellan Malmö och Köpenhamn'], NYO: [1, 'buss till Skavsta'], VST: [1, 'buss eller tåg till Västerås'] };
-// Pris per person med ett visst hotell: paketets eget pris, annars flygen + halva rummet
-const nyPris = (r, h) => h.pp ?? Math.round(r.u.pris + r.h.pris + h.pris / 2);
+// Pris per person med ett visst boende: paketets eget pris, annars flygen + rummet delat på två (h.pers = 4: på fyra)
+const nyPris = (r, h) => h.pp ?? Math.round(r.u.pris + r.h.pris + h.pris / (h.pers || 2));
 function nyPoang(s, r, h) {
   const kr = n => Math.round(n).toLocaleString('sv-SE') + ' kr', tal = n => String(n).replace('.', ','), delar = [];
   const lagg = (namn, max, p, varfor) => delar.push({ namn, max, p: Math.round(Math.max(0, Math.min(max, p)) * 10) / 10, varfor });

@@ -3,13 +3,33 @@
 // Rösterna har ingen server: de sparas i webbläsaren och följer med i länken man delar (#/nyar?r=…). Den som öppnar länken får allas
 // röster inlagda, och när hen delar vidare är de egna med. (ntfy.sh, som Stugor använder, tar sedan 2026-12-16 inte emot röster från webbsidor.)
 let NYAR = null;
-// Filtren är av/på: sen = hem 2 eller 3 januari, paket = flyg och hotell i en bokning, direkt = inga byten. tak = högsta pris per person (0 = inget tak), fran = avreseflygplatsens kod ('' = alla). De sparas i webbläsaren.
+// Sökningen. pers: 2 eller 4. ut/hem: valda dagar ('29'…'31' / '01'…'03'), fran: valda avreseflygplatser, vill: önskemål ur NY_VILL – tomt = alla går bra. tak: högsta pris per person (0 = inget tak). Sparas i webbläsaren.
 // val: { stad: { r: resan, h: hotellet } } när någon själv har valt. vy: 'kort' eller 'lista'. hotell och datum: städer där alla hotell respektive datum visas.
-const NY = { sort: 'poang', vy: 'kort', sen: false, paket: false, direkt: false, tak: 0, fran: '', val: {}, oppen: new Set(), hotell: new Set(), datum: new Set(), nya: null };
-const NY_FILTER = ['sen', 'paket', 'direkt'], NY_TAK = [0, 2500, 3000, 4000, 5000];
-try { const f = JSON.parse(localStorage.getItem('nyar-filter')); for (const k of NY_FILTER) NY[k] = f?.[k] === true; if (typeof f?.fran === 'string') NY.fran = f.fran; if (NY_TAK.includes(f?.tak)) NY.tak = f.tak; } catch (e) {}
-const nySparaFilter = () => { try { localStorage.setItem('nyar-filter', JSON.stringify(Object.fromEntries([...NY_FILTER, 'tak', 'fran'].map(k => [k, NY[k]])))); } catch (e) {} };
-const nyRensa = () => { for (const k of NY_FILTER) NY[k] = false; NY.fran = ''; NY.tak = 0; nySparaFilter(); };
+const NY = { sort: 'poang', vy: 'kort', pers: 2, ut: new Set(), hem: new Set(), fran: new Set(), vill: new Set(), tak: 0, fler: false, val: {}, oppen: new Set(), hotell: new Set(), datum: new Set(), nya: null };
+// Önskemålen: grupp, namn och villkor för stad, resa och hotell. forst = syns utan att öppna "Fler val".
+const NY_VILL = {
+  fyr: { g: 'Firandet', namn: 'Fyrverkeri', forst: true, ok: s => s.fyrverkeri === 'ja' || s.fyrverkeri === 'show' },
+  gratis: { g: 'Firandet', namn: 'Gratis stadsfest', ok: s => s.gratis && s.betyg >= 3 },
+  nara: { g: 'Firandet', namn: 'Gångavstånd till festen', forst: true, ok: (s, r, h) => (h.kmf ?? 9) <= 1.5 },
+  direkt: { g: 'Resan', namn: 'Direktflyg', forst: true, ok: (s, r) => !r.u.byten && !r.h.byten },
+  sov: { g: 'Resan', namn: 'Inget flyg före kl. 8', ok: (s, r) => r.u.avg.slice(11) >= '08:00' && r.h.avg.slice(11) >= '08:00' },
+  natter: { g: 'Resan', namn: 'Minst tre nätter', ok: (s, r) => r.natter >= 3 },
+  paket: { g: 'Resan', namn: 'Flyg och hotell i ett', forst: true, ok: (s, r) => r.typ === 'paket' },
+  fin: { g: 'Boendet', namn: 'Minst fyra stjärnor', forst: true, ok: (s, r, h) => h.st >= 4 },
+  betyg: { g: 'Boendet', namn: 'Betyg 8,5 eller mer', ok: (s, r, h) => h.betyg >= 8.5 },
+  frukost: { g: 'Boendet', namn: 'Frukost ingår', ok: (s, r, h) => !!h.frukost },
+};
+const NY_DAGAR = { ut: ['29', '30', '31'], hem: ['01', '02', '03'] };
+try {
+  const f = JSON.parse(localStorage.getItem('nyar-filter')) || {}, lista = (l, ok) => new Set((Array.isArray(l) ? l : []).filter(ok));
+  NY.pers = f.pers === 4 ? 4 : 2; NY.tak = +f.tak > 0 ? +f.tak : 0;
+  NY.ut = lista(f.ut, d => NY_DAGAR.ut.includes(d)); NY.hem = lista(f.sen ? ['02', '03'] : f.hem, d => NY_DAGAR.hem.includes(d)); // sen, paket och direkt sparades så före 27 december
+  NY.fran = lista(typeof f.fran === 'string' ? [f.fran] : f.fran, k => /^[A-Z]{3}$/.test(k)); NY.vill = lista(f.vill || ['paket', 'direkt'].filter(k => f[k] === true), k => NY_VILL[k]);
+} catch (e) {}
+const nySparaFilter = () => { try { localStorage.setItem('nyar-filter', JSON.stringify({ pers: NY.pers, tak: NY.tak, ...Object.fromEntries(['ut', 'hem', 'fran', 'vill'].map(k => [k, [...NY[k]]])) })); } catch (e) {} };
+const nyRensa = () => { for (const k of ['ut', 'hem', 'fran', 'vill']) NY[k] = new Set(); NY.tak = 0; nySparaFilter(); };
+const nyNagot = () => !!NY.tak || ['ut', 'hem', 'fran', 'vill'].some(k => NY[k].size);
+const nyVaxla = (m, k) => { const n = new Set(m); if (!n.delete(k)) n.add(k); return n; };
 const NY_ALLT = {};
 // Avreseflygplatserna, i den ordning de visas. nyFran: de som har resor kvar. Med bara en visas inget val.
 const NY_FPL = { ARN: 'Arlanda', NYO: 'Skavsta', VST: 'Västerås', BMA: 'Bromma' };
@@ -20,15 +40,18 @@ const nyDag = d => NY_DAG[new Date(d.slice(0, 10) + 'T12:00').getDay()] + ' ' + 
 const NY_VIA = { BEG: 'Belgrad', MUC: 'München', HEL: 'Helsingfors', ZRH: 'Zürich', WAW: 'Warszawa', AMS: 'Amsterdam' };
 const nyVia = v => String(v || '').split(',').map(x => NY_VIA[x] || x).join(' och ');
 const nyTal = n => String(n).replace('.', ',');
-// Resor vars utresa redan har gått visas inte. Övriga följer filtren (f), som är NY om inget annat sägs. NY_ALLT = inga filter.
+// Resor vars utresa redan har gått visas inte. Övriga följer sökningen (f), som är NY om inget annat sägs. NY_ALLT = inga krav, två personer.
 const nyKvar = s => s.resor.filter(r => new Date(r.u.avg) > new Date());
 const nyArPaket = r => r.typ === 'paket';
-const nyMed = (r, f) => (!f.fran || r.u.fran === f.fran) && (!f.sen || r.hem > '2027-01-01') && (!f.paket || nyArPaket(r)) && (!f.direkt || !r.u.byten && !r.h.byten) && (!f.tak || r.hotell.some(h => nyPris(r, h) <= f.tak));
-const nyResor = (s, f = NY) => nyKvar(s).filter(r => nyMed(r, f));
-const nyStader = f => NYAR.d.stader.filter(s => nyResor(s, f).length);
+// Alla sätt att resa till en stad: varje resa med vart och ett av sina boenden, med pris per person och poäng (nyar/poang.js). Räknas en gång per stad.
+const NY_K = new WeakMap();
+const nyAlla = s => { if (!NY_K.has(s)) NY_K.set(s, s.resor.flatMap(r => r.hotell.map((h, hi) => ({ r, h, hi, pris: nyPris(r, h), po: nyPoang(s, r, h) })))); return NY_K.get(s); };
+const nyOk = (s, { r, h, pris }, f) => (h.pers !== 4 || f.pers === 4) && (!f.tak || pris <= f.tak) && (!f.ut?.size || f.ut.has(r.ut.slice(8))) && (!f.hem?.size || f.hem.has(r.hem.slice(8)))
+  && (!f.fran?.size || f.fran.has(r.u.fran)) && [...(f.vill || [])].every(v => NY_VILL[v].ok(s, r, h));
+const nyKombo = (s, f = NY) => { const nu = new Date(); return nyAlla(s).filter(k => new Date(k.r.u.avg) > nu && nyOk(s, k, f)); };
+const nyResor = (s, f = NY) => [...new Set(nyKombo(s, f).map(k => k.r))];
+const nyStader = f => NYAR.d.stader.filter(s => nyKombo(s, f).length);
 const nyBorta = () => NYAR.d.stader.filter(s => !nyKvar(s).length);
-// Alla sätt att resa till en stad: varje resa med vart och ett av sina hotell, med pris per person och poäng (nyar/poang.js)
-const nyKombo = (s, f = NY) => nyResor(s, f).flatMap(r => r.hotell.map((h, hi) => ({ r, h, hi, pris: nyPris(r, h), po: nyPoang(s, r, h) }))).filter(k => !f.tak || k.pris <= f.tak);
 const nyBast = l => [...l].sort((a, b) => b.po.tot - a.po.tot || a.pris - b.pris)[0];
 const nyBilligast = l => [...l].sort((a, b) => a.pris - b.pris || b.po.tot - a.po.tot)[0];
 const nyMin = (s, f) => nyBilligast(nyKombo(s, f)).pris;
@@ -101,15 +124,17 @@ function nyFlyg(f, namn) {
     <span class="sub">${esc(f.bolag)} ${esc(f.fran)}–${esc(f.till)}${f.byten ? (f.via ? `, byte i ${esc(nyVia(f.via))}` : `, ${f.byten === 1 ? 'ett byte' : f.byten + ' byten'}`) : ', direkt'}</span></span>${f.pris ? `<span class="num ny-hp">${kr(f.pris)}<span class="sub">per person</span></span>` : ''}`;
   return f.url ? `<a class="ny-rad" href="${esc(f.url)}" ${EXT}>${inre}</a>` : `<div class="ny-rad">${inre}</div>`;
 }
+// Bokningslänken: fyra personer i dubbelrum behöver två rum
+const nyBoka = h => NY.pers === 4 && !h.pers ? h.url.replace('group_adults=2&no_rooms=1', 'group_adults=4&no_rooms=2') : h.url;
 // En hotellrad: cirkeln väljer hotellet (pris och poäng räknas om), namnet leder till bokningssidan.
-// Priset är alltid per person: halva rummet, eller hela paketet med flyg. Datan har rummets pris (h.pris, h.medlem).
+// Priset är alltid per person: rummet delat på två (h.pers = 4: på fyra), eller hela paketet med flyg. Datan har rummets pris (h.pris, h.medlem).
 function nyHotell(s, k, valt, varde) {
   const h = k.h, id = esc(s.id), km = h.km == null ? '' : nyTal(h.km < 1 ? Math.round(h.km * 1000) + ' m' : h.km + ' km') + ' från centrum';
   const st = h.st ? `<span class="ny-st" role="img" aria-label="${nyTal(h.st)} ${h.st === 1 ? 'stjärna' : 'stjärnor'}">${'★'.repeat(Math.floor(h.st))}${h.st % 1 ? '½' : ''}</span>` : '';
-  const sub = [h.betyg ? `betyg ${nyTal(h.betyg.toFixed(1))}` : 'betyg saknas', km, h.omr && !h.km ? esc(h.omr) : '', h.frukost ? 'frukost ingår' : '', h.medlem ? `${kr(Math.round(h.medlem / 2)).replace(/\s/g, "\u00a0")} med gratis Booking-konto` : ''].filter(Boolean).join(' · ');
+  const sub = [h.betyg ? `betyg ${nyTal(h.betyg.toFixed(1))}` : 'betyg saknas', km, h.omr && !h.km ? esc(h.omr) : '', h.rum ? esc(h.rum) : NY.pers === 4 ? 'två dubbelrum' : '', h.frukost ? 'frukost ingår' : '', h.medlem ? `${kr(Math.round(h.medlem / (h.pers || 2))).replace(/\s/g, "\u00a0")} med gratis Booking-konto` : ''].filter(Boolean).join(' · ');
   return `<div class="ny-rad ny-ho${valt ? ' on' : ''}"><button type="button" class="ny-pick" data-nyho="${k.hi}" data-id="${id}" aria-pressed="${valt}" aria-label="Räkna med ${esc(h.namn)}"></button>
-    <span class="ny-t">${h.url ? `<a href="${esc(h.url)}" ${EXT}>${esc(h.namn)}</a>` : esc(h.namn)} ${st}${varde ? ' <span class="ny-varde">Mest för pengarna</span>' : ''}<span class="sub">${sub}</span></span>
-    <span class="num ny-hp">${kr(h.pp ?? Math.round(h.pris / 2))}<span class="sub">per person${h.pp ? '<br>med flyg' : ''}</span></span></div>`;
+    <span class="ny-t">${h.url ? `<a href="${esc(nyBoka(h))}" ${EXT}>${esc(h.namn)}</a>` : esc(h.namn)} ${st}${varde ? ' <span class="ny-varde">Mest för pengarna</span>' : ''}<span class="sub">${sub}</span></span>
+    <span class="num ny-hp">${kr(h.pp ?? Math.round(h.pris / (h.pers || 2)))}<span class="sub">per person${h.pp ? '<br>med flyg' : h.pers === 4 ? '<br>delat på fyra' : ''}</span></span></div>`;
 }
 // Poängen med uppdelning: vad resan får per kriterium och varför
 function nyPoangRuta(s, k) {
@@ -120,7 +145,7 @@ function nyPoangRuta(s, k) {
 // Datumen, grupperade efter hemresedag
 function nyDatum(s, k, alla) {
   const rs = nyResor(s); if (rs.length < 2) return '';
-  const knapp = (x, n) => { const typ = [x.u.fran !== 'ARN' && !NY.fran ? 'från ' + nyFpl(x.u.fran) : '', nyArPaket(x) ? 'paket' : '', x.etikett ? x.etikett.toLowerCase().replace('malmö', 'Malmö') : '', x.natt ? 'nattflyg' : ''].filter(Boolean).join(', ');
+  const knapp = (x, n) => { const typ = [x.u.fran !== 'ARN' && NY.fran.size !== 1 ? 'från ' + nyFpl(x.u.fran) : '', nyArPaket(x) ? 'paket' : '', x.etikett ? x.etikett.toLowerCase().replace('malmö', 'Malmö') : '', x.natt ? 'nattflyg' : ''].filter(Boolean).join(', ');
     return `<button type="button" data-nyval="${n}" data-id="${esc(s.id)}" aria-pressed="${x === k.r}">${dm(x.ut)} <b class="num">${kr(x === k.r ? k.pris : nyValj(alla.filter(y => y.r === x)).pris)}</b>${typ ? ` <span>${esc(typ)}</span>` : ''}</button>`; };
   // Två utresor per hemresedag räcker för det mesta (de som sorteringen sätter överst, och den valda). Resten visas på begäran.
   const alltid = NY.datum.has(s.id), hemma = d => rs.map((x, n) => [x, n]).filter(([x]) => x.hem === d), basta = l => { const m = new Map(l.map(([x]) => [x, nyValj(alla.filter(y => y.r === x))])), v = [...m].sort(([, a], [, b]) => nyValj([a, b]) === a ? -1 : 1).slice(0, 2).map(([x]) => x); return l.filter(([x]) => x === k.r || v.includes(x)); };
@@ -165,47 +190,96 @@ function nyTopp() {
   if (!l.length) return '<div class="ny-topp tom">Tryck 👍 på de städer du vill till och dela sedan länken i gruppchatten. Rösterna följer med, och alla som öppnar den kan lägga till sina.</div>';
   return `<ol class="ny-topp">${l.map(s => `<li><button type="button" data-nygo="${esc(s.id)}"><strong>${esc(s.namn)}</strong> <span class="st-namn-upp">👍 ${nyUpp(s).length}</span>${nyNer(s).length ? ` <span class="st-namn-ner">👎 ${nyNer(s).length}</span>` : ''}<span class="sub">${esc(nyUpp(s).join(', '))} · från ${kr(nyMin(s, NY_ALLT))}</span></button></li>`).join('')}</ol>`;
 }
+// Sökpanelen: dagarna på var sin sida om tolvslaget, prisreglaget med en prick per stad, och önskemålen
+const nyLagst = f => { const l = NYAR.d.stader.flatMap(s => nyKombo(s, f).map(k => k.pris)); return l.length ? Math.min(...l) : 0; };
+const nyTolv = `<svg class="ny-tolv" viewBox="-30 -30 60 60" aria-hidden="true"><path d="${Array.from({ length: 12 }, (_, i) => { const a = i * Math.PI / 6, r = i % 3 ? 24 : 29, x = n => (n * Math.sin(a)).toFixed(1) + ' ' + (-n * Math.cos(a)).toFixed(1); return `M${x(19)}L${x(r)}`; }).join('')}"/><circle r="15"/><text y="5">12</text></svg>`;
+function nyDagar() {
+  const dag = (sida, d) => { const p = nyLagst({ ...NY, [sida]: new Set([d]) }), vald = NY[sida].has(d), datum = (sida === 'ut' ? '2026-12-' : '2027-01-') + d;
+    return `<button type="button" data-nydag="${sida}-${d}" aria-pressed="${vald}"${p || vald ? '' : ' disabled'} aria-label="${sida === 'ut' ? 'Ut' : 'Hem'} ${nyDag(datum)}${p ? ', från ' + kr(p) : ', inga resor'}"><span>${NY_DAG[new Date(datum + 'T12:00').getDay()]}</span><b>${+d}</b><span class="num">${p ? kr(p).replace(/\s?kr/, '') : '–'}</span></button>`; };
+  const sida = (k, namn) => `<div class="ny-sida" role="group" aria-label="${namn}"><span class="ny-lab">${namn}</span><div>${NY_DAGAR[k].map(d => dag(k, d)).join('')}</div></div>`;
+  return sida('ut', 'Ut i december') + nyTolv + sida('hem', 'Hem i januari');
+}
+// Reglagets ändar: billigaste resan och den dyraste av städernas billigaste. Längst till höger = inget tak.
+const nySpann = () => { const l = NYAR.d.stader.map(s => nyKombo(s, { pers: 4 }).map(k => k.pris)).filter(l => l.length).map(l => Math.min(...l)); return [Math.floor(Math.min(...l) / 100) * 100, Math.ceil(Math.max(...l) / 100) * 100 + 100]; };
+const nyTakText = () => NY.tak ? `Högst ${kr(NY.tak)} per person` : 'Alla priser';
+function nyPrickar() {
+  const [lo, hi] = nySpann(), n = 30, kol = Array.from({ length: n + 1 }, () => []);
+  for (const s of nyStader({ ...NY, tak: 0 })) { const p = nyMin(s, { ...NY, tak: 0 }); kol[Math.min(n, Math.max(0, Math.round((p - lo) / (hi - lo) * n)))].push([p, s.namn]); }
+  return kol.map(l => `<span>${l.sort((a, b) => a[0] - b[0]).map(([p, namn]) => `<i data-p="${p}"${NY.tak && p > NY.tak ? ' class="over"' : ''} title="${esc(namn)} från ${kr(p)}"></i>`).join('')}</span>`).join('');
+}
+function nyOnskemal() {
+  const chip = (k, v) => { const n = nyStader({ ...NY, vill: new Set([...NY.vill, k]) }).length, pa = NY.vill.has(k); return `<button type="button" data-nyvill="${k}" aria-pressed="${pa}"${n || pa ? '' : ' disabled'}>${v.namn} <span class="num" title="${n} städer">${n}</span></button>`; };
+  const V = Object.entries(NY_VILL), fpl = nyFran(), forst = V.filter(([k, v]) => v.forst || (!NY.fler && NY.vill.has(k)));
+  const flyg = fpl.length > 1 ? `<div class="ny-grupp"><span class="ny-lab">Flyg från</span><div class="ny-chips" role="group" aria-label="Flyg från">${fpl.map(k => `<button type="button" data-nyfran="${esc(k)}" aria-pressed="${NY.fran.has(k)}">${esc(nyFpl(k))} <span class="num">${nyStader({ ...NY, fran: new Set([k]) }).length}</span></button>`).join('')}</div></div>` : '';
+  const fler = `<button type="button" class="ny-merval" data-nymer aria-expanded="${NY.fler}">${NY.fler ? 'Färre val' : `Fler val${NY.fran.size ? ' (flygplats vald)' : ''}`}</button>`;
+  if (!NY.fler) return `<div class="ny-chips" role="group" aria-label="Önskemål">${forst.map(([k, v]) => chip(k, v)).join('')}${fler}</div>`;
+  return `<div class="ny-grupper">${['Firandet', 'Resan', 'Boendet'].map(g => `<div class="ny-grupp"><span class="ny-lab">${g}</span><div class="ny-chips" role="group" aria-label="${g}">${V.filter(([, v]) => v.g === g).map(([k, v]) => chip(k, v)).join('')}</div></div>`).join('')}${flyg}</div>${fler}`;
+}
+// Små lättnader som ger fler städer, de som ger mest först
+function nyNastan(har) {
+  const ut = [], prova = (text, andring) => { const n = nyStader({ ...NY, ...andring }).length - har.length; if (n > 0) ut.push({ text, n, andring }); };
+  if (NY.tak) { const p = nyStader({ ...NY, tak: 0 }).filter(s => !har.includes(s)).map(s => nyMin(s, { ...NY, tak: 0 })).sort((a, b) => a - b), tre = p[Math.min(2, p.length - 1)]; if (p.length) { const till = Math.ceil((tre <= NY.tak + 800 ? tre : p[0]) / 100) * 100; prova(`Höj till ${kr(till)}`, { tak: till }); } }
+  for (const [sida, dagar] of Object.entries(NY_DAGAR)) if (NY[sida].size) for (const d of dagar) if (!NY[sida].has(d)) prova(sida === 'ut' ? `Res ut redan ${+d} dec`.replace('redan 31', '31') : `Ta med hemresa ${+d} jan`, { [sida]: new Set([...NY[sida], d]) });
+  for (const v of NY.vill) prova(`Släpp på ”${NY_VILL[v].namn.toLowerCase()}”`, { vill: nyVaxla(NY.vill, v) });
+  if (NY.fran.size) prova('Alla flygplatser', { fran: new Set() });
+  return ut.sort((a, b) => b.n - a.n).slice(0, 3);
+}
+const nySeg = (namn, attr, l, vald) => `<div class="seg" role="group" aria-label="${namn}">${l.map(([k, n]) => `<button type="button" ${attr}="${k}" aria-pressed="${vald === k}">${n}</button>`).join('')}</div>`;
+function nyResultat() {
+  const alla = nySort(nyStader()), nagot = nyNagot(), utan = nagot ? nyStader(NY_ALLT).filter(s => !alla.includes(s)).map(s => s.namn) : [], borta = nyBorta().map(s => s.namn), antal = alla.reduce((n, s) => n + nyResor(s).length, 0);
+  const om = { poang: 'Poängen väger ihop pris, nyårsfirande, boende, läge, dagar och flygtider. Öppna den på ett kort för att se varför.', pris: 'Varje stad visas med sin billigaste resa.', fest: 'Vår bedömning av årets program: fyrverkeri, stadsfest och om det är gratis.', gillade: 'Flest 👍 först.' }[NY.sort];
+  NY.forslag = nagot ? nyNastan(alla) : [];
+  const forslag = NY.forslag.length ? `<div class="ny-nastan"><span>${alla.length ? 'Få fler att välja på:' : 'Ändra en sak så finns det resor:'}</span>${NY.forslag.map((f, i) => `<button type="button" data-nynastan="${i}">${esc(f.text)} <span>+${f.n} ${f.n === 1 ? 'stad' : 'städer'}</span></button>`).join('')}</div>` : '';
+  return `<div class="ny-res"><h3>${alla.length} ${alla.length === 1 ? 'stad' : 'städer'}<span>, ${antal} ${antal === 1 ? 'resa' : 'resor'}</span></h3>${nagot ? '<button type="button" class="linkbtn" data-nyrensa>Rensa alla val</button>' : ''}
+      <label class="ny-sort">Visa först <select id="ny-sort">${[['poang', 'bäst poäng'], ['pris', 'lägst pris'], ['fest', 'bäst nyårsfest'], ['gillade', 'flest gillningar']].map(([k, n]) => `<option value="${k}"${NY.sort === k ? ' selected' : ''}>${n}</option>`).join('')}</select></label>${nySeg('Visa som', 'data-nyvy', [['kort', 'Kort'], ['lista', 'Lista']], NY.vy)}</div>
+    ${forslag}
+    ${alla.length ? `<p class="hint ny-om">${om}</p>` : `<p class="hint ny-om">Inga resor passar alla valen.${NY.forslag.length ? '' : ' Rensa valen och börja om.'}</p>`}
+    ${!alla.length ? '' : NY.vy === 'lista' ? nyLista(alla) : `<div class="st-grid ny-grid">${alla.map(nyKort).join('')}</div>`}
+    ${utan.length && alla.length ? `<p class="hint ny-om">Inget som passar valen till ${esc(utan.join(', '))}.</p>` : ''}
+    ${borta.length ? `<p class="hint ny-om">Resorna till ${esc(borta.join(', '))} har redan avgått.</p>` : ''}`;
+}
 function renderNyar() {
   const el = $('nyar'); if (!el) return;
   if (!NYAR || NYAR.laddar) { el.innerHTML = '<p class="st-intro">Hämtar nyårsresorna …</p>'; return; }
   if (NYAR.fel) { el.innerHTML = '<p class="st-intro">Nyårsresorna kunde inte laddas just nu. Ladda om sidan om en stund.</p>'; return; }
-  const d = NYAR.d, M = d.max, fpl = nyFran(); if (NY.fran && !fpl.includes(NY.fran)) NY.fran = '';
-  const alla = nySort(nyStader());
   if (nySlut()) { el.innerHTML = '<p class="st-intro">Alla nyårsresor har avgått.</p>'; return; }
+  const d = NYAR.d, fpl = nyFran(), [lo, hi] = nySpann(); NY.fran = new Set([...NY.fran].filter(k => fpl.includes(k))); if (NY.tak >= hi) NY.tak = 0; if (NY.tak && NY.tak < lo) NY.tak = lo;
   // Behåll det som skrivs i namnfältet när sidan ritas om
   const f = $('ny-namn'), skriver = f && document.activeElement === f, namn = f ? f.value : stNamn();
-  const seg = (namn, attr, l, vald) => `<div class="seg" role="group" aria-label="${namn}">${l.map(([k, n]) => `<button type="button" ${attr}="${k}" aria-pressed="${vald === k}">${n}</button>`).join('')}</div>`;
-  const namnF = { sen: 'Hem 2 eller 3 januari', paket: 'Flyg och hotell i ett paket', direkt: 'Bara direktflyg' }, nagot = !!NY.fran || !!NY.tak || NY_FILTER.some(k => NY[k]);
-  const chip = k => { const n = nyStader({ ...NY, [k]: true }).length; return `<button type="button" data-nyf="${k}" aria-pressed="${NY[k]}"${n || NY[k] ? '' : ' disabled'}>${namnF[k]} <span class="num" title="${n} städer">${n}</span></button>`; };
-  const utan = nagot ? nyStader(NY_ALLT).filter(s => !alla.includes(s)).map(s => s.namn) : [], borta = nyBorta().map(s => s.namn), antal = alla.reduce((n, s) => n + nyResor(s).length, 0);
-  const om = { poang: 'Poängen väger ihop pris, nyårsfirande, boende, läge, dagar och flygtider. Öppna den på ett kort för att se varför.', pris: 'Varje stad visas med sin billigaste resa.', fest: 'Vår bedömning av årets program: fyrverkeri, stadsfest och om det är gratis.', gillade: 'Flest 👍 först.' }[NY.sort];
   const tid = h => `${+h.slice(8, 10)} ${MONTHS[+h.slice(5, 7) - 1]} kl. ${h.slice(11, 16)}`;
   el.innerHTML = `<h2 class="ny-h">Vart ska vi fira nyår?</h2>
-    <p class="st-intro">Flyg från ${esc(fpl.map(nyFpl).join(', ').replace(/, ([^,]*)$/, ' eller $1'))} och hotell, <b>totalpris per person när två delar rum</b>. Priserna lästes av ${tid(d.hamtat)}${d.paketHamtat ? ` (paketen ${tid(d.paketHamtat)})` : ''} och ändras snabbt.</p>
+    <p class="st-intro">Flyg från ${esc(fpl.map(nyFpl).join(', ').replace(/, ([^,]*)$/, ' eller $1'))} och boende, <b>totalpris per person</b>. Priserna lästes av ${tid(d.hamtat)}${d.paketHamtat ? ` (paketen ${tid(d.paketHamtat)})` : ''} och ändras snabbt.</p>
     <details class="ny-info"><summary>Så har vi valt och räknat</summary><ul>
       <li>Alla resor är framme senast kl. 15 på nyårsafton, och ingen går hem före lunch på nyårsdagen.</li>
+      <li>Med 2 personer delar ni ett dubbelrum. Med 4 personer visas också familjerum och lägenheter för fyra, och hotellen räknas som två dubbelrum.</li>
+      <li>Flygpriserna är lästa för en person. Bokar fyra samtidigt kan de sista platserna kosta mer.</li>
       <li>Räkna med att bara en liten väska som får plats under sätet ingår på flyget. Kabinväska och incheckat bagage kostar ofta extra.</li>
       ${fpl.some(k => k !== 'ARN') ? '<li>Resan till flygplatsen ingår inte. Flygbussen till Skavsta och Västerås kostar från 229 kr och tar 80 minuter. Till Bromma går tunnelbana och tvärbana för 43 kr.</li>' : ''}
-      <li>Alla priser på sidan är per person. Booking visar priset för hela rummet, alltså det dubbla.</li>
+      <li>Alla priser på sidan är per person. Booking visar priset för hela rummet.</li>
       <li>100 poäng fördelas på pris 35, nyårsfirande 17, boende 14, läge 13, dagar 12 och flygtider 9. Hemresa 2 eller 3 januari ger fler poäng än 1 januari.</li>
-      <li><b>Mest för pengarna</b> är hotellet som ger mest standard och bäst läge för priset, till exempel när fyra eller fem stjärnor bara kostar lite mer än tre.</li>
+      <li><b>Mest för pengarna</b> är boendet som ger mest standard och bäst läge för priset, till exempel när fyra eller fem stjärnor bara kostar lite mer än tre.</li>
       <li>Paket är flyg och hotell i samma bokning, högst ${kr(d.paketMax)} per person.</li></ul></details>
     <div class="ny-bar"><label for="ny-namn">Ditt namn</label><input id="ny-namn" type="text" maxlength="40" autocomplete="given-name" placeholder="Syns när du röstar" value="${esc(namn)}"><button type="button" class="ny-dela" data-nydela>Dela med kompisar</button></div>
     ${NY.nya ? `<div class="ny-nya" role="status">Röster från ${esc(NY.nya.join(', '))} är inlagda.</div>` : ''}
     ${nyTopp()}
-    <div class="ny-filt"><div class="ny-chips" role="group" aria-label="Visa bara">${NY_FILTER.map(chip).join('')}</div>
-      <div class="ny-sort"><span>Högst per person</span>${seg('Högsta pris per person', 'data-nytak', NY_TAK.map(t => [String(t), t ? `${kr(t)}` : 'Alla']), String(NY.tak))}</div>
-      ${fpl.length > 1 ? `<div class="ny-sort"><span>Flyg från</span>${seg('Flyg från', 'data-nyfran', [['', 'Alla'], ...fpl.map(k => [esc(k), `${esc(nyFpl(k))} <span class="num">${nyStader({ ...NY, fran: k }).length}</span>`])], NY.fran)}</div>` : ''}
-      <div class="ny-sort"><span>Sortera efter</span>${seg('Sortera efter', 'data-nysort', [['poang', 'Poäng'], ['pris', 'Pris'], ['fest', 'Nyårsfest'], ['gillade', 'Gillade']], NY.sort)}</div></div>
-    <div class="ny-res"><h3>${alla.length} ${alla.length === 1 ? 'stad' : 'städer'}<span>, ${antal} ${antal === 1 ? 'resa' : 'resor'}</span></h3>${nagot ? '<button type="button" class="linkbtn" data-nyrensa>Rensa filter</button>' : ''}${seg('Visa som', 'data-nyvy', [['kort', 'Kort'], ['lista', 'Lista']], NY.vy)}</div>
-    <p class="hint ny-om">${alla.length ? om : 'Inga resor passar alla valen. Stäng av något av filtren.'}</p>
-    ${!alla.length ? '' : NY.vy === 'lista' ? nyLista(alla) : `<div class="st-grid ny-grid">${alla.map(nyKort).join('')}</div>`}
-    ${utan.length && alla.length ? `<p class="hint ny-om">Inget som passar valen till ${esc(utan.join(', '))}.</p>` : ''}
-    ${borta.length ? `<p class="hint ny-om">Resorna till ${esc(borta.join(', '))} har redan avgått.</p>` : ''}
+    <section class="ny-sok" aria-label="Hitta resa">
+      <div class="ny-vi"><span class="ny-lab">Vi är</span>${nySeg('Antal personer', 'data-nypers', [['2', '2 personer'], ['4', '4 personer']], String(NY.pers))}</div>
+      <div class="ny-tidslinje" id="ny-dagar">${nyDagar()}</div>
+      <div class="ny-pris"><label class="ny-lab" for="ny-tak"><b id="ny-taktext">${nyTakText()}</b><span>Varje prick är en stad</span></label>
+        <div class="ny-prickar" id="ny-prickar">${nyPrickar()}</div>
+        <input type="range" id="ny-tak" min="${lo}" max="${hi}" step="100" value="${NY.tak || hi}" aria-valuetext="${nyTakText()}"></div>
+      <div class="ny-onska" id="ny-onska">${nyOnskemal()}</div>
+    </section>
+    <div id="ny-ut">${nyResultat()}</div>
     <div class="rs-fot">Stadsbilder från Wikimedia Commons: ${nyStader(NY_ALLT).map(s => `<a href="${esc(s.bild.sida)}" ${EXT}>${esc(s.namn)}</a> (${esc(s.bild.av)}, ${esc(s.bild.lic)})`).join(', ')}.</div>
     ${nyOskickat() ? '<div class="ny-skicka"><span>De andra ser inte dina röster förrän du delar länken.</span><button type="button" class="ny-dela" data-nydela>Skicka mina röster</button></div>' : ''}`;
   if (skriver) { const n = $('ny-namn'); n.focus(); n.setSelectionRange(n.value.length, n.value.length); }
 }
+// Reglaget: texten och prickarna följer fingret, resten ritas om när det har stannat upp
+let nyTakTid;
+const nyTakAndra = v => { NY.tak = +v >= +$('ny-tak').max ? 0 : +v; $('ny-taktext').textContent = nyTakText(); $('ny-tak').setAttribute('aria-valuetext', nyTakText());
+  for (const i of $('ny-prickar').querySelectorAll('i')) i.classList.toggle('over', !!NY.tak && +i.dataset.p > NY.tak);
+  clearTimeout(nyTakTid); nyTakTid = setTimeout(() => { nySparaFilter(); $('ny-dagar').innerHTML = nyDagar(); $('ny-onska').innerHTML = nyOnskemal(); $('ny-ut').innerHTML = nyResultat(); }, 140); };
 const nySparaNamn = () => { const n = ($('ny-namn')?.value || '').trim().slice(0, 40); if (n) try { localStorage.setItem('st-namn', n); } catch (e) {} return n; };
 async function nyDela(b) {
   const url = nyUrl(), n = stNamn(), mina = v => nyStader(NY_ALLT).filter(s => NY_ROST[n]?.r[nyKod(s)] === v).map(s => s.namn).join(', ');
@@ -240,16 +314,17 @@ $('v-nyar').addEventListener('click', e => {
     $(s.id).querySelector(b.dataset.nyval ? `[data-nyval="${b.dataset.nyval}"]` : `[data-nyho="${b.dataset.nyho}"]`)?.focus({ preventScroll: true });
   }
   else if ('nyfler' in b.dataset || 'nydatum' in b.dataset) { const id = b.dataset.id, [m, a] = 'nyfler' in b.dataset ? [NY.hotell, '[data-nyfler]'] : [NY.datum, '[data-nydatum]']; m[m.has(id) ? 'delete' : 'add'](id); renderNyar(); $(id).querySelector(a)?.focus({ preventScroll: true }); }
-  else if (b.dataset.nyf) { const k = b.dataset.nyf; NY[k] = !NY[k]; nySparaFilter(); nyRitaOm(`[data-nyf="${k}"]`); }
-  else if (b.dataset.nytak) { NY.tak = +b.dataset.nytak; nySparaFilter(); nyRitaOm(`[data-nytak="${NY.tak}"]`); }
-  else if ('nyfran' in b.dataset) { NY.fran = b.dataset.nyfran; nySparaFilter(); nyRitaOm(`[data-nyfran="${NY.fran}"]`); }
-  else if ('nyrensa' in b.dataset) { nyRensa(); nyRitaOm('[data-nyf]'); }
-  else if (b.dataset.nysort) { NY.sort = b.dataset.nysort; NY.val = {}; nyRitaOm(`[data-nysort="${NY.sort}"]`); }
+  else if (b.dataset.nydag) { const [sida, d] = b.dataset.nydag.split('-'); NY[sida] = nyVaxla(NY[sida], d); if (NY[sida].size === 3) NY[sida] = new Set(); nySparaFilter(); nyRitaOm(`[data-nydag="${b.dataset.nydag}"]`); }
+  else if (b.dataset.nyvill) { const k = b.dataset.nyvill; NY.vill = nyVaxla(NY.vill, k); nySparaFilter(); nyRitaOm(`[data-nyvill="${k}"]`); }
+  else if (b.dataset.nyfran) { const k = b.dataset.nyfran; NY.fran = nyVaxla(NY.fran, k); nySparaFilter(); nyRitaOm(`[data-nyfran="${k}"]`); }
+  else if (b.dataset.nypers) { NY.pers = +b.dataset.nypers; nySparaFilter(); nyRitaOm(`[data-nypers="${NY.pers}"]`); }
+  else if ('nymer' in b.dataset) { NY.fler = !NY.fler; nyRitaOm('[data-nymer]'); }
+  else if (b.dataset.nynastan) { Object.assign(NY, NY.forslag[+b.dataset.nynastan].andring); nySparaFilter(); nyRitaOm('[data-nyrensa]'); }
+  else if ('nyrensa' in b.dataset) { nyRensa(); nyRitaOm('[data-nydag]'); }
   else if (b.dataset.nyvy) { NY.vy = b.dataset.nyvy; nyRitaOm(`[data-nyvy="${NY.vy}"]`); }
   else if (b.dataset.nygo) {
     const id = b.dataset.nygo, stad = NYAR.d.stader.find(x => x.id === id);
-    for (const k of ['direkt', 'paket', 'tak', 'sen']) if (!nyKombo(stad).length) NY[k] = k === 'tak' ? 0 : false;
-    if (!nyKombo(stad).length) NY.fran = '';
+    if (!nyKombo(stad).length) { nyRensa(); renderNyar(); }
     if (NY.vy !== 'kort' || !$(id)) { NY.vy = 'kort'; renderNyar(); }
     $(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); $(id)?.focus({ preventScroll: true });
   }
@@ -257,7 +332,11 @@ $('v-nyar').addEventListener('click', e => {
   else if ('nydela' in b.dataset) nyDela(b);
 });
 // Rita om först efter en stund: fältet tappar fokus när man trycker på en röstknapp, och ritades sidan om direkt skulle klicket gå förlorat
-$('v-nyar').addEventListener('change', e => { if (e.target.id === 'ny-namn') { nySparaNamn(); setTimeout(renderNyar, 500); } });
+$('v-nyar').addEventListener('change', e => {
+  if (e.target.id === 'ny-namn') { nySparaNamn(); setTimeout(renderNyar, 500); }
+  else if (e.target.id === 'ny-sort') { NY.sort = e.target.value; NY.val = {}; nyRitaOm('#ny-sort'); }
+});
+$('v-nyar').addEventListener('input', e => { if (e.target.id === 'ny-tak') nyTakAndra(e.target.value); });
 $('v-nyar').addEventListener('toggle', e => { const id = e.target.dataset?.nypo; if (id) NY.oppen[e.target.open ? 'add' : 'delete'](id); }, true);
 $('v-nyar').addEventListener('scroll', e => {
   const s = e.target; if (!s.classList?.contains('st-strip')) return;

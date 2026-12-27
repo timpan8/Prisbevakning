@@ -71,7 +71,46 @@ a.ny-rad:hover .ny-t{text-decoration:underline;text-underline-offset:3px;text-de
 .ny-info{margin:6px 0 0;font-size:14px;color:var(--mute);max-width:80ch}
 .ny-info summary{cursor:pointer;width:fit-content;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
 .ny-info ul{margin:8px 0 0;padding-left:18px;display:grid;gap:4px}
-.ny-filt{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between;margin:22px 0 0;padding:14px 0 0;border-top:1px solid var(--line)}
+/* Sökpanelen: dagarna runt tolvslaget, prisreglaget och önskemålen */
+.ny-sok{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 36px;margin:22px 0 0;padding:20px 22px;background:var(--surface);border:1px solid var(--line);border-radius:18px}
+.ny-vi,.ny-onska{grid-column:1/-1}
+.ny-vi{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.ny-lab{font-size:13px;font-weight:600;color:var(--mute)}
+.ny-tidslinje{display:flex;align-items:flex-end;gap:8px}
+.ny-sida{flex:1;min-width:0;display:grid;gap:7px}
+.ny-sida>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:var(--soft);border-radius:14px;padding:4px}
+.ny-sida button{display:grid;justify-items:center;gap:1px;font:inherit;font-size:12px;line-height:1.25;color:var(--mute);background:none;border:0;border-radius:11px;padding:8px 2px;cursor:pointer;transition:background .15s,color .15s}
+.ny-sida button b{font-size:24px;font-weight:800;font-variation-settings:"wdth" 80;line-height:1.05;color:var(--ink)}
+.ny-sida button:hover{background:var(--surface)}
+.ny-sida button[aria-pressed="true"]{background:var(--ink);color:var(--surface)}
+.ny-sida button[aria-pressed="true"] b{color:var(--surface)}
+.ny-sida button:disabled{opacity:.4;cursor:default;background:none}
+.ny-tolv{flex:none;width:52px;height:52px;margin:0 -2px 16px;overflow:visible}
+.ny-tolv circle{fill:var(--ever-bg)}
+.ny-tolv path{stroke:var(--ink);stroke-width:2;stroke-linecap:round}
+.ny-tolv text{font-size:15px;font-weight:800;text-anchor:middle;fill:var(--ever-ink)}
+.ny-pris{display:flex;flex-direction:column;justify-content:flex-end;min-width:0}
+.ny-pris label{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px;font-weight:400}
+.ny-pris label b{font-size:18px;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+.ny-prickar{display:flex;align-items:flex-end;margin:0 6px;height:52px}
+.ny-prickar span{flex:1 1 0;min-width:0;display:flex;flex-direction:column-reverse;align-items:center;gap:2px}
+.ny-prickar i{width:8px;height:8px;border-radius:50%;background:var(--ink);transition:background .15s,box-shadow .15s}
+.ny-prickar i.over{background:transparent;box-shadow:inset 0 0 0 1.5px var(--line)}
+#ny-tak{-webkit-appearance:none;appearance:none;width:100%;height:32px;margin:0;background:none;cursor:pointer}
+#ny-tak::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:var(--line)}
+#ny-tak::-moz-range-track{height:4px;border-radius:2px;background:var(--line)}
+#ny-tak::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-10px;border:3px solid var(--surface);border-radius:50%;background:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+#ny-tak::-moz-range-thumb{width:18px;height:18px;border:3px solid var(--surface);border-radius:50%;background:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.ny-grupper{display:grid;gap:12px}
+.ny-grupp{display:grid;grid-template-columns:76px minmax(0,1fr);gap:4px 12px;align-items:center}
+.ny-merval{font:inherit;font-size:14px;font-weight:600;color:var(--ink);background:none;border:0;padding:7px 8px;cursor:pointer;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--line)}
+.ny-merval:hover{text-decoration-color:currentColor}
+.ny-grupper+.ny-merval{margin:10px 0 0;padding-left:0}
+.ny-nastan{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0 0;font-size:14px}
+.ny-nastan>span{color:var(--mute)}
+.ny-nastan button{font:inherit;color:var(--ever-ink);background:var(--ever-bg);border:0;border-radius:999px;padding:7px 14px;cursor:pointer}
+.ny-nastan button span{opacity:.75}
+.ny-nastan button:hover{box-shadow:inset 0 0 0 1.5px var(--ever-ink)}
 .ny-chips{display:flex;flex-wrap:wrap;gap:6px}
 .ny-chips button{font:inherit;font-size:14px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 13px;cursor:pointer}
 .ny-chips button:hover{border-color:var(--ink)}
@@ -79,12 +118,12 @@ a.ny-rad:hover .ny-t{text-decoration:underline;text-underline-offset:3px;text-de
 .ny-chips button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--surface);font-weight:600}
 .ny-chips button[aria-pressed="true"] span{color:inherit;opacity:.75}
 .ny-chips button:disabled{opacity:.45;cursor:default;border-color:var(--line)}
-.ny-sort{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13px;color:var(--mute)}
-.ny-res{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:18px 0 0}
+.ny-sort{margin-left:auto;font-size:13px;color:var(--mute)}
+.ny-sort select{font:inherit;font-size:14px;font-weight:600;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 10px;cursor:pointer}
+.ny-res{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;margin:18px 0 0}
 .ny-res h3{margin:0;font-size:18px;font-weight:700}
 .ny-res h3 span{font-weight:400;color:var(--mute)}
 .ny-res .linkbtn{font-size:13px}
-.ny-res .seg{margin-left:auto}
 .ny-om{margin:4px 0 0;font-size:13px;color:var(--mute);max-width:80ch}
 .ny-lh,.ny-lista button{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:10px;align-items:center}
 .ny-lh{margin:14px 0 0;padding:0 14px 6px;font-size:12px;color:var(--mute)}
@@ -109,4 +148,8 @@ a.ny-rad:hover .ny-t{text-decoration:underline;text-underline-offset:3px;text-de
 @media (hover:hover){.ny-kort:has(.ny-tips.on){position:relative;z-index:4}
   .ny-tips ul{position:absolute;z-index:4;top:calc(100% + 6px);left:0;width:min(330px,80vw);background:var(--surface);border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 28px rgba(0,0,0,.2)}}
 @media (hover:none){.ny-tips ul{padding:10px 0 2px}}
-@media (max-width:600px){.ny-dela{margin-left:0;flex:1 1 100%;padding:12px}.ny-bar input{flex:1 1 140px}.ny-dat div button{padding:9px 10px}.ny-chips button{padding:10px 13px}}
+@media (max-width:600px){.ny-dela{margin-left:0;flex:1 1 100%;padding:12px}.ny-bar input{flex:1 1 140px}.ny-dat div button{padding:9px 10px}.ny-chips button{padding:9px 13px}
+  .ny-sok{grid-template-columns:minmax(0,1fr);gap:18px;padding:16px 14px;border-radius:16px}.ny-tidslinje{gap:4px}.ny-sida>div{gap:2px;padding:3px}.ny-tolv{width:34px;height:34px;margin:0 0 22px}.ny-sida button{padding:9px 0;font-size:11px}.ny-sida button b{font-size:21px}
+  .ny-grupp{grid-template-columns:minmax(0,1fr)}.ny-merval,.ny-nastan button{min-height:40px}.ny-sort{margin-left:0;flex:1 1 auto}.ny-sort select,#ny-sort{font-size:16px}}
+@media (max-width:860px) and (min-width:601px){.ny-sok{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.ny-sida button,.ny-prickar i{transition:none}}

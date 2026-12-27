@@ -2,7 +2,7 @@
  "om": "Nyårsresor 2026/27 från Stockholm (fliken Nyår). Priser per person när två delar rum. Insamlat för hand 2026-12-27 från Google Flights, Booking, Ryanair, Skåne Aviation, Reseguiden (TripX), SAS Holidays, Norwegian Holidays och Expedia; poängen räknas ut i nyar/poang.js; priserna på flyg och hotell kan läsas om med collector/nyar.js och nyar/uppdatera.mjs.",
  "hamtat": "2026-12-27T03:41:00+01:00",
  "mal": 1500,
- "paketHamtat": "2026-12-27T03:42:00+01:00",
+ "paketHamtat": "2026-12-27T04:06:00+01:00",
  "max": 3000,
  "paketMax": 6500,
  "stader": [
@@ -327,6 +327,87 @@
     {
      "typ": "paket",
      "ut": "2026-12-30",
+     "hem": "2027-01-02",
+     "natter": 3,
+     "arr": "lastminute.com",
+     "obs": "Länken öppnar sökningen med rätt stad och datum. Välj hotellet i listan.",
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "KUN",
+      "avg": "2026-12-30T15:00",
+      "ank": "2026-12-30T17:20",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "KUN",
+      "till": "ARN",
+      "avg": "2027-01-02T06:10",
+      "ank": "2027-01-02T06:35",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Ibis Kaunas Centre",
+       "betyg": 8.2,
+       "antal": 2368,
+       "st": 3,
+       "km": 1.4,
+       "kmf": 2.8,
+       "pp": 2422,
+       "url": "https://se.lastminute.com/s/tsx/462370?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=KUN&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/950221957.jpg?k=3182bffbda98494e8a67822aa12528f46773aaa67a5b5ad8046f547b151a14e9&o="
+      },
+      {
+       "namn": "Amberton Cozy Hotel Kaunas",
+       "betyg": 8.1,
+       "antal": 1613,
+       "st": 4,
+       "km": 1.5,
+       "kmf": 0.2,
+       "pp": 2730,
+       "url": "https://se.lastminute.com/s/tsx/76640?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=KUN&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/136704060.jpg?k=39e09283973fa64ed2647f4343ddc9cb3207cf2294f71634b778bf7e9c07121f&o="
+      },
+      {
+       "namn": "Moxy Kaunas Center",
+       "betyg": 8.7,
+       "antal": 5991,
+       "st": 3,
+       "km": 0.1,
+       "kmf": 1.5,
+       "pp": 2873,
+       "url": "https://se.lastminute.com/s/tsx/8967999?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=KUN&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/879770945.jpg?k=768103a708b62c3b26d3dbd73fbcfbc151c19650f13aff5d01dd0bba8723daa1&o="
+      },
+      {
+       "namn": "Radisson Hotel Kaunas",
+       "betyg": 8.6,
+       "st": 4,
+       "km": 0.5,
+       "kmf": 2.2,
+       "pp": 2937,
+       "url": "https://se.lastminute.com/s/tsx/85860?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=KUN&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102"
+      },
+      {
+       "namn": "Algiro Hotel",
+       "betyg": 8.9,
+       "antal": 3070,
+       "st": 3,
+       "km": 1.1,
+       "kmf": 2.5,
+       "pp": 2990,
+       "frukost": true,
+       "url": "https://se.lastminute.com/s/tsx/1593708?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=KUN&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/891505210.jpg?k=32bf748616c554ebfaf9497ece82033d181fa46ce12308ae8015e2656151b4a7&o="
+      }
+     ],
+     "pris": 2422
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
      "hem": "2027-01-01",
      "natter": 2,
      "arr": "TripX",
@@ -416,9 +497,150 @@
        "pp": 3089,
        "url": "https://www.reseguiden.se/p/amberton-cozy-kaunas-142729-b?last_minute=0&product_type=package_spec&building_id=142729&date=2026-12-30&month=12&lodging_id=1942141&price_id=ca1c610bb898ab1876704a018867c363&departure_id=2673730",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/136704060.jpg?k=39e09283973fa64ed2647f4343ddc9cb3207cf2294f71634b778bf7e9c07121f&o="
+      },
+      {
+       "namn": "Park Inn By Radisson Kaunas",
+       "betyg": 9,
+       "st": 4,
+       "km": 0.5,
+       "kmf": 2.2,
+       "pp": 3417,
+       "url": "https://www.tripx.se/c/resa-till/litauen/kaunas/park-inn-by-radisson-kaunas?origin=STO&from=2026-12-30&to=2027-01-02&rooms=2&packageRoomId=27774&packageBoardCode=RO&packageDepFli=FR4605&packageRetFli=FR4606"
       }
      ],
      "pris": 2599
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-02",
+     "natter": 3,
+     "arr": "Expedia",
+     "obs": "Länken öppnar sökningen med rätt stad och datum. Välj hotellet i listan.",
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "KUN",
+      "avg": "2026-12-30T15:00",
+      "ank": "2026-12-30T17:20",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "KUN",
+      "till": "ARN",
+      "avg": "2027-01-02T06:10",
+      "ank": "2027-01-02T06:35",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Radisson Hotel Kaunas",
+       "betyg": 9,
+       "st": 4.5,
+       "km": 0.5,
+       "kmf": 2.2,
+       "pp": 2917,
+       "url": "https://www.expedia.se/go/package/search/FlightHotel/2026-12-30/2027-01-02?FromAirport=STO&Destination=KUN&NumRoom=1&NumAdult=2&adults=2"
+      }
+     ],
+     "pris": 2917
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-03",
+     "natter": 4,
+     "arr": "lastminute.com",
+     "obs": "Länken öppnar sökningen med rätt stad och datum. Välj hotellet i listan.",
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "KUN",
+      "avg": "2026-12-30T15:00",
+      "ank": "2026-12-30T17:20",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "KUN",
+      "till": "ARN",
+      "avg": "2027-01-03T07:00",
+      "ank": "2027-01-03T07:25",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Ibis Kaunas Centre",
+       "betyg": 8.2,
+       "antal": 2368,
+       "st": 3,
+       "km": 1.4,
+       "kmf": 2.8,
+       "pp": 3254,
+       "url": "https://se.lastminute.com/s/tsx/462370?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=KUN&dateFrom=2026-12-30&dateTo=2027-01-03&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270103",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/950221957.jpg?k=3182bffbda98494e8a67822aa12528f46773aaa67a5b5ad8046f547b151a14e9&o="
+      },
+      {
+       "namn": "Moxy Kaunas Center",
+       "betyg": 8.7,
+       "antal": 5991,
+       "st": 3,
+       "km": 0.1,
+       "kmf": 1.5,
+       "pp": 3573,
+       "url": "https://se.lastminute.com/s/tsx/8967999?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=KUN&dateFrom=2026-12-30&dateTo=2027-01-03&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270103",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/879770945.jpg?k=768103a708b62c3b26d3dbd73fbcfbc151c19650f13aff5d01dd0bba8723daa1&o="
+      },
+      {
+       "namn": "Radisson Hotel Kaunas",
+       "betyg": 8.6,
+       "st": 4,
+       "km": 0.5,
+       "kmf": 2.2,
+       "pp": 3919,
+       "url": "https://se.lastminute.com/s/tsx/85860?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=KUN&dateFrom=2026-12-30&dateTo=2027-01-03&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270103"
+      }
+     ],
+     "pris": 3254
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-03",
+     "natter": 4,
+     "arr": "Expedia",
+     "obs": "Länken öppnar sökningen med rätt stad och datum. Välj hotellet i listan.",
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "KUN",
+      "avg": "2026-12-30T15:00",
+      "ank": "2026-12-30T17:20",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "KUN",
+      "till": "ARN",
+      "avg": "2027-01-03T07:00",
+      "ank": "2027-01-03T07:25",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Moxy Kaunas Center",
+       "betyg": 8.7,
+       "antal": 5991,
+       "st": 3.5,
+       "km": 0.1,
+       "kmf": 1.5,
+       "pp": 3415,
+       "url": "https://www.expedia.se/go/package/search/FlightHotel/2026-12-30/2027-01-03?FromAirport=STO&Destination=KUN&NumRoom=1&NumAdult=2&adults=2",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/879770945.jpg?k=768103a708b62c3b26d3dbd73fbcfbc151c19650f13aff5d01dd0bba8723daa1&o="
+      }
+     ],
+     "pris": 3415
     },
     {
      "typ": "paket",
@@ -450,7 +672,7 @@
        "st": 3,
        "km": 1.4,
        "kmf": 2.8,
-       "pp": 3629,
+       "pp": 3488,
        "url": "https://www.reseguiden.se/p/ibis-kaunas-centre-kaunas-185281-b?last_minute=0&product_type=package_spec&building_id=185281&date=2026-12-30&month=12&lodging_id=1941991&price_id=d753cb929fc966ee5475980706115984&departure_id=2673730",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/950221957.jpg?k=3182bffbda98494e8a67822aa12528f46773aaa67a5b5ad8046f547b151a14e9&o="
       },
@@ -461,7 +683,7 @@
        "st": 4,
        "km": 1.5,
        "kmf": 0.2,
-       "pp": 4229,
+       "pp": 4095,
        "url": "https://www.reseguiden.se/p/amberton-cozy-kaunas-142729-b?last_minute=0&product_type=package_spec&building_id=142729&date=2026-12-30&month=12&lodging_id=1942141&price_id=0738ef3b0867a819f5c7a14da6dafae4&departure_id=2673730",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/136704060.jpg?k=39e09283973fa64ed2647f4343ddc9cb3207cf2294f71634b778bf7e9c07121f&o="
       },
@@ -475,57 +697,21 @@
        "pp": 4659,
        "url": "https://www.reseguiden.se/p/hotel-best-baltic-kaunas-kaunas-373939-b?last_minute=0&product_type=package_spec&building_id=373939&date=2026-12-30&month=12&lodging_id=1941990&price_id=b01c01be607e307662a23edcd80453f8&departure_id=2673730",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/581098065.jpg?k=5b049f2d686a5546fd14211aa9cf635a2e97d4c6655af139c55b00efe87be594&o="
-      }
-     ],
-     "pris": 3629
-    },
-    {
-     "typ": "paket",
-     "ut": "2026-12-29",
-     "hem": "2027-01-02",
-     "natter": 4,
-     "arr": "TripX",
-     "u": {
-      "bolag": "Ryanair",
-      "fran": "ARN",
-      "till": "KUN",
-      "avg": "2026-12-29T15:25",
-      "ank": "2026-12-29T17:45",
-      "byten": 0
-     },
-     "h": {
-      "bolag": "Ryanair",
-      "fran": "KUN",
-      "till": "ARN",
-      "avg": "2027-01-02T06:10",
-      "ank": "2027-01-02T06:35",
-      "byten": 0
-     },
-     "hotell": [
-      {
-       "namn": "Ibis Kaunas Centre",
-       "betyg": 8.2,
-       "antal": 2368,
-       "st": 3,
-       "km": 1.4,
-       "kmf": 2.8,
-       "pp": 3689,
-       "url": "https://www.reseguiden.se/p/ibis-kaunas-centre-kaunas-185281-b?last_minute=0&product_type=package_spec&building_id=185281&date=2026-12-29&month=12&lodging_id=1941991&price_id=aad5e97f54f3ba1cfbe3ee17f771c753&departure_id=2673730",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/950221957.jpg?k=3182bffbda98494e8a67822aa12528f46773aaa67a5b5ad8046f547b151a14e9&o="
       },
       {
-       "namn": "Amberton Cozy",
-       "betyg": 8.1,
-       "antal": 1613,
+       "namn": "Best Western Santakos",
+       "betyg": 8.6,
+       "antal": 4793,
        "st": 4,
-       "km": 1.5,
-       "kmf": 0.2,
-       "pp": 3929,
-       "url": "https://www.reseguiden.se/p/amberton-cozy-kaunas-142729-b?last_minute=0&product_type=package_spec&building_id=142729&date=2026-12-29&month=12&lodging_id=1942141&price_id=a24cb551bc03c0c0876b03029a404625&departure_id=2673730",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/136704060.jpg?k=39e09283973fa64ed2647f4343ddc9cb3207cf2294f71634b778bf7e9c07121f&o="
+       "km": 0.7,
+       "kmf": 1,
+       "pp": 4973,
+       "frukost": true,
+       "url": "https://www.tripx.se/c/resa-till/litauen/kaunas/best-western-santakos?origin=STO&from=2026-12-30&to=2027-01-03&rooms=2&packageRoomId=27766&packageBoardCode=BB&packageDepFli=FR4605&packageRetFli=FR4653",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/261869274.jpg?k=d685a5905853ef84404b6905386a75d352cf3af246b654f3dc54855ca10d80df&o="
       }
      ],
-     "pris": 3689
+     "pris": 3488
     },
     {
      "typ": "paket",
@@ -574,6 +760,54 @@
       }
      ],
      "pris": 3699
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-29",
+     "hem": "2027-01-02",
+     "natter": 4,
+     "arr": "TripX",
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "KUN",
+      "avg": "2026-12-29T15:25",
+      "ank": "2026-12-29T17:45",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "KUN",
+      "till": "ARN",
+      "avg": "2027-01-02T06:10",
+      "ank": "2027-01-02T06:35",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Ibis Kaunas Centre",
+       "betyg": 8.2,
+       "antal": 2368,
+       "st": 3,
+       "km": 1.4,
+       "kmf": 2.8,
+       "pp": 3966,
+       "url": "https://www.reseguiden.se/p/ibis-kaunas-centre-kaunas-185281-b?last_minute=0&product_type=package_spec&building_id=185281&date=2026-12-29&month=12&lodging_id=1941991&price_id=aad5e97f54f3ba1cfbe3ee17f771c753&departure_id=2673730",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/950221957.jpg?k=3182bffbda98494e8a67822aa12528f46773aaa67a5b5ad8046f547b151a14e9&o="
+      },
+      {
+       "namn": "Amberton Cozy",
+       "betyg": 8.1,
+       "antal": 1613,
+       "st": 4,
+       "km": 1.5,
+       "kmf": 0.2,
+       "pp": 4151,
+       "url": "https://www.reseguiden.se/p/amberton-cozy-kaunas-142729-b?last_minute=0&product_type=package_spec&building_id=142729&date=2026-12-29&month=12&lodging_id=1942141&price_id=a24cb551bc03c0c0876b03029a404625&departure_id=2673730",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/136704060.jpg?k=39e09283973fa64ed2647f4343ddc9cb3207cf2294f71634b778bf7e9c07121f&o="
+      }
+     ],
+     "pris": 3966
     }
    ]
   },
@@ -965,6 +1199,157 @@
     },
     {
      "typ": "paket",
+     "ut": "2026-12-31",
+     "hem": "2027-01-02",
+     "natter": 2,
+     "arr": "weloveholidays",
+     "obs": "Välj utresan kl. 07:10 på bokningssidan, annars gäller ett annat pris.",
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "RIX",
+      "avg": "2026-12-31T07:10",
+      "ank": "2026-12-31T09:15",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "RIX",
+      "till": "ARN",
+      "avg": "2027-01-02T13:45",
+      "ank": "2027-01-02T14:00",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Rija VEF Hotel",
+       "betyg": 8.4,
+       "antal": 5615,
+       "st": 3,
+       "km": 4.1,
+       "kmf": 4.1,
+       "pp": 3179,
+       "url": "https://www.loveholidays.com/se/resor/l/?masterId=3028690&boardBasis=RO&departureAirports=ARN&nights=2&rooms=2&date=2026-12-31",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/302231868.jpg?k=28fdc2f0d8ed427dead4d0387fb24d7b3ce049414740e9da410511d443ddac59&o="
+      }
+     ],
+     "pris": 3179
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-31",
+     "hem": "2027-01-03",
+     "natter": 3,
+     "arr": "weloveholidays",
+     "obs": "Välj utresan kl. 07:10 på bokningssidan, annars gäller ett annat pris.",
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "RIX",
+      "avg": "2026-12-31T07:10",
+      "ank": "2026-12-31T09:15",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "RIX",
+      "till": "ARN",
+      "avg": "2027-01-03T06:00",
+      "ank": "2027-01-03T06:15",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Rija VEF Hotel",
+       "betyg": 8.4,
+       "antal": 5615,
+       "st": 3,
+       "km": 4.1,
+       "kmf": 4.1,
+       "pp": 3709,
+       "url": "https://www.loveholidays.com/se/resor/l/?masterId=3028690&boardBasis=RO&departureAirports=ARN&nights=3&rooms=2&date=2026-12-31",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/302231868.jpg?k=28fdc2f0d8ed427dead4d0387fb24d7b3ce049414740e9da410511d443ddac59&o="
+      }
+     ],
+     "pris": 3709
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-31",
+     "hem": "2027-01-02",
+     "natter": 2,
+     "arr": "Solfaktor",
+     "obs": "Välj utresan kl. 07:10 på bokningssidan, annars gäller ett annat pris.",
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "RIX",
+      "avg": "2026-12-31T07:10",
+      "ank": "2026-12-31T09:15",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "RIX",
+      "till": "ARN",
+      "avg": "2027-01-02T13:45",
+      "ank": "2027-01-02T14:00",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "ibis Riga Centre",
+       "betyg": 8.1,
+       "antal": 5181,
+       "st": 3,
+       "km": 0.9,
+       "kmf": 1,
+       "pp": 3841,
+       "url": "https://www.solfaktor.se/lettland/riga/ibis-riga-centre?airport=ARN&departure=2026-12-31&return=2027-01-02&ED=2026-12-26&genId=56273&meta=reisegiganten&infp=1138&room0adults=2&room0childages=&cs1=OztSTzs7NjExNDs7Ozs7Ow==&directFlight=true",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/948633269.jpg?k=e669a3b6b96135dd639bf7b3daaa211924a69bea6cb33ff479fa75b98b851f50&o="
+      }
+     ],
+     "pris": 3841
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-02",
+     "natter": 3,
+     "arr": "weloveholidays",
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "RIX",
+      "avg": "2026-12-30T12:35",
+      "ank": "2026-12-30T14:40",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "RIX",
+      "till": "ARN",
+      "avg": "2027-01-02T13:45",
+      "ank": "2027-01-02T14:00",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Rija VEF Hotel",
+       "betyg": 8.4,
+       "antal": 5615,
+       "st": 3,
+       "km": 4.1,
+       "kmf": 4.1,
+       "pp": 4479,
+       "url": "https://www.loveholidays.com/se/resor/l/?masterId=3028690&boardBasis=RO&departureAirports=ARN&nights=3&rooms=2&date=2026-12-30",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/302231868.jpg?k=28fdc2f0d8ed427dead4d0387fb24d7b3ce049414740e9da410511d443ddac59&o="
+      }
+     ],
+     "pris": 4479
+    },
+    {
+     "typ": "paket",
      "ut": "2026-12-30",
      "hem": "2027-01-02",
      "natter": 3,
@@ -1043,6 +1428,100 @@
     },
     {
      "typ": "paket",
+     "ut": "2026-12-29",
+     "hem": "2027-01-02",
+     "natter": 4,
+     "arr": "TripX",
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "RIX",
+      "avg": "2026-12-29T15:50",
+      "ank": "2026-12-29T17:55",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "RIX",
+      "till": "ARN",
+      "avg": "2027-01-02T13:45",
+      "ank": "2027-01-02T14:00",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Rija VEF Hotel",
+       "betyg": 8.4,
+       "antal": 5615,
+       "st": 3,
+       "km": 4.1,
+       "kmf": 4.1,
+       "pp": 5057,
+       "url": "https://www.tripx.se/c/resa-till/lettland/riga/rija-vef-hotel?origin=STO&from=2026-12-29&to=2027-01-02&rooms=2&packageRoomId=27766&packageBoardCode=RO&packageDepFli=FR4640&packageRetFli=FR4641",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/302231868.jpg?k=28fdc2f0d8ed427dead4d0387fb24d7b3ce049414740e9da410511d443ddac59&o="
+      },
+      {
+       "namn": "Monika Centrum Hotels",
+       "betyg": 8.6,
+       "antal": 4199,
+       "st": 4,
+       "km": 1.1,
+       "kmf": 1,
+       "pp": 5766,
+       "frukost": true,
+       "url": "https://www.tripx.se/c/resa-till/lettland/riga/hotel-monika-by-centrum-hotels?origin=STO&from=2026-12-29&to=2027-01-02&rooms=2&packageRoomId=27774&packageBoardCode=BB&packageDepFli=FR4640&packageRetFli=FR4641",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/178174131.jpg?k=09a9cf16daa7b746e5c213d3e8d5cedbce0b7ada308f304fa26922d861a89466&o="
+      },
+      {
+       "namn": "TRIBE Riga City Centre",
+       "betyg": 8.8,
+       "antal": 1736,
+       "st": 4,
+       "km": 1,
+       "kmf": 1,
+       "pp": 6177,
+       "url": "https://www.tripx.se/c/resa-till/lettland/riga/hotel-valdemars-riga-managed-by-accor?origin=STO&from=2026-12-29&to=2027-01-02&rooms=2&packageRoomId=27774&packageBoardCode=RO&packageDepFli=FR4640&packageRetFli=FR4641",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/947676829.jpg?k=4d98dc93c7fa1dab345b47766e23d3623c7315d3403934d394ac3e514279280b&o="
+      }
+     ],
+     "pris": 5057
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-02",
+     "natter": 3,
+     "arr": "Rolfs Flyg & Buss",
+     "u": {
+      "bolag": "Air Baltic",
+      "fran": "ARN",
+      "till": "RIX",
+      "avg": "2026-12-30T08:00",
+      "ank": "2026-12-30T10:05",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Air Baltic",
+      "fran": "RIX",
+      "till": "ARN",
+      "avg": "2027-01-02T07:10",
+      "ank": "2027-01-02T07:20",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Radisson Blu Latvija",
+       "km": 1,
+       "kmf": 1,
+       "pp": 5675,
+       "frukost": true,
+       "url": "https://www.rolfsbuss.se/flyg/riga-nyar"
+      }
+     ],
+     "pris": 5675
+    },
+    {
+     "typ": "paket",
      "ut": "2026-12-30",
      "hem": "2027-01-01",
      "natter": 2,
@@ -1090,6 +1569,77 @@
       }
      ],
      "pris": 5823
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-31",
+     "hem": "2027-01-03",
+     "natter": 3,
+     "arr": "Apollo",
+     "u": {
+      "bolag": "Air Baltic",
+      "fran": "ARN",
+      "till": "RIX",
+      "avg": "2026-12-31T08:00",
+      "ank": "2026-12-31T10:05",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Air Baltic",
+      "fran": "RIX",
+      "till": "ARN",
+      "avg": "2027-01-03T07:10",
+      "ank": "2027-01-03T07:20",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Bellevue Park Hotel Riga",
+       "betyg": 8.8,
+       "antal": 9582,
+       "st": 4.5,
+       "km": 1.7,
+       "kmf": 1.7,
+       "pp": 6065,
+       "frukost": true,
+       "url": "https://www.apollo.se/booking-guide/core/list?departureAirportCode=ARN&travelAreaUri=der%3Atravelarea%3Adtno%3A520923&orderBy=Price&paxAges=18%2C18&searchProductCategoryCodes=FlightAndHotel&departureDate=2026-12-31&endDate=&duration=3&searchType=Uncached&paxConfig=0%2C1",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/481289377.jpg?k=505204a9f37a70424b8638aa1caa66a58b3935413292bade704af652a582ef67&o="
+      },
+      {
+       "namn": "Monika Centrum Hotels",
+       "betyg": 8.6,
+       "antal": 4199,
+       "st": 4.5,
+       "km": 1.1,
+       "kmf": 1,
+       "pp": 6089,
+       "url": "https://www.apollo.se/booking-guide/core/list?departureAirportCode=ARN&travelAreaUri=der%3Atravelarea%3Adtno%3A520923&orderBy=Price&paxAges=18%2C18&searchProductCategoryCodes=FlightAndHotel&departureDate=2026-12-31&endDate=&duration=3&searchType=Uncached&paxConfig=0%2C1",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/178174131.jpg?k=09a9cf16daa7b746e5c213d3e8d5cedbce0b7ada308f304fa26922d861a89466&o="
+      },
+      {
+       "namn": "AC Hotel by Marriott Riga",
+       "betyg": 8.7,
+       "antal": 1366,
+       "st": 4,
+       "km": 1.1,
+       "kmf": 1.1,
+       "pp": 6100,
+       "url": "https://www.apollo.se/booking-guide/core/list?departureAirportCode=ARN&travelAreaUri=der%3Atravelarea%3Adtno%3A520923&orderBy=Price&paxAges=18%2C18&searchProductCategoryCodes=FlightAndHotel&departureDate=2026-12-31&endDate=&duration=3&searchType=Uncached&paxConfig=0%2C1",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/626688213.jpg?k=ab421e8054d2a29c9d7c48b85e0226e9edd0e0bd00eda80b94f8af5900a76e5e&o="
+      },
+      {
+       "namn": "TRIBE Riga City Centre Hotel",
+       "betyg": 8.8,
+       "antal": 1736,
+       "st": 4,
+       "km": 1,
+       "kmf": 1,
+       "pp": 6162,
+       "url": "https://www.apollo.se/booking-guide/core/list?departureAirportCode=ARN&travelAreaUri=der%3Atravelarea%3Adtno%3A520923&orderBy=Price&paxAges=18%2C18&searchProductCategoryCodes=FlightAndHotel&departureDate=2026-12-31&endDate=&duration=3&searchType=Uncached&paxConfig=0%2C1",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/947676829.jpg?k=4d98dc93c7fa1dab345b47766e23d3623c7315d3403934d394ac3e514279280b&o="
+      }
+     ],
+     "pris": 6065
     }
    ]
   },
@@ -1455,6 +2005,306 @@
     },
     {
      "typ": "paket",
+     "ut": "2026-12-31",
+     "hem": "2027-01-02",
+     "natter": 2,
+     "arr": "Solfaktor",
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "GDN",
+      "avg": "2026-12-31T06:10",
+      "ank": "2026-12-31T07:30",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Wizz Air",
+      "fran": "GDN",
+      "till": "ARN",
+      "avg": "2027-01-02T06:10",
+      "ank": "2027-01-02T07:40",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Royal Residence",
+       "betyg": 8.4,
+       "st": 3,
+       "km": 1.6,
+       "kmf": 1.8,
+       "pp": 2932,
+       "url": "https://www.solfaktor.se/polen/gdansk/royal-residence?airport=ARN&departure=2026-12-31&return=2027-01-02&ED=2026-12-26&genId=56332&meta=reisegiganten&infp=739&room0adults=2&room0childages=&cs1=OztSTzs7NTU5OTs7Ozs7Ow==&directFlight=true"
+      },
+      {
+       "namn": "Mercure Gdansk Stare Miasto",
+       "betyg": 9.3,
+       "st": 4,
+       "km": 0.6,
+       "kmf": 3.9,
+       "pp": 3505,
+       "url": "https://www.solfaktor.se/polen/gdansk/mercure-gdansk-stare-miasto?airport=ARN&departure=2026-12-31&return=2027-01-02&ED=2026-12-26&genId=56332&meta=reisegiganten&infp=739&room0adults=2&room0childages=&cs1=OztSTzs7NjczMjs7Ozs7Ow==&directFlight=true"
+      },
+      {
+       "namn": "Hampton by Hilton Gdansk Old Town",
+       "betyg": 9.2,
+       "st": 3,
+       "km": 0.4,
+       "kmf": 3.5,
+       "pp": 4011,
+       "frukost": true,
+       "url": "https://www.solfaktor.se/polen/gdansk/hampton-by-hilton-gdansk-old-town?airport=ARN&departure=2026-12-31&return=2027-01-02&ED=2026-12-26&genId=56332&meta=reisegiganten&infp=739&room0adults=2&room0childages=&cs1=OztCQjs7NjgzMzs7Ozs7Ow==&directFlight=true"
+      }
+     ],
+     "pris": 2932
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-29",
+     "hem": "2027-01-02",
+     "natter": 4,
+     "arr": "TripX",
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "GDN",
+      "avg": "2026-12-29T06:05",
+      "ank": "2026-12-29T07:25",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Wizz Air",
+      "fran": "GDN",
+      "till": "ARN",
+      "avg": "2027-01-02T06:10",
+      "ank": "2027-01-02T07:30",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Royal Gdansk",
+       "betyg": 8.1,
+       "antal": 1595,
+       "st": 3,
+       "km": 1.7,
+       "kmf": 1.8,
+       "pp": 3933,
+       "url": "https://www.tripx.se/c/resa-till/polen/gdansk/royal-residence?origin=STO&from=2026-12-29&to=2027-01-02&rooms=2&packageRoomId=27766&packageBoardCode=RO&packageDepFli=FR4616&packageRetFli=W61731",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/817100818.jpg?k=68ec43825e03eb2482b470a56db2b837d9046f1facecc8be356556bdf1690148&o="
+      },
+      {
+       "namn": "Craft Beer Hotel Central",
+       "betyg": 9.2,
+       "antal": 2473,
+       "st": 4,
+       "km": 0.3,
+       "kmf": 3.4,
+       "pp": 6049,
+       "url": "https://www.reseguiden.se/p/craft-beer-hotel-central-gdansk-364440-b?last_minute=0&product_type=package_spec&building_id=364440&date=2026-12-29&month=12&lodging_id=1918828&price_id=d29a3218b3f84dc31f5a974f741aaf63&departure_id=2673730",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/710672213.jpg?k=14971cd00e6637b3c0db53fe9543625c24514a751a2db0ba30133a1aee7a3cdd&o="
+      }
+     ],
+     "pris": 3933
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-31",
+     "hem": "2027-01-03",
+     "natter": 3,
+     "arr": "Ticket",
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "GDN",
+      "avg": "2026-12-31T06:10",
+      "ank": "2026-12-31T07:30",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Wizz Air",
+      "fran": "GDN",
+      "till": "ARN",
+      "avg": "2027-01-03T06:10",
+      "ank": "2027-01-03T07:40",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "ibis Gdansk Stare Miasto",
+       "betyg": 8.8,
+       "antal": 3888,
+       "st": 3,
+       "km": 0.7,
+       "kmf": 4,
+       "pp": 4179,
+       "url": "https://www.ticket.se/deeplink.html?searchType=PACKAGE&channel=PACKAGE&startDate=2026-12-31&outStartLocation=ARN&endDate=2027-01-03&homeStartLocation=GDN&adultPaxCombination=2&childPaxCombination=&giataCode=570864",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/948638641.jpg?k=ca58cce5df794333eaa9ffad851196857244eadd414747d3995c3bc5badbbbb2&o="
+      }
+     ],
+     "pris": 4179
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-02",
+     "natter": 3,
+     "arr": "TripX",
+     "u": {
+      "bolag": "Wizz Air",
+      "fran": "ARN",
+      "till": "GDN",
+      "avg": "2026-12-30T08:30",
+      "ank": "2026-12-30T09:50",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Wizz Air",
+      "fran": "GDN",
+      "till": "ARN",
+      "avg": "2027-01-02T06:10",
+      "ank": "2027-01-02T07:40",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Royal Gdansk",
+       "betyg": 8.1,
+       "antal": 1595,
+       "st": 3,
+       "km": 1.7,
+       "kmf": 1.8,
+       "pp": 4219,
+       "url": "https://www.tripx.se/c/resa-till/polen/gdansk/royal-residence?origin=STO&from=2026-12-30&to=2027-01-02&rooms=2&packageRoomId=27766&packageBoardCode=RO&packageDepFli=W61732&packageRetFli=W61731",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/817100818.jpg?k=68ec43825e03eb2482b470a56db2b837d9046f1facecc8be356556bdf1690148&o="
+      },
+      {
+       "namn": "Craft Beer Hotel Central",
+       "betyg": 9.2,
+       "antal": 2473,
+       "st": 4,
+       "km": 0.3,
+       "kmf": 3.4,
+       "pp": 5478,
+       "url": "https://www.reseguiden.se/p/craft-beer-hotel-central-gdansk-364440-b?last_minute=0&product_type=package_spec&building_id=364440&date=2026-12-30&month=12&lodging_id=1918828&price_id=72958d1487171910b73245198767ce46&departure_id=2673730",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/710672213.jpg?k=14971cd00e6637b3c0db53fe9543625c24514a751a2db0ba30133a1aee7a3cdd&o="
+      }
+     ],
+     "pris": 4219
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-02",
+     "natter": 3,
+     "arr": "lastminute.com",
+     "obs": "Länken öppnar sökningen med rätt stad och datum. Välj hotellet i listan.",
+     "u": {
+      "bolag": "Wizz Air",
+      "fran": "ARN",
+      "till": "GDN",
+      "avg": "2026-12-30T08:30",
+      "ank": "2026-12-30T09:50",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Wizz Air",
+      "fran": "GDN",
+      "till": "ARN",
+      "avg": "2027-01-02T06:10",
+      "ank": "2027-01-02T07:40",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Amber Hotel",
+       "betyg": 8.7,
+       "antal": 3056,
+       "st": 3,
+       "km": 1.8,
+       "kmf": 2.9,
+       "pp": 4651,
+       "url": "https://se.lastminute.com/s/tsx/594185?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=GDN&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/923563307.jpg?k=2920c4d64939957d03c20c89cc2b0ea8b040c02b1377ae12d76ee47c40d9ad35&o="
+      },
+      {
+       "namn": "B&B HOTEL Gdańsk Old Town",
+       "betyg": 9.1,
+       "antal": 3616,
+       "st": 4,
+       "km": 0.6,
+       "kmf": 3.6,
+       "pp": 4728,
+       "url": "https://se.lastminute.com/s/tsx/5416406?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=GDN&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/141446092.jpg?k=d11ca63d31eb18e70b6c13168c1502122c28bd44434e81b1889d6777e879b472&o="
+      },
+      {
+       "namn": "Stay inn Hotel Gdańsk",
+       "betyg": 9.2,
+       "st": 3,
+       "km": 0.5,
+       "kmf": 3.5,
+       "pp": 4793,
+       "url": "https://se.lastminute.com/s/tsx/2436615?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=GDN&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102"
+      },
+      {
+       "namn": "Prize by Radisson, Gdansk",
+       "betyg": 9.6,
+       "st": 3,
+       "km": 0.8,
+       "kmf": 3.2,
+       "pp": 4950,
+       "url": "https://se.lastminute.com/s/tsx/101716762?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=GDN&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102"
+      }
+     ],
+     "pris": 4651
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-31",
+     "hem": "2027-01-03",
+     "natter": 3,
+     "arr": "TripX",
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "GDN",
+      "avg": "2026-12-31T06:10",
+      "ank": "2026-12-31T07:30",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Wizz Air",
+      "fran": "GDN",
+      "till": "ARN",
+      "avg": "2027-01-03T06:10",
+      "ank": "2027-01-03T07:40",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Hotel ibis Gdansk Stare Miasto",
+       "betyg": 8.8,
+       "antal": 3888,
+       "st": 2.5,
+       "km": 0.7,
+       "kmf": 4,
+       "pp": 4842,
+       "url": "https://www.tripx.se/c/resa-till/polen/gdansk/hotel-ibis-gdansk-stare-miasto?origin=STO&from=2026-12-31&to=2027-01-03&rooms=2&packageRoomId=27766&packageBoardCode=RO&packageDepFli=FR4678&packageRetFli=",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/948638641.jpg?k=ca58cce5df794333eaa9ffad851196857244eadd414747d3995c3bc5badbbbb2&o="
+      },
+      {
+       "namn": "Mercure Gdansk Stare Miasto",
+       "betyg": 9,
+       "st": 4,
+       "km": 0.6,
+       "kmf": 3.9,
+       "pp": 5232,
+       "url": "https://www.tripx.se/c/resa-till/polen/gdansk/mercure-gdansk-stare-miasto?origin=STO&from=2026-12-31&to=2027-01-03&rooms=2&packageRoomId=27830&packageBoardCode=RO&packageDepFli=FR4678&packageRetFli="
+      }
+     ],
+     "pris": 4842
+    },
+    {
+     "typ": "paket",
      "ut": "2026-12-30",
      "hem": "2027-01-01",
      "natter": 2,
@@ -1501,80 +2351,6 @@
       }
      ],
      "pris": 5098
-    },
-    {
-     "typ": "paket",
-     "ut": "2026-12-30",
-     "hem": "2027-01-02",
-     "natter": 3,
-     "arr": "TripX",
-     "u": {
-      "bolag": "Wizz Air",
-      "fran": "ARN",
-      "till": "GDN",
-      "avg": "2026-12-30T08:30",
-      "ank": "2026-12-30T09:50",
-      "byten": 0
-     },
-     "h": {
-      "bolag": "Wizz Air",
-      "fran": "GDN",
-      "till": "ARN",
-      "avg": "2027-01-02T06:10",
-      "ank": "2027-01-02T07:40",
-      "byten": 0
-     },
-     "hotell": [
-      {
-       "namn": "Craft Beer Hotel Central",
-       "betyg": 9.2,
-       "antal": 2473,
-       "st": 4,
-       "km": 0.3,
-       "kmf": 3.4,
-       "pp": 5359,
-       "url": "https://www.reseguiden.se/p/craft-beer-hotel-central-gdansk-364440-b?last_minute=0&product_type=package_spec&building_id=364440&date=2026-12-30&month=12&lodging_id=1918828&price_id=72958d1487171910b73245198767ce46&departure_id=2673730",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/710672213.jpg?k=14971cd00e6637b3c0db53fe9543625c24514a751a2db0ba30133a1aee7a3cdd&o="
-      }
-     ],
-     "pris": 5359
-    },
-    {
-     "typ": "paket",
-     "ut": "2026-12-29",
-     "hem": "2027-01-02",
-     "natter": 4,
-     "arr": "TripX",
-     "u": {
-      "bolag": "Ryanair",
-      "fran": "ARN",
-      "till": "GDN",
-      "avg": "2026-12-29T06:05",
-      "ank": "2026-12-29T07:25",
-      "byten": 0
-     },
-     "h": {
-      "bolag": "Wizz Air",
-      "fran": "GDN",
-      "till": "ARN",
-      "avg": "2027-01-02T06:10",
-      "ank": "2027-01-02T07:30",
-      "byten": 0
-     },
-     "hotell": [
-      {
-       "namn": "Craft Beer Hotel Central",
-       "betyg": 9.2,
-       "antal": 2473,
-       "st": 4,
-       "km": 0.3,
-       "kmf": 3.4,
-       "pp": 6049,
-       "url": "https://www.reseguiden.se/p/craft-beer-hotel-central-gdansk-364440-b?last_minute=0&product_type=package_spec&building_id=364440&date=2026-12-29&month=12&lodging_id=1918828&price_id=d29a3218b3f84dc31f5a974f741aaf63&departure_id=2673730",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/710672213.jpg?k=14971cd00e6637b3c0db53fe9543625c24514a751a2db0ba30133a1aee7a3cdd&o="
-      }
-     ],
-     "pris": 6049
     }
    ]
   },
@@ -1928,6 +2704,221 @@
       }
      ],
      "pris": 3059
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-02",
+     "natter": 3,
+     "arr": "Expedia",
+     "obs": "Länken öppnar sökningen med rätt stad och datum. Välj hotellet i listan.",
+     "u": {
+      "bolag": "SAS",
+      "fran": "ARN",
+      "till": "HEL",
+      "avg": "2026-12-30T13:25",
+      "ank": "2026-12-30T15:25",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Finnair",
+      "fran": "HEL",
+      "till": "ARN",
+      "avg": "2027-01-02T07:00",
+      "ank": "2027-01-02T07:10",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Citybox Helsinki",
+       "betyg": 9,
+       "antal": 12122,
+       "st": 3,
+       "km": 1.3,
+       "kmf": 1.2,
+       "pp": 3668,
+       "url": "https://www.expedia.se/go/package/search/FlightHotel/2026-12-30/2027-01-02?FromAirport=STO&Destination=HEL&NumRoom=1&NumAdult=2&adults=2",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/649673628.jpg?k=443a0f986a5bc7b5d5c326b3d741d684f53c7ea915596d0aa76bb0e86aff0ed6&o="
+      }
+     ],
+     "pris": 3668
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-02",
+     "natter": 3,
+     "arr": "lastminute.com",
+     "obs": "Länken öppnar sökningen med rätt stad och datum. Välj hotellet i listan.",
+     "u": {
+      "bolag": "SAS",
+      "fran": "ARN",
+      "till": "HEL",
+      "avg": "2026-12-30T13:25",
+      "ank": "2026-12-30T15:25",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Finnair",
+      "fran": "HEL",
+      "till": "ARN",
+      "avg": "2027-01-02T07:00",
+      "ank": "2027-01-02T07:10",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Citybox Helsinki",
+       "betyg": 9,
+       "antal": 12122,
+       "st": 3,
+       "km": 1.3,
+       "kmf": 1.2,
+       "pp": 4091,
+       "url": "https://se.lastminute.com/s/tsx/12866098?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=HEL&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/649673628.jpg?k=443a0f986a5bc7b5d5c326b3d741d684f53c7ea915596d0aa76bb0e86aff0ed6&o="
+      },
+      {
+       "namn": "Hilton Helsinki Kalastajatorppa",
+       "betyg": 8.6,
+       "st": 4,
+       "km": 4.5,
+       "kmf": 4.1,
+       "pp": 4296,
+       "url": "https://se.lastminute.com/s/tsx/15833?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=HEL&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102"
+      },
+      {
+       "namn": "Hotel AX",
+       "betyg": 9.1,
+       "antal": 4287,
+       "st": 4,
+       "km": 2.1,
+       "kmf": 2.1,
+       "pp": 4557,
+       "url": "https://se.lastminute.com/s/tsx/11005705?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=HEL&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/381821567.jpg?k=4a5d020a140c85708a399f9112a257d9183067b8c66977465e4eeb36d980f7b8&o="
+      },
+      {
+       "namn": "Scandic Paasi",
+       "betyg": 8.4,
+       "antal": 2531,
+       "st": 4,
+       "km": 0.9,
+       "kmf": 0.8,
+       "pp": 4580,
+       "url": "https://se.lastminute.com/s/tsx/806529?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=HEL&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/654337993.jpg?k=0e80288392dda3700eb756af2ed6d16e1a569db9ba5fe2095cc8242574337e7e&o="
+      },
+      {
+       "namn": "Töölö Towers",
+       "betyg": 8.5,
+       "antal": 6843,
+       "st": 3,
+       "km": 1.4,
+       "kmf": 1,
+       "pp": 4863,
+       "frukost": true,
+       "url": "https://se.lastminute.com/s/tsx/2478924?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=HEL&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/560871223.jpg?k=e69bd6b6f782a3b1b2eef824bd7bd2b25fb43a50d82b2d0467a76e4e197e5f56&o="
+      }
+     ],
+     "pris": 4091
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-03",
+     "natter": 4,
+     "arr": "Expedia",
+     "obs": "Länken öppnar sökningen med rätt stad och datum. Välj hotellet i listan.",
+     "u": {
+      "bolag": "SAS",
+      "fran": "ARN",
+      "till": "HEL",
+      "avg": "2026-12-30T13:25",
+      "ank": "2026-12-30T15:25",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Finnair",
+      "fran": "HEL",
+      "till": "ARN",
+      "avg": "2027-01-03T09:05",
+      "ank": "2027-01-03T09:20",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Scandic Ruoholahti",
+       "betyg": 8.6,
+       "antal": 2150,
+       "st": 3,
+       "km": 1.9,
+       "kmf": 1.8,
+       "pp": 4130,
+       "url": "https://www.expedia.se/go/package/search/FlightHotel/2026-12-30/2027-01-03?FromAirport=STO&Destination=HEL&NumRoom=1&NumAdult=2&adults=2",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/851627060.jpg?k=c3e2574ff7f14acaf8441dbc536e2c1d87d057cf01646654cfcd4c03abd150e6&o="
+      }
+     ],
+     "pris": 4130
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-03",
+     "natter": 4,
+     "arr": "lastminute.com",
+     "obs": "Länken öppnar sökningen med rätt stad och datum. Välj hotellet i listan.",
+     "u": {
+      "bolag": "SAS",
+      "fran": "ARN",
+      "till": "HEL",
+      "avg": "2026-12-30T13:25",
+      "ank": "2026-12-30T15:25",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Finnair",
+      "fran": "HEL",
+      "till": "ARN",
+      "avg": "2027-01-03T09:05",
+      "ank": "2027-01-03T09:20",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Citybox Helsinki",
+       "betyg": 9,
+       "antal": 12122,
+       "st": 3,
+       "km": 1.3,
+       "kmf": 1.2,
+       "pp": 4465,
+       "url": "https://se.lastminute.com/s/tsx/12866098?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=HEL&dateFrom=2026-12-30&dateTo=2027-01-03&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270103",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/649673628.jpg?k=443a0f986a5bc7b5d5c326b3d741d684f53c7ea915596d0aa76bb0e86aff0ed6&o="
+      },
+      {
+       "namn": "Hilton Helsinki Kalastajatorppa",
+       "betyg": 8.6,
+       "st": 4,
+       "km": 4.5,
+       "kmf": 4.1,
+       "pp": 4749,
+       "url": "https://se.lastminute.com/s/tsx/15833?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=HEL&dateFrom=2026-12-30&dateTo=2027-01-03&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270103"
+      },
+      {
+       "namn": "Hotel AX",
+       "betyg": 9.1,
+       "antal": 4287,
+       "st": 4,
+       "km": 2.1,
+       "kmf": 2.1,
+       "pp": 4912,
+       "url": "https://se.lastminute.com/s/tsx/11005705?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=HEL&dateFrom=2026-12-30&dateTo=2027-01-03&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270103",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/381821567.jpg?k=4a5d020a140c85708a399f9112a257d9183067b8c66977465e4eeb36d980f7b8&o="
+      }
+     ],
+     "pris": 4465
     },
     {
      "typ": "paket",
@@ -2515,6 +3506,80 @@
     },
     {
      "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-02",
+     "natter": 3,
+     "arr": "Expedia",
+     "obs": "Länken öppnar sökningen med rätt stad och datum. Välj hotellet i listan.",
+     "u": {
+      "bolag": "Brussels Airlines",
+      "fran": "ARN",
+      "till": "BER",
+      "avg": "2026-12-30T06:30",
+      "ank": "2026-12-30T11:05",
+      "byten": 1,
+      "via": "BRU"
+     },
+     "h": {
+      "bolag": "Swiss",
+      "fran": "BER",
+      "till": "ARN",
+      "avg": "2027-01-02T07:15",
+      "ank": "2027-01-02T12:20",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "aletto Hotel Potsdamer Platz",
+       "betyg": 8.8,
+       "antal": 8312,
+       "st": 3,
+       "km": 1.7,
+       "kmf": 1.8,
+       "pp": 4830,
+       "url": "https://www.expedia.se/go/package/search/FlightHotel/2026-12-30/2027-01-02?FromAirport=STO&Destination=BER&NumRoom=1&NumAdult=2&adults=2",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/261249758.jpg?k=8d98682381775dd7f2f967c345eb8c964828339989a1e08755450b61ee0faf75&o="
+      }
+     ],
+     "pris": 4830
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-31",
+     "hem": "2027-01-02",
+     "natter": 2,
+     "arr": "weloveholidays",
+     "u": {
+      "bolag": "Norwegian",
+      "fran": "ARN",
+      "till": "BER",
+      "avg": "2026-12-31T07:00",
+      "ank": "2026-12-31T11:40",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Eurowings",
+      "fran": "BER",
+      "till": "ARN",
+      "avg": "2027-01-02T05:40",
+      "ank": "2027-01-02T07:20",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Mercure Hotel MOA Berlin",
+       "betyg": 8.8,
+       "st": 4,
+       "km": 2.8,
+       "kmf": 2.8,
+       "pp": 4949,
+       "url": "https://www.loveholidays.com/se/resor/l/?masterId=4006372&boardBasis=RO&departureAirports=ARN&nights=2&rooms=2&date=2026-12-31"
+      }
+     ],
+     "pris": 4949
+    },
+    {
+     "typ": "paket",
      "ut": "2026-12-29",
      "hem": "2027-01-02",
      "natter": 4,
@@ -2631,6 +3696,17 @@
        "pp": 6309,
        "url": "https://sasholidays.flysas.com/se/affiliates/?rooms=2&airport=STO&from=2026-12-29&to=2027-01-03&hotel=15541&packageRoomId=27758&packageBoardCode=RO&packageDepFli=SK2677&packageRetFli=SK2680",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/642690174.jpg?k=a95ec9a20e3daf1124dd07c656c02830b63d7ac86646af78a43c853c2197d505&o="
+      },
+      {
+       "namn": "Aletto Kudamm Hotel",
+       "betyg": 8.3,
+       "antal": 7493,
+       "st": 3.5,
+       "km": 3.3,
+       "kmf": 3.4,
+       "pp": 6330,
+       "url": "https://sasholidays.flysas.com/se/c/resa-till/tyskland/berlin/aletto-kudamm-hotel?origin=STO&from=2026-12-29&to=2027-01-03&rooms=2&packageRoomId=27766&packageBoardCode=RO&packageDepFli=SK2677&packageRetFli=SK2680",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/370253905.jpg?k=936a9cc00c8b8be8a7bb37d903ba84094d6b46c7f42617629cf7261449ac21aa&o="
       },
       {
        "namn": "The Social Hub Berlin Alexanderplatz",
@@ -3234,6 +4310,191 @@
     },
     {
      "typ": "paket",
+     "ut": "2026-12-31",
+     "hem": "2027-01-03",
+     "natter": 3,
+     "arr": "lastminute.com",
+     "etikett": "Bo i Malmö",
+     "obs": "Hotellet ligger i Malmö. Tåget över bron till Köpenhamn är inte inräknat – kolla nattågen innan ni bokar.",
+     "u": {
+      "bolag": "Norwegian",
+      "fran": "ARN",
+      "till": "CPH",
+      "avg": "2026-12-31T07:00",
+      "ank": "2026-12-31T08:10",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Norwegian",
+      "fran": "CPH",
+      "till": "ARN",
+      "avg": "2027-01-03T08:40",
+      "ank": "2027-01-03T09:55",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Comfort Hotel Malmö",
+       "betyg": 7.8,
+       "st": 3,
+       "km": 27.5,
+       "kmf": 28.1,
+       "omr": "Malmö",
+       "pp": 3288,
+       "url": "https://se.lastminute.com/s/tsx/41097?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=CPH&dateFrom=2026-12-31&dateTo=2027-01-03&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261231-20270103"
+      },
+      {
+       "namn": "Moment Hotels",
+       "betyg": 7.6,
+       "st": 3,
+       "km": 27.6,
+       "kmf": 28.2,
+       "omr": "Malmö",
+       "pp": 3335,
+       "frukost": true,
+       "url": "https://se.lastminute.com/s/tsx/751933?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=CPH&dateFrom=2026-12-31&dateTo=2027-01-03&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261231-20270103"
+      }
+     ],
+     "pris": 3288
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-31",
+     "hem": "2027-01-03",
+     "natter": 3,
+     "arr": "weloveholidays",
+     "etikett": "Bo i Malmö",
+     "obs": "Hotellet ligger i Malmö. Tåget över bron till Köpenhamn är inte inräknat – kolla nattågen innan ni bokar.",
+     "u": {
+      "bolag": "Norwegian",
+      "fran": "ARN",
+      "till": "CPH",
+      "avg": "2026-12-31T07:00",
+      "ank": "2026-12-31T08:10",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Norwegian",
+      "fran": "CPH",
+      "till": "ARN",
+      "avg": "2027-01-03T08:40",
+      "ank": "2027-01-03T09:55",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Unity Malmö – A Studio Hotel",
+       "betyg": 8.4,
+       "antal": 3331,
+       "st": 3,
+       "km": 29.3,
+       "kmf": 29.9,
+       "omr": "Malmö",
+       "pp": 3469,
+       "url": "https://www.loveholidays.com/se/resor/l/?masterId=15403624&boardBasis=RO&departureAirports=ARN&nights=3&rooms=2&date=2026-12-31",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/576769090.jpg?k=a7a65cd7d50dd9c0ea09e31a4d8fa5550ca8370cb65a6863b127d0500cfc69ac&o="
+      }
+     ],
+     "pris": 3469
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-31",
+     "hem": "2027-01-03",
+     "natter": 3,
+     "arr": "Ticket",
+     "u": {
+      "bolag": "Norwegian",
+      "fran": "ARN",
+      "till": "CPH",
+      "avg": "2026-12-31T07:00",
+      "ank": "2026-12-31T08:10",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Norwegian",
+      "fran": "CPH",
+      "till": "ARN",
+      "avg": "2027-01-03T08:40",
+      "ank": "2027-01-03T09:55",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Wakeup Copenhagen, Carsten Niebuhrs Gade",
+       "betyg": 7.7,
+       "antal": 9470,
+       "st": 3,
+       "km": 1.6,
+       "kmf": 1,
+       "pp": 3552,
+       "url": "https://www.ticket.se/deeplink.html?searchType=PACKAGE&channel=PACKAGE&startDate=2026-12-31&outStartLocation=ARN&endDate=2027-01-03&homeStartLocation=CPH&adultPaxCombination=2&childPaxCombination=&giataCode=182723",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/944824911.jpg?k=8cefd4f57c2ab3b13d84f1c0e8ba2c891f9b2346a3fe3cd2b589d0b2286fd946&o="
+      }
+     ],
+     "pris": 3552
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-03",
+     "natter": 4,
+     "arr": "lastminute.com",
+     "etikett": "Bo i Malmö",
+     "obs": "Hotellet ligger i Malmö. Tåget över bron till Köpenhamn är inte inräknat – kolla nattågen innan ni bokar.",
+     "u": {
+      "bolag": "Norwegian",
+      "fran": "ARN",
+      "till": "CPH",
+      "avg": "2026-12-30T07:00",
+      "ank": "2026-12-30T08:10",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Norwegian",
+      "fran": "CPH",
+      "till": "ARN",
+      "avg": "2027-01-03T08:40",
+      "ank": "2027-01-03T09:55",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Comfort Hotel Malmö",
+       "betyg": 7.8,
+       "st": 3,
+       "km": 27.5,
+       "kmf": 28.1,
+       "omr": "Malmö",
+       "pp": 3807,
+       "url": "https://se.lastminute.com/s/tsx/41097?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=CPH&dateFrom=2026-12-30&dateTo=2027-01-03&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270103"
+      },
+      {
+       "namn": "Moment Hotels",
+       "betyg": 7.6,
+       "st": 3,
+       "km": 27.6,
+       "kmf": 28.2,
+       "omr": "Malmö",
+       "pp": 3853,
+       "frukost": true,
+       "url": "https://se.lastminute.com/s/tsx/751933?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=CPH&dateFrom=2026-12-30&dateTo=2027-01-03&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270103"
+      },
+      {
+       "namn": "Quality Hotel The Mill",
+       "betyg": 8.2,
+       "st": 4,
+       "km": 28.3,
+       "kmf": 28.8,
+       "omr": "Malmö",
+       "pp": 4112,
+       "url": "https://se.lastminute.com/s/tsx/41094?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=CPH&dateFrom=2026-12-30&dateTo=2027-01-03&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270103"
+      }
+     ],
+     "pris": 3807
+    },
+    {
+     "typ": "paket",
      "ut": "2026-12-30",
      "hem": "2027-01-02",
      "natter": 3,
@@ -3282,6 +4543,82 @@
       }
      ],
      "pris": 4214
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-03",
+     "natter": 4,
+     "arr": "lastminute.com",
+     "obs": "Länken öppnar sökningen med rätt stad och datum. Välj hotellet i listan.",
+     "u": {
+      "bolag": "Norwegian",
+      "fran": "ARN",
+      "till": "CPH",
+      "avg": "2026-12-30T07:00",
+      "ank": "2026-12-30T08:10",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Norwegian",
+      "fran": "CPH",
+      "till": "ARN",
+      "avg": "2027-01-03T08:40",
+      "ank": "2027-01-03T09:55",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Savoy Hotel",
+       "betyg": 7.7,
+       "antal": 3170,
+       "st": 3,
+       "km": 1.6,
+       "kmf": 0.9,
+       "pp": 4558,
+       "url": "https://se.lastminute.com/s/tsx/17995?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=CPH&dateFrom=2026-12-30&dateTo=2027-01-03&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270103",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/361837518.jpg?k=db7c56f2fe90cc37d5b7061936ccc0548f34fcc3baefacd599903673da2b97b4&o="
+      }
+     ],
+     "pris": 4558
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-31",
+     "hem": "2027-01-03",
+     "natter": 3,
+     "arr": "weloveholidays",
+     "obs": "Välj hemresan kl. 16:25 på bokningssidan, annars gäller ett annat pris.",
+     "u": {
+      "bolag": "Norwegian",
+      "fran": "ARN",
+      "till": "CPH",
+      "avg": "2026-12-31T07:00",
+      "ank": "2026-12-31T08:10",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Norwegian",
+      "fran": "CPH",
+      "till": "ARN",
+      "avg": "2027-01-03T16:25",
+      "ank": "2027-01-03T17:40",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Go Hotel Østerport",
+       "betyg": 7.6,
+       "antal": 6547,
+       "st": 3,
+       "km": 1.5,
+       "kmf": 2.1,
+       "pp": 4589,
+       "url": "https://www.loveholidays.com/se/resor/l/?masterId=4448467&boardBasis=RO&departureAirports=ARN&nights=3&rooms=2&date=2026-12-31",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/608983866.jpg?k=71567131a53671149cecc83f37d30526235b947b91d1823fd46da2cdd7ab94fb&o="
+      }
+     ],
+     "pris": 4589
     },
     {
      "typ": "paket",
@@ -3384,6 +4721,96 @@
     },
     {
      "typ": "paket",
+     "ut": "2026-12-29",
+     "hem": "2027-01-02",
+     "natter": 4,
+     "arr": "SAS Holidays",
+     "etikett": "Bo i Malmö",
+     "obs": "Hotellet ligger i Malmö. Tåget över bron till Köpenhamn är inte inräknat – kolla nattågen innan ni bokar.",
+     "u": {
+      "bolag": "SAS",
+      "fran": "ARN",
+      "till": "CPH",
+      "avg": "2026-12-29T06:00",
+      "ank": "2026-12-29T07:15",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "SAS",
+      "fran": "CPH",
+      "till": "ARN",
+      "avg": "2027-01-02T08:00",
+      "ank": "2027-01-02T09:15",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Unity Malmo - A Studio Hotel",
+       "betyg": 8.4,
+       "antal": 3331,
+       "st": 4,
+       "km": 29.3,
+       "kmf": 29.9,
+       "omr": "Malmö",
+       "pp": 4957,
+       "url": "https://sasholidays.flysas.com/se/c/resa-till/sweden/malmo/unity-malmo?origin=STO&from=2026-12-29&to=2027-01-02&rooms=2&packageRoomId=27679&packageBoardCode=RO&packageDepFli=SK1415&packageRetFli=SK1416",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/576769090.jpg?k=a7a65cd7d50dd9c0ea09e31a4d8fa5550ca8370cb65a6863b127d0500cfc69ac&o="
+      },
+      {
+       "namn": "Best Western Plus Hotel Noble House",
+       "betyg": 8.3,
+       "antal": 4502,
+       "st": 4,
+       "km": 27.7,
+       "kmf": 28.2,
+       "omr": "Malmö",
+       "pp": 5313,
+       "frukost": true,
+       "url": "https://sasholidays.flysas.com/se/c/resa-till/sweden/malmo/best-western-plus-hotel-noble-house?origin=STO&from=2026-12-29&to=2027-01-02&rooms=2&packageRoomId=27766&packageBoardCode=BB&packageDepFli=SK1415&packageRetFli=SK1416",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/238385229.jpg?k=ec3760b4329253234290c991882a902486e52d0d0abe933231d60e7dcdcc386f&o="
+      }
+     ],
+     "pris": 4957
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-31",
+     "hem": "2027-01-03",
+     "natter": 3,
+     "arr": "Apollo",
+     "u": {
+      "bolag": "Norwegian",
+      "fran": "ARN",
+      "till": "CPH",
+      "avg": "2026-12-31T07:00",
+      "ank": "2026-12-31T08:10",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Norwegian",
+      "fran": "CPH",
+      "till": "ARN",
+      "avg": "2027-01-03T08:40",
+      "ank": "2027-01-03T09:55",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Wakeup Copenhagen Carsten Niebuhrs Gade",
+       "betyg": 7.7,
+       "antal": 9470,
+       "st": 3,
+       "km": 1.6,
+       "kmf": 1,
+       "pp": 4967,
+       "url": "https://www.apollo.se/booking-guide/core/list?departureAirportCode=ARN&travelAreaUri=der%3Atravelarea%3Adtno%3A513908&orderBy=Price&paxAges=18%2C18&searchProductCategoryCodes=FlightAndHotel&departureDate=2026-12-31&endDate=&duration=3&searchType=Uncached&paxConfig=0%2C1",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/944824911.jpg?k=8cefd4f57c2ab3b13d84f1c0e8ba2c891f9b2346a3fe3cd2b589d0b2286fd946&o="
+      }
+     ],
+     "pris": 4967
+    },
+    {
+     "typ": "paket",
      "ut": "2026-12-30",
      "hem": "2027-01-03",
      "natter": 4,
@@ -3473,6 +4900,43 @@
       }
      ],
      "pris": 5433
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-29",
+     "hem": "2027-01-03",
+     "natter": 5,
+     "arr": "SAS Holidays",
+     "u": {
+      "bolag": "SAS",
+      "fran": "ARN",
+      "till": "CPH",
+      "avg": "2026-12-29T06:00",
+      "ank": "2026-12-29T07:15",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "SAS",
+      "fran": "CPH",
+      "till": "ARN",
+      "avg": "2027-01-03T08:00",
+      "ank": "2027-01-03T09:15",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Go Hotel City",
+       "betyg": 7.9,
+       "antal": 6015,
+       "st": 3,
+       "km": 3.2,
+       "kmf": 3.7,
+       "pp": 5880,
+       "url": "https://sasholidays.flysas.com/se/c/resa-till/danmark/kopenhamn/go-hotel-city?origin=STO&from=2026-12-29&to=2027-01-03&rooms=2&packageRoomId=27766&packageBoardCode=RO&packageDepFli=SK1415&packageRetFli=SK1416",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/259263076.jpg?k=98bc9491b9d1a8d8349d322d6f7bd3ba61b0b4ea13e6a9d67701b169ee0641b1&o="
+      }
+     ],
+     "pris": 5880
     }
    ]
   },
@@ -4241,6 +5705,195 @@
     },
     {
      "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-02",
+     "natter": 3,
+     "arr": "weloveholidays",
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "KRK",
+      "avg": "2026-12-30T20:35",
+      "ank": "2026-12-30T22:35",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "KRK",
+      "till": "ARN",
+      "avg": "2027-01-02T08:10",
+      "ank": "2027-01-02T10:15",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Express Kraków Hotel",
+       "betyg": 8,
+       "st": 3,
+       "km": 3.5,
+       "kmf": 3.6,
+       "pp": 3729,
+       "url": "https://www.loveholidays.com/se/resor/l/?masterId=3131915&boardBasis=RO&departureAirports=ARN&nights=3&rooms=2&date=2026-12-30"
+      },
+      {
+       "namn": "Q Hotel Kraków",
+       "betyg": 8.8,
+       "antal": 3258,
+       "st": 3,
+       "km": 4,
+       "kmf": 4.1,
+       "pp": 4099,
+       "url": "https://www.loveholidays.com/se/resor/l/?masterId=3130921&boardBasis=RO&departureAirports=ARN&nights=3&rooms=2&date=2026-12-30",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/127114449.jpg?k=58172be07c526652f72f2cf9525ae577b2e91a3354b90194141dd6b1fddea1e8&o="
+      }
+     ],
+     "pris": 3729
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-31",
+     "hem": "2027-01-02",
+     "natter": 2,
+     "arr": "weloveholidays",
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "KRK",
+      "avg": "2026-12-31T11:00",
+      "ank": "2026-12-31T13:00",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "KRK",
+      "till": "ARN",
+      "avg": "2027-01-02T08:10",
+      "ank": "2027-01-02T10:15",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Hotel Kazimierz III",
+       "betyg": 8.8,
+       "st": 3,
+       "km": 1.2,
+       "kmf": 1,
+       "pp": 3979,
+       "url": "https://www.loveholidays.com/se/resor/l/?masterId=3130714&boardBasis=RO&departureAirports=ARN&nights=2&rooms=2&date=2026-12-31"
+      }
+     ],
+     "pris": 3979
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-02",
+     "natter": 3,
+     "arr": "lastminute.com",
+     "obs": "Länken öppnar sökningen med rätt stad och datum. Välj hotellet i listan.",
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "KRK",
+      "avg": "2026-12-30T20:35",
+      "ank": "2026-12-30T22:35",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "KRK",
+      "till": "ARN",
+      "avg": "2027-01-02T08:10",
+      "ank": "2027-01-02T10:15",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Q Hotel Kraków",
+       "betyg": 8.8,
+       "antal": 3258,
+       "st": 3,
+       "km": 4,
+       "kmf": 4.1,
+       "pp": 4163,
+       "url": "https://se.lastminute.com/s/tsx/1853007?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=KRK&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/127114449.jpg?k=58172be07c526652f72f2cf9525ae577b2e91a3354b90194141dd6b1fddea1e8&o="
+      },
+      {
+       "namn": "Great Polonia Kraków City Center",
+       "betyg": 7.9,
+       "antal": 5098,
+       "st": 3,
+       "km": 1,
+       "kmf": 1.2,
+       "pp": 4302,
+       "url": "https://se.lastminute.com/s/tsx/5101927?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=KRK&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/543263877.jpg?k=4c304001dfdbd795dfac029878478aaa2ddd06fd8ea25798444fd8cb8ff8bf6c&o="
+      },
+      {
+       "namn": "Hampton by Hilton Krakow",
+       "betyg": 9,
+       "antal": 6909,
+       "st": 3,
+       "km": 3.4,
+       "kmf": 3.3,
+       "pp": 4421,
+       "frukost": true,
+       "url": "https://se.lastminute.com/s/tsx/1843163?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=KRK&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/474375216.jpg?k=8a6db287eaef7a05433316a7afab6fcedd8dfd86fcfe6e324f747ed6f6d8857b&o="
+      },
+      {
+       "namn": "Domus Mater Hotel",
+       "betyg": 9.4,
+       "st": 3,
+       "km": 4,
+       "kmf": 3.9,
+       "pp": 4464,
+       "frukost": true,
+       "url": "https://se.lastminute.com/s/tsx/748354?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=KRK&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102"
+      }
+     ],
+     "pris": 4163
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-02",
+     "natter": 3,
+     "arr": "Ticket",
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "KRK",
+      "avg": "2026-12-30T20:35",
+      "ank": "2026-12-30T22:35",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "KRK",
+      "till": "ARN",
+      "avg": "2027-01-02T08:10",
+      "ank": "2027-01-02T10:15",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Great Polonia Kraków City Center",
+       "betyg": 7.9,
+       "antal": 5098,
+       "st": 3,
+       "km": 1,
+       "kmf": 1.2,
+       "pp": 4169,
+       "url": "https://www.ticket.se/deeplink.html?searchType=PACKAGE&channel=PACKAGE&startDate=2026-12-30&endDate=2027-01-02&outStartLocation=ARN&homeStartLocation=KRK&adultPaxCombination=2&childPaxCombination=&directFlight=false&source=TICKET",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/543263877.jpg?k=4c304001dfdbd795dfac029878478aaa2ddd06fd8ea25798444fd8cb8ff8bf6c&o="
+      }
+     ],
+     "pris": 4169
+    },
+    {
+     "typ": "paket",
      "ut": "2026-12-29",
      "hem": "2027-01-01",
      "natter": 3,
@@ -4294,6 +5947,44 @@
     },
     {
      "typ": "paket",
+     "ut": "2026-12-31",
+     "hem": "2027-01-02",
+     "natter": 2,
+     "arr": "weloveholidays",
+     "obs": "Välj hemresan kl. 21:50 på bokningssidan, annars gäller ett annat pris.",
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "KRK",
+      "avg": "2026-12-31T11:00",
+      "ank": "2026-12-31T13:00",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "KRK",
+      "till": "ARN",
+      "avg": "2027-01-02T21:50",
+      "ank": "2027-01-02T23:55",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Park Inn by Radisson Krakow",
+       "betyg": 8.9,
+       "antal": 4141,
+       "st": 4,
+       "km": 1.8,
+       "kmf": 1.6,
+       "pp": 4369,
+       "url": "https://www.loveholidays.com/se/resor/l/?masterId=1497571&boardBasis=RO&departureAirports=ARN&nights=2&rooms=2&date=2026-12-31",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/527245007.jpg?k=50ae9f6a89802e4e5a2a4161982a88f187a84b597014a3ddd7086a9a527d2225&o="
+      }
+     ],
+     "pris": 4369
+    },
+    {
+     "typ": "paket",
      "ut": "2026-12-30",
      "hem": "2027-01-02",
      "natter": 3,
@@ -4327,12 +6018,34 @@
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/127114449.jpg?k=58172be07c526652f72f2cf9525ae577b2e91a3354b90194141dd6b1fddea1e8&o="
       },
       {
+       "namn": "Hotel ibis Krakow Stare Miasto",
+       "betyg": 8.4,
+       "antal": 4407,
+       "st": 3,
+       "km": 1.1,
+       "kmf": 1.2,
+       "pp": 5027,
+       "url": "https://www.tripx.se/c/resa-till/polen/krakow/hotel-ibis-krakow-stare-miasto?origin=STO&from=2026-12-30&to=2027-01-02&rooms=2&packageRoomId=27766&packageBoardCode=RO&packageDepFli=FR4626&packageRetFli=FR4627",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/948563136.jpg?k=abd2b96fb3cdb4ef9597b0e618c16c925a4cc567498f8958bb51aba861053880&o="
+      },
+      {
        "namn": "Plaza Boutique Hotel",
        "st": 4,
        "km": 2.3,
        "kmf": 2.1,
        "pp": 5069,
        "url": "https://www.reseguiden.se/p/plaza-boutique-hotel-krakow-379119-b?last_minute=0&product_type=package_spec&building_id=379119&date=2026-12-30&month=12&lodging_id=2044677&price_id=d90be6562fd87d836f6cbdf6f6196a10&departure_id=2673730"
+      },
+      {
+       "namn": "Park Inn by Radisson Krakow Hotel",
+       "betyg": 8.9,
+       "antal": 4141,
+       "st": 4,
+       "km": 1.8,
+       "kmf": 1.6,
+       "pp": 5107,
+       "url": "https://www.tripx.se/c/resa-till/polen/krakow/park-inn-by-radisson-krakow-hotel?origin=STO&from=2026-12-30&to=2027-01-02&rooms=2&packageRoomId=27750&packageBoardCode=RO&packageDepFli=FR4626&packageRetFli=FR4627",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/527245007.jpg?k=50ae9f6a89802e4e5a2a4161982a88f187a84b597014a3ddd7086a9a527d2225&o="
       },
       {
        "namn": "Hotel Crown Piast & Spa",
@@ -4355,6 +6068,104 @@
       }
      ],
      "pris": 4659
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-03",
+     "natter": 4,
+     "arr": "lastminute.com",
+     "obs": "Länken öppnar sökningen med rätt stad och datum. Välj hotellet i listan.",
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "KRK",
+      "avg": "2026-12-30T20:35",
+      "ank": "2026-12-30T22:35",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "KRK",
+      "till": "ARN",
+      "avg": "2027-01-03T16:35",
+      "ank": "2027-01-03T18:40",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Q Hotel Kraków",
+       "betyg": 8.8,
+       "antal": 3258,
+       "st": 3,
+       "km": 4,
+       "kmf": 4.1,
+       "pp": 5075,
+       "url": "https://se.lastminute.com/s/tsx/1853007?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=KRK&dateFrom=2026-12-30&dateTo=2027-01-03&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270103",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/127114449.jpg?k=58172be07c526652f72f2cf9525ae577b2e91a3354b90194141dd6b1fddea1e8&o="
+      },
+      {
+       "namn": "Great Polonia Kraków City Center",
+       "betyg": 7.9,
+       "antal": 5098,
+       "st": 3,
+       "km": 1,
+       "kmf": 1.2,
+       "pp": 5106,
+       "url": "https://se.lastminute.com/s/tsx/5101927?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=KRK&dateFrom=2026-12-30&dateTo=2027-01-03&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270103",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/543263877.jpg?k=4c304001dfdbd795dfac029878478aaa2ddd06fd8ea25798444fd8cb8ff8bf6c&o="
+      },
+      {
+       "namn": "Hampton by Hilton Krakow",
+       "betyg": 9,
+       "antal": 6909,
+       "st": 3,
+       "km": 3.4,
+       "kmf": 3.3,
+       "pp": 5364,
+       "frukost": true,
+       "url": "https://se.lastminute.com/s/tsx/1843163?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=KRK&dateFrom=2026-12-30&dateTo=2027-01-03&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270103",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/474375216.jpg?k=8a6db287eaef7a05433316a7afab6fcedd8dfd86fcfe6e324f747ed6f6d8857b&o="
+      }
+     ],
+     "pris": 5075
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-31",
+     "hem": "2027-01-03",
+     "natter": 3,
+     "arr": "weloveholidays",
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "KRK",
+      "avg": "2026-12-31T11:00",
+      "ank": "2026-12-31T13:00",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "KRK",
+      "till": "ARN",
+      "avg": "2027-01-03T16:35",
+      "ank": "2027-01-03T18:40",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Park Inn by Radisson Krakow",
+       "betyg": 8.9,
+       "antal": 4141,
+       "st": 4,
+       "km": 1.8,
+       "kmf": 1.6,
+       "pp": 5119,
+       "url": "https://www.loveholidays.com/se/resor/l/?masterId=1497571&boardBasis=RO&departureAirports=ARN&nights=3&rooms=2&date=2026-12-31",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/527245007.jpg?k=50ae9f6a89802e4e5a2a4161982a88f187a84b597014a3ddd7086a9a527d2225&o="
+      }
+     ],
+     "pris": 5119
     },
     {
      "typ": "paket",
@@ -4492,6 +6303,18 @@
      },
      "hotell": [
       {
+       "namn": "Hampton by Hilton Krakow",
+       "betyg": 9,
+       "antal": 6909,
+       "st": 4,
+       "km": 3.2,
+       "kmf": 3.2,
+       "pp": 6013,
+       "frukost": true,
+       "url": "https://www.reseguiden.se/p/hampton-by-hilton-krakow-krakow-355065-b?last_minute=0&product_type=package_spec&building_id=355065&date=2026-12-30&month=12&lodging_id=1887706&price_id=131426832085f745c8a0adb75db3001d&departure_id=2673730",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/474375216.jpg?k=8a6db287eaef7a05433316a7afab6fcedd8dfd86fcfe6e324f747ed6f6d8857b&o="
+      },
+      {
        "namn": "Q Hotel Krakow",
        "betyg": 8.8,
        "antal": 3258,
@@ -4503,19 +6326,18 @@
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/127114449.jpg?k=58172be07c526652f72f2cf9525ae577b2e91a3354b90194141dd6b1fddea1e8&o="
       },
       {
-       "namn": "Hampton by Hilton Krakow",
-       "betyg": 9,
-       "antal": 6909,
+       "namn": "Park Inn by Radisson Krakow Hotel",
+       "betyg": 8.9,
+       "antal": 4141,
        "st": 4,
-       "km": 3.2,
-       "kmf": 3.2,
-       "pp": 6289,
-       "frukost": true,
-       "url": "https://www.reseguiden.se/p/hampton-by-hilton-krakow-krakow-355065-b?last_minute=0&product_type=package_spec&building_id=355065&date=2026-12-30&month=12&lodging_id=1887706&price_id=131426832085f745c8a0adb75db3001d&departure_id=2673730",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/474375216.jpg?k=8a6db287eaef7a05433316a7afab6fcedd8dfd86fcfe6e324f747ed6f6d8857b&o="
+       "km": 1.8,
+       "kmf": 1.6,
+       "pp": 6410,
+       "url": "https://www.tripx.se/c/resa-till/polen/krakow/park-inn-by-radisson-krakow-hotel?origin=STO&from=2026-12-30&to=2027-01-03&rooms=2&packageRoomId=27750&packageBoardCode=RO&packageDepFli=FR4626&packageRetFli=FR4627",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/527245007.jpg?k=50ae9f6a89802e4e5a2a4161982a88f187a84b597014a3ddd7086a9a527d2225&o="
       }
      ],
-     "pris": 6119
+     "pris": 6013
     }
    ]
   },
@@ -4797,6 +6619,185 @@
      "ut": "2026-12-30",
      "hem": "2027-01-02",
      "natter": 3,
+     "arr": "Expedia",
+     "obs": "Länken öppnar sökningen med rätt stad och datum. Välj hotellet i listan.",
+     "u": {
+      "bolag": "Ethiopian",
+      "fran": "ARN",
+      "till": "OSL",
+      "avg": "2026-12-30T06:40",
+      "ank": "2026-12-30T07:45",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Norwegian",
+      "fran": "OSL",
+      "till": "ARN",
+      "avg": "2027-01-02T07:30",
+      "ank": "2027-01-02T08:40",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Smarthotel Oslo",
+       "betyg": 7.8,
+       "antal": 10984,
+       "st": 3,
+       "km": 0.5,
+       "kmf": 0.8,
+       "pp": 3066,
+       "url": "https://www.expedia.se/go/package/search/FlightHotel/2026-12-30/2027-01-02?FromAirport=STO&Destination=OSL&NumRoom=1&NumAdult=2&adults=2",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/592096384.jpg?k=ad08c09e93cf408387ab8fb3e9902972b7a85693a5fa372abc2d16c541095bbf&o="
+      }
+     ],
+     "pris": 3066
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-02",
+     "natter": 3,
+     "arr": "lastminute.com",
+     "obs": "Länken öppnar sökningen med rätt stad och datum. Välj hotellet i listan.",
+     "u": {
+      "bolag": "Ethiopian",
+      "fran": "ARN",
+      "till": "OSL",
+      "avg": "2026-12-30T06:40",
+      "ank": "2026-12-30T07:45",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Norwegian",
+      "fran": "OSL",
+      "till": "ARN",
+      "avg": "2027-01-02T07:30",
+      "ank": "2027-01-02T08:40",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Smarthotel Oslo",
+       "betyg": 7.8,
+       "antal": 10984,
+       "st": 3,
+       "km": 0.5,
+       "kmf": 0.8,
+       "pp": 3392,
+       "url": "https://se.lastminute.com/s/tsx/799966?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=OSL&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/592096384.jpg?k=ad08c09e93cf408387ab8fb3e9902972b7a85693a5fa372abc2d16c541095bbf&o="
+      },
+      {
+       "namn": "Radisson RED Oslo Økern",
+       "betyg": 8.9,
+       "antal": 5557,
+       "st": 4,
+       "km": 3.9,
+       "kmf": 4.3,
+       "pp": 3432,
+       "url": "https://se.lastminute.com/s/tsx/11110659?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=OSL&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/377883958.jpg?k=c94725b21c5d6a380142f5fc26278ebccee098a80dc6b2e7969e1389c7119f35&o="
+      },
+      {
+       "namn": "Comfort Hotel Xpress Youngstorget",
+       "betyg": 7.8,
+       "antal": 5952,
+       "st": 3,
+       "km": 0.7,
+       "kmf": 1.1,
+       "pp": 3473,
+       "url": "https://se.lastminute.com/s/tsx/610136?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=OSL&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/951414507.jpg?k=75ba2b0909f64ac1e02b71e59958e016c2febc888d81512400db304ec706fee1&o="
+      },
+      {
+       "namn": "Citybox Oslo",
+       "betyg": 8.1,
+       "antal": 23912,
+       "st": 3,
+       "km": 0.6,
+       "kmf": 0.8,
+       "pp": 3604,
+       "url": "https://se.lastminute.com/s/tsx/33149?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=OSL&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/388743441.jpg?k=254e4d71e1866ee634aeaca1a98aeed8cc1ae33e9720ec728c9471b5a44f9e00&o="
+      },
+      {
+       "namn": "Comfort Hotel Xpress Central Station",
+       "betyg": 8.4,
+       "antal": 5657,
+       "st": 3,
+       "km": 0.6,
+       "kmf": 0.9,
+       "pp": 3783,
+       "url": "https://se.lastminute.com/s/tsx/1712343?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=OSL&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/748501059.jpg?k=4bf6f5b708daf9ab488829c6b6872fbcc0141fca40eb3dd5798c7b00d865eece&o="
+      },
+      {
+       "namn": "Comfort Hotel Grand Central",
+       "betyg": 8.2,
+       "antal": 3491,
+       "st": 3,
+       "km": 0.7,
+       "kmf": 1,
+       "pp": 4123,
+       "url": "https://se.lastminute.com/s/tsx/603228?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=OSL&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/296550620.jpg?k=b32d2af1082bfda1982b20454d8378211b64c6d378932e8b741d1ca922472a98&o="
+      },
+      {
+       "namn": "Thon Hotel Storo",
+       "betyg": 9.4,
+       "st": 4,
+       "km": 4.2,
+       "kmf": 4.6,
+       "pp": 4318,
+       "frukost": true,
+       "url": "https://se.lastminute.com/s/tsx/5590126?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=OSL&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102"
+      }
+     ],
+     "pris": 3392
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-03",
+     "natter": 4,
+     "arr": "Expedia",
+     "obs": "Länken öppnar sökningen med rätt stad och datum. Välj hotellet i listan.",
+     "u": {
+      "bolag": "Ethiopian",
+      "fran": "ARN",
+      "till": "OSL",
+      "avg": "2026-12-30T06:40",
+      "ank": "2026-12-30T07:45",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Norwegian",
+      "fran": "OSL",
+      "till": "ARN",
+      "avg": "2027-01-03T20:00",
+      "ank": "2027-01-03T21:00",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Comfort Hotel Xpress Youngstorget",
+       "betyg": 7.8,
+       "antal": 5952,
+       "st": 3,
+       "km": 0.7,
+       "kmf": 1.1,
+       "pp": 3669,
+       "url": "https://www.expedia.se/go/package/search/FlightHotel/2026-12-30/2027-01-03?FromAirport=STO&Destination=OSL&NumRoom=1&NumAdult=2&adults=2",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/951414507.jpg?k=75ba2b0909f64ac1e02b71e59958e016c2febc888d81512400db304ec706fee1&o="
+      }
+     ],
+     "pris": 3669
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-02",
+     "natter": 3,
      "arr": "TripX",
      "u": {
       "bolag": "Ethiopian",
@@ -4815,6 +6816,26 @@
       "byten": 0
      },
      "hotell": [
+      {
+       "namn": "Radisson RED Oslo Okern",
+       "betyg": 9.4,
+       "st": 4,
+       "km": 3.9,
+       "kmf": 4.3,
+       "pp": 3710,
+       "url": "https://www.tripx.se/c/resa-till/norway/oslo/radisson-red-oslo-okern?origin=STO&from=2026-12-30&to=2027-01-02&rooms=2&packageRoomId=27750&packageBoardCode=RO&packageDepFli=ET714&packageRetFli=DY804"
+      },
+      {
+       "namn": "Smarthotel Oslo",
+       "betyg": 7.8,
+       "antal": 10984,
+       "st": 3,
+       "km": 0.5,
+       "kmf": 0.8,
+       "pp": 3722,
+       "url": "https://www.tripx.se/c/resa-till/norway/oslo/smarthotel-oslo?origin=STO&from=2026-12-30&to=2027-01-02&rooms=2&packageRoomId=27774&packageBoardCode=RO&packageDepFli=ET714&packageRetFli=DY804",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/592096384.jpg?k=ad08c09e93cf408387ab8fb3e9902972b7a85693a5fa372abc2d16c541095bbf&o="
+      },
       {
        "namn": "Citybox Oslo",
        "betyg": 8.1,
@@ -4836,9 +6857,102 @@
        "pp": 4372,
        "url": "https://www.reseguiden.se/p/scandic-helsfyr-oslo-138225-b?last_minute=0&product_type=package_spec&building_id=138225&date=2026-12-30&month=12&lodging_id=2005361&price_id=d879a0b041a987f7f671dbde583e7b26&departure_id=2673730",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/275049119.jpg?k=1e6f8d9628d51aaff8fed501a7538b48b0c5d1c78fbbc8109359d26a207ce505&o="
+      },
+      {
+       "namn": "Scandic Holberg",
+       "betyg": 8.3,
+       "antal": 2487,
+       "st": 4,
+       "km": 0.7,
+       "kmf": 0.9,
+       "pp": 4818,
+       "url": "https://www.tripx.se/c/resa-till/norway/oslo/scandic-holberg?origin=STO&from=2026-12-30&to=2027-01-02&rooms=2&packageRoomId=27985&packageBoardCode=RO&packageDepFli=ET714&packageRetFli=DY804",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/692116450.jpg?k=78ecb292586630c9c30a5f1898b900b620b95cc6e62df94b2568664898117c6e&o="
       }
      ],
-     "pris": 3909
+     "pris": 3710
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-03",
+     "natter": 4,
+     "arr": "lastminute.com",
+     "obs": "Länken öppnar sökningen med rätt stad och datum. Välj hotellet i listan.",
+     "u": {
+      "bolag": "Ethiopian",
+      "fran": "ARN",
+      "till": "OSL",
+      "avg": "2026-12-30T06:40",
+      "ank": "2026-12-30T07:45",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Norwegian",
+      "fran": "OSL",
+      "till": "ARN",
+      "avg": "2027-01-03T20:00",
+      "ank": "2027-01-03T21:00",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Smarthotel Oslo",
+       "betyg": 7.8,
+       "antal": 10984,
+       "st": 3,
+       "km": 0.5,
+       "kmf": 0.8,
+       "pp": 3866,
+       "url": "https://se.lastminute.com/s/tsx/799966?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=OSL&dateFrom=2026-12-30&dateTo=2027-01-03&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270103",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/592096384.jpg?k=ad08c09e93cf408387ab8fb3e9902972b7a85693a5fa372abc2d16c541095bbf&o="
+      },
+      {
+       "namn": "Radisson RED Oslo Økern",
+       "betyg": 8.9,
+       "antal": 5557,
+       "st": 4,
+       "km": 3.9,
+       "kmf": 4.3,
+       "pp": 3908,
+       "url": "https://se.lastminute.com/s/tsx/11110659?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=OSL&dateFrom=2026-12-30&dateTo=2027-01-03&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270103",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/377883958.jpg?k=c94725b21c5d6a380142f5fc26278ebccee098a80dc6b2e7969e1389c7119f35&o="
+      },
+      {
+       "namn": "Comfort Hotel Xpress Youngstorget",
+       "betyg": 7.8,
+       "antal": 5952,
+       "st": 3,
+       "km": 0.7,
+       "kmf": 1.1,
+       "pp": 3990,
+       "url": "https://se.lastminute.com/s/tsx/610136?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=OSL&dateFrom=2026-12-30&dateTo=2027-01-03&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270103",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/951414507.jpg?k=75ba2b0909f64ac1e02b71e59958e016c2febc888d81512400db304ec706fee1&o="
+      },
+      {
+       "namn": "Citybox Oslo",
+       "betyg": 8.1,
+       "antal": 23912,
+       "st": 3,
+       "km": 0.6,
+       "kmf": 0.8,
+       "pp": 4135,
+       "url": "https://se.lastminute.com/s/tsx/33149?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=OSL&dateFrom=2026-12-30&dateTo=2027-01-03&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270103",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/388743441.jpg?k=254e4d71e1866ee634aeaca1a98aeed8cc1ae33e9720ec728c9471b5a44f9e00&o="
+      },
+      {
+       "namn": "Comfort Hotel Xpress Central Station",
+       "betyg": 8.4,
+       "antal": 5657,
+       "st": 3,
+       "km": 0.6,
+       "kmf": 0.9,
+       "pp": 4326,
+       "url": "https://se.lastminute.com/s/tsx/1712343?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=OSL&dateFrom=2026-12-30&dateTo=2027-01-03&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270103",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/748501059.jpg?k=4bf6f5b708daf9ab488829c6b6872fbcc0141fca40eb3dd5798c7b00d865eece&o="
+      }
+     ],
+     "pris": 3866
     },
     {
      "typ": "paket",
@@ -4937,6 +7051,54 @@
     {
      "typ": "paket",
      "ut": "2026-12-30",
+     "hem": "2027-01-02",
+     "natter": 3,
+     "arr": "Apollo",
+     "u": {
+      "bolag": "Norwegian",
+      "fran": "ARN",
+      "till": "OSL",
+      "avg": "2026-12-30T07:00",
+      "ank": "2026-12-30T08:00",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Norwegian",
+      "fran": "OSL",
+      "till": "ARN",
+      "avg": "2027-01-02T07:30",
+      "ank": "2027-01-02T08:40",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Smarthotel Oslo",
+       "betyg": 7.8,
+       "antal": 10984,
+       "st": 3,
+       "km": 0.5,
+       "kmf": 0.8,
+       "pp": 4246,
+       "url": "https://www.apollo.se/booking-guide/core/list?departureAirportCode=ARN&travelAreaUri=der%3Atravelarea%3Adtno%3A157768&orderBy=Price&paxAges=18%2C18&searchProductCategoryCodes=FlightAndHotel&departureDate=2026-12-30&endDate=&duration=3&searchType=Uncached&paxConfig=0%2C1",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/592096384.jpg?k=ad08c09e93cf408387ab8fb3e9902972b7a85693a5fa372abc2d16c541095bbf&o="
+      },
+      {
+       "namn": "Comfort Hotel Xpress Central Station",
+       "betyg": 8.4,
+       "antal": 5657,
+       "st": 3,
+       "km": 0.6,
+       "kmf": 0.9,
+       "pp": 4653,
+       "url": "https://www.apollo.se/booking-guide/core/list?departureAirportCode=ARN&travelAreaUri=der%3Atravelarea%3Adtno%3A157768&orderBy=Price&paxAges=18%2C18&searchProductCategoryCodes=FlightAndHotel&departureDate=2026-12-30&endDate=&duration=3&searchType=Uncached&paxConfig=0%2C1",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/748501059.jpg?k=4bf6f5b708daf9ab488829c6b6872fbcc0141fca40eb3dd5798c7b00d865eece&o="
+      }
+     ],
+     "pris": 4246
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
      "hem": "2027-01-03",
      "natter": 4,
      "arr": "TripX",
@@ -4986,7 +7148,7 @@
        "st": 3,
        "km": 0.6,
        "kmf": 0.8,
-       "pp": 4469,
+       "pp": 4517,
        "url": "https://www.reseguiden.se/p/citybox-oslo-oslo-382000-b?last_minute=0&product_type=package_spec&building_id=382000&date=2026-12-30&month=12&lodging_id=2080332&price_id=4afca8122cc20d1f53b0f6a969abed0f&departure_id=2673730",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/388743441.jpg?k=254e4d71e1866ee634aeaca1a98aeed8cc1ae33e9720ec728c9471b5a44f9e00&o="
       },
@@ -5000,6 +7162,17 @@
        "pp": 5099,
        "url": "https://www.reseguiden.se/p/comfort-karl-johan-oslo-373915-b?last_minute=0&product_type=package_spec&building_id=373915&date=2026-12-30&month=12&lodging_id=1937991&price_id=7c4e22aa09ecc0d503f26374ba3f2859&departure_id=2673730",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/640685040.jpg?k=30780132196a5334e36b19727897ee43f3070a93cb0314d9973f8f253d5a20f4&o="
+      },
+      {
+       "namn": "Scandic Holberg",
+       "betyg": 8.3,
+       "antal": 2487,
+       "st": 4,
+       "km": 0.7,
+       "kmf": 0.9,
+       "pp": 5552,
+       "url": "https://www.tripx.se/c/resa-till/norway/oslo/scandic-holberg?origin=STO&from=2026-12-30&to=2027-01-03&rooms=2&packageRoomId=27985&packageBoardCode=RO&packageDepFli=ET714&packageRetFli=D84126",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/692116450.jpg?k=78ecb292586630c9c30a5f1898b900b620b95cc6e62df94b2568664898117c6e&o="
       }
      ],
      "pris": 4279
@@ -5212,7 +7385,7 @@
        "st": 3,
        "km": 0.6,
        "kmf": 0.8,
-       "pp": 4989,
+       "pp": 5078,
        "url": "https://www.reseguiden.se/p/citybox-oslo-oslo-382000-b?last_minute=0&product_type=package_spec&building_id=382000&date=2026-12-29&month=12&lodging_id=2080332&price_id=52d0ed7894f6abc677b5841f25df740e&departure_id=2673730",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/388743441.jpg?k=254e4d71e1866ee634aeaca1a98aeed8cc1ae33e9720ec728c9471b5a44f9e00&o="
       }
@@ -5960,6 +8133,15 @@
        "url": "https://sasholidays.flysas.com/se/c/resa-till/italien/milano/antares-hotel-concorde-bw-signature-collection?origin=STO&from=2026-12-30&to=2027-01-03&rooms=2"
       },
       {
+       "namn": "c-hotels Rubens",
+       "betyg": 8.8,
+       "st": 4,
+       "km": 3.6,
+       "kmf": 3.8,
+       "pp": 5116,
+       "url": "https://sasholidays.flysas.com/se/c/resa-till/italien/milano/c-hotels-rubens?origin=STO&from=2026-12-30&to=2027-01-03&rooms=2"
+      },
+      {
        "namn": "Collini Rooms",
        "betyg": 8.8,
        "st": 4,
@@ -5976,9 +8158,65 @@
        "kmf": 3,
        "pp": 5122,
        "url": "https://sasholidays.flysas.com/se/c/resa-till/italien/milano/quark-hotel-milan?origin=STO&from=2026-12-30&to=2027-01-03&rooms=2"
+      },
+      {
+       "namn": "UNA Hotels Mediterraneo Milano",
+       "betyg": 8.6,
+       "st": 4,
+       "km": 1.9,
+       "kmf": 1.8,
+       "pp": 5570,
+       "url": "https://sasholidays.flysas.com/se/c/resa-till/italien/milano/una-hotel-mediterraneo?origin=STO&from=2026-12-30&to=2027-01-03&rooms=2&packageRoomId=27774&packageBoardCode=RO&packageDepFli=SK2689&packageRetFli=SK690"
       }
      ],
      "pris": 4793
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-02",
+     "natter": 3,
+     "arr": "lastminute.com",
+     "obs": "Länken öppnar sökningen med rätt stad och datum. Välj hotellet i listan.",
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "BGY",
+      "avg": "2026-12-30T20:45",
+      "ank": "2026-12-30T23:30",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "BGY",
+      "till": "ARN",
+      "avg": "2027-01-02T21:00",
+      "ank": "2027-01-02T23:45",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Hotel Morfeo",
+       "betyg": 9.2,
+       "st": 4,
+       "km": 4.4,
+       "kmf": 4.6,
+       "pp": 5188,
+       "url": "https://se.lastminute.com/s/tsx/372682?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=MIL&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102"
+      },
+      {
+       "namn": "Best Western Major Mokinba Hotel",
+       "betyg": 8.2,
+       "antal": 1232,
+       "st": 4,
+       "km": 2.5,
+       "kmf": 2.4,
+       "pp": 5252,
+       "url": "https://se.lastminute.com/s/tsx/65724?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=MIL&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/507580910.jpg?k=f856d72ba63fb77baa93853ad0602ea81d3c808634c94789775109ebcf123797&o="
+      }
+     ],
+     "pris": 5188
     },
     {
      "typ": "paket",
@@ -8044,6 +10282,15 @@
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/948558836.jpg?k=eec225563518f62c887eec686b07bc32ba8193bf97f80fe39ee80c171876eb6c&o="
       },
       {
+       "namn": "The Originals Boutique, Hotel Maison Montmartre, Paris",
+       "betyg": 8,
+       "st": 4,
+       "km": 5,
+       "kmf": 4.2,
+       "pp": 6256,
+       "url": "https://www.tripx.se/c/resa-till/frankrike/paris/the-originals-boutique-hotel-maison-montmartre-paris?origin=STO&from=2026-12-30&to=2027-01-02&rooms=2&packageRoomId=27774&packageBoardCode=RO&packageDepFli=FR9166&packageRetFli=FR9167"
+      },
+      {
        "namn": "Belta-Hotel Residence",
        "st": 3,
        "km": 2.1,
@@ -9932,6 +12179,215 @@
       }
      ],
      "pris": 3878
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-31",
+     "hem": "2027-01-02",
+     "natter": 2,
+     "arr": "Ticket",
+     "u": {
+      "bolag": "byte i München",
+      "fran": "ARN",
+      "till": "WMI",
+      "avg": "2026-12-31T07:30",
+      "ank": "2026-12-31T12:50",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "byte i München",
+      "fran": "WMI",
+      "till": "ARN",
+      "avg": "2027-01-02T17:10",
+      "ank": "2027-01-02T23:35",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Metropol",
+       "betyg": 8.7,
+       "antal": 12347,
+       "st": 3,
+       "km": 0.1,
+       "kmf": 2,
+       "pp": 4351,
+       "url": "https://www.ticket.se/charter/?departures=Stockholm+Arlanda&earliestDeparture=2026-12-31&latestDeparture=2026-12-31&duration=2-6&destinations=Warszawa%2C+Polen&maxPrice=6500&sortField=PRICE",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/181824702.jpg?k=786cf0bb89558b8a3344fa1acbd269fe81250c1840d3e4d2c1390d0b175013d8&o="
+      },
+      {
+       "namn": "ibis Styles Warszawa City",
+       "betyg": 9,
+       "antal": 8046,
+       "st": 4,
+       "km": 2.1,
+       "kmf": 3,
+       "pp": 4355,
+       "frukost": true,
+       "url": "https://www.ticket.se/charter/?departures=Stockholm+Arlanda&earliestDeparture=2026-12-31&latestDeparture=2026-12-31&duration=2-6&destinations=Warszawa%2C+Polen&maxPrice=6500&sortField=PRICE",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/904612908.jpg?k=657525e2dafa8692568e266c1a81848118d8cefe95ce336d7b7247939efc68dd&o="
+      },
+      {
+       "namn": "Mercure Warszawa Centrum",
+       "betyg": 8.9,
+       "antal": 6001,
+       "st": 4,
+       "km": 0.8,
+       "kmf": 2,
+       "pp": 4495,
+       "url": "https://www.ticket.se/charter/?departures=Stockholm+Arlanda&earliestDeparture=2026-12-31&latestDeparture=2026-12-31&duration=2-6&destinations=Warszawa%2C+Polen&maxPrice=6500&sortField=PRICE",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/667795123.jpg?k=39d7b9c2c94a912894e5b678112c8c7387a3c0c67701b098e5790c8f1b604de1&o="
+      }
+     ],
+     "pris": 4351
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-31",
+     "hem": "2027-01-03",
+     "natter": 3,
+     "arr": "Ticket",
+     "u": {
+      "bolag": "byte i München",
+      "fran": "ARN",
+      "till": "WMI",
+      "avg": "2026-12-31T07:30",
+      "ank": "2026-12-31T12:50",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Brussels Airlines",
+      "fran": "WAW",
+      "till": "ARN",
+      "avg": "2027-01-03T18:05",
+      "ank": "2027-01-03T22:55",
+      "byten": 1,
+      "via": "BRU"
+     },
+     "hotell": [
+      {
+       "namn": "ibis Styles Warszawa Centrum",
+       "betyg": 9,
+       "antal": 8046,
+       "st": 3,
+       "km": 2.1,
+       "kmf": 3,
+       "pp": 4593,
+       "url": "https://www.ticket.se/deeplink.html?searchType=PACKAGE&channel=PACKAGE&startDate=2026-12-31&endDate=2027-01-03&outStartLocation=ARN&homeStartLocation=WAW&adultPaxCombination=2&childPaxCombination=&directFlight=false&source=TICKET",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/904612908.jpg?k=657525e2dafa8692568e266c1a81848118d8cefe95ce336d7b7247939efc68dd&o="
+      },
+      {
+       "namn": "Crowne Plaza Warsaw - The HUB",
+       "betyg": 9.4,
+       "antal": 2906,
+       "st": 4.5,
+       "km": 1.9,
+       "kmf": 2.8,
+       "pp": 5060,
+       "url": "https://www.ticket.se/deeplink.html?searchType=PACKAGE&channel=PACKAGE&startDate=2026-12-31&endDate=2027-01-03&outStartLocation=ARN&homeStartLocation=WAW&adultPaxCombination=2&childPaxCombination=&directFlight=false&source=TICKET",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/279139135.jpg?k=099a73b4c6a16ba82d53f83c7b84bd72c148062aff7d075f313cf397b6161c50&o="
+      }
+     ],
+     "pris": 4593
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-02",
+     "natter": 3,
+     "arr": "lastminute.com",
+     "obs": "Länken öppnar sökningen med rätt stad och datum. Välj hotellet i listan.",
+     "u": {
+      "bolag": "Wizz Air",
+      "fran": "ARN",
+      "till": "WMI",
+      "avg": "2026-12-30T08:00",
+      "ank": "2026-12-30T09:30",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "WMI",
+      "till": "ARN",
+      "avg": "2027-01-02T18:50",
+      "ank": "2027-01-02T20:30",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "ibis Styles Warszawa Centrum",
+       "betyg": 9,
+       "antal": 8046,
+       "st": 3,
+       "km": 2.1,
+       "kmf": 3,
+       "pp": 5054,
+       "url": "https://se.lastminute.com/s/tsx/5684251?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=WAW&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/904612908.jpg?k=657525e2dafa8692568e266c1a81848118d8cefe95ce336d7b7247939efc68dd&o="
+      },
+      {
+       "namn": "Holiday Inn Express Warsaw – The HUB",
+       "betyg": 9.1,
+       "antal": 8465,
+       "st": 3,
+       "km": 1.9,
+       "kmf": 2.8,
+       "pp": 5325,
+       "frukost": true,
+       "url": "https://se.lastminute.com/s/tsx/9645958?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=WAW&dateFrom=2026-12-30&dateTo=2027-01-02&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270102",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/443028602.jpg?k=6cd426d240ed32049187eb014110553c9056aa7b6bf5e5b32a2f5549dcf3995c&o="
+      }
+     ],
+     "pris": 5054
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-03",
+     "natter": 4,
+     "arr": "lastminute.com",
+     "obs": "Länken öppnar sökningen med rätt stad och datum. Välj hotellet i listan.",
+     "u": {
+      "bolag": "Wizz Air",
+      "fran": "ARN",
+      "till": "WMI",
+      "avg": "2026-12-30T08:00",
+      "ank": "2026-12-30T09:30",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Wizz Air",
+      "fran": "WMI",
+      "till": "ARN",
+      "avg": "2027-01-03T05:40",
+      "ank": "2027-01-03T07:25",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "ibis Styles Warszawa Centrum",
+       "betyg": 9,
+       "antal": 8046,
+       "st": 3,
+       "km": 2.1,
+       "kmf": 3,
+       "pp": 5124,
+       "url": "https://se.lastminute.com/s/tsx/5684251?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=WAW&dateFrom=2026-12-30&dateTo=2027-01-03&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270103",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/904612908.jpg?k=657525e2dafa8692568e266c1a81848118d8cefe95ce336d7b7247939efc68dd&o="
+      },
+      {
+       "namn": "Holiday Inn Express Warsaw – The HUB",
+       "betyg": 9.1,
+       "antal": 8465,
+       "st": 3,
+       "km": 1.9,
+       "kmf": 2.8,
+       "pp": 5757,
+       "frukost": true,
+       "url": "https://se.lastminute.com/s/tsx/9645958?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=WAW&dateFrom=2026-12-30&dateTo=2027-01-03&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270103",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/443028602.jpg?k=6cd426d240ed32049187eb014110553c9056aa7b6bf5e5b32a2f5549dcf3995c&o="
+      }
+     ],
+     "pris": 5124
     }
    ]
   },
