@@ -16,9 +16,11 @@ Prisbevakning av inköpslistan (Todoist): bästa pris per vara, bästa butikspak
 
 ## Nyår (fliken Nyår, öppen utan kod)
 Nyårsresor 2026/27 från Arlanda till 20 städer i Europa, med omröstning. Dela https://timpan8.github.io/Prisbevakning/#/nyar.
-- `data/nyar.json` – städer, årets nyårsprogram med källa, flyg, hotell och paket. Priser per person när två delar rum. Insamlat för hand 2026-12-27 (Google Flights, Booking, SAS Holidays); **inget jobb uppdaterar filen**. Resor vars utresa har gått döljs, och när alla har gått försvinner fliken ur menyn.
-- Villkor vid urvalet: framme senast kl. 15 på nyårsafton, ingen hemresa före kl. 12 den 1 januari, hem senast 3 januari. Hotell: eget badrum, betyg minst 8, minst 20 recensioner, högst 3 km från centrum. Hotellpriset är det utan inloggning; Bookings medlemspris visas bredvid.
-- `nyar/sida.js` och `nyar/sida.css` – fliken. Rösterna har ingen server: de sparas i webbläsaren och följer med i den delade länken (`#/nyar?r=…`), så att den som öppnar den får allas röster.
+- `data/nyar.json` – städer, årets nyårsprogram med källa, flyg, hotell och paket. Priser per person när två delar rum. Insamlat för hand 2026-12-27 (Google Flights, Booking, Reseguiden, SAS Holidays); **inget jobb uppdaterar filen**. Resor vars utresa har gått döljs, och när alla har gått försvinner fliken ur menyn.
+- Villkor vid urvalet: framme senast kl. 15 på nyårsafton, ingen hemresa före kl. 12 den 1 januari, hem senast 3 januari. Hotell som bokas separat: eget badrum, betyg minst 8, minst 20 recensioner, högst 3 km från centrum. Paketens hotell: betyg minst 7,3 om det finns, högst 5 km från centrum (eller i Malmö). Hotellpriset är det utan inloggning; Bookings medlemspris visas bredvid.
+- Paket (flyg och hotell i en bokning, högst 6 500 kr per person) har ett eget filter. Priset lästes av hos arrangören, för Reseguidens lista kan vara gammal. ”Mest för pengarna” är hotellet som ger mest standard och läge för priset (`nyVarde` i `nyar/poang.js`).
+- `nyar/poang.js` – poängen 0–100 per resa och hotell: pris 30, nyårsfirande 20, boende 15 (gästbetyg och stjärnor), läge 15 (till centrum och till platsen där nyår firas), flygtider 12, antal dagar 8. **Ändra vikterna där.** Kortet visar uppdelningen.
+- `nyar/sida.js` och `nyar/sida.css` – fliken. Höj `?v=` på filerna i `index.html` när de ändras, annars kan webbläsare köra en gammal kopia. Rösterna har ingen server: de sparas i webbläsaren och följer med i den delade länken (`#/nyar?r=…`), så att den som öppnar den får allas röster.
 
 ## Resor (fliken Resor)
 Letar riktigt billiga resor för två från Stockholm: weekend, vecka i värmen, långresa och billigaste Malaga-flyg.

@@ -41,4 +41,26 @@ a.ny-rad:hover .ny-t{text-decoration:underline;text-underline-offset:3px;text-de
 .ny-nya{margin:14px 0 0;padding:10px 14px;border-radius:8px;background:var(--soft);font-size:14px;font-weight:600}
 .ny-skicka{position:sticky;bottom:12px;z-index:5;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:20px 0 0;padding:12px 14px;border:1px solid var(--ink);border-radius:8px;background:var(--surface);font-size:14px;box-shadow:0 6px 24px rgba(0,0,0,.18)}
 .ny-skicka span{flex:1 1 200px}
+.ny-po{border:1px solid var(--line);border-radius:8px;font-size:13px}
+.ny-po summary{display:flex;align-items:center;gap:10px;padding:8px 12px;cursor:pointer;list-style:none}
+.ny-po summary::-webkit-details-marker{display:none}
+.ny-po summary::after{content:"";flex:none;width:7px;height:7px;margin:-3px 3px 0 auto;border:solid var(--mute);border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+.ny-po[open] summary::after{transform:rotate(225deg);margin-top:4px}
+.ny-po summary b{font-size:24px;font-weight:800;line-height:1}
+.ny-po .sub{display:block;font-size:12px;color:var(--mute)}
+.ny-po ul{list-style:none;margin:0;padding:4px 12px 10px;display:grid;gap:7px}
+.ny-po li{display:grid;grid-template-columns:92px minmax(0,1fr) auto;gap:0 10px;align-items:center}
+.ny-po li i{height:6px;border-radius:3px;background:linear-gradient(var(--ink),var(--ink)) 0/var(--p) 100% no-repeat var(--soft)}
+.ny-po li .sub{grid-column:2/-1}
+.ny-ho{grid-template-columns:38px minmax(0,1fr) auto}
+.ny-ho.on{background:var(--soft);box-shadow:-8px 0 0 var(--soft),8px 0 0 var(--soft)}
+.ny-pick{position:relative;align-self:start;width:20px;height:20px;padding:0;border:1.5px solid var(--mute);border-radius:50%;background:var(--surface);cursor:pointer}
+.ny-pick::before{content:"";position:absolute;inset:-11px}
+.ny-pick[aria-pressed="true"]{border-color:var(--ink);background:radial-gradient(var(--ink) 0 45%,transparent 50%) var(--surface)}
+.ny-st{font-size:11px;letter-spacing:.5px;white-space:nowrap;color:var(--mute)}
+.ny-varde{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:4px;background:var(--ever-bg);color:var(--ever-ink);white-space:nowrap}
+.ny-hp{text-align:right;white-space:nowrap}
+.ny-hp .sub{display:block}
+.ny-rad a{color:inherit}
+.rs-filt+.hint{margin:10px 0 0;font-size:13px;color:var(--mute);max-width:80ch}
 @media (max-width:600px){.ny-dela{margin-left:0;flex:1 1 100%;padding:12px}.ny-bar input{flex:1 1 140px}.ny-dat button{padding:9px 11px}}
