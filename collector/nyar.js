@@ -38,9 +38,9 @@
   window.nyarHotell = async ({ data, ladda = true } = {}) => {
     const hitta = (x, n = 0) => { if (!x || typeof x !== 'object' || n > 40) return null; if (Array.isArray(x) && x.some(e => e?.basicPropertyData)) return x; for (const k in x) { const r = hitta(x[k], n + 1); if (r) return r; } return null; };
     const d = await hamta(data), jobb = new Map();
-    for (const { s, r } of separat(d)) for (const h of r.hotell) { const m = h.url.match(/checkin=([\d-]+)&checkout=([\d-]+)/); if (m) jobb.set([s.namn, m[1], m[2]].join('|'), { k: [s.namn, m[1], m[2]].join('|'), stad: s.namn, inn: m[1], ut: m[2] }); }
-    return kor('nyar-hotell', [...jobb.values()], async ({ stad, inn, ut }) => {
-      const m = (await text(`/searchresults.sv.html?ss=${encodeURIComponent(stad)}&checkin=${inn}&checkout=${ut}&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK&order=price&nflt=${encodeURIComponent('review_score=80;roomfacility=38;distance=3000')}`)).match(/<script[^>]*data-capla-store-data="apollo"[^>]*>([\s\S]*?)<\/script>/);
+    for (const { s, r } of separat(d)) for (const h of r.hotell) { const m = h.url.match(/checkin=([\d-]+)&checkout=([\d-]+)/); if (m) { const pers = h.pers || 2, k = [s.namn, m[1], m[2], ...(pers === 4 ? ['4'] : [])].join('|'); jobb.set(k, { k, stad: r.etikett === 'Bo i Malmö' ? 'Malmö' : s.namn, inn: m[1], ut: m[2], pers }); } }
+    return kor('nyar-hotell', [...jobb.values()], async ({ stad, inn, ut, pers }) => {
+      const m = (await text(`/searchresults.sv.html?ss=${encodeURIComponent(stad)}&checkin=${inn}&checkout=${ut}&group_adults=${pers}&no_rooms=1&group_children=0&selected_currency=SEK&order=price&nflt=${encodeURIComponent('review_score=80;roomfacility=38;distance=3000')}`)).match(/<script[^>]*data-capla-store-data="apollo"[^>]*>([\s\S]*?)<\/script>/);
       const l = m && hitta(JSON.parse(m[1])); if (!l) throw new Error('ingen hotelldata');
       const kr = x => Math.round(x?.amountPerStay?.amountUnformatted || 0);
       return Object.fromEntries(l.map(x => { const b = x.basicPropertyData, p = kr(x.priceDisplayInfoIrene?.displayPrice), o = kr(x.priceDisplayInfoIrene?.priceBeforeDiscount);

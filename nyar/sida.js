@@ -11,14 +11,20 @@ const NY_VILL = {
   fyr: { g: 'Firandet', namn: 'Fyrverkeri', forst: true, ok: s => s.fyrverkeri === 'ja' || s.fyrverkeri === 'show' },
   gratis: { g: 'Firandet', namn: 'Gratis stadsfest', ok: s => s.gratis && s.betyg >= 3 },
   nara: { g: 'Firandet', namn: 'Gångavstånd till festen', forst: true, ok: (s, r, h) => (h.kmf ?? 9) <= 1.5 },
-  direkt: { g: 'Resan', namn: 'Direktflyg', forst: true, ok: (s, r) => !r.u.byten && !r.h.byten },
+  direkt: { g: 'Resan', namn: 'Direktflyg', forst: true, ok: (s, r) => !nyMark(r) && !r.u.byten && !r.h.byten },
+  mark: { g: 'Resan', namn: 'Tåg, buss eller båt', forst: true, ok: (s, r) => nyMark(r) },
   sov: { g: 'Resan', namn: 'Inget flyg före kl. 8', ok: (s, r) => r.u.avg.slice(11) >= '08:00' && r.h.avg.slice(11) >= '08:00' },
   natter: { g: 'Resan', namn: 'Minst tre nätter', ok: (s, r) => r.natter >= 3 },
-  paket: { g: 'Resan', namn: 'Flyg och hotell i ett', forst: true, ok: (s, r) => r.typ === 'paket' },
+  paket: { g: 'Resan', namn: 'Resa och hotell i ett', forst: true, ok: (s, r) => r.typ === 'paket' },
   fin: { g: 'Boendet', namn: 'Minst fyra stjärnor', forst: true, ok: (s, r, h) => h.st >= 4 },
   betyg: { g: 'Boendet', namn: 'Betyg 8,5 eller mer', ok: (s, r, h) => h.betyg >= 8.5 },
   frukost: { g: 'Boendet', namn: 'Frukost ingår', ok: (s, r, h) => !!h.frukost },
 };
+// Färdsätt: satt på en sträcka är 'tåg', 'buss' eller 'båt' (kan vara två, 'tåg och buss'). Saknas det är det flyg.
+const nyMark = r => !!(r.u.satt || r.h.satt);
+const nyFard = r => [...new Set([r.u, r.h].flatMap(f => (f.satt || 'flyg').split(' och ')))];
+const nyLista2 = l => l.join(', ').replace(/, ([^,]*)$/, ' och $1');
+const nyStor = t => t[0].toUpperCase() + t.slice(1);
 const NY_DAGAR = { ut: ['29', '30', '31'], hem: ['01', '02', '03'] };
 try {
   const f = JSON.parse(localStorage.getItem('nyar-filter')) || {}, lista = (l, ok) => new Set((Array.isArray(l) ? l : []).filter(ok));
@@ -34,7 +40,7 @@ const NY_ALLT = {};
 // Avreseflygplatserna, i den ordning de visas. nyFran: de som har resor kvar. Med bara en visas inget val.
 const NY_FPL = { ARN: 'Arlanda', NYO: 'Skavsta', VST: 'Västerås', BMA: 'Bromma' };
 const nyFpl = k => NY_FPL[k] || k;
-const nyFran = () => { const m = new Set(NYAR.d.stader.flatMap(nyKvar).map(r => r.u.fran)); return [...Object.keys(NY_FPL).filter(k => m.has(k)), ...[...m].filter(k => !NY_FPL[k])]; };
+const nyFran = () => { const m = new Set(NYAR.d.stader.flatMap(nyKvar).filter(r => !r.u.satt).map(r => r.u.fran)); return [...Object.keys(NY_FPL).filter(k => m.has(k)), ...[...m].filter(k => !NY_FPL[k])]; };
 const NY_DAG = ['sön', 'mån', 'tis', 'ons', 'tor', 'fre', 'lör'];
 const nyDag = d => NY_DAG[new Date(d.slice(0, 10) + 'T12:00').getDay()] + ' ' + dm(d);
 const NY_VIA = { BEG: 'Belgrad', MUC: 'München', HEL: 'Helsingfors', ZRH: 'Zürich', WAW: 'Warszawa', AMS: 'Amsterdam' };
@@ -121,7 +127,7 @@ const nySort = l => { const m = new Map(l.map(s => [s, { p: nyMin(s), po: nyMax(
 function nyFlyg(f, namn) {
   const nasta = f.avg.slice(0, 10) !== f.ank.slice(0, 10);
   const inre = `<b>${namn}</b><span class="ny-t"><span class="num">${nyDag(f.avg)} ${f.avg.slice(11)}–${f.ank.slice(11)}</span>${nasta ? ` <span class="mute">(${nyDag(f.ank)})</span>` : ''}
-    <span class="sub">${esc(f.bolag)} ${esc(f.fran)}–${esc(f.till)}${f.byten ? (f.via ? `, byte i ${esc(nyVia(f.via))}` : `, ${f.byten === 1 ? 'ett byte' : f.byten + ' byten'}`) : ', direkt'}</span></span>${f.pris ? `<span class="num ny-hp">${kr(f.pris)}<span class="sub">per person</span></span>` : ''}`;
+    <span class="sub">${f.satt ? `${nyStor(esc(f.satt))} med ${esc(f.bolag)}, ` : esc(f.bolag) + ' '}${esc(f.fran)}–${esc(f.till)}${f.byten ? (f.via ? `, byte i ${esc(nyVia(f.via))}` : `, ${f.byten === 1 ? 'ett byte' : f.byten + ' byten'}`) : f.satt === 'båt' ? '' : ', direkt'}</span></span>${f.pris ? `<span class="num ny-hp">${kr(f.pris)}<span class="sub">per person</span></span>` : ''}`;
   return f.url ? `<a class="ny-rad" href="${esc(f.url)}" ${EXT}>${inre}</a>` : `<div class="ny-rad">${inre}</div>`;
 }
 // Bokningslänken: fyra personer i dubbelrum behöver två rum
@@ -129,12 +135,12 @@ const nyBoka = h => NY.pers === 4 && !h.pers ? h.url.replace('group_adults=2&no_
 // En hotellrad: cirkeln väljer hotellet (pris och poäng räknas om), namnet leder till bokningssidan.
 // Priset är alltid per person: rummet delat på två (h.pers = 4: på fyra), eller hela paketet med flyg. Datan har rummets pris (h.pris, h.medlem).
 function nyHotell(s, k, valt, varde) {
-  const h = k.h, id = esc(s.id), km = h.km == null ? '' : nyTal(h.km < 1 ? Math.round(h.km * 1000) + ' m' : h.km + ' km') + ' från centrum';
+  const h = k.h, r = k.r, id = esc(s.id), km = h.km == null ? '' : nyTal(h.km < 1 ? Math.round(h.km * 1000) + ' m' : h.km + ' km') + ' från centrum';
   const st = h.st ? `<span class="ny-st" role="img" aria-label="${nyTal(h.st)} ${h.st === 1 ? 'stjärna' : 'stjärnor'}">${'★'.repeat(Math.floor(h.st))}${h.st % 1 ? '½' : ''}</span>` : '';
   const sub = [h.betyg ? `betyg ${nyTal(h.betyg.toFixed(1))}` : 'betyg saknas', km, h.omr && !h.km ? esc(h.omr) : '', h.rum ? esc(h.rum) : NY.pers === 4 ? 'två dubbelrum' : '', h.frukost ? 'frukost ingår' : '', h.medlem ? `${kr(Math.round(h.medlem / (h.pers || 2))).replace(/\s/g, "\u00a0")} med gratis Booking-konto` : ''].filter(Boolean).join(' · ');
   return `<div class="ny-rad ny-ho${valt ? ' on' : ''}"><button type="button" class="ny-pick" data-nyho="${k.hi}" data-id="${id}" aria-pressed="${valt}" aria-label="Räkna med ${esc(h.namn)}"></button>
     <span class="ny-t">${h.url ? `<a href="${esc(nyBoka(h))}" ${EXT}>${esc(h.namn)}</a>` : esc(h.namn)} ${st}${varde ? ' <span class="ny-varde">Mest för pengarna</span>' : ''}<span class="sub">${sub}</span></span>
-    <span class="num ny-hp">${kr(h.pp ?? Math.round(h.pris / (h.pers || 2)))}<span class="sub">per person${h.pp ? '<br>med flyg' : h.pers === 4 ? '<br>delat på fyra' : ''}</span></span></div>`;
+    <span class="num ny-hp">${kr(h.pp ?? Math.round(h.pris / (h.pers || 2)))}<span class="sub">per person${h.pp ? '<br>med ' + nyLista2(nyFard(r)) : h.pers === 4 ? '<br>delat på fyra' : ''}</span></span></div>`;
 }
 // Poängen med uppdelning: vad resan får per kriterium och varför
 function nyPoangRuta(s, k) {
@@ -145,7 +151,7 @@ function nyPoangRuta(s, k) {
 // Datumen, grupperade efter hemresedag
 function nyDatum(s, k, alla) {
   const rs = nyResor(s); if (rs.length < 2) return '';
-  const knapp = (x, n) => { const typ = [x.u.fran !== 'ARN' && NY.fran.size !== 1 ? 'från ' + nyFpl(x.u.fran) : '', nyArPaket(x) ? 'paket' : '', x.etikett ? x.etikett.toLowerCase().replace('malmö', 'Malmö') : '', x.natt ? 'nattflyg' : ''].filter(Boolean).join(', ');
+  const knapp = (x, n) => { const typ = [x.u.fran !== 'ARN' && !x.u.satt && NY.fran.size !== 1 ? 'från ' + nyFpl(x.u.fran) : '', nyMark(x) ? nyLista2(nyFard(x)) : '', nyArPaket(x) ? 'paket' : '', x.etikett ? x.etikett.toLowerCase().replace('malmö', 'Malmö') : '', x.natt ? 'nattflyg' : ''].filter(Boolean).join(', ');
     return `<button type="button" data-nyval="${n}" data-id="${esc(s.id)}" aria-pressed="${x === k.r}">${dm(x.ut)} <b class="num">${kr(x === k.r ? k.pris : nyValj(alla.filter(y => y.r === x)).pris)}</b>${typ ? ` <span>${esc(typ)}</span>` : ''}</button>`; };
   // Två utresor per hemresedag räcker för det mesta (de som sorteringen sätter överst, och den valda). Resten visas på begäran.
   const alltid = NY.datum.has(s.id), hemma = d => rs.map((x, n) => [x, n]).filter(([x]) => x.hem === d), basta = l => { const m = new Map(l.map(([x]) => [x, nyValj(alla.filter(y => y.r === x))])), v = [...m].sort(([, a], [, b]) => nyValj([a, b]) === a ? -1 : 1).slice(0, 2).map(([x]) => x); return l.filter(([x]) => x === k.r || v.includes(x)); };
@@ -173,16 +179,16 @@ function nyKort(s) {
       ${s.viktigt ? `<a class="ny-viktigt" href="${esc(s.viktigtUrl)}" ${EXT}>${esc(s.viktigt)}</a>` : ''}
       ${nyDatum(s, k, alla)}
       <div class="ny-resa">${nyFlyg(r.u, 'Ut')}${nyFlyg(r.h, 'Hem')}${syns.map(x => nyHotell(s, x, x.h === k.h, har.length > 1 && x === varde)).join('')}
-        <div class="ny-sum"><span>Totalt per person<span class="sub">flyg och ${r.natter} ${r.natter === 1 ? 'hotellnatt' : 'hotellnätter'}${nyArPaket(r) ? ' i samma paket' : ''}</span></span><b class="num">${kr(k.pris)}</b></div></div>
+        <div class="ny-sum"><span>Totalt per person<span class="sub">${nyLista2([...nyFard(r), `${r.natter} ${r.natter === 1 ? 'hotellnatt' : 'hotellnätter'}`])}${nyArPaket(r) ? ' i samma paket' : ''}</span></span><b class="num">${kr(k.pris)}</b></div></div>
       ${har.length > 3 && (syns.length < har.length || NY.hotell.has(s.id)) ? `<button type="button" class="linkbtn ny-fler" data-nyfler data-id="${id}">${syns.length < har.length ? `Visa ${har.length - syns.length} hotell till` : 'Visa färre hotell'}</button>` : ''}
-      <div class="st-not">${r.natt && r.u.via ? ` Natten mot ${dm(r.u.ank)} tillbringas på flygplatsen i ${esc(nyVia(r.u.via))}.` : ''}${!nyArPaket(r) && r.u.bolag !== r.h.bolag ? ' Flygen bokas var för sig.' : ''}${r.u.fran !== r.h.till ? ` Du flyger ut från ${esc(nyFpl(r.u.fran))} och landar på ${esc(nyFpl(r.h.till))}.` : ''}${r.obs ? ' ' + esc(r.obs) : ''}</div>
+      <div class="st-not">${r.natt && r.u.via ? ` Natten mot ${dm(r.u.ank)} tillbringas på flygplatsen i ${esc(nyVia(r.u.via))}.` : ''}${!nyArPaket(r) && r.u.bolag !== r.h.bolag ? ` ${nyMark(r) ? 'Ut- och hemresan' : 'Flygen'} bokas var för sig.` : ''}${!nyMark(r) && r.u.fran !== r.h.till ? ` Du flyger ut från ${esc(nyFpl(r.u.fran))} och landar på ${esc(nyFpl(r.h.till))}.` : ''}${r.obs ? ' ' + esc(r.obs) : ''}${NY.pers === 4 && nyArPaket(r) ? ' Paketet gäller två personer, så boka två likadana.' : ''}</div>
       ${nyArPaket(r) ? `<a class="ny-boka" href="${esc(k.h.url)}" ${EXT}>Se paketet hos ${esc(r.arr)}</a>` : ''}
     </div></article>`;
 }
 // Listan: en rad per stad att jämföra i. Ett tryck öppnar stadens kort.
 function nyLista(l) {
   return `<div class="ny-lh"><span>Poäng</span><span>Stad</span><span>Totalt per person</span></div><ol class="ny-lista">${l.map(s => { const { r, h, pris, po } = nyValt(s), n = nyUpp(s).length, byten = Math.max(r.u.byten || 0, r.h.byten || 0);
-    const sub = [`${dm(r.ut)}–${dm(r.hem)}`, h.st ? `${nyTal(h.st)} ${h.st === 1 ? 'stjärna' : 'stjärnor'}` : '', h.betyg ? `betyg ${nyTal(h.betyg.toFixed(1))}` : '', `${byten ? 'byte' : 'direktflyg'}${r.u.fran === 'ARN' ? '' : ' från ' + esc(nyFpl(r.u.fran))}`, nyArPaket(r) ? 'paket' : ''].filter(Boolean).join(' · ');
+    const sub = [`${dm(r.ut)}–${dm(r.hem)}`, h.st ? `${nyTal(h.st)} ${h.st === 1 ? 'stjärna' : 'stjärnor'}` : '', h.betyg ? `betyg ${nyTal(h.betyg.toFixed(1))}` : '', nyMark(r) ? nyLista2(nyFard(r)) : `${byten ? 'byte' : 'direktflyg'}${r.u.fran === 'ARN' ? '' : ' från ' + esc(nyFpl(r.u.fran))}`, nyArPaket(r) ? 'paket' : ''].filter(Boolean).join(' · ');
     return `<li><button type="button" data-nygo="${esc(s.id)}"><b class="num">${po.tot}</b><span class="ny-t"><strong>${esc(s.namn)}</strong>${n ? ` <span class="st-namn-upp">👍 ${n}</span>` : ''}<span class="sub">${sub}</span></span><span class="num${pris <= NYAR.d.max ? ' good' : ''}">${kr(pris)}</span></button></li>`; }).join('')}</ol>`;
 }
 function nyTopp() {
@@ -227,7 +233,7 @@ function nyNastan(har) {
 const nySeg = (namn, attr, l, vald) => `<div class="seg" role="group" aria-label="${namn}">${l.map(([k, n]) => `<button type="button" ${attr}="${k}" aria-pressed="${vald === k}">${n}</button>`).join('')}</div>`;
 function nyResultat() {
   const alla = nySort(nyStader()), nagot = nyNagot(), utan = nagot ? nyStader(NY_ALLT).filter(s => !alla.includes(s)).map(s => s.namn) : [], borta = nyBorta().map(s => s.namn), antal = alla.reduce((n, s) => n + nyResor(s).length, 0);
-  const om = { poang: 'Poängen väger ihop pris, nyårsfirande, boende, läge, dagar och flygtider. Öppna den på ett kort för att se varför.', pris: 'Varje stad visas med sin billigaste resa.', fest: 'Vår bedömning av årets program: fyrverkeri, stadsfest och om det är gratis.', gillade: 'Flest 👍 först.' }[NY.sort];
+  const om = { poang: 'Poängen väger ihop pris, nyårsfirande, boende, läge, dagar och restider. Öppna den på ett kort för att se varför.', pris: 'Varje stad visas med sin billigaste resa.', fest: 'Vår bedömning av årets program: fyrverkeri, stadsfest och om det är gratis.', gillade: 'Flest 👍 först.' }[NY.sort];
   NY.forslag = nagot ? nyNastan(alla) : [];
   const forslag = NY.forslag.length ? `<div class="ny-nastan"><span>${alla.length ? 'Få fler att välja på:' : 'Ändra en sak så finns det resor:'}</span>${NY.forslag.map((f, i) => `<button type="button" data-nynastan="${i}">${esc(f.text)} <span>+${f.n} ${f.n === 1 ? 'stad' : 'städer'}</span></button>`).join('')}</div>` : '';
   return `<div class="ny-res"><h3>${alla.length} ${alla.length === 1 ? 'stad' : 'städer'}<span>, ${antal} ${antal === 1 ? 'resa' : 'resor'}</span></h3>${nagot ? '<button type="button" class="linkbtn" data-nyrensa>Rensa alla val</button>' : ''}
@@ -248,7 +254,7 @@ function renderNyar() {
   const f = $('ny-namn'), skriver = f && document.activeElement === f, namn = f ? f.value : stNamn();
   const tid = h => `${+h.slice(8, 10)} ${MONTHS[+h.slice(5, 7) - 1]} kl. ${h.slice(11, 16)}`;
   el.innerHTML = `<h2 class="ny-h">Vart ska vi fira nyår?</h2>
-    <p class="st-intro">Flyg från ${esc(fpl.map(nyFpl).join(', ').replace(/, ([^,]*)$/, ' eller $1'))} och boende, <b>totalpris per person</b>. Priserna lästes av ${tid(d.hamtat)}${d.paketHamtat ? ` (paketen ${tid(d.paketHamtat)})` : ''} och ändras snabbt.</p>
+    <p class="st-intro">Resa från ${esc(fpl.map(nyFpl).join(', ').replace(/, ([^,]*)$/, ' eller $1'))} och boende, <b>totalpris per person</b>. Priserna lästes av ${tid(d.hamtat)}${d.paketHamtat ? ` (paketen ${tid(d.paketHamtat)})` : ''} och ändras snabbt.</p>
     <details class="ny-info"><summary>Så har vi valt och räknat</summary><ul>
       <li>Alla resor är framme senast kl. 15 på nyårsafton, och ingen går hem före lunch på nyårsdagen.</li>
       <li>Med 2 personer delar ni ett dubbelrum. Med 4 personer visas också familjerum och lägenheter för fyra, och hotellen räknas som två dubbelrum.</li>
@@ -256,9 +262,10 @@ function renderNyar() {
       <li>Räkna med att bara en liten väska som får plats under sätet ingår på flyget. Kabinväska och incheckat bagage kostar ofta extra.</li>
       ${fpl.some(k => k !== 'ARN') ? '<li>Resan till flygplatsen ingår inte. Flygbussen till Skavsta och Västerås kostar från 229 kr och tar 80 minuter. Till Bromma går tunnelbana och tvärbana för 43 kr.</li>' : ''}
       <li>Alla priser på sidan är per person. Booking visar priset för hela rummet.</li>
-      <li>100 poäng fördelas på pris 35, nyårsfirande 17, boende 14, läge 13, dagar 12 och flygtider 9. Hemresa 2 eller 3 januari ger fler poäng än 1 januari.</li>
+      <li>100 poäng fördelas på pris 35, nyårsfirande 17, boende 14, läge 13, dagar 12 och restider 9. Hemresa 2 eller 3 januari ger fler poäng än 1 januari.</li>
       <li><b>Mest för pengarna</b> är boendet som ger mest standard och bäst läge för priset, till exempel när fyra eller fem stjärnor bara kostar lite mer än tre.</li>
-      <li>Paket är flyg och hotell i samma bokning, högst ${kr(d.paketMax)} per person.</li></ul></details>
+      <li>Tåg, buss och båt går från Stockholm och är med där de är billigare än flyget. Hemresedagen är dagen ni lämnar staden, så med nattbåt eller nattbuss är ni hemma dagen efter.</li>
+      <li>Paket är resa och hotell i samma bokning, högst ${kr(d.paketMax)} per person.</li></ul></details>
     <div class="ny-bar"><label for="ny-namn">Ditt namn</label><input id="ny-namn" type="text" maxlength="40" autocomplete="given-name" placeholder="Syns när du röstar" value="${esc(namn)}"><button type="button" class="ny-dela" data-nydela>Dela med kompisar</button></div>
     ${NY.nya ? `<div class="ny-nya" role="status">Röster från ${esc(NY.nya.join(', '))} är inlagda.</div>` : ''}
     ${nyTopp()}

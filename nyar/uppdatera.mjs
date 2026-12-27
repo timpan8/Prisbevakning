@@ -16,12 +16,12 @@ for (const s of d.stader) s.resor = s.resor.filter(r => {
     pris(`${s.namn} ${f.bolag} ${f.fran}–${f.till} ${f.avg}`, f, m[0]);
   }
   r.hotell = r.hotell.filter(h => {
-    const m = h.url.match(/hotel\/\w\w\/(.+?)\.sv\.html\?checkin=([\d-]+)&checkout=([\d-]+)/), l = m && hotell[[s.namn, m[2], m[3]].join('|')]; if (!l) return true;
+    const m = h.url.match(/hotel\/\w\w\/(.+?)\.sv\.html\?checkin=([\d-]+)&checkout=([\d-]+)/), l = m && hotell[[s.namn, m[2], m[3], ...(h.pers === 4 ? ['4'] : [])].join('|')]; if (!l) return true;
     const x = l[m[1]]; if (!x) { bort.push(`${s.namn} ${r.ut}–${r.hem}: ${h.namn} syns inte bland de billigaste längre`); return false; }
     pris(`${s.namn} ${h.namn} ${m[2]}–${m[3]}`, h, x[0]); if (x[1]) h.medlem = x[1]; else delete h.medlem; return true;
   }).sort((a, b) => a.pris - b.pris);
-  if (!r.hotell.length) { bort.push(`${s.namn} ${r.ut}–${r.hem}: inga hotell kvar`); return false; }
-  r.pris = Math.round(r.u.pris + r.h.pris + r.hotell[0].pris / 2); return true;
+  if (!r.hotell.some(h => h.pers !== 4)) { bort.push(`${s.namn} ${r.ut}–${r.hem}: inga hotell kvar`); return false; }
+  r.pris = Math.round(r.u.pris + r.h.pris + r.hotell.find(h => h.pers !== 4).pris / 2); return true;
 });
 const tomma = d.stader.filter(s => !s.resor.length).map(s => s.namn); d.stader = d.stader.filter(s => s.resor.length);
 if (Object.keys(flyg).length) d.hamtat = svar.find(s => s.typ === 'nyar-flyg').hamtat;

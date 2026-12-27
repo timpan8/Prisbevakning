@@ -30,10 +30,12 @@ function nyPoang(s, r, h) {
   else if (r.u.ank.slice(0, 10) === '2026-12-31') { if (kl(r.u.ank) > '12:00') av(2.5, 'framme på eftermiddagen på nyårsafton'); else if (!r.natt) av(1.5, 'framme först på nyårsafton'); }
   else if (kl(r.u.ank) > '22:00') av(1, 'framme sent på kvällen');
   if (kl(r.h.avg) < '09:00') av(2, 'tidig hemresa');
-  if (r.h.ank.slice(0, 10) > r.h.avg.slice(0, 10)) av(1, 'hemma efter midnatt');
+  if (!r.h.satt && r.h.ank.slice(0, 10) > r.h.avg.slice(0, 10)) av(1, 'hemma efter midnatt');
+  // Tåg, buss och båt: avdrag för lång restid. Båten har egen hytt och räknas som en del av resan.
+  for (const [x, t] of [[r.u, 'ut'], [r.h, 'hem']]) if (x.satt) { const h = (new Date(x.ank) - new Date(x.avg)) / 36e5; if (x.satt === 'båt') av(1, `natt på båten ${t}`); else av(nyMellan(h, [[4, 0.5], [7, 1.5], [10, 3], [16, 4.5]]) + (x.ank.slice(0, 10) > x.avg.slice(0, 10) ? 1 : 0), `${Math.round(h)} timmar ${x.satt} ${t}`); }
   for (const x of new Set([r.u.fran, r.u.till, r.h.fran, r.h.till])) if (NY_LANGT[x] && !(x === 'MMX' && r.etikett)) av(...NY_LANGT[x]);
   if (r.etikett === 'Bo i Malmö') av(3, 'tåg mellan Malmö och Köpenhamn');
-  lagg('Flygtider', 9, f, minus.length ? minus.join(', ') : 'direkt och bra tider');
+  lagg('Restider', 9, f, minus.length ? minus.join(', ') : 'direkt och bra tider');
   // Antal nätter (6) och hemresedag (6): vi vill helst hem den 2 eller 3 januari
   const forsta = r.hem === '2027-01-01';
   lagg('Dagar', 12, ({ 1: 2, 2: 4 }[r.natter] ?? 6) + (forsta ? 0 : 6), `${r.natter} ${r.natter === 1 ? 'natt' : 'nätter'} på hotell, hemresa ${+r.hem.slice(8)} januari`);
