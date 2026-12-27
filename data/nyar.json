@@ -5921,6 +5921,68 @@
     {
      "typ": "paket",
      "ut": "2026-12-30",
+     "hem": "2027-01-03",
+     "natter": 4,
+     "arr": "SAS Holidays",
+     "u": {
+      "bolag": "SAS",
+      "fran": "ARN",
+      "till": "MXP",
+      "avg": "2026-12-30T16:40",
+      "ank": "2026-12-30T19:25",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "SAS",
+      "fran": "LIN",
+      "till": "ARN",
+      "avg": "2027-01-03T19:05",
+      "ank": "2027-01-03T21:50",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Hotel Morfeo",
+       "betyg": 9,
+       "st": 4,
+       "km": 4.4,
+       "kmf": 4.6,
+       "pp": 4793,
+       "url": "https://sasholidays.flysas.com/se/c/resa-till/italien/milano/hotel-morfeo?origin=STO&from=2026-12-30&to=2027-01-03&rooms=2"
+      },
+      {
+       "namn": "c-hotels Concorde",
+       "betyg": 8.7,
+       "st": 4,
+       "km": 4.8,
+       "kmf": 4.7,
+       "pp": 4841,
+       "url": "https://sasholidays.flysas.com/se/c/resa-till/italien/milano/antares-hotel-concorde-bw-signature-collection?origin=STO&from=2026-12-30&to=2027-01-03&rooms=2"
+      },
+      {
+       "namn": "Collini Rooms",
+       "betyg": 8.8,
+       "st": 4,
+       "km": 5,
+       "kmf": 4.8,
+       "pp": 5121,
+       "url": "https://sasholidays.flysas.com/se/c/resa-till/italien/milano/collini-rooms?origin=STO&from=2026-12-30&to=2027-01-03&rooms=2"
+      },
+      {
+       "namn": "Quark Hotel Milan",
+       "betyg": 8.8,
+       "st": 4,
+       "km": 3.1,
+       "kmf": 3,
+       "pp": 5122,
+       "url": "https://sasholidays.flysas.com/se/c/resa-till/italien/milano/quark-hotel-milan?origin=STO&from=2026-12-30&to=2027-01-03&rooms=2"
+      }
+     ],
+     "pris": 4793
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
      "hem": "2027-01-02",
      "natter": 3,
      "arr": "TripX",
