@@ -10,7 +10,8 @@ const NY_LANGT = { BVA: [2, 'lång buss från flygplatsen (Beauvais)'], BGY: [1,
 // Pris per person med ett visst boende: paketets eget pris, annars flygen (och en eventuell anslutningsbuss, x.anslut) + rummet delat på två (h.pers = 4: på fyra)
 // x.pris4: per person när fyra delar en hytt på båten, räknas när boendet också är för fyra
 const nyResans = (r, pers) => [r.u, r.h].reduce((n, x) => n + (pers === 4 && x.pris4 || x.pris) + (x.anslut?.pris || 0), 0);
-const nyPris = (r, h) => h.pp ?? Math.round(nyResans(r, h.pers) + h.pris / (h.pers || 2));
+// r.tillagg: något som behövs på plats, till exempel tåget över bron när man bor i Malmö
+const nyPris = (r, h) => (h.pp ?? Math.round(nyResans(r, h.pers) + h.pris / (h.pers || 2))) + (r.tillagg?.pris || 0);
 function nyPoang(s, r, h) {
   const kr = n => Math.round(n).toLocaleString('sv-SE') + ' kr', tal = n => String(n).replace('.', ','), delar = [];
   const lagg = (namn, max, p, varfor) => delar.push({ namn, max, p: Math.round(Math.max(0, Math.min(max, p)) * 10) / 10, varfor });
@@ -27,7 +28,7 @@ function nyPoang(s, r, h) {
   const byten = r.u.byten + r.h.byten;
   if (byten) av(byten * 2.5, byten === 1 ? 'ett byte' : `${byten} byten`);
   if (r.natt) av(4, 'natt på flygplats');
-  for (const [x, t] of [[r.u, 'ut'], [r.h, 'hem']]) if (x.anslut) av(1.5, `buss till ${t === 'ut' ? 'staden' : 'flygplatsen'}`);
+  for (const [x, t] of [[r.u, 'ut'], [r.h, 'hem']]) if (x.anslut) av(x.anslut.avg.slice(11) < '04:30' && t === 'hem' ? 3 : 1.5, `buss ${x.anslut.avg.slice(11) < '04:30' && t === 'hem' ? 'mitt i natten ' : ''}till ${t === 'ut' ? 'staden' : 'flygplatsen'}`);
   if (kl(r.u.avg) < '07:00') av(1.5, 'tidig utresa');
   if (kl(r.u.ank) < '05:00') av(2.5, 'framme mitt i natten');
   else if (r.u.ank.slice(0, 10) === '2026-12-31') { if (kl(r.u.ank) > '12:00') av(2.5, 'framme på eftermiddagen på nyårsafton'); else if (!r.natt) av(1.5, 'framme först på nyårsafton'); }

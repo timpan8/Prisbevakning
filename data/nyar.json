@@ -5518,20 +5518,20 @@
    "resor": [
     {
      "typ": "flyg+hotell",
-     "ut": "2026-12-30",
+     "ut": "2026-12-31",
      "hem": "2027-01-01",
      "natter": 1,
      "etikett": "Bo i Malmö",
      "u": {
-      "satt": "buss",
-      "bolag": "FlixBus",
-      "fran": "Cityterminalen",
-      "till": "Malmö",
-      "avg": "2026-12-30T23:25",
-      "ank": "2026-12-31T08:05",
+      "satt": "tåg",
+      "bolag": "Snälltåget",
+      "fran": "Stockholm C",
+      "till": "Malmö C",
+      "avg": "2026-12-31T09:05",
+      "ank": "2026-12-31T14:10",
       "byten": 0,
-      "pris": 647,
-      "url": "https://shop.flixbus.se/search?departureCity=40dfdbe7-8646-11e6-9066-549f350fcb0c&arrivalCity=40dda2b5-8646-11e6-9066-549f350fcb0c&rideDate=30.12.2026&adult=2&_locale=sv"
+      "pris": 480,
+      "url": "https://www.sj.se/sok-resa/valj-resa/Stockholm%20Central/Malm%C3%B6%20Central/2026-12-31"
      },
      "h": {
       "satt": "buss",
@@ -5572,8 +5572,14 @@
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/324697453.jpg?k=e4c18e52db948a06f107c46832072a89fa44e89672c0b9273f56e18af35d1fd4&o="
       }
      ],
-     "pris": 1904,
-     "obs": "Hotellet ligger i Malmö. Tåget över bron till Köpenhamn är inte inräknat – kolla nattågen innan ni bokar. Natten mot 31 december sover ni på bussen. Ta med giltigt id till gränsen."
+     "pris": 1977,
+     "obs": "Hotellet ligger i Malmö. Tågen hem från Köpenhamn går hela nyårsnatten, minst en gång i timmen. Ta med giltigt id. Tågpriset är från-pris för en resenär, så kolla att det gäller för er alla.",
+     "tillagg": {
+      "text": "Malmö–Köpenhamn, tur och retur",
+      "info": "Öresundståg på nyårsafton, 24-timmarsbiljett för minst två på samma biljett",
+      "pris": 240,
+      "url": "https://www.skanetrafiken.se/biljetter/kop-kort-och-biljett/"
+     }
     },
     {
      "typ": "flyg+hotell",
@@ -5582,25 +5588,25 @@
      "natter": 1,
      "etikett": "Bo i Malmö",
      "u": {
-      "bolag": "Norwegian",
-      "fran": "ARN",
-      "till": "CPH",
-      "avg": "2026-12-31T07:00",
-      "ank": "2026-12-31T08:10",
+      "satt": "tåg",
+      "bolag": "Snälltåget",
+      "fran": "Stockholm C",
+      "till": "Malmö C",
+      "avg": "2026-12-31T09:05",
+      "ank": "2026-12-31T14:10",
       "byten": 0,
-      "pris": 799,
-      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVJOcgcIARIDQ1BIQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+      "pris": 480,
+      "url": "https://www.sj.se/sok-resa/valj-resa/Stockholm%20Central/Malm%C3%B6%20Central/2026-12-31"
      },
      "h": {
-      "satt": "buss",
-      "bolag": "FlixBus",
-      "fran": "Malmö",
-      "till": "Cityterminalen",
-      "avg": "2027-01-01T14:05",
-      "ank": "2027-01-01T22:05",
+      "bolag": "Norwegian",
+      "fran": "CPH",
+      "till": "ARN",
+      "avg": "2027-01-01T18:55",
+      "ank": "2027-01-01T20:10",
       "byten": 0,
-      "pris": 647,
-      "url": "https://shop.flixbus.se/search?departureCity=40dda2b5-8646-11e6-9066-549f350fcb0c&arrivalCity=40dfdbe7-8646-11e6-9066-549f350fcb0c&rideDate=01.01.2027&adult=2&_locale=sv"
+      "pris": 887,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDQ1BIcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
      },
      "hotell": [
       {
@@ -5630,67 +5636,14 @@
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/324697453.jpg?k=e4c18e52db948a06f107c46832072a89fa44e89672c0b9273f56e18af35d1fd4&o="
       }
      ],
-     "pris": 2056,
-     "obs": "Hotellet ligger i Malmö. Tåget över bron till Köpenhamn är inte inräknat – kolla nattågen innan ni bokar."
-    },
-    {
-     "typ": "flyg+hotell",
-     "ut": "2026-12-30",
-     "hem": "2027-01-02",
-     "natter": 2,
-     "etikett": "Bo i Malmö",
-     "u": {
-      "satt": "buss",
-      "bolag": "FlixBus",
-      "fran": "Cityterminalen",
-      "till": "Malmö",
-      "avg": "2026-12-30T23:25",
-      "ank": "2026-12-31T08:05",
-      "byten": 0,
-      "pris": 647,
-      "url": "https://shop.flixbus.se/search?departureCity=40dfdbe7-8646-11e6-9066-549f350fcb0c&arrivalCity=40dda2b5-8646-11e6-9066-549f350fcb0c&rideDate=30.12.2026&adult=2&_locale=sv"
-     },
-     "h": {
-      "satt": "buss",
-      "bolag": "FlixBus",
-      "fran": "Malmö",
-      "till": "Cityterminalen",
-      "avg": "2027-01-02T14:05",
-      "ank": "2027-01-02T22:05",
-      "byten": 0,
-      "pris": 607,
-      "url": "https://shop.flixbus.se/search?departureCity=40dda2b5-8646-11e6-9066-549f350fcb0c&arrivalCity=40dfdbe7-8646-11e6-9066-549f350fcb0c&rideDate=02.01.2027&adult=2&_locale=sv"
-     },
-     "hotell": [
-      {
-       "namn": "Hotel Royal Malmö",
-       "betyg": 8.1,
-       "antal": 5284,
-       "st": 4,
-       "km": 0.35,
-       "kmf": 27.9,
-       "omr": "Malmö",
-       "pris": 2097,
-       "medlem": 1887,
-       "frukost": true,
-       "url": "https://www.booking.com/hotel/se/best-western-royal.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/335174963.jpg?k=5fc98b15f33ddbcf5e7b4cdd8d0b4401cf05259ac238500e161eebd03abd906c&o="
-      },
-      {
-       "namn": "Unity Malmö - A Studio Hotel",
-       "betyg": 8.4,
-       "antal": 3331,
-       "km": 1.7,
-       "kmf": 29.9,
-       "omr": "Malmö",
-       "pris": 2393,
-       "medlem": 2154,
-       "url": "https://www.booking.com/hotel/se/unity-malmo.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/576769090.jpg?k=a7a65cd7d50dd9c0ea09e31a4d8fa5550ca8370cb65a6863b127d0500cfc69ac&o="
-      }
-     ],
-     "pris": 2303,
-     "obs": "Hotellet ligger i Malmö. Tåget över bron till Köpenhamn är inte inräknat – kolla nattågen innan ni bokar. Natten mot 31 december sover ni på bussen. Ta med giltigt id till gränsen."
+     "pris": 2217,
+     "obs": "Hotellet ligger i Malmö. Tågen hem från Köpenhamn går hela nyårsnatten, minst en gång i timmen. Ta med giltigt id. Tågpriset är från-pris för en resenär, så kolla att det gäller för er alla. Tåget mellan flygplatsen i Köpenhamn och Malmö tillkommer.",
+     "tillagg": {
+      "text": "Malmö–Köpenhamn, tur och retur",
+      "info": "Öresundståg på nyårsafton, 24-timmarsbiljett för minst två på samma biljett",
+      "pris": 240,
+      "url": "https://www.skanetrafiken.se/biljetter/kop-kort-och-biljett/"
+     }
     },
     {
      "typ": "flyg+hotell",
@@ -5743,14 +5696,15 @@
      "natter": 2,
      "etikett": "Bo i Malmö",
      "u": {
-      "bolag": "Norwegian",
-      "fran": "ARN",
-      "till": "CPH",
-      "avg": "2026-12-31T07:00",
-      "ank": "2026-12-31T08:10",
+      "satt": "tåg",
+      "bolag": "Snälltåget",
+      "fran": "Stockholm C",
+      "till": "Malmö C",
+      "avg": "2026-12-31T09:05",
+      "ank": "2026-12-31T14:10",
       "byten": 0,
-      "pris": 799,
-      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVJOcgcIARIDQ1BIQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+      "pris": 480,
+      "url": "https://www.sj.se/sok-resa/valj-resa/Stockholm%20Central/Malm%C3%B6%20Central/2026-12-31"
      },
      "h": {
       "satt": "buss",
@@ -5791,8 +5745,14 @@
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/576769090.jpg?k=a7a65cd7d50dd9c0ea09e31a4d8fa5550ca8370cb65a6863b127d0500cfc69ac&o="
       }
      ],
-     "pris": 2455,
-     "obs": "Hotellet ligger i Malmö. Tåget över bron till Köpenhamn är inte inräknat – kolla nattågen innan ni bokar."
+     "pris": 2376,
+     "obs": "Hotellet ligger i Malmö. Tågen hem från Köpenhamn går hela nyårsnatten, minst en gång i timmen. Ta med giltigt id. Tågpriset är från-pris för en resenär, så kolla att det gäller för er alla.",
+     "tillagg": {
+      "text": "Malmö–Köpenhamn, tur och retur",
+      "info": "Öresundståg på nyårsafton, 24-timmarsbiljett för minst två på samma biljett",
+      "pris": 240,
+      "url": "https://www.skanetrafiken.se/biljetter/kop-kort-och-biljett/"
+     }
     },
     {
      "typ": "flyg+hotell",
@@ -5837,56 +5797,6 @@
      "pris": 2605
     },
     {
-     "typ": "paket",
-     "ut": "2026-12-30",
-     "hem": "2027-01-01",
-     "natter": 2,
-     "arr": "SAS Holidays",
-     "etikett": "Bo i Malmö",
-     "obs": "Hotellet ligger i Malmö. Tåget över bron till Köpenhamn är inte inräknat – kolla nattågen innan ni bokar.",
-     "u": {
-      "bolag": "SAS",
-      "fran": "ARN",
-      "till": "MMX",
-      "avg": "2026-12-30T08:15",
-      "ank": "2026-12-30T09:45",
-      "byten": 0
-     },
-     "h": {
-      "bolag": "SAS",
-      "fran": "MMX",
-      "till": "ARN",
-      "avg": "2027-01-01T16:15",
-      "ank": "2027-01-01T17:45",
-      "byten": 0
-     },
-     "hotell": [
-      {
-       "namn": "Scandic Malmo City",
-       "betyg": 8.2,
-       "st": 3,
-       "km": 28,
-       "kmf": 28.6,
-       "omr": "Malmö",
-       "pp": 2609,
-       "url": "https://sasholidays.flysas.com/se/affiliates/?rooms=2&airport=STO&from=2026-12-30&to=2027-01-01&hotel=21455&packageRoomId=27774&packageBoardCode=RO&packageDepFli=SK105&packageRetFli=SK114"
-      },
-      {
-       "namn": "Unity Malmo",
-       "betyg": 8.4,
-       "antal": 3331,
-       "st": 4,
-       "km": 29.4,
-       "kmf": 29.9,
-       "omr": "Malmö",
-       "pp": 2826,
-       "url": "https://sasholidays.flysas.com/se/affiliates/?rooms=2&airport=STO&from=2026-12-30&to=2027-01-01&hotel=23398&packageRoomId=27679&packageBoardCode=RO&packageDepFli=SK117&packageRetFli=TF114",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/576769090.jpg?k=a7a65cd7d50dd9c0ea09e31a4d8fa5550ca8370cb65a6863b127d0500cfc69ac&o="
-      }
-     ],
-     "pris": 2609
-    },
-    {
      "typ": "flyg+hotell",
      "ut": "2026-12-31",
      "hem": "2027-01-01",
@@ -5928,21 +5838,77 @@
      "pris": 2785
     },
     {
-     "typ": "flyg+hotell",
+     "typ": "paket",
      "ut": "2026-12-30",
+     "hem": "2027-01-01",
+     "natter": 2,
+     "arr": "SAS Holidays",
+     "etikett": "Bo i Malmö",
+     "obs": "Hotellet ligger i Malmö. Tågen hem från Köpenhamn går hela nyårsnatten, minst en gång i timmen. Ta med giltigt id.",
+     "u": {
+      "bolag": "SAS",
+      "fran": "ARN",
+      "till": "MMX",
+      "avg": "2026-12-30T08:15",
+      "ank": "2026-12-30T09:45",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "SAS",
+      "fran": "MMX",
+      "till": "ARN",
+      "avg": "2027-01-01T16:15",
+      "ank": "2027-01-01T17:45",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Scandic Malmo City",
+       "betyg": 8.2,
+       "st": 3,
+       "km": 28,
+       "kmf": 28.6,
+       "omr": "Malmö",
+       "pp": 2609,
+       "url": "https://sasholidays.flysas.com/se/affiliates/?rooms=2&airport=STO&from=2026-12-30&to=2027-01-01&hotel=21455&packageRoomId=27774&packageBoardCode=RO&packageDepFli=SK105&packageRetFli=SK114"
+      },
+      {
+       "namn": "Unity Malmo",
+       "betyg": 8.4,
+       "antal": 3331,
+       "st": 4,
+       "km": 29.4,
+       "kmf": 29.9,
+       "omr": "Malmö",
+       "pp": 2826,
+       "url": "https://sasholidays.flysas.com/se/affiliates/?rooms=2&airport=STO&from=2026-12-30&to=2027-01-01&hotel=23398&packageRoomId=27679&packageBoardCode=RO&packageDepFli=SK117&packageRetFli=TF114",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/576769090.jpg?k=a7a65cd7d50dd9c0ea09e31a4d8fa5550ca8370cb65a6863b127d0500cfc69ac&o="
+      }
+     ],
+     "pris": 2849,
+     "tillagg": {
+      "text": "Malmö–Köpenhamn, tur och retur",
+      "info": "Öresundståg på nyårsafton, 24-timmarsbiljett för minst två på samma biljett",
+      "pris": 240,
+      "url": "https://www.skanetrafiken.se/biljetter/kop-kort-och-biljett/"
+     }
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-31",
      "hem": "2027-01-03",
      "natter": 3,
      "etikett": "Bo i Malmö",
      "u": {
-      "satt": "buss",
-      "bolag": "FlixBus",
-      "fran": "Cityterminalen",
-      "till": "Malmö",
-      "avg": "2026-12-30T23:25",
-      "ank": "2026-12-31T08:05",
+      "satt": "tåg",
+      "bolag": "Snälltåget",
+      "fran": "Stockholm C",
+      "till": "Malmö C",
+      "avg": "2026-12-31T09:05",
+      "ank": "2026-12-31T14:10",
       "byten": 0,
-      "pris": 647,
-      "url": "https://shop.flixbus.se/search?departureCity=40dfdbe7-8646-11e6-9066-549f350fcb0c&arrivalCity=40dda2b5-8646-11e6-9066-549f350fcb0c&rideDate=30.12.2026&adult=2&_locale=sv"
+      "pris": 480,
+      "url": "https://www.sj.se/sok-resa/valj-resa/Stockholm%20Central/Malm%C3%B6%20Central/2026-12-31"
      },
      "h": {
       "satt": "buss",
@@ -5983,8 +5949,14 @@
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/576769090.jpg?k=a7a65cd7d50dd9c0ea09e31a4d8fa5550ca8370cb65a6863b127d0500cfc69ac&o="
       }
      ],
-     "pris": 2856,
-     "obs": "Hotellet ligger i Malmö. Tåget över bron till Köpenhamn är inte inräknat – kolla nattågen innan ni bokar. Natten mot 31 december sover ni på bussen. Ta med giltigt id till gränsen."
+     "pris": 2929,
+     "obs": "Hotellet ligger i Malmö. Tågen hem från Köpenhamn går hela nyårsnatten, minst en gång i timmen. Ta med giltigt id. Tågpriset är från-pris för en resenär, så kolla att det gäller för er alla.",
+     "tillagg": {
+      "text": "Malmö–Köpenhamn, tur och retur",
+      "info": "Öresundståg på nyårsafton, 24-timmarsbiljett för minst två på samma biljett",
+      "pris": 240,
+      "url": "https://www.skanetrafiken.se/biljetter/kop-kort-och-biljett/"
+     }
     },
     {
      "typ": "flyg+hotell",
@@ -6029,64 +6001,6 @@
      ],
      "pris": 2969,
      "obs": "Tågpriset är från-pris för en resenär, så kolla att det gäller för er alla. Natten mot 3 januari sover ni på bussen. Ta med giltigt id till gränsen."
-    },
-    {
-     "typ": "flyg+hotell",
-     "ut": "2026-12-31",
-     "hem": "2027-01-03",
-     "natter": 3,
-     "etikett": "Bo i Malmö",
-     "u": {
-      "bolag": "Norwegian",
-      "fran": "ARN",
-      "till": "CPH",
-      "avg": "2026-12-31T07:00",
-      "ank": "2026-12-31T08:10",
-      "byten": 0,
-      "pris": 799,
-      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVJOcgcIARIDQ1BIQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
-     },
-     "h": {
-      "satt": "buss",
-      "bolag": "FlixBus",
-      "fran": "Malmö",
-      "till": "Cityterminalen",
-      "avg": "2027-01-03T14:05",
-      "ank": "2027-01-03T22:05",
-      "byten": 0,
-      "pris": 577,
-      "url": "https://shop.flixbus.se/search?departureCity=40dda2b5-8646-11e6-9066-549f350fcb0c&arrivalCity=40dfdbe7-8646-11e6-9066-549f350fcb0c&rideDate=03.01.2027&adult=2&_locale=sv"
-     },
-     "hotell": [
-      {
-       "namn": "Hotel Royal Malmö",
-       "betyg": 8.1,
-       "antal": 5284,
-       "st": 4,
-       "km": 0.35,
-       "kmf": 27.9,
-       "omr": "Malmö",
-       "pris": 3263,
-       "medlem": 2936,
-       "frukost": true,
-       "url": "https://www.booking.com/hotel/se/best-western-royal.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/335174963.jpg?k=5fc98b15f33ddbcf5e7b4cdd8d0b4401cf05259ac238500e161eebd03abd906c&o="
-      },
-      {
-       "namn": "Unity Malmö - A Studio Hotel",
-       "betyg": 8.4,
-       "antal": 3331,
-       "km": 1.7,
-       "kmf": 29.9,
-       "omr": "Malmö",
-       "pris": 3484,
-       "medlem": 3136,
-       "url": "https://www.booking.com/hotel/se/unity-malmo.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/576769090.jpg?k=a7a65cd7d50dd9c0ea09e31a4d8fa5550ca8370cb65a6863b127d0500cfc69ac&o="
-      }
-     ],
-     "pris": 3008,
-     "obs": "Hotellet ligger i Malmö. Tåget över bron till Köpenhamn är inte inräknat – kolla nattågen innan ni bokar."
     },
     {
      "typ": "paket",
@@ -6194,7 +6108,7 @@
      "natter": 3,
      "arr": "lastminute.com",
      "etikett": "Bo i Malmö",
-     "obs": "Hotellet ligger i Malmö. Tåget över bron till Köpenhamn är inte inräknat – kolla nattågen innan ni bokar.",
+     "obs": "Hotellet ligger i Malmö. Tågen hem från Köpenhamn går hela nyårsnatten, minst en gång i timmen. Ta med giltigt id. Tåget mellan flygplatsen i Köpenhamn och Malmö tillkommer.",
      "u": {
       "bolag": "Norwegian",
       "fran": "ARN",
@@ -6234,47 +6148,13 @@
        "url": "https://se.lastminute.com/s/tsx/751933?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=CPH&dateFrom=2026-12-31&dateTo=2027-01-03&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261231-20270103"
       }
      ],
-     "pris": 3288
-    },
-    {
-     "typ": "paket",
-     "ut": "2026-12-31",
-     "hem": "2027-01-03",
-     "natter": 3,
-     "arr": "weloveholidays",
-     "etikett": "Bo i Malmö",
-     "obs": "Hotellet ligger i Malmö. Tåget över bron till Köpenhamn är inte inräknat – kolla nattågen innan ni bokar.",
-     "u": {
-      "bolag": "Norwegian",
-      "fran": "ARN",
-      "till": "CPH",
-      "avg": "2026-12-31T07:00",
-      "ank": "2026-12-31T08:10",
-      "byten": 0
-     },
-     "h": {
-      "bolag": "Norwegian",
-      "fran": "CPH",
-      "till": "ARN",
-      "avg": "2027-01-03T08:40",
-      "ank": "2027-01-03T09:55",
-      "byten": 0
-     },
-     "hotell": [
-      {
-       "namn": "Unity Malmö – A Studio Hotel",
-       "betyg": 8.4,
-       "antal": 3331,
-       "st": 3,
-       "km": 29.3,
-       "kmf": 29.9,
-       "omr": "Malmö",
-       "pp": 3469,
-       "url": "https://www.loveholidays.com/se/resor/l/?masterId=15403624&boardBasis=RO&departureAirports=ARN&nights=3&rooms=2&date=2026-12-31",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/576769090.jpg?k=a7a65cd7d50dd9c0ea09e31a4d8fa5550ca8370cb65a6863b127d0500cfc69ac&o="
-      }
-     ],
-     "pris": 3469
+     "pris": 3528,
+     "tillagg": {
+      "text": "Malmö–Köpenhamn, tur och retur",
+      "info": "Öresundståg på nyårsafton, 24-timmarsbiljett för minst två på samma biljett",
+      "pris": 240,
+      "url": "https://www.skanetrafiken.se/biljetter/kop-kort-och-biljett/"
+     }
     },
     {
      "typ": "paket",
@@ -6463,12 +6343,99 @@
     },
     {
      "typ": "paket",
+     "ut": "2026-12-31",
+     "hem": "2027-01-03",
+     "natter": 3,
+     "arr": "weloveholidays",
+     "etikett": "Bo i Malmö",
+     "obs": "Hotellet ligger i Malmö. Tågen hem från Köpenhamn går hela nyårsnatten, minst en gång i timmen. Ta med giltigt id. Tåget mellan flygplatsen i Köpenhamn och Malmö tillkommer.",
+     "u": {
+      "bolag": "Norwegian",
+      "fran": "ARN",
+      "till": "CPH",
+      "avg": "2026-12-31T07:00",
+      "ank": "2026-12-31T08:10",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Norwegian",
+      "fran": "CPH",
+      "till": "ARN",
+      "avg": "2027-01-03T08:40",
+      "ank": "2027-01-03T09:55",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Unity Malmö – A Studio Hotel",
+       "betyg": 8.4,
+       "antal": 3331,
+       "st": 3,
+       "km": 29.3,
+       "kmf": 29.9,
+       "omr": "Malmö",
+       "pp": 3469,
+       "url": "https://www.loveholidays.com/se/resor/l/?masterId=15403624&boardBasis=RO&departureAirports=ARN&nights=3&rooms=2&date=2026-12-31",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/576769090.jpg?k=a7a65cd7d50dd9c0ea09e31a4d8fa5550ca8370cb65a6863b127d0500cfc69ac&o="
+      }
+     ],
+     "pris": 3709,
+     "tillagg": {
+      "text": "Malmö–Köpenhamn, tur och retur",
+      "info": "Öresundståg på nyårsafton, 24-timmarsbiljett för minst två på samma biljett",
+      "pris": 240,
+      "url": "https://www.skanetrafiken.se/biljetter/kop-kort-och-biljett/"
+     }
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-31",
+     "hem": "2027-01-03",
+     "natter": 3,
+     "u": {
+      "bolag": "Norwegian",
+      "fran": "ARN",
+      "till": "CPH",
+      "avg": "2026-12-31T07:00",
+      "ank": "2026-12-31T08:10",
+      "byten": 0,
+      "pris": 799,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVJOcgcIARIDQ1BIQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Norwegian",
+      "fran": "CPH",
+      "till": "ARN",
+      "avg": "2027-01-03T08:40",
+      "ank": "2027-01-03T09:55",
+      "byten": 0,
+      "pris": 887,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAzagcIARIDQ1BIcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Wakeup Copenhagen - Borgergade",
+       "betyg": 8,
+       "antal": 16371,
+       "st": 2,
+       "km": 0.5,
+       "kmf": 1.2,
+       "omr": "Köpenhamns centrum",
+       "pris": 4623,
+       "url": "https://www.booking.com/hotel/dk/wakeup-copenhagen-borgergade.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/944799458.jpg?k=be61997e7f8dcc70fb015292ba06919275261fce9ad44256cd7945fa3e7cb1d4&o="
+      }
+     ],
+     "pris": 3998
+    },
+    {
+     "typ": "paket",
      "ut": "2026-12-30",
      "hem": "2027-01-03",
      "natter": 4,
      "arr": "lastminute.com",
      "etikett": "Bo i Malmö",
-     "obs": "Hotellet ligger i Malmö. Tåget över bron till Köpenhamn är inte inräknat – kolla nattågen innan ni bokar.",
+     "obs": "Hotellet ligger i Malmö. Tågen hem från Köpenhamn går hela nyårsnatten, minst en gång i timmen. Ta med giltigt id. Tåget mellan flygplatsen i Köpenhamn och Malmö tillkommer.",
      "u": {
       "bolag": "Norwegian",
       "fran": "ARN",
@@ -6518,48 +6485,13 @@
        "url": "https://se.lastminute.com/s/tsx/41094?businessProfileId=HOLIDAYSLASTMINUTESE&source=csw&destination=CPH&dateFrom=2026-12-30&dateTo=2027-01-03&origin=STO&pageType=hotelDetail&searchMode=DP&adults=2&direct=1&departureIntervals=20261230-20270103"
       }
      ],
-     "pris": 3807
-    },
-    {
-     "typ": "flyg+hotell",
-     "ut": "2026-12-31",
-     "hem": "2027-01-03",
-     "natter": 3,
-     "u": {
-      "bolag": "Norwegian",
-      "fran": "ARN",
-      "till": "CPH",
-      "avg": "2026-12-31T07:00",
-      "ank": "2026-12-31T08:10",
-      "byten": 0,
-      "pris": 799,
-      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVJOcgcIARIDQ1BIQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
-     },
-     "h": {
-      "bolag": "Norwegian",
-      "fran": "CPH",
-      "till": "ARN",
-      "avg": "2027-01-03T08:40",
-      "ank": "2027-01-03T09:55",
-      "byten": 0,
-      "pris": 887,
-      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAzagcIARIDQ1BIcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
-     },
-     "hotell": [
-      {
-       "namn": "Wakeup Copenhagen - Borgergade",
-       "betyg": 8,
-       "antal": 16371,
-       "st": 2,
-       "km": 0.5,
-       "kmf": 1.2,
-       "omr": "Köpenhamns centrum",
-       "pris": 4623,
-       "url": "https://www.booking.com/hotel/dk/wakeup-copenhagen-borgergade.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/944799458.jpg?k=be61997e7f8dcc70fb015292ba06919275261fce9ad44256cd7945fa3e7cb1d4&o="
-      }
-     ],
-     "pris": 3998
+     "pris": 4047,
+     "tillagg": {
+      "text": "Malmö–Köpenhamn, tur och retur",
+      "info": "Öresundståg på nyårsafton, 24-timmarsbiljett för minst två på samma biljett",
+      "pris": 240,
+      "url": "https://www.skanetrafiken.se/biljetter/kop-kort-och-biljett/"
+     }
     },
     {
      "typ": "flyg+hotell",
@@ -6628,57 +6560,6 @@
       }
      ],
      "pris": 4197
-    },
-    {
-     "typ": "paket",
-     "ut": "2026-12-30",
-     "hem": "2027-01-02",
-     "natter": 3,
-     "arr": "SAS Holidays",
-     "etikett": "Bo i Malmö",
-     "obs": "Hotellet ligger i Malmö. Tåget över bron till Köpenhamn är inte inräknat – kolla nattågen innan ni bokar.",
-     "u": {
-      "bolag": "SAS",
-      "fran": "ARN",
-      "till": "CPH",
-      "avg": "2026-12-30T07:00",
-      "ank": "2026-12-30T08:15",
-      "byten": 0
-     },
-     "h": {
-      "bolag": "SAS",
-      "fran": "CPH",
-      "till": "ARN",
-      "avg": "2027-01-02T08:00",
-      "ank": "2027-01-02T09:15",
-      "byten": 0
-     },
-     "hotell": [
-      {
-       "namn": "Moment Hotels",
-       "betyg": 7.6,
-       "st": 3,
-       "km": 27.6,
-       "kmf": 28.2,
-       "omr": "Malmö",
-       "pp": 4214,
-       "frukost": true,
-       "url": "https://sasholidays.flysas.com/se/affiliates/?rooms=2&airport=STO&from=2026-12-30&to=2027-01-02&hotel=9522&packageRoomId=27774&packageBoardCode=BB&packageDepFli=SK1419&packageRetFli=SK1416"
-      },
-      {
-       "namn": "Unity Malmo",
-       "betyg": 8.4,
-       "antal": 3331,
-       "st": 4,
-       "km": 29.4,
-       "kmf": 29.9,
-       "omr": "Malmö",
-       "pp": 4411,
-       "url": "https://sasholidays.flysas.com/se/affiliates/?rooms=2&airport=STO&from=2026-12-30&to=2027-01-02&hotel=23398&packageRoomId=27679&packageBoardCode=RO&packageDepFli=SK1419&packageRetFli=SK1416",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/576769090.jpg?k=a7a65cd7d50dd9c0ea09e31a4d8fa5550ca8370cb65a6863b127d0500cfc69ac&o="
-      }
-     ],
-     "pris": 4214
     },
     {
      "typ": "flyg+hotell",
@@ -6761,6 +6642,63 @@
     {
      "typ": "paket",
      "ut": "2026-12-30",
+     "hem": "2027-01-02",
+     "natter": 3,
+     "arr": "SAS Holidays",
+     "etikett": "Bo i Malmö",
+     "obs": "Hotellet ligger i Malmö. Tågen hem från Köpenhamn går hela nyårsnatten, minst en gång i timmen. Ta med giltigt id. Tåget mellan flygplatsen i Köpenhamn och Malmö tillkommer.",
+     "u": {
+      "bolag": "SAS",
+      "fran": "ARN",
+      "till": "CPH",
+      "avg": "2026-12-30T07:00",
+      "ank": "2026-12-30T08:15",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "SAS",
+      "fran": "CPH",
+      "till": "ARN",
+      "avg": "2027-01-02T08:00",
+      "ank": "2027-01-02T09:15",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Moment Hotels",
+       "betyg": 7.6,
+       "st": 3,
+       "km": 27.6,
+       "kmf": 28.2,
+       "omr": "Malmö",
+       "pp": 4214,
+       "frukost": true,
+       "url": "https://sasholidays.flysas.com/se/affiliates/?rooms=2&airport=STO&from=2026-12-30&to=2027-01-02&hotel=9522&packageRoomId=27774&packageBoardCode=BB&packageDepFli=SK1419&packageRetFli=SK1416"
+      },
+      {
+       "namn": "Unity Malmo",
+       "betyg": 8.4,
+       "antal": 3331,
+       "st": 4,
+       "km": 29.4,
+       "kmf": 29.9,
+       "omr": "Malmö",
+       "pp": 4411,
+       "url": "https://sasholidays.flysas.com/se/affiliates/?rooms=2&airport=STO&from=2026-12-30&to=2027-01-02&hotel=23398&packageRoomId=27679&packageBoardCode=RO&packageDepFli=SK1419&packageRetFli=SK1416",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/576769090.jpg?k=a7a65cd7d50dd9c0ea09e31a4d8fa5550ca8370cb65a6863b127d0500cfc69ac&o="
+      }
+     ],
+     "pris": 4454,
+     "tillagg": {
+      "text": "Malmö–Köpenhamn, tur och retur",
+      "info": "Öresundståg på nyårsafton, 24-timmarsbiljett för minst två på samma biljett",
+      "pris": 240,
+      "url": "https://www.skanetrafiken.se/biljetter/kop-kort-och-biljett/"
+     }
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
      "hem": "2027-01-03",
      "natter": 4,
      "arr": "lastminute.com",
@@ -6833,57 +6771,6 @@
       }
      ],
      "pris": 4589
-    },
-    {
-     "typ": "paket",
-     "ut": "2026-12-30",
-     "hem": "2027-01-03",
-     "natter": 4,
-     "arr": "SAS Holidays",
-     "etikett": "Bo i Malmö",
-     "obs": "Hotellet ligger i Malmö. Tåget över bron till Köpenhamn är inte inräknat – kolla nattågen innan ni bokar.",
-     "u": {
-      "bolag": "SAS",
-      "fran": "ARN",
-      "till": "CPH",
-      "avg": "2026-12-30T07:00",
-      "ank": "2026-12-30T08:15",
-      "byten": 0
-     },
-     "h": {
-      "bolag": "SAS",
-      "fran": "CPH",
-      "till": "ARN",
-      "avg": "2027-01-03T08:00",
-      "ank": "2027-01-03T09:15",
-      "byten": 0
-     },
-     "hotell": [
-      {
-       "namn": "Moment Hotels",
-       "betyg": 7.6,
-       "st": 3,
-       "km": 27.6,
-       "kmf": 28.2,
-       "omr": "Malmö",
-       "pp": 4698,
-       "frukost": true,
-       "url": "https://sasholidays.flysas.com/se/affiliates/?rooms=2&airport=STO&from=2026-12-30&to=2027-01-03&hotel=9522&packageRoomId=27774&packageBoardCode=BB&packageDepFli=SK1419&packageRetFli=SK1416"
-      },
-      {
-       "namn": "Unity Malmo",
-       "betyg": 8.4,
-       "antal": 3331,
-       "st": 4,
-       "km": 29.4,
-       "kmf": 29.9,
-       "omr": "Malmö",
-       "pp": 4954,
-       "url": "https://sasholidays.flysas.com/se/affiliates/?rooms=2&airport=STO&from=2026-12-30&to=2027-01-03&hotel=23398&packageRoomId=27679&packageBoardCode=RO&packageDepFli=SK1419&packageRetFli=SK1416",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/576769090.jpg?k=a7a65cd7d50dd9c0ea09e31a4d8fa5550ca8370cb65a6863b127d0500cfc69ac&o="
-      }
-     ],
-     "pris": 4698
     },
     {
      "typ": "paket",
@@ -6976,12 +6863,106 @@
     },
     {
      "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-03",
+     "natter": 4,
+     "arr": "SAS Holidays",
+     "etikett": "Bo i Malmö",
+     "obs": "Hotellet ligger i Malmö. Tågen hem från Köpenhamn går hela nyårsnatten, minst en gång i timmen. Ta med giltigt id. Tåget mellan flygplatsen i Köpenhamn och Malmö tillkommer.",
+     "u": {
+      "bolag": "SAS",
+      "fran": "ARN",
+      "till": "CPH",
+      "avg": "2026-12-30T07:00",
+      "ank": "2026-12-30T08:15",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "SAS",
+      "fran": "CPH",
+      "till": "ARN",
+      "avg": "2027-01-03T08:00",
+      "ank": "2027-01-03T09:15",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Moment Hotels",
+       "betyg": 7.6,
+       "st": 3,
+       "km": 27.6,
+       "kmf": 28.2,
+       "omr": "Malmö",
+       "pp": 4698,
+       "frukost": true,
+       "url": "https://sasholidays.flysas.com/se/affiliates/?rooms=2&airport=STO&from=2026-12-30&to=2027-01-03&hotel=9522&packageRoomId=27774&packageBoardCode=BB&packageDepFli=SK1419&packageRetFli=SK1416"
+      },
+      {
+       "namn": "Unity Malmo",
+       "betyg": 8.4,
+       "antal": 3331,
+       "st": 4,
+       "km": 29.4,
+       "kmf": 29.9,
+       "omr": "Malmö",
+       "pp": 4954,
+       "url": "https://sasholidays.flysas.com/se/affiliates/?rooms=2&airport=STO&from=2026-12-30&to=2027-01-03&hotel=23398&packageRoomId=27679&packageBoardCode=RO&packageDepFli=SK1419&packageRetFli=SK1416",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/576769090.jpg?k=a7a65cd7d50dd9c0ea09e31a4d8fa5550ca8370cb65a6863b127d0500cfc69ac&o="
+      }
+     ],
+     "pris": 4938,
+     "tillagg": {
+      "text": "Malmö–Köpenhamn, tur och retur",
+      "info": "Öresundståg på nyårsafton, 24-timmarsbiljett för minst två på samma biljett",
+      "pris": 240,
+      "url": "https://www.skanetrafiken.se/biljetter/kop-kort-och-biljett/"
+     }
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-31",
+     "hem": "2027-01-03",
+     "natter": 3,
+     "arr": "Apollo",
+     "u": {
+      "bolag": "Norwegian",
+      "fran": "ARN",
+      "till": "CPH",
+      "avg": "2026-12-31T07:00",
+      "ank": "2026-12-31T08:10",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "Norwegian",
+      "fran": "CPH",
+      "till": "ARN",
+      "avg": "2027-01-03T08:40",
+      "ank": "2027-01-03T09:55",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Wakeup Copenhagen Carsten Niebuhrs Gade",
+       "betyg": 7.7,
+       "antal": 9470,
+       "st": 3,
+       "km": 1.6,
+       "kmf": 1,
+       "pp": 4967,
+       "url": "https://www.apollo.se/booking-guide/core/list?departureAirportCode=ARN&travelAreaUri=der%3Atravelarea%3Adtno%3A513908&orderBy=Price&paxAges=18%2C18&searchProductCategoryCodes=FlightAndHotel&departureDate=2026-12-31&endDate=&duration=3&searchType=Uncached&paxConfig=0%2C1",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/944824911.jpg?k=8cefd4f57c2ab3b13d84f1c0e8ba2c891f9b2346a3fe3cd2b589d0b2286fd946&o="
+      }
+     ],
+     "pris": 4967
+    },
+    {
+     "typ": "paket",
      "ut": "2026-12-29",
      "hem": "2027-01-02",
      "natter": 4,
      "arr": "SAS Holidays",
      "etikett": "Bo i Malmö",
-     "obs": "Hotellet ligger i Malmö. Tåget över bron till Köpenhamn är inte inräknat – kolla nattågen innan ni bokar.",
+     "obs": "Hotellet ligger i Malmö. Tågen hem från Köpenhamn går hela nyårsnatten, minst en gång i timmen. Ta med giltigt id. Tåget mellan flygplatsen i Köpenhamn och Malmö tillkommer.",
      "u": {
       "bolag": "SAS",
       "fran": "ARN",
@@ -7025,44 +7006,13 @@
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/238385229.jpg?k=ec3760b4329253234290c991882a902486e52d0d0abe933231d60e7dcdcc386f&o="
       }
      ],
-     "pris": 4957
-    },
-    {
-     "typ": "paket",
-     "ut": "2026-12-31",
-     "hem": "2027-01-03",
-     "natter": 3,
-     "arr": "Apollo",
-     "u": {
-      "bolag": "Norwegian",
-      "fran": "ARN",
-      "till": "CPH",
-      "avg": "2026-12-31T07:00",
-      "ank": "2026-12-31T08:10",
-      "byten": 0
-     },
-     "h": {
-      "bolag": "Norwegian",
-      "fran": "CPH",
-      "till": "ARN",
-      "avg": "2027-01-03T08:40",
-      "ank": "2027-01-03T09:55",
-      "byten": 0
-     },
-     "hotell": [
-      {
-       "namn": "Wakeup Copenhagen Carsten Niebuhrs Gade",
-       "betyg": 7.7,
-       "antal": 9470,
-       "st": 3,
-       "km": 1.6,
-       "kmf": 1,
-       "pp": 4967,
-       "url": "https://www.apollo.se/booking-guide/core/list?departureAirportCode=ARN&travelAreaUri=der%3Atravelarea%3Adtno%3A513908&orderBy=Price&paxAges=18%2C18&searchProductCategoryCodes=FlightAndHotel&departureDate=2026-12-31&endDate=&duration=3&searchType=Uncached&paxConfig=0%2C1",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/944824911.jpg?k=8cefd4f57c2ab3b13d84f1c0e8ba2c891f9b2346a3fe3cd2b589d0b2286fd946&o="
-      }
-     ],
-     "pris": 4967
+     "pris": 5197,
+     "tillagg": {
+      "text": "Malmö–Köpenhamn, tur och retur",
+      "info": "Öresundståg på nyårsafton, 24-timmarsbiljett för minst två på samma biljett",
+      "pris": 240,
+      "url": "https://www.skanetrafiken.se/biljetter/kop-kort-och-biljett/"
+     }
     },
     {
      "typ": "paket",
@@ -18422,6 +18372,99 @@
    },
    "fest": "Katedraltorget",
    "resor": [
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-02",
+     "natter": 3,
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "KUN",
+      "avg": "2026-12-30T15:00",
+      "ank": "2026-12-30T17:20",
+      "byten": 0,
+      "pris": 640,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQVJOcgcIARIDS1VOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se",
+      "anslut": {
+       "bolag": "Ollex",
+       "fran": "Kaunas flygplats",
+       "till": "Vilnius",
+       "avg": "2026-12-30T20:00",
+       "ank": "2026-12-30T21:30",
+       "pris": 202,
+       "url": "https://www.ollex.lt/en/express/Kaunas-airport/buy-a-ticket"
+      }
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "KUN",
+      "till": "ARN",
+      "avg": "2027-01-02T06:10",
+      "ank": "2027-01-02T06:35",
+      "byten": 0,
+      "pris": 619,
+      "url": "https://www.ryanair.com/se/sv/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-02&isReturn=false&originIata=KUN&destinationIata=ARN",
+      "anslut": {
+       "bolag": "Ollex",
+       "fran": "Vilnius",
+       "till": "Kaunas flygplats",
+       "avg": "2027-01-02T02:30",
+       "ank": "2027-01-02T04:00",
+       "pris": 202,
+       "url": "https://www.ollex.lt/en/express/Kaunas-airport/buy-a-ticket"
+      }
+     },
+     "hotell": [
+      {
+       "namn": "Apartments Ameda",
+       "betyg": 9.2,
+       "antal": 272,
+       "km": 2.3,
+       "kmf": 2.7,
+       "omr": "",
+       "pris": 2324,
+       "url": "https://www.booking.com/hotel/lt/guesthouse-ameda.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/199696185.jpg?k=cc7ee6b8816fb1df48a75e954fa503932bf2bd7aee37444175e9f09839a671b7&o="
+      },
+      {
+       "namn": "Bed&Blues",
+       "betyg": 8.2,
+       "antal": 2329,
+       "km": 0.2,
+       "kmf": 0.2,
+       "omr": "",
+       "pris": 2885,
+       "url": "https://www.booking.com/hotel/lt/bed-amp-blues.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/945674976.jpg?k=9f8984456929e505d8cf0226eb4d0f32c0b061a02ead5b9236547c1f60e8b1ad&o="
+      },
+      {
+       "namn": "Old Town Loft",
+       "betyg": 9.2,
+       "antal": 147,
+       "km": 0.8,
+       "kmf": 0.8,
+       "omr": "",
+       "pris": 3278,
+       "url": "https://www.booking.com/hotel/lt/old-town-loft-vilnius3.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/751541903.jpg?k=537a358fc92fded9dc562406f3c252993bb107a6b4161eb98bd99be92d9c93a2&o="
+      },
+      {
+       "namn": "Zalgirio apartment",
+       "betyg": 9.5,
+       "antal": 56,
+       "km": 2,
+       "kmf": 2.1,
+       "omr": "",
+       "pris": 4816,
+       "url": "https://www.booking.com/hotel/lt/zalgirio-apartment.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/209550934.jpg?k=6755579c46a2f7be73cc8523ee46b2b194c64fe29a9741d9b789d87718c6cbfc&o=",
+       "pers": 4,
+       "rum": "lägenhet"
+      }
+     ],
+     "pris": 2825
+    },
     {
      "typ": "flyg+hotell",
      "ut": "2026-12-31",
