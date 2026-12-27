@@ -174,11 +174,13 @@ const NY_GUIDE = [
 const NY_KARTA = 'https://www.google.com/maps/';
 const nyKarta = p => NY_KARTA + 'search/?api=1&query=' + encodeURIComponent(p);
 // Kvällens rutt i Google Maps: från det valda boendet via maten och festplatsen. Kartan i mobilen klarar högst tre stopp på vägen. Ligger festen långt bort visas kollektivtrafiken dit i stället.
+// Matställen som stänger senast kl. 18 hoppas över. langt på festplatsen: den ligger för långt från centrum för att gå.
 function nyRutt(s) {
-  const { h } = nyValt(s), hitta = t => [...(s.natt || []), ...(s.mat || [])].find(x => x.typ === t && x.plats)?.plats, tolv = hitta('tolv'); if (!tolv) return null;
+  const { h } = nyValt(s), dagtid = x => { const slut = +(x.kl || '').match(/(\d{1,2})(?:\.\d\d)?(?!.*\d)/)?.[1]; return x.typ === 'enkelt' && slut > 6 && slut <= 18; };
+  const post = t => [...(s.natt || []), ...(s.mat || [])].find(x => x.typ === t && x.plats && !dagtid(x)), hitta = t => post(t)?.plats, tolv = hitta('tolv'); if (!tolv) return null;
   const fran = h.pos ? 'origin=' + encodeURIComponent(h.pos) : '', lank = o => NY_KARTA + 'dir/?' + new URLSearchParams({ api: 1, ...o }) + (fran && '&' + fran);
-  if (h.kmf > 3.5) return h.pos ? { namn: 'Vägen från boendet till festen', url: lank({ destination: tolv, travelmode: 'transit' }) } : null;
-  const via = ['kvall', 'enkelt', 'tolv', 'efter'].map(hitta).filter((p, n, l) => p && l.indexOf(p) === n); if (via.length < 2) return null;
+  if (h.kmf > 3.5 || post('tolv').langt) return h.pos ? { namn: 'Vägen från boendet till festen', url: lank({ destination: tolv, travelmode: 'transit' }) } : null;
+  const via = ['kvall', 'enkelt', 'tolv', 'efter'].map(hitta).filter((p, n, l) => p && l.findIndex(x => x?.toLowerCase() === p.toLowerCase()) === n); if (via.length < 2) return null;
   return { namn: 'Kvällens rutt på kartan', url: lank({ destination: via.pop(), waypoints: via.slice(-3).join('|'), travelmode: 'walking' }) };
 }
 // Prognosen för tolvslaget hämtas av besökarens webbläsare från Open-Meteo (gratis, utan nyckel). Bara städernas lägen skickas. Går det inte visas inget väder.
