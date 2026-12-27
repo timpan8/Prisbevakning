@@ -37,4 +37,8 @@
 .ny-t{min-width:0;overflow-wrap:anywhere}
 .ny-t .sub{display:block}
 a.ny-rad:hover .ny-t{text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
+.ny-bar+.hint{margin:8px 0 0;max-width:68ch}
+.ny-nya{margin:14px 0 0;padding:10px 14px;border-radius:8px;background:var(--soft);font-size:14px;font-weight:600}
+.ny-skicka{position:sticky;bottom:12px;z-index:5;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:20px 0 0;padding:12px 14px;border:1px solid var(--ink);border-radius:8px;background:var(--surface);font-size:14px;box-shadow:0 6px 24px rgba(0,0,0,.18)}
+.ny-skicka span{flex:1 1 200px}
 @media (max-width:600px){.ny-dela{margin-left:0;flex:1 1 100%;padding:12px}.ny-bar input{flex:1 1 140px}.ny-dat button{padding:9px 11px}}

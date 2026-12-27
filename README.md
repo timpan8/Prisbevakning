@@ -18,7 +18,7 @@ Prisbevakning av inköpslistan (Todoist): bästa pris per vara, bästa butikspak
 Nyårsresor 2026/27 från Arlanda till 20 städer i Europa, med omröstning. Dela https://timpan8.github.io/Prisbevakning/#/nyar.
 - `data/nyar.json` – städer, årets nyårsprogram med källa, flyg, hotell och paket. Priser per person när två delar rum. Insamlat för hand 2026-12-27 (Google Flights, Booking, SAS Holidays); **inget jobb uppdaterar filen**. Resor vars utresa har gått döljs, och när alla har gått försvinner fliken ur menyn.
 - Villkor vid urvalet: framme senast kl. 15 på nyårsafton, ingen hemresa före kl. 12 den 1 januari, hem senast 3 januari. Hotell: eget badrum, betyg minst 8, minst 20 recensioner, högst 3 km från centrum. Hotellpriset är det utan inloggning; Bookings medlemspris visas bredvid.
-- `nyar/sida.js` och `nyar/sida.css` – fliken. Rösterna använder stugornas ntfy-ämne med `hus = "nyar-<stad>"` och sparas därför av samma jobb i `data/stugor-roster.json`.
+- `nyar/sida.js` och `nyar/sida.css` – fliken. Rösterna har ingen server: de sparas i webbläsaren och följer med i den delade länken (`#/nyar?r=…`), så att den som öppnar den får allas röster.
 
 ## Resor (fliken Resor)
 Letar riktigt billiga resor för två från Stockholm: weekend, vecka i värmen, långresa och billigaste Malaga-flyg.

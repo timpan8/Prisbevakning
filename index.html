@@ -673,6 +673,10 @@ $('logout').onclick = () => { try { localStorage.removeItem('pb-kod'); } catch (
 // Gästläge: Nyår och Stugor är öppna för alla (deras data är okrypterad); övriga sidor kräver koden.
 let GAST_VALT = false;
 const GAST_VIEW = { '#/stugor': 'stugor', '#/nyar': 'nyar' };
+// En delad nyårslänk har med sig allas röster (#/nyar?r=…). De plockas ut till nyar/sida.js innan adressen används för att välja vy.
+let NY_LANK = null;
+function nyLank() { if (!location.hash.startsWith('#/nyar?')) return; NY_LANK = location.hash.slice(7); history.replaceState(null, '', '#/nyar'); window.nyTaEmot?.(); }
+nyLank();
 function gast(hash) {
   document.body.classList.add('gast');
   $('lock').classList.add('hide'); $('app').classList.remove('hide');
@@ -1293,8 +1297,7 @@ async function stKopieraLank(b) {
 }
 const ST_STEG = 24; let ST_REST = [], ST_OBS = null, ST_MAP = null, ST_ROST = {};
 // Nedröstningar: delas via ntfy.sh (stugor/installningar.json, roster.ntfy); datorn sparar dem i data/stugor-roster.json
-// Fliken Nyår (nyar/sida.js) använder samma ämne och samma ST_ROST, med hus = "nyar-<stad>"
-const stNtfy = () => (STUGOR?.inst || (typeof NYAR !== 'undefined' && NYAR?.inst) || STUGOR?.d?.installningar)?.roster?.ntfy;
+const stNtfy = () => stSet().roster?.ntfy;
 const stNamn = () => { try { return localStorage.getItem('st-namn') || ''; } catch (e) { return ''; } };
 const stNer = h => Object.entries(ST_ROST[h.id] || {}).filter(([, r]) => r === -1).map(([n]) => n);
 const stUpp = h => Object.entries(ST_ROST[h.id] || {}).filter(([, r]) => r === 1).map(([n]) => n);
@@ -1312,14 +1315,13 @@ async function loadRoster() {
   ST_ROST = {}; stRostLagg(lista);
 }
 async function stRosta(hid, riktning = -1) {
-  const rita = () => hid.startsWith('nyar-') ? renderNyar() : renderStugor();
   let namn = stNamn();
-  if (!namn) { namn = (prompt('Ditt namn (visas för de andra när du gillar eller röstar ner):') || '').trim().slice(0, 40); if (!namn) return; try { localStorage.setItem('st-namn', namn); } catch (e) {} }
+  if (!namn) { namn = (prompt('Ditt namn (visas för de andra när du gillar eller röstar ner en stuga):') || '').trim().slice(0, 40); if (!namn) return; try { localStorage.setItem('st-namn', namn); } catch (e) {} }
   const forra = (ST_ROST[hid] || {})[namn] || 0, rost = forra === riktning ? 0 : riktning;
-  (ST_ROST[hid] ||= {})[namn] = rost; rita();
+  (ST_ROST[hid] ||= {})[namn] = rost; renderStugor();
   const url = stNtfy(); if (!url) return;
   try { const r = await fetch(url, { method: 'POST', body: JSON.stringify({ hus: hid, namn, rost }) }); if (!r.ok) throw new Error(r.status); }
-  catch (e) { alert('Rösten kunde inte sparas just nu – försök igen.'); (ST_ROST[hid] ||= {})[namn] = forra; rita(); }
+  catch (e) { alert('Rösten kunde inte sparas just nu – försök igen.'); (ST_ROST[hid] ||= {})[namn] = forra; renderStugor(); }
 }
 const ST_BONUS = { bastu: 'Bastu', sjotomt: 'Sjötomt', bar: 'Centrum nära', avskilt: 'Avskilt' };
 async function loadStugor() {
@@ -1690,6 +1692,7 @@ function showView() {
   document.querySelectorAll('.views a').forEach(a => a.dataset.v === v ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
 }
 window.addEventListener('hashchange', () => {
+  nyLank();
   if (!DB) { if (document.body.classList.contains('gast')) { showView(); scrollTo(0, 0); } return; }
   const l = listOf();
   if (l !== LIST) { LIST = l; OPEN.clear(); PKOPEN.clear(); render(); } else showView();
