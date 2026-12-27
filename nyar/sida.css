@@ -1,0 +1,40 @@
+/* Fliken Nyår. Korten och röstknapparna delar stil med Stugor (.st-*). */
+.wrap:has(#v-nyar.on) .note{display:none}
+.ny-h{margin:26px 0 0;font-size:clamp(24px,4vw,32px);font-weight:800;font-variation-settings:"wdth" 112;letter-spacing:-.02em;line-height:1.1}
+.ny-h+.st-intro{margin-top:8px}
+.ny-bar{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin:16px 0 0;font-size:14px}
+.ny-bar label{font-weight:600}
+.ny-bar input{font:inherit;font-size:16px;flex:0 1 220px;min-width:0;padding:8px 11px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink)}
+.ny-bar input.fel{border-color:#c0392b;box-shadow:0 0 0 1px #c0392b}
+.ny-dela,.ny-boka{font:inherit;font-size:14px;font-weight:700;padding:9px 15px;border:0;border-radius:6px;background:var(--ink);color:var(--surface);cursor:pointer;text-decoration:none;text-align:center}
+.ny-dela{margin-left:auto}
+.ny-topp{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.ny-topp li{display:flex;background:var(--surface)}
+.ny-topp button{flex:1;font:inherit;font-size:14px;text-align:left;color:inherit;background:none;border:0;padding:10px 14px;cursor:pointer}
+.ny-topp button:hover{background:var(--soft)}
+.ny-topp .sub{display:block;font-size:12px;color:var(--mute)}
+.ny-topp.tom{display:block;background:var(--surface);border-style:dashed;padding:12px 14px;font-size:14px;color:var(--mute)}
+.ny-grid{grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));align-items:start}
+.ny-kort{scroll-margin-top:12px}
+.ny-kort .st-top strong{font-size:20px;font-weight:700}
+.ny-kort .st-gal{min-height:0;flex:none}
+.ny-kort .st-strip{position:absolute;inset:0}
+.ny-kort .st-tag{z-index:1;right:130px}
+.ny-kort .st-pr b{font-size:26px}
+.ny-kort .st-body{gap:9px}
+.ny-text{margin:0;font-size:14px}
+.ny-text a{color:var(--mute);font-size:12px;white-space:nowrap}
+.ny-viktigt{font-size:13px;font-weight:600;background:var(--ever-bg);color:var(--ever-ink);border-radius:6px;padding:7px 11px}
+.ny-dat{display:flex;flex-wrap:wrap;gap:5px}
+.ny-dat button{font:inherit;font-size:12px;color:inherit;background:none;border:1px solid var(--line);border-radius:6px;padding:6px 9px;cursor:pointer}
+.ny-dat button:hover{border-color:var(--ink)}
+.ny-dat button[aria-pressed="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.ny-dat span{color:var(--mute)}
+.ny-resa{border-top:1px solid var(--line)}
+.ny-rad{display:grid;grid-template-columns:38px minmax(0,1fr) auto;gap:8px;align-items:baseline;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px;text-decoration:none}
+.ny-rad>b{font-size:12px;font-weight:600;color:var(--mute)}
+.ny-rad .sub{font-size:12px;color:var(--mute)}
+.ny-t{min-width:0;overflow-wrap:anywhere}
+.ny-t .sub{display:block}
+a.ny-rad:hover .ny-t{text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
+@media (max-width:600px){.ny-dela{margin-left:0;flex:1 1 100%;padding:12px}.ny-bar input{flex:1 1 140px}.ny-dat button{padding:9px 11px}}

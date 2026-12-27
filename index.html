@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
 <link href="boende/sida.css" rel="stylesheet">
+<link href="nyar/sida.css" rel="stylesheet">
 <style>
   :root{
     --bg:#eef0ee; --surface:#fbfcfb; --ink:#1c1f22; --mute:#646a70; --line:#d6dad8; --soft:#e5e8e6;
@@ -458,10 +459,10 @@
   #lock button{margin-top:14px;width:100%;font:inherit;font-weight:700;padding:11px;border:0;border-radius:6px;background:var(--ink);color:var(--surface);cursor:pointer}
   #lock .err{color:#c0392b;font-size:13px;min-height:18px;margin-top:8px}
   #lock .gast-l{display:block;margin-top:18px;text-align:center;font-size:14px}
-  /* Gästläge: Stugor syns utan kod, resten kräver upplåsning */
+  /* Gästläge: Nyår och Stugor syns utan kod, resten kräver upplåsning */
   #unlock{display:none}
   body.gast #unlock{display:inline}
-  body.gast #logout,body.gast #updated,body.gast .views a:not([data-v="stugor"]){display:none}
+  body.gast #logout,body.gast #updated,body.gast .views a:not([data-v="stugor"]):not([data-v="nyar"]){display:none}
 
   @media (max-width:980px){ .split{grid-template-columns:1fr} }
   @media (max-width:820px){
@@ -503,6 +504,7 @@
     <label class="rem"><input type="checkbox" id="remember" checked> Kom ihåg på den här enheten</label>
     <button type="submit">Öppna</button>
     <div class="err" id="err" role="alert"></div>
+    <a href="#/nyar" class="gast-l" id="till-nyar">Visa nyårsresorna utan kod</a>
     <a href="#/stugor" class="gast-l" id="till-stugor">Visa stugorna utan kod</a>
   </form>
 </div>
@@ -515,6 +517,7 @@
 
   <nav class="views" aria-label="Vyer">
     <a href="#/" data-v="oversikt">Översikt</a>
+    <a href="#/nyar" data-v="nyar">Nyår <span class="cnt" id="n-nyar"></span></a>
     <a href="#/lista" data-v="lista">Inköpslistan <span class="cnt" id="n-lista"></span></a>
     <a href="#/onskelista" data-v="onskelista">Önskelistan <span class="cnt" id="n-onske"></span></a>
     <a href="#/resor" data-v="resor">Resor <span class="cnt" id="n-resor"></span></a>
@@ -526,6 +529,7 @@
   <div id="v-oversikt" class="view">
     <div class="ov-status" id="ov-status"></div>
     <div class="ov-cards">
+      <a class="ov-card" href="#/nyar" id="ov-nyar"></a>
       <a class="ov-card" href="#/lista" id="ov-lista"></a>
       <a class="ov-card" href="#/onskelista" id="ov-onske"></a>
       <a class="ov-card" href="#/ergostolar" id="ov-ergo"></a>
@@ -537,6 +541,8 @@
     <p class="hint ov-hint"><span class="lv lv-missa">Missa inte</span> under målpris eller rekordlågt · <span class="lv lv-bra">Bra pris</span> lägsta på 3 månader, rea på minst 15 % eller billigt begagnat</p>
     <ul class="ov-list" id="ov-deals"></ul>
   </div>
+
+  <div id="v-nyar" class="view"><div id="nyar"></div></div>
 
   <div id="v-resor" class="view"><div id="resor"></div></div>
 
@@ -654,7 +660,7 @@ async function open(pass, remember) {
   if (remember) try { localStorage.setItem('pb-kod', pass); } catch (e) {}
   document.body.classList.remove('gast');
   $('lock').classList.add('hide'); $('app').classList.remove('hide');
-  if (location.hash === '#/stugor' && GAST_VALT) history.replaceState(null, '', '#/');
+  if (GAST_VIEW[location.hash] && GAST_VALT) history.replaceState(null, '', '#/');
   render();
 }
 
@@ -664,16 +670,18 @@ $('lockform').addEventListener('submit', async e => {
   catch (err) { $('err').textContent = 'Fel kod.'; }
 });
 $('logout').onclick = () => { try { localStorage.removeItem('pb-kod'); } catch (e) {} location.reload(); };
-// Gästläge: Stugor är öppen för alla (data/stugor.json är okrypterad); övriga sidor kräver koden.
+// Gästläge: Nyår och Stugor är öppna för alla (deras data är okrypterad); övriga sidor kräver koden.
 let GAST_VALT = false;
-function gast() {
+const GAST_VIEW = { '#/stugor': 'stugor', '#/nyar': 'nyar' };
+function gast(hash) {
   document.body.classList.add('gast');
   $('lock').classList.add('hide'); $('app').classList.remove('hide');
-  if (location.hash !== '#/stugor') history.replaceState(null, '', '#/stugor');
+  if (hash || !GAST_VIEW[location.hash]) history.replaceState(null, '', hash || '#/stugor');
   showView(); if (!STUGOR) loadStugor();
 }
 $('unlock').onclick = () => { GAST_VALT = true; $('app').classList.add('hide'); $('lock').classList.remove('hide'); $('code').focus(); };
-$('till-stugor').onclick = e => { e.preventDefault(); gast(); };
+$('till-stugor').onclick = e => { e.preventDefault(); gast('#/stugor'); };
+$('till-nyar').onclick = e => { e.preventDefault(); gast('#/nyar'); };
 (async () => {
   await 0; // vänta tills hela skriptet (STUGOR m.m.) är inläst
   let k = null; try { k = localStorage.getItem('pb-kod'); } catch (e) {}
@@ -983,6 +991,7 @@ function render() {
   renderResorCard(); if (!RESOR) loadResor();
   renderStugorCard(); if (!STUGOR) loadStugor();
   window.boendeKort?.();
+  window.nyarKort?.();
   renderArkiv();
   showView();
 }
@@ -1284,7 +1293,8 @@ async function stKopieraLank(b) {
 }
 const ST_STEG = 24; let ST_REST = [], ST_OBS = null, ST_MAP = null, ST_ROST = {};
 // Nedröstningar: delas via ntfy.sh (stugor/installningar.json, roster.ntfy); datorn sparar dem i data/stugor-roster.json
-const stNtfy = () => stSet().roster?.ntfy;
+// Fliken Nyår (nyar/sida.js) använder samma ämne och samma ST_ROST, med hus = "nyar-<stad>"
+const stNtfy = () => (STUGOR?.inst || (typeof NYAR !== 'undefined' && NYAR?.inst) || STUGOR?.d?.installningar)?.roster?.ntfy;
 const stNamn = () => { try { return localStorage.getItem('st-namn') || ''; } catch (e) { return ''; } };
 const stNer = h => Object.entries(ST_ROST[h.id] || {}).filter(([, r]) => r === -1).map(([n]) => n);
 const stUpp = h => Object.entries(ST_ROST[h.id] || {}).filter(([, r]) => r === 1).map(([n]) => n);
@@ -1302,13 +1312,14 @@ async function loadRoster() {
   ST_ROST = {}; stRostLagg(lista);
 }
 async function stRosta(hid, riktning = -1) {
+  const rita = () => hid.startsWith('nyar-') ? renderNyar() : renderStugor();
   let namn = stNamn();
-  if (!namn) { namn = (prompt('Ditt namn (visas för de andra när du gillar eller röstar ner en stuga):') || '').trim().slice(0, 40); if (!namn) return; try { localStorage.setItem('st-namn', namn); } catch (e) {} }
+  if (!namn) { namn = (prompt('Ditt namn (visas för de andra när du gillar eller röstar ner):') || '').trim().slice(0, 40); if (!namn) return; try { localStorage.setItem('st-namn', namn); } catch (e) {} }
   const forra = (ST_ROST[hid] || {})[namn] || 0, rost = forra === riktning ? 0 : riktning;
-  (ST_ROST[hid] ||= {})[namn] = rost; renderStugor();
+  (ST_ROST[hid] ||= {})[namn] = rost; rita();
   const url = stNtfy(); if (!url) return;
   try { const r = await fetch(url, { method: 'POST', body: JSON.stringify({ hus: hid, namn, rost }) }); if (!r.ok) throw new Error(r.status); }
-  catch (e) { alert('Rösten kunde inte sparas just nu – försök igen.'); (ST_ROST[hid] ||= {})[namn] = forra; renderStugor(); }
+  catch (e) { alert('Rösten kunde inte sparas just nu – försök igen.'); (ST_ROST[hid] ||= {})[namn] = forra; rita(); }
 }
 const ST_BONUS = { bastu: 'Bastu', sjotomt: 'Sjötomt', bar: 'Centrum nära', avskilt: 'Avskilt' };
 async function loadStugor() {
@@ -1669,16 +1680,17 @@ $('v-stugor').addEventListener('scroll', e => {
 
 // Vy-växling med adressens #: #/ översikt, #/lista, #/onskelista
 function showView() {
-  const v = document.body.classList.contains('gast') ? 'stugor' : ({ '#/lista': 'lista', '#/onskelista': 'onskelista', '#/resor': 'resor', '#/stugor': 'stugor', '#/boende': 'boende', '#/ergostolar': 'ergostolar' })[location.hash] || 'oversikt';
+  const v = document.body.classList.contains('gast') ? GAST_VIEW[location.hash] || 'stugor' : ({ '#/nyar': 'nyar', '#/lista': 'lista', '#/onskelista': 'onskelista', '#/resor': 'resor', '#/stugor': 'stugor', '#/boende': 'boende', '#/ergostolar': 'ergostolar' })[location.hash] || 'oversikt';
   if (v === 'ergostolar') openErgo();
   if (v === 'resor') renderResor();
   if (v === 'stugor') renderStugor(); else if (location.search) history.replaceState(null, '', location.pathname + location.hash);
   if (v === 'boende') window.renderBoende?.();
+  if (v === 'nyar') window.renderNyar?.();
   document.querySelectorAll('.view').forEach(el => el.classList.toggle('on', el.id === 'v-' + (v === 'onskelista' ? 'lista' : v)));
   document.querySelectorAll('.views a').forEach(a => a.dataset.v === v ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
 }
 window.addEventListener('hashchange', () => {
-  if (!DB) { if (document.body.classList.contains('gast')) showView(); return; }
+  if (!DB) { if (document.body.classList.contains('gast')) { showView(); scrollTo(0, 0); } return; }
   const l = listOf();
   if (l !== LIST) { LIST = l; OPEN.clear(); PKOPEN.clear(); render(); } else showView();
   scrollTo(0, 0);
@@ -2010,5 +2022,6 @@ function footer(n, sep, best, top, sepShops, opt) {
 }
 </script>
 <script src="boende/sida.js"></script>
+<script src="nyar/sida.js"></script>
 </body>
 </html>

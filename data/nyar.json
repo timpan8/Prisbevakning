@@ -1,0 +1,3013 @@
+{
+ "om": "Nyårsresor 2026/27 från Stockholm (fliken Nyår). Priser per person när två delar rum. Insamlat för hand 2026-12-27 från Google Flights, Booking, Ryanair och SAS Holidays; uppdateras inte automatiskt.",
+ "hamtat": "2026-12-27T02:10:00+01:00",
+ "mal": 1500,
+ "max": 3000,
+ "stader": [
+  {
+   "id": "nyar-kaunas",
+   "ordning": 1,
+   "namn": "Kaunas",
+   "land": "Litauen",
+   "betyg": 4,
+   "fyrverkeri": "ja",
+   "gratis": true,
+   "bekraftat": true,
+   "text": "Gratis fest på Rådhustorget från 22:30. DYNORO (\"In My Mind\") spelar från 23:30, sedan nedräkning och kommunens fyrverkeri över gamla stan vid midnatt.",
+   "kalla": {
+    "namn": "Kaunas kommun",
+    "url": "https://www.kaunas.lt/2026/12/23/naujuosius-metus-kaunas-pasitiks-muzikos-ir-sviesu-ritmu/"
+   },
+   "bild": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Kauno_senamiestis_by_Augustas_Didzgalvis.jpg/960px-Kauno_senamiestis_by_Augustas_Didzgalvis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "av": "BigHead",
+    "lic": "CC BY-SA 4.0",
+    "sida": "https://commons.wikimedia.org/wiki/File:Kauno_senamiestis_by_Augustas_Didzgalvis.jpg"
+   },
+   "resor": [
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-01",
+     "natter": 2,
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "KUN",
+      "avg": "2026-12-30T15:00",
+      "ank": "2026-12-30T17:20",
+      "byten": 0,
+      "pris": 640,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQVJOcgcIARIDS1VOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "KUN",
+      "till": "ARN",
+      "avg": "2027-01-01T13:15",
+      "ank": "2027-01-01T13:40",
+      "byten": 0,
+      "pris": 712,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDS1VOcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Savan House \"Easy Kaunas\"",
+       "betyg": 8.3,
+       "antal": 1597,
+       "km": 2.9,
+       "omr": "Kaunas",
+       "pris": 1111,
+       "url": "https://www.booking.com/hotel/lt/savan-guest-house.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/534404316.jpg?k=1d6087f58000e44cc3ef1f5a7a94a642c13ac1e06df4922baae14fd9308b2dd6&o="
+      },
+      {
+       "namn": "Cozy Traku Studio",
+       "betyg": 8.3,
+       "antal": 34,
+       "km": 1.1,
+       "omr": "Kaunas",
+       "pris": 1127,
+       "medlem": 958,
+       "url": "https://www.booking.com/hotel/lt/cozy-traku-studio.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/702614302.jpg?k=bdd8009d4761db9f48c74192b7422cd9097e6d8a58a86ccbaff7df61b39411cc&o="
+      },
+      {
+       "namn": "Studio Apartment",
+       "betyg": 9,
+       "antal": 372,
+       "km": 0.6,
+       "omr": "Kaunas",
+       "pris": 1325,
+       "medlem": 1192,
+       "url": "https://www.booking.com/hotel/lt/cozy-apartments-kaunas.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/612516390.jpg?k=90f1a92641fe053592fe3780c9578137e9d58d37012499e49184a91ec637e5be&o="
+      }
+     ],
+     "pris": 1908
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-02",
+     "natter": 3,
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "KUN",
+      "avg": "2026-12-30T15:00",
+      "ank": "2026-12-30T17:20",
+      "byten": 0,
+      "pris": 640,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQVJOcgcIARIDS1VOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "KUN",
+      "till": "ARN",
+      "avg": "2027-01-02T06:10",
+      "ank": "2027-01-02T06:35",
+      "byten": 0,
+      "pris": 622,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAyagcIARIDS1VOcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Cozy Traku Studio",
+       "betyg": 8.3,
+       "antal": 34,
+       "km": 1.1,
+       "omr": "Kaunas",
+       "pris": 1386,
+       "medlem": 1261,
+       "url": "https://www.booking.com/hotel/lt/cozy-traku-studio.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/702614302.jpg?k=bdd8009d4761db9f48c74192b7422cd9097e6d8a58a86ccbaff7df61b39411cc&o="
+      },
+      {
+       "namn": "Tiny center G studio",
+       "betyg": 8,
+       "antal": 46,
+       "km": 0.35,
+       "omr": "Kaunas",
+       "pris": 2419,
+       "url": "https://www.booking.com/hotel/lt/tiny-center-g-studio-kaunas1.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/551149804.jpg?k=d79cc563aa1c6a919f47827e14a05350d6940b520a096402048ca6c2a1f2bd0d&o="
+      },
+      {
+       "namn": "Perkuno Namai Park Hotel",
+       "betyg": 8.9,
+       "antal": 801,
+       "km": 1.8,
+       "omr": "Kaunas",
+       "pris": 2600,
+       "url": "https://www.booking.com/hotel/lt/perkuno-namai.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/652035952.jpg?k=d120ec8e25e513cb6e65eb8de8d3adb80d29ecbf5ded15d4870672e87b0c0738&o="
+      }
+     ],
+     "pris": 1955
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-29",
+     "hem": "2027-01-01",
+     "natter": 3,
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "KUN",
+      "avg": "2026-12-29T15:25",
+      "ank": "2026-12-29T17:45",
+      "byten": 0,
+      "pris": 1123,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI5agcIARIDQVJOcgcIARIDS1VOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "KUN",
+      "till": "ARN",
+      "avg": "2027-01-01T13:15",
+      "ank": "2027-01-01T13:40",
+      "byten": 0,
+      "pris": 712,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDS1VOcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Savan House \"Easy Kaunas\"",
+       "betyg": 8.3,
+       "antal": 1597,
+       "km": 2.9,
+       "omr": "Kaunas",
+       "pris": 1590,
+       "url": "https://www.booking.com/hotel/lt/savan-guest-house.sv.html?checkin=2026-12-29&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/534404316.jpg?k=1d6087f58000e44cc3ef1f5a7a94a642c13ac1e06df4922baae14fd9308b2dd6&o="
+      },
+      {
+       "namn": "Tiny center G studio",
+       "betyg": 8,
+       "antal": 46,
+       "km": 0.35,
+       "omr": "Kaunas",
+       "pris": 2228,
+       "url": "https://www.booking.com/hotel/lt/tiny-center-g-studio-kaunas1.sv.html?checkin=2026-12-29&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/551149804.jpg?k=d79cc563aa1c6a919f47827e14a05350d6940b520a096402048ca6c2a1f2bd0d&o="
+      },
+      {
+       "namn": "Art & Comfort Rooms",
+       "betyg": 9.1,
+       "antal": 453,
+       "km": 1.6,
+       "omr": "Old Town ",
+       "pris": 2649,
+       "medlem": 2416,
+       "url": "https://www.booking.com/hotel/lt/rest-in-kaunas-hostel.sv.html?checkin=2026-12-29&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/283995472.jpg?k=a3ab9cf1fd3ca6761c0d7330d567b43763b59b02548aa1db8accce22a5f7f38f&o="
+      }
+     ],
+     "pris": 2630
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-03",
+     "natter": 4,
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "KUN",
+      "avg": "2026-12-30T15:00",
+      "ank": "2026-12-30T17:20",
+      "byten": 0,
+      "pris": 640,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQVJOcgcIARIDS1VOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "KUN",
+      "till": "ARN",
+      "avg": "2027-01-03T11:35",
+      "ank": "2027-01-03T12:00",
+      "byten": 0,
+      "pris": 1205,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAzagcIARIDS1VOcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Cozy Traku Studio",
+       "betyg": 8.3,
+       "antal": 34,
+       "km": 1.1,
+       "omr": "Kaunas",
+       "pris": 1833,
+       "medlem": 1668,
+       "url": "https://www.booking.com/hotel/lt/cozy-traku-studio.sv.html?checkin=2026-12-30&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/702614302.jpg?k=bdd8009d4761db9f48c74192b7422cd9097e6d8a58a86ccbaff7df61b39411cc&o="
+      },
+      {
+       "namn": "Center 04",
+       "betyg": 8,
+       "antal": 29,
+       "km": 0.2,
+       "omr": "Kaunas",
+       "pris": 3323,
+       "url": "https://www.booking.com/hotel/lt/center-04.sv.html?checkin=2026-12-30&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/526741600.jpg?k=d667b27b84c338be63265abbd51e6ee99b52aefb842946f7efb3f961c99f8752&o="
+      }
+     ],
+     "pris": 2762
+    }
+   ]
+  },
+  {
+   "id": "nyar-riga",
+   "ordning": 2,
+   "namn": "Riga",
+   "land": "Lettland",
+   "betyg": 3,
+   "fyrverkeri": "nej",
+   "gratis": true,
+   "bekraftat": true,
+   "text": "Stadens fest på sex platser i Gamla stan kl. 21–02 med DJ:er och ljusshow, bland annat Ten Walls. Isbanan på Esplanaden är öppen till 02. Inget fyrverkeri utlovat.",
+   "kalla": {
+    "namn": "LV portāls",
+    "url": "https://lvportals.lv/dienaskartiba/398237-riga-2027-gadu-sagaidis-ar-verienigam-jaungada-svinibam-vecriga-2026"
+   },
+   "bild": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Views_from_St._Peter%27s_Church_Spire%2C_Riga_20180808-2.jpg/960px-Views_from_St._Peter%27s_Church_Spire%2C_Riga_20180808-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "av": "Suicasmo",
+    "lic": "CC BY-SA 4.0",
+    "sida": "https://commons.wikimedia.org/wiki/File:Views_from_St._Peter%27s_Church_Spire,_Riga_20180808-2.jpg"
+   },
+   "resor": [
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-31",
+     "hem": "2027-01-01",
+     "natter": 1,
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "RIX",
+      "avg": "2026-12-31T07:10",
+      "ank": "2026-12-31T09:15",
+      "byten": 0,
+      "pris": 898,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVJOcgcIARIDUklYQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "RIX",
+      "till": "ARN",
+      "avg": "2027-01-01T15:20",
+      "ank": "2027-01-01T15:35",
+      "byten": 0,
+      "pris": 473,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDUklYcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "RedDoor Apartment 11 FreeParking",
+       "betyg": 8.8,
+       "antal": 21,
+       "km": 2.1,
+       "omr": "Zemgales priekšpilsēta",
+       "pris": 1039,
+       "url": "https://www.booking.com/hotel/lv/kalnciema-18.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/775418028.jpg?k=aebafd627e48d5096c5d582a0250aa8e58d4b7eece2bb078862757dc4bf90aa3&o="
+      },
+      {
+       "namn": "AC Hotel by Marriott Riga",
+       "betyg": 8.7,
+       "antal": 1366,
+       "km": 1.1,
+       "omr": "Centrum",
+       "pris": 1803,
+       "url": "https://www.booking.com/hotel/lv/ac-hotel-riga.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/626688213.jpg?k=ab421e8054d2a29c9d7c48b85e0226e9edd0e0bd00eda80b94f8af5900a76e5e&o="
+      }
+     ],
+     "pris": 1891
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-31",
+     "hem": "2027-01-02",
+     "natter": 2,
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "RIX",
+      "avg": "2026-12-31T07:10",
+      "ank": "2026-12-31T09:15",
+      "byten": 0,
+      "pris": 898,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVJOcgcIARIDUklYQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "RIX",
+      "till": "ARN",
+      "avg": "2027-01-02T13:45",
+      "ank": "2027-01-02T14:00",
+      "byten": 0,
+      "pris": 1317,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAyagcIARIDUklYcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Dodo Hotel",
+       "betyg": 8,
+       "antal": 5229,
+       "km": 2.4,
+       "omr": "Latgales priekšpilsēta",
+       "pris": 1624,
+       "medlem": 1462,
+       "url": "https://www.booking.com/hotel/lv/dodo.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/122060452.jpg?k=2a454f954284b555b627c31533fde2ffc5da1708a085b9855df93459044de292&o="
+      },
+      {
+       "namn": "Ibis Riga Centre",
+       "betyg": 8.1,
+       "antal": 5181,
+       "km": 0.9,
+       "omr": "Centrum",
+       "pris": 2572,
+       "url": "https://www.booking.com/hotel/lv/ibis-riga-centre.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/948633269.jpg?k=e669a3b6b96135dd639bf7b3daaa211924a69bea6cb33ff479fa75b98b851f50&o="
+      },
+      {
+       "namn": "RedDoor Apartment 11 FreeParking",
+       "betyg": 8.8,
+       "antal": 21,
+       "km": 2.1,
+       "omr": "Zemgales priekšpilsēta",
+       "pris": 1777,
+       "url": "https://www.booking.com/hotel/lv/kalnciema-18.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/775418028.jpg?k=aebafd627e48d5096c5d582a0250aa8e58d4b7eece2bb078862757dc4bf90aa3&o="
+      }
+     ],
+     "pris": 3027
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-29",
+     "hem": "2027-01-01",
+     "natter": 3,
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "RIX",
+      "avg": "2026-12-29T15:50",
+      "ank": "2026-12-29T17:55",
+      "byten": 0,
+      "pris": 1583,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI5agcIARIDQVJOcgcIARIDUklYQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "RIX",
+      "till": "ARN",
+      "avg": "2027-01-01T15:20",
+      "ank": "2027-01-01T15:35",
+      "byten": 0,
+      "pris": 473,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDUklYcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Dodo Hotel",
+       "betyg": 8,
+       "antal": 5229,
+       "km": 2.4,
+       "omr": "Latgales priekšpilsēta",
+       "pris": 1939,
+       "medlem": 1745,
+       "url": "https://www.booking.com/hotel/lv/dodo.sv.html?checkin=2026-12-29&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/122060452.jpg?k=2a454f954284b555b627c31533fde2ffc5da1708a085b9855df93459044de292&o="
+      },
+      {
+       "namn": "The Benjamin House",
+       "betyg": 8.4,
+       "antal": 3777,
+       "km": 0.9,
+       "omr": "Centrum",
+       "pris": 3307,
+       "url": "https://www.booking.com/hotel/lv/europa-royale-riga.sv.html?checkin=2026-12-29&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/831697863.jpg?k=1387e6a43bdf4ed0a58a628c8fbabd226f4dd8b9f3c71585d2cb8186db533a7b&o="
+      },
+      {
+       "namn": "RedDoor Apartment 11 FreeParking",
+       "betyg": 8.8,
+       "antal": 21,
+       "km": 2.1,
+       "omr": "Zemgales priekšpilsēta",
+       "pris": 2616,
+       "url": "https://www.booking.com/hotel/lv/kalnciema-18.sv.html?checkin=2026-12-29&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/775418028.jpg?k=aebafd627e48d5096c5d582a0250aa8e58d4b7eece2bb078862757dc4bf90aa3&o="
+      }
+     ],
+     "pris": 3026
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-01",
+     "natter": 2,
+     "u": {
+      "bolag": "Air Baltic",
+      "fran": "ARN",
+      "till": "RIX",
+      "avg": "2026-12-30T20:35",
+      "ank": "2026-12-30T22:40",
+      "byten": 0,
+      "pris": 1602,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQVJOcgcIARIDUklYQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "RIX",
+      "till": "ARN",
+      "avg": "2027-01-01T15:20",
+      "ank": "2027-01-01T15:35",
+      "byten": 0,
+      "pris": 473,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDUklYcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Dodo Hotel",
+       "betyg": 8,
+       "antal": 5229,
+       "km": 2.4,
+       "omr": "Latgales priekšpilsēta",
+       "pris": 1499,
+       "medlem": 1349,
+       "url": "https://www.booking.com/hotel/lv/dodo.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/122060452.jpg?k=2a454f954284b555b627c31533fde2ffc5da1708a085b9855df93459044de292&o="
+      },
+      {
+       "namn": "Ibis Riga Centre",
+       "betyg": 8.1,
+       "antal": 5181,
+       "km": 0.9,
+       "omr": "Centrum",
+       "pris": 2471,
+       "url": "https://www.booking.com/hotel/lv/ibis-riga-centre.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/948633269.jpg?k=e669a3b6b96135dd639bf7b3daaa211924a69bea6cb33ff479fa75b98b851f50&o="
+      },
+      {
+       "namn": "RedDoor Apartment 11 FreeParking",
+       "betyg": 8.8,
+       "antal": 21,
+       "km": 2.1,
+       "omr": "Zemgales priekšpilsēta",
+       "pris": 1777,
+       "url": "https://www.booking.com/hotel/lv/kalnciema-18.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/775418028.jpg?k=aebafd627e48d5096c5d582a0250aa8e58d4b7eece2bb078862757dc4bf90aa3&o="
+      }
+     ],
+     "pris": 2825
+    }
+   ]
+  },
+  {
+   "id": "nyar-gdansk",
+   "ordning": 3,
+   "namn": "Gdańsk",
+   "land": "Polen",
+   "betyg": 3,
+   "fyrverkeri": "nej",
+   "gratis": true,
+   "bekraftat": true,
+   "text": "Två gratiskonserter från 22:00: vid piren i Brzeźno (KOMODO) och i Jar Wilanowski (Lanberry). Båda ligger utanför gamla stan och staden ordnar inget fyrverkeri. Vacker gammal stad och billigt på plats.",
+   "kalla": {
+    "namn": "Gdańsk stad",
+    "url": "https://www.gdansk.pl/wiadomosci/Miejski-Sylwester-2026-gdansk-brzezno-jar-wilanowski-zabawa-sylwestrowa-gwiazdy,a,323884"
+   },
+   "bild": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Calle_Dlugie_Pobrzeze%2C_Gdansk%2C_Polonia%2C_2013-05-20%2C_DD_06.jpg/960px-Calle_Dlugie_Pobrzeze%2C_Gdansk%2C_Polonia%2C_2013-05-20%2C_DD_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "av": "Diego Delso",
+    "lic": "CC BY-SA 3.0",
+    "sida": "https://commons.wikimedia.org/wiki/File:Calle_Dlugie_Pobrzeze,_Gdansk,_Polonia,_2013-05-20,_DD_06.jpg"
+   },
+   "resor": [
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-31",
+     "hem": "2027-01-01",
+     "natter": 1,
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "GDN",
+      "avg": "2026-12-31T06:10",
+      "ank": "2026-12-31T07:30",
+      "byten": 0,
+      "pris": 198,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVJOcgcIARIDR0ROQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Wizz Air",
+      "fran": "GDN",
+      "till": "ARN",
+      "avg": "2027-01-01T19:35",
+      "ank": "2027-01-01T21:05",
+      "byten": 0,
+      "pris": 783,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDR0ROcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Apartamenty Collegia Sobieskiego",
+       "betyg": 9,
+       "antal": 6329,
+       "km": 2.7,
+       "omr": "Wrzeszcz",
+       "pris": 1922,
+       "medlem": 1732,
+       "frukost": true,
+       "url": "https://www.booking.com/hotel/pl/collegia.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/435894689.jpg?k=570b82624eedcb75c4452eae94c998bfa35d4cdd623acfb5c280f06c2a9807a6&o="
+      },
+      {
+       "namn": "Ibis Gdansk Stare Miasto",
+       "betyg": 8.8,
+       "antal": 3888,
+       "km": 0.7,
+       "omr": "Old Town",
+       "pris": 2160,
+       "url": "https://www.booking.com/hotel/pl/ibis-gdansk-stare-miasto.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/948638641.jpg?k=ca58cce5df794333eaa9ffad851196857244eadd414747d3995c3bc5badbbbb2&o="
+      },
+      {
+       "namn": "Ołowianka B&B",
+       "betyg": 9.5,
+       "antal": 761,
+       "km": 1,
+       "omr": "Old Town",
+       "pris": 2538,
+       "url": "https://www.booking.com/hotel/pl/olowianka-gdansk.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/183841898.jpg?k=d05f80a5cf5ecf5b46c229cf708d623ea9736927cefe8e8b55b78b26133577e5&o="
+      }
+     ],
+     "pris": 1942
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-29",
+     "hem": "2027-01-01",
+     "natter": 3,
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "GDN",
+      "avg": "2026-12-29T06:05",
+      "ank": "2026-12-29T07:25",
+      "byten": 0,
+      "pris": 339,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI5agcIARIDQVJOcgcIARIDR0ROQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Wizz Air",
+      "fran": "GDN",
+      "till": "ARN",
+      "avg": "2027-01-01T19:35",
+      "ank": "2027-01-01T21:05",
+      "byten": 0,
+      "pris": 783,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDR0ROcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Abak",
+       "betyg": 8.4,
+       "antal": 1685,
+       "km": 2,
+       "omr": "Gdańsk",
+       "pris": 3376,
+       "medlem": 3046,
+       "url": "https://www.booking.com/hotel/pl/abakgdansk.sv.html?checkin=2026-12-29&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/95033679.jpg?k=9bd44e6339619b5a4774bb8a9e2c856239db940b0b4c8100298def164aae0fe3&o="
+      },
+      {
+       "namn": "Apartament AG5",
+       "betyg": 8.8,
+       "antal": 225,
+       "km": 1,
+       "omr": "Old Town",
+       "pris": 3518,
+       "url": "https://www.booking.com/hotel/pl/grobla-5.sv.html?checkin=2026-12-29&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/349999746.jpg?k=1853e107919391c21f88a102e806272effbd180ad74138f9b6a9539255101a14&o="
+      },
+      {
+       "namn": "Gdanziger Dom",
+       "betyg": 9.4,
+       "antal": 1028,
+       "km": 2.3,
+       "omr": "Gdańsk",
+       "pris": 3853,
+       "medlem": 3468,
+       "frukost": true,
+       "url": "https://www.booking.com/hotel/pl/gdanziger-dom.sv.html?checkin=2026-12-29&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/263573027.jpg?k=2b46acca336bde960411de6a8be5ee55a0f73da22d9bff92790a8a105f83384d&o="
+      }
+     ],
+     "pris": 2810
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-01",
+     "natter": 2,
+     "u": {
+      "bolag": "Wizz Air",
+      "fran": "ARN",
+      "till": "GDN",
+      "avg": "2026-12-30T08:30",
+      "ank": "2026-12-30T09:50",
+      "byten": 0,
+      "pris": 829,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQVJOcgcIARIDR0ROQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Wizz Air",
+      "fran": "GDN",
+      "till": "ARN",
+      "avg": "2027-01-01T19:35",
+      "ank": "2027-01-01T21:05",
+      "byten": 0,
+      "pris": 783,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDR0ROcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Abak",
+       "betyg": 8.4,
+       "antal": 1685,
+       "km": 2,
+       "omr": "Gdańsk",
+       "pris": 2716,
+       "medlem": 2450,
+       "url": "https://www.booking.com/hotel/pl/abakgdansk.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/95033679.jpg?k=9bd44e6339619b5a4774bb8a9e2c856239db940b0b4c8100298def164aae0fe3&o="
+      },
+      {
+       "namn": "D O K 43 - pokoje i apartamenty",
+       "betyg": 9,
+       "antal": 142,
+       "km": 1.4,
+       "omr": "Centrum",
+       "pris": 3097,
+       "url": "https://www.booking.com/hotel/pl/dlugie-ogrody-43.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/926028006.jpg?k=d7fa7227334f633c6f2ea88ed114c198c7b3e1f8762bfba189c73b0d1fbbd045&o="
+      },
+      {
+       "namn": "Ibis Gdansk Stare Miasto",
+       "betyg": 8.8,
+       "antal": 3888,
+       "km": 0.7,
+       "omr": "Old Town",
+       "pris": 3355,
+       "url": "https://www.booking.com/hotel/pl/ibis-gdansk-stare-miasto.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/948638641.jpg?k=ca58cce5df794333eaa9ffad851196857244eadd414747d3995c3bc5badbbbb2&o="
+      }
+     ],
+     "pris": 2970
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-31",
+     "hem": "2027-01-02",
+     "natter": 2,
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "GDN",
+      "avg": "2026-12-31T06:10",
+      "ank": "2026-12-31T07:30",
+      "byten": 0,
+      "pris": 198,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVJOcgcIARIDR0ROQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Wizz Air",
+      "fran": "GDN",
+      "till": "ARN",
+      "avg": "2027-01-02T06:10",
+      "ank": "2027-01-02T07:40",
+      "byten": 0,
+      "pris": 834,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAyagcIARIDR0ROcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Abak",
+       "betyg": 8.4,
+       "antal": 1685,
+       "km": 2,
+       "omr": "Gdańsk",
+       "pris": 2843,
+       "medlem": 2564,
+       "url": "https://www.booking.com/hotel/pl/abakgdansk.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/95033679.jpg?k=9bd44e6339619b5a4774bb8a9e2c856239db940b0b4c8100298def164aae0fe3&o="
+      },
+      {
+       "namn": "D O K 43 - pokoje i apartamenty",
+       "betyg": 9,
+       "antal": 142,
+       "km": 1.4,
+       "omr": "Centrum",
+       "pris": 3351,
+       "url": "https://www.booking.com/hotel/pl/dlugie-ogrody-43.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/926028006.jpg?k=d7fa7227334f633c6f2ea88ed114c198c7b3e1f8762bfba189c73b0d1fbbd045&o="
+      },
+      {
+       "namn": "Willa Biala Lilia Old Town",
+       "betyg": 9.1,
+       "antal": 1235,
+       "km": 1,
+       "omr": "Old Town",
+       "pris": 3417,
+       "url": "https://www.booking.com/hotel/pl/bialaliliagdansk.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/118859310.jpg?k=d4520056fdf9028506e6e9a76c24a1fa5f68ebab5d5230755efdb6cf9fc14b8c&o="
+      }
+     ],
+     "pris": 2454
+    }
+   ]
+  },
+  {
+   "id": "nyar-helsingfors",
+   "ordning": 4,
+   "namn": "Helsingfors",
+   "land": "Finland",
+   "betyg": 4,
+   "fyrverkeri": "show",
+   "gratis": true,
+   "bekraftat": true,
+   "text": "Stadens gratisfest på Medborgartorget. Konsert från 22:15 med bland andra Linda Lampenius, och pyro- och lasershow vid midnatt. Ljusfestivalen Lux Helsinki pågår samtidigt.",
+   "kalla": {
+    "namn": "Helsingfors stad",
+    "url": "https://tapahtumat.hel.fi/en/articles/general/helsinki-welcomes-2027-with-top-artists-and-a-spectacular-laser-show"
+   },
+   "bild": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Kirkko3.png/960px-Kirkko3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "av": "Manster323",
+    "lic": "CC0",
+    "sida": "https://commons.wikimedia.org/wiki/File:Kirkko3.png"
+   },
+   "resor": [
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-01",
+     "natter": 2,
+     "arr": "SAS Holidays",
+     "pris": 2629,
+     "url": "https://sasholidays.flysas.com/se/affiliates/?rooms=2&airport=STO&from=2026-12-30&to=2027-01-01&hotel=21939&packageRoomId=27758&packageBoardCode=RO&packageDepFli=SK708&packageRetFli=SK709&packagePrice=2629",
+     "u": {
+      "bolag": "SAS",
+      "fran": "ARN",
+      "till": "HEL",
+      "avg": "2026-12-30T13:25",
+      "ank": "2026-12-30T15:25",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "SAS",
+      "fran": "HEL",
+      "till": "ARN",
+      "avg": "2027-01-01T15:30",
+      "ank": "2027-01-01T15:35",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Holiday Inn Helsinki West – Ruoholahti",
+       "betyg": 8.8,
+       "antal": 1003,
+       "omr": "Gräsviken"
+      }
+     ]
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-01",
+     "natter": 2,
+     "u": {
+      "bolag": "SAS",
+      "fran": "ARN",
+      "till": "HEL",
+      "avg": "2026-12-30T13:25",
+      "ank": "2026-12-30T15:25",
+      "byten": 0,
+      "pris": 877,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQVJOcgcIARIDSEVMQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Finnair",
+      "fran": "HEL",
+      "till": "ARN",
+      "avg": "2027-01-01T13:30",
+      "ank": "2027-01-01T13:35",
+      "byten": 0,
+      "pris": 946,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDSEVMcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Scandic Ruoholahti",
+       "betyg": 8.6,
+       "antal": 2150,
+       "km": 1.9,
+       "omr": "Ruoholahti",
+       "pris": 2223,
+       "medlem": 2001,
+       "url": "https://www.booking.com/hotel/fi/scandic-ruoholahti.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/851627060.jpg?k=c3e2574ff7f14acaf8441dbc536e2c1d87d057cf01646654cfcd4c03abd150e6&o="
+      },
+      {
+       "namn": "Central Kamppi Micro Loft, Quiet Courtyard",
+       "betyg": 8.9,
+       "antal": 29,
+       "km": 0.8,
+       "omr": "Kampen",
+       "pris": 2324,
+       "url": "https://www.booking.com/hotel/fi/central-kamppi-micro-loft-quiet-courtyard.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/841961599.jpg?k=63eb7e4dc7482efddc7bfe8b3ee247e4b9ebfbe286e3b1b71e421ce5a1a1cdc7&o="
+      },
+      {
+       "namn": "Ihana huoneisto meren lähellä.",
+       "betyg": 8.8,
+       "antal": 106,
+       "km": 1.4,
+       "omr": "Sörnäinen",
+       "pris": 2602,
+       "medlem": 2342,
+       "url": "https://www.booking.com/hotel/fi/ihana-huoneisto-meren-lahella-helsinki1.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/514389460.jpg?k=94f1cdc82bb85277ef2f4855f7ea7530bf3f3ef7755c7925302ab3ec430dd44a&o="
+      }
+     ],
+     "pris": 2935
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-02",
+     "natter": 3,
+     "u": {
+      "bolag": "SAS",
+      "fran": "ARN",
+      "till": "HEL",
+      "avg": "2026-12-30T13:25",
+      "ank": "2026-12-30T15:25",
+      "byten": 0,
+      "pris": 877,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQVJOcgcIARIDSEVMQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Finnair",
+      "fran": "HEL",
+      "till": "ARN",
+      "avg": "2027-01-02T07:00",
+      "ank": "2027-01-02T07:10",
+      "byten": 0,
+      "pris": 1114,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAyagcIARIDSEVMcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Scandic Ruoholahti",
+       "betyg": 8.6,
+       "antal": 2150,
+       "km": 1.9,
+       "omr": "Ruoholahti",
+       "pris": 3166,
+       "medlem": 2849,
+       "url": "https://www.booking.com/hotel/fi/scandic-ruoholahti.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/851627060.jpg?k=c3e2574ff7f14acaf8441dbc536e2c1d87d057cf01646654cfcd4c03abd150e6&o="
+      },
+      {
+       "namn": "Central Kamppi Micro Loft, Quiet Courtyard",
+       "betyg": 8.9,
+       "antal": 29,
+       "km": 0.8,
+       "omr": "Kampen",
+       "pris": 3486,
+       "url": "https://www.booking.com/hotel/fi/central-kamppi-micro-loft-quiet-courtyard.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/841961599.jpg?k=63eb7e4dc7482efddc7bfe8b3ee247e4b9ebfbe286e3b1b71e421ce5a1a1cdc7&o="
+      },
+      {
+       "namn": "Citybox Helsinki",
+       "betyg": 9,
+       "antal": 12122,
+       "km": 1.3,
+       "omr": "Berghäll",
+       "pris": 3940,
+       "medlem": 3546,
+       "url": "https://www.booking.com/hotel/fi/citybox-helsinki.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/649673628.jpg?k=443a0f986a5bc7b5d5c326b3d741d684f53c7ea915596d0aa76bb0e86aff0ed6&o="
+      }
+     ],
+     "pris": 3574
+    }
+   ]
+  },
+  {
+   "id": "nyar-berlin",
+   "ordning": 5,
+   "namn": "Berlin",
+   "land": "Tyskland",
+   "betyg": 5,
+   "fyrverkeri": "ja",
+   "gratis": true,
+   "bekraftat": true,
+   "text": "Tysklands största nyårsfyrverkeri vid Brandenburger Tor, med DJ:er från 21:00 (bland annat Dr. Motte). Gratis, men kräver personlig biljett.",
+   "viktigt": "Nya gratisbiljetter släpps 28 december kl. 10:00.",
+   "viktigtUrl": "https://kulturprojekte.berlin/projekte/yeah-27/",
+   "kalla": {
+    "namn": "Kulturprojekte Berlin",
+    "url": "https://kulturprojekte.berlin/projekte/yeah-27/"
+   },
+   "bild": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Brandenburger_Tor_abends.jpg/960px-Brandenburger_Tor_abends.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "av": "Thomas Wolf, www.foto-tw.de",
+    "lic": "CC BY-SA 3.0",
+    "sida": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg"
+   },
+   "resor": [
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-01",
+     "natter": 1,
+     "u": {
+      "bolag": "Air Serbia",
+      "fran": "ARN",
+      "till": "BER",
+      "avg": "2026-12-30T20:45",
+      "ank": "2026-12-31T08:40",
+      "byten": 1,
+      "via": "BEG",
+      "pris": 905,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQVJOcgcIARIDQkVSQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Eurowings",
+      "fran": "BER",
+      "till": "ARN",
+      "avg": "2027-01-01T19:15",
+      "ank": "2027-01-01T20:55",
+      "byten": 0,
+      "pris": 1069,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDQkVScgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "One Way Apartment",
+       "betyg": 8.1,
+       "antal": 209,
+       "km": 3,
+       "omr": "Prenzlauer Berg",
+       "pris": 909,
+       "url": "https://www.booking.com/hotel/de/one-way-apartment.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/468634427.jpg?k=be0258054175db7593692bd77e0cc4c799c7c4f41459e3df988dc75ba183c801&o="
+      },
+      {
+       "namn": "Motel One Berlin-Hauptbahnhof",
+       "betyg": 8.4,
+       "antal": 8284,
+       "km": 1.3,
+       "omr": "Mitte",
+       "pris": 1538,
+       "url": "https://www.booking.com/hotel/de/motel-one-berlin-hauptbahnhof.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/819451564.jpg?k=5e974a67539df81436f4d35156167352984a2f72b776c86fc0f6a794ff2359e8&o="
+      },
+      {
+       "namn": "Flottwell Berlin Hotel & Residenz am Park",
+       "betyg": 8.8,
+       "antal": 967,
+       "km": 1.8,
+       "omr": "Mitte",
+       "pris": 1459,
+       "url": "https://www.booking.com/hotel/de/flottwell-berlin-und-residenz-am-park.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/116815672.jpg?k=c76c57b97106a5a9be02cb207eb5e48694da4f5f4634108b206a506945dd10ad&o="
+      }
+     ],
+     "pris": 2429,
+     "natt": true
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-31",
+     "hem": "2027-01-01",
+     "natter": 1,
+     "u": {
+      "bolag": "Lufthansa+Lufthansa City Airlines",
+      "fran": "ARN",
+      "till": "BER",
+      "avg": "2026-12-31T07:30",
+      "ank": "2026-12-31T13:25",
+      "byten": 1,
+      "via": "MUC",
+      "pris": 2013,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVJOcgcIARIDQkVSQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Eurowings",
+      "fran": "BER",
+      "till": "ARN",
+      "avg": "2027-01-01T19:15",
+      "ank": "2027-01-01T20:55",
+      "byten": 0,
+      "pris": 1069,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDQkVScgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "One Way Apartment",
+       "betyg": 8.1,
+       "antal": 209,
+       "km": 3,
+       "omr": "Prenzlauer Berg",
+       "pris": 909,
+       "url": "https://www.booking.com/hotel/de/one-way-apartment.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/468634427.jpg?k=be0258054175db7593692bd77e0cc4c799c7c4f41459e3df988dc75ba183c801&o="
+      },
+      {
+       "namn": "Motel One Berlin-Hauptbahnhof",
+       "betyg": 8.4,
+       "antal": 8284,
+       "km": 1.3,
+       "omr": "Mitte",
+       "pris": 1538,
+       "url": "https://www.booking.com/hotel/de/motel-one-berlin-hauptbahnhof.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/819451564.jpg?k=5e974a67539df81436f4d35156167352984a2f72b776c86fc0f6a794ff2359e8&o="
+      },
+      {
+       "namn": "Flottwell Berlin Hotel & Residenz am Park",
+       "betyg": 8.8,
+       "antal": 967,
+       "km": 1.8,
+       "omr": "Mitte",
+       "pris": 1459,
+       "url": "https://www.booking.com/hotel/de/flottwell-berlin-und-residenz-am-park.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/116815672.jpg?k=c76c57b97106a5a9be02cb207eb5e48694da4f5f4634108b206a506945dd10ad&o="
+      }
+     ],
+     "pris": 3537
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-02",
+     "natter": 2,
+     "u": {
+      "bolag": "Air Serbia",
+      "fran": "ARN",
+      "till": "BER",
+      "avg": "2026-12-30T20:45",
+      "ank": "2026-12-31T08:40",
+      "byten": 1,
+      "via": "BEG",
+      "pris": 905,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQVJOcgcIARIDQkVSQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Eurowings",
+      "fran": "BER",
+      "till": "ARN",
+      "avg": "2027-01-02T05:40",
+      "ank": "2027-01-02T07:20",
+      "byten": 0,
+      "pris": 1070,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAyagcIARIDQkVScgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "One Way Apartment",
+       "betyg": 8.1,
+       "antal": 209,
+       "km": 3,
+       "omr": "Prenzlauer Berg",
+       "pris": 1920,
+       "url": "https://www.booking.com/hotel/de/one-way-apartment.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/468634427.jpg?k=be0258054175db7593692bd77e0cc4c799c7c4f41459e3df988dc75ba183c801&o="
+      },
+      {
+       "namn": "Motel One Berlin-Hauptbahnhof",
+       "betyg": 8.4,
+       "antal": 8284,
+       "km": 1.3,
+       "omr": "Mitte",
+       "pris": 2727,
+       "url": "https://www.booking.com/hotel/de/motel-one-berlin-hauptbahnhof.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/819451564.jpg?k=5e974a67539df81436f4d35156167352984a2f72b776c86fc0f6a794ff2359e8&o="
+      },
+      {
+       "namn": "Flottwell Berlin Hotel & Residenz am Park",
+       "betyg": 8.8,
+       "antal": 967,
+       "km": 1.8,
+       "omr": "Mitte",
+       "pris": 2683,
+       "url": "https://www.booking.com/hotel/de/flottwell-berlin-und-residenz-am-park.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/116815672.jpg?k=c76c57b97106a5a9be02cb207eb5e48694da4f5f4634108b206a506945dd10ad&o="
+      }
+     ],
+     "pris": 2935,
+     "natt": true
+    }
+   ]
+  },
+  {
+   "id": "nyar-kopenhamn",
+   "ordning": 6,
+   "namn": "Köpenhamn",
+   "land": "Danmark",
+   "betyg": 4,
+   "fyrverkeri": "ja",
+   "gratis": false,
+   "bekraftat": false,
+   "text": "Tivolis fyrverkeri kl. 23:00 (kräver inträde). Vid midnatt samlas folk på Rådhuspladsen när klockorna slår, och privata fyrverkerier skjuts över hela stan.",
+   "kalla": {
+    "namn": "Loudavým krokem: 15 städer nyår 2026",
+    "url": "https://loudavymkrokem.cz/en/new-years-eve-europe-cities/"
+   },
+   "bild": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/The_Nyhavn_Canal_3.jpg/960px-The_Nyhavn_Canal_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "av": "European Commission",
+    "lic": "CC BY 4.0",
+    "sida": "https://commons.wikimedia.org/wiki/File:The_Nyhavn_Canal_3.jpg"
+   },
+   "resor": [
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-31",
+     "hem": "2027-01-01",
+     "natter": 1,
+     "u": {
+      "bolag": "Norwegian",
+      "fran": "ARN",
+      "till": "CPH",
+      "avg": "2026-12-31T07:00",
+      "ank": "2026-12-31T08:10",
+      "byten": 0,
+      "pris": 799,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVJOcgcIARIDQ1BIQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Norwegian",
+      "fran": "CPH",
+      "till": "ARN",
+      "avg": "2027-01-01T18:55",
+      "ank": "2027-01-01T20:10",
+      "byten": 0,
+      "pris": 887,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDQ1BIcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Wakeup Copenhagen - Borgergade",
+       "betyg": 8,
+       "antal": 16371,
+       "km": 0.5,
+       "omr": "Köpenhamns centrum",
+       "pris": 2197,
+       "url": "https://www.booking.com/hotel/dk/wakeup-copenhagen-borgergade.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/944799458.jpg?k=be61997e7f8dcc70fb015292ba06919275261fce9ad44256cd7945fa3e7cb1d4&o="
+      }
+     ],
+     "pris": 2785
+    },
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-01",
+     "natter": 2,
+     "arr": "SAS Holidays",
+     "pris": 2609,
+     "url": "https://sasholidays.flysas.com/se/affiliates/?rooms=2&airport=STO&from=2026-12-30&to=2027-01-01&hotel=21455&packageRoomId=27774&packageBoardCode=RO&packageDepFli=SK117&packageRetFli=TF114&packagePrice=2609",
+     "etikett": "Bo i Malmö",
+     "obs": "Hotellet ligger i Malmö. Tåget över bron till Köpenhamn är inte inräknat – kolla nattågen innan ni bokar.",
+     "u": {
+      "bolag": "SAS",
+      "fran": "ARN",
+      "till": "MMX",
+      "avg": "2026-12-30T08:15",
+      "ank": "2026-12-30T09:45",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "SAS",
+      "fran": "MMX",
+      "till": "ARN",
+      "avg": "2027-01-01T16:15",
+      "ank": "2027-01-01T17:45",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Scandic Malmö City",
+       "betyg": 8.2,
+       "antal": 1002,
+       "omr": "Malmö"
+      }
+     ]
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-01",
+     "natter": 2,
+     "u": {
+      "bolag": "Norwegian",
+      "fran": "ARN",
+      "till": "CPH",
+      "avg": "2026-12-30T07:00",
+      "ank": "2026-12-30T08:10",
+      "byten": 0,
+      "pris": 799,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQVJOcgcIARIDQ1BIQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Norwegian",
+      "fran": "CPH",
+      "till": "ARN",
+      "avg": "2027-01-01T18:55",
+      "ank": "2027-01-01T20:10",
+      "byten": 0,
+      "pris": 887,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDQ1BIcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Wakeup Copenhagen - Borgergade",
+       "betyg": 8,
+       "antal": 16371,
+       "km": 0.5,
+       "omr": "Köpenhamns centrum",
+       "pris": 3849,
+       "url": "https://www.booking.com/hotel/dk/wakeup-copenhagen-borgergade.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/944799458.jpg?k=be61997e7f8dcc70fb015292ba06919275261fce9ad44256cd7945fa3e7cb1d4&o="
+      }
+     ],
+     "pris": 3611
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-31",
+     "hem": "2027-01-03",
+     "natter": 3,
+     "u": {
+      "bolag": "Norwegian",
+      "fran": "ARN",
+      "till": "CPH",
+      "avg": "2026-12-31T07:00",
+      "ank": "2026-12-31T08:10",
+      "byten": 0,
+      "pris": 799,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVJOcgcIARIDQ1BIQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Norwegian",
+      "fran": "CPH",
+      "till": "ARN",
+      "avg": "2027-01-03T08:40",
+      "ank": "2027-01-03T09:55",
+      "byten": 0,
+      "pris": 887,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAzagcIARIDQ1BIcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Wakeup Copenhagen - Borgergade",
+       "betyg": 8,
+       "antal": 16371,
+       "km": 0.5,
+       "omr": "Köpenhamns centrum",
+       "pris": 4623,
+       "url": "https://www.booking.com/hotel/dk/wakeup-copenhagen-borgergade.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/944799458.jpg?k=be61997e7f8dcc70fb015292ba06919275261fce9ad44256cd7945fa3e7cb1d4&o="
+      }
+     ],
+     "pris": 3998
+    }
+   ]
+  },
+  {
+   "id": "nyar-tallinn",
+   "ordning": 7,
+   "namn": "Tallinn",
+   "land": "Estland",
+   "betyg": 3,
+   "fyrverkeri": "nej",
+   "gratis": true,
+   "bekraftat": true,
+   "text": "Gratis konsert på Frihetstorget från 22:00 med Getter Jaani, NOËP och Smilers, och ljusshow vid midnatt. Staden ordnar inget fyrverkeri.",
+   "kalla": {
+    "namn": "Open Baltics",
+    "url": "https://www.openbaltics.com/guides/new-year-in-the-baltics"
+   },
+   "bild": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Old_Town_of_Tallinn%2C_Tallinn%2C_Estonia_-_panoramio_%2858%29.jpg/960px-Old_Town_of_Tallinn%2C_Tallinn%2C_Estonia_-_panoramio_%2858%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "av": "Ben Bender",
+    "lic": "CC BY-SA 3.0",
+    "sida": "https://commons.wikimedia.org/wiki/File:Old_Town_of_Tallinn,_Tallinn,_Estonia_-_panoramio_(58).jpg"
+   },
+   "resor": [
+    {
+     "typ": "paket",
+     "ut": "2026-12-30",
+     "hem": "2027-01-01",
+     "natter": 2,
+     "arr": "SAS Holidays",
+     "pris": 2969,
+     "url": "https://sasholidays.flysas.com/se/affiliates/?rooms=2&airport=STO&from=2026-12-30&to=2027-01-01&hotel=8991&packageRoomId=27766&packageBoardCode=BB&packageDepFli=SK1744&packageRetFli=SK1745&packagePrice=2969",
+     "u": {
+      "bolag": "SAS",
+      "fran": "ARN",
+      "till": "TLL",
+      "avg": "2026-12-30T11:45",
+      "ank": "2026-12-30T14:00",
+      "byten": 0
+     },
+     "h": {
+      "bolag": "SAS",
+      "fran": "TLL",
+      "till": "ARN",
+      "avg": "2027-01-01T14:35",
+      "ank": "2027-01-01T14:50",
+      "byten": 0
+     },
+     "hotell": [
+      {
+       "namn": "Oru Hub Hotel Tallinn",
+       "betyg": 8.6,
+       "antal": 437,
+       "omr": "Kadriorg",
+       "frukost": true
+      }
+     ]
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-31",
+     "hem": "2027-01-02",
+     "natter": 2,
+     "u": {
+      "bolag": "Finnair",
+      "fran": "ARN",
+      "till": "TLL",
+      "avg": "2026-12-31T09:45",
+      "ank": "2026-12-31T14:10",
+      "byten": 1,
+      "via": "HEL",
+      "pris": 1650,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVJOcgcIARIDVExMQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "TLL",
+      "till": "ARN",
+      "avg": "2027-01-02T08:30",
+      "ank": "2027-01-02T08:35",
+      "byten": 0,
+      "pris": 833,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAyagcIARIDVExMcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "U11 Hotel & SPA",
+       "betyg": 8.4,
+       "antal": 4317,
+       "km": 3,
+       "omr": "Lasnamae",
+       "pris": 1718,
+       "url": "https://www.booking.com/hotel/ee/u11.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/271566391.jpg?k=12a95c5cde0bf1bd04c055a02e667be91cb5c2c21fb4fb0a9bd78e726e4c5ac1&o="
+      },
+      {
+       "namn": "Gotthard Residents",
+       "betyg": 8,
+       "antal": 1310,
+       "km": 0.5,
+       "omr": "Tallinn City-Centre",
+       "pris": 1813,
+       "medlem": 1632,
+       "url": "https://www.booking.com/hotel/ee/agilan.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/715753201.jpg?k=7939968f15522711fa51246aec874b028899ffdcb3270718bd540ce4ac9f77e3&o="
+      },
+      {
+       "namn": "Apartments Central - 5 Min Walk to Old Town & Harbour",
+       "betyg": 9.6,
+       "antal": 88,
+       "km": 0.4,
+       "omr": "Tallinn City-Centre",
+       "pris": 2526,
+       "url": "https://www.booking.com/hotel/ee/city-centre-apartments.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/908302444.jpg?k=83bfc0b13318df5a4ba7ecd01e4e553bd4f5cbf21c34a88a4f16415cf88af2cd&o="
+      }
+     ],
+     "pris": 3342
+    }
+   ]
+  },
+  {
+   "id": "nyar-krakow",
+   "ordning": 8,
+   "namn": "Kraków",
+   "land": "Polen",
+   "betyg": 3,
+   "fyrverkeri": "privat",
+   "gratis": true,
+   "bekraftat": false,
+   "text": "Ingen officiell stadsfest i år, men folk samlas ändå på stora torget vid midnatt och julmarknaden är öppen till 1 januari. Många klubbar och barer med egna fester.",
+   "kalla": {
+    "namn": "BW Kraków",
+    "url": "https://www.bwkrakow.pl/nablogu/sylwester-w-krakowie"
+   },
+   "bild": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Sukiennice_and_Main_Market_Square_Krakow_Poland.JPG/960px-Sukiennice_and_Main_Market_Square_Krakow_Poland.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "av": "Jorge Lascar",
+    "lic": "CC BY 2.0",
+    "sida": "https://commons.wikimedia.org/wiki/File:Sukiennice_and_Main_Market_Square_Krakow_Poland.JPG"
+   },
+   "resor": [
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-01",
+     "natter": 2,
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "KRK",
+      "avg": "2026-12-30T20:35",
+      "ank": "2026-12-30T22:35",
+      "byten": 0,
+      "pris": 573,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQVJOcgcIARIDS1JLQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "KRK",
+      "till": "ARN",
+      "avg": "2027-01-01T16:25",
+      "ank": "2027-01-01T18:30",
+      "byten": 0,
+      "pris": 1130,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDS1JLcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Bubble Apartments",
+       "betyg": 8.2,
+       "antal": 1856,
+       "km": 0.7,
+       "omr": "Centrum",
+       "pris": 2682,
+       "medlem": 2419,
+       "frukost": true,
+       "url": "https://www.booking.com/hotel/pl/bubble-apartments.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/428319455.jpg?k=d5e6f6601a1dd2474cb07b495cdb11cc528306628e1fbf02abfddcb605c9bc20&o="
+      },
+      {
+       "namn": "Aparthotel Inspire Miodova Residence",
+       "betyg": 8.9,
+       "antal": 2184,
+       "km": 1.3,
+       "omr": "Centrum",
+       "pris": 3264,
+       "url": "https://www.booking.com/hotel/pl/aparthotel-inspire-miodova-residence.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/304266482.jpg?k=5ceeed216aefc819b7486ed60678798e693f5d34261e46769f7421cc1a59aae4&o="
+      }
+     ],
+     "pris": 3044
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-31",
+     "hem": "2027-01-02",
+     "natter": 2,
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "KRK",
+      "avg": "2026-12-31T11:00",
+      "ank": "2026-12-31T13:00",
+      "byten": 0,
+      "pris": 766,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVJOcgcIARIDS1JLQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "KRK",
+      "till": "ARN",
+      "avg": "2027-01-02T08:10",
+      "ank": "2027-01-02T10:15",
+      "byten": 0,
+      "pris": 1215,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAyagcIARIDS1JLcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Pensjonat Przy Błoniach",
+       "betyg": 8.2,
+       "antal": 845,
+       "km": 2.3,
+       "omr": "Zwierzyniec",
+       "pris": 2703,
+       "url": "https://www.booking.com/hotel/pl/pensjonat-przy-baoniach.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/546933934.jpg?k=07895c715ba0c87e6aaa59ea33729b5fdf0065e8af645c21ccdaec9c2fb5180b&o="
+      },
+      {
+       "namn": "IRIS Aparthotel",
+       "betyg": 8.6,
+       "antal": 2169,
+       "km": 1.4,
+       "omr": "Centrum",
+       "pris": 3343,
+       "medlem": 3013,
+       "url": "https://www.booking.com/hotel/pl/iris-aparthotel.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/548199849.jpg?k=34ec37dad85b4c90f8489318d74b1611bcd5958166f359ded1cd429eca5ea066&o="
+      },
+      {
+       "namn": "Apartament Krakowski Styl",
+       "betyg": 9.5,
+       "antal": 47,
+       "km": 1.9,
+       "omr": "Centrum",
+       "pris": 3503,
+       "medlem": 3158,
+       "url": "https://www.booking.com/hotel/pl/apartament-krakowski-styl.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/117502810.jpg?k=26736769cd29f352e36c246344b91a7963463b084e557663246e0390dee47f60&o="
+      }
+     ],
+     "pris": 3333
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-29",
+     "hem": "2027-01-01",
+     "natter": 3,
+     "u": {
+      "bolag": "Norwegian",
+      "fran": "ARN",
+      "till": "KRK",
+      "avg": "2026-12-29T15:20",
+      "ank": "2026-12-29T17:15",
+      "byten": 0,
+      "pris": 449,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI5agcIARIDQVJOcgcIARIDS1JLQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "KRK",
+      "till": "ARN",
+      "avg": "2027-01-01T16:25",
+      "ank": "2027-01-01T18:30",
+      "byten": 0,
+      "pris": 1130,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDS1JLcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Cracow bb",
+       "betyg": 8.3,
+       "antal": 446,
+       "km": 2.1,
+       "omr": "Grzegórzki",
+       "pris": 4182,
+       "url": "https://www.booking.com/hotel/pl/cracow-bb.sv.html?checkin=2026-12-29&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/25657833.jpg?k=eb21de0a499fef5077803e285245d48fc62c23fc1f4e5a41b699b80d95b4c411&o="
+      },
+      {
+       "namn": "Apartments Old Town Rakowicka by Heyrent",
+       "betyg": 8.1,
+       "antal": 91,
+       "km": 1.5,
+       "omr": "Centrum",
+       "pris": 4616,
+       "url": "https://www.booking.com/hotel/pl/apartments-old-town-rakowicka.sv.html?checkin=2026-12-29&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/443201150.jpg?k=05384fa88e8b6040feb7cfa51a39de0f0f75dd9e136f522e41d225d68db1ebd4&o="
+      },
+      {
+       "namn": "Apartament Krakowski Styl",
+       "betyg": 9.5,
+       "antal": 47,
+       "km": 1.9,
+       "omr": "Centrum",
+       "pris": 4442,
+       "medlem": 4006,
+       "url": "https://www.booking.com/hotel/pl/apartament-krakowski-styl.sv.html?checkin=2026-12-29&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/117502810.jpg?k=26736769cd29f352e36c246344b91a7963463b084e557663246e0390dee47f60&o="
+      }
+     ],
+     "pris": 3670
+    }
+   ]
+  },
+  {
+   "id": "nyar-oslo",
+   "ordning": 9,
+   "namn": "Oslo",
+   "land": "Norge",
+   "betyg": 2,
+   "fyrverkeri": "nej",
+   "gratis": true,
+   "bekraftat": true,
+   "text": "Kommunen ordnar varken fyrverkeri eller ljusshow i år, och privata raketer är förbjudna i centrum. Bra flygtider, men lugnare nyår och dyrt på plats.",
+   "kalla": {
+    "namn": "Oslo kommun",
+    "url": "https://aktuelt.oslo.kommune.no/hva-gjelder-for-fyrverkeri-i-oslo-pa-nyttarsaften"
+   },
+   "bild": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Nationaltheatret_evening.jpg/960px-Nationaltheatret_evening.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "av": "Orjanarvola",
+    "lic": "CC BY-SA 4.0",
+    "sida": "https://commons.wikimedia.org/wiki/File:Nationaltheatret_evening.jpg"
+   },
+   "resor": [
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-01",
+     "natter": 2,
+     "u": {
+      "bolag": "Ethiopian",
+      "fran": "ARN",
+      "till": "OSL",
+      "avg": "2026-12-30T06:40",
+      "ank": "2026-12-30T07:45",
+      "byten": 0,
+      "pris": 651,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQVJOcgcIARIDT1NMQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Ethiopian",
+      "fran": "OSL",
+      "till": "ARN",
+      "avg": "2027-01-01T18:45",
+      "ank": "2027-01-01T20:05",
+      "byten": 0,
+      "pris": 659,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDT1NMcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Cochs Pensjonat",
+       "betyg": 8.3,
+       "antal": 3190,
+       "km": 1,
+       "omr": "Majorstua",
+       "pris": 2454,
+       "url": "https://www.booking.com/hotel/no/cochs-pensjonat.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/422620137.jpg?k=e55b329fd3dc494f48ffbb38b48a0963ca12fc7f7dc02bc43b2b2d98c4e0bbbc&o="
+      },
+      {
+       "namn": "Citybox Oslo",
+       "betyg": 8.1,
+       "antal": 23934,
+       "km": 0.5,
+       "omr": "Oslo City Centre",
+       "pris": 2713,
+       "medlem": 2441,
+       "url": "https://www.booking.com/hotel/no/citybox-oslo.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/388743441.jpg?k=254e4d71e1866ee634aeaca1a98aeed8cc1ae33e9720ec728c9471b5a44f9e00&o="
+      }
+     ],
+     "pris": 2537
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-31",
+     "hem": "2027-01-01",
+     "natter": 1,
+     "u": {
+      "bolag": "Ethiopian",
+      "fran": "ARN",
+      "till": "OSL",
+      "avg": "2026-12-31T06:40",
+      "ank": "2026-12-31T07:45",
+      "byten": 0,
+      "pris": 1783,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVJOcgcIARIDT1NMQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Ethiopian",
+      "fran": "OSL",
+      "till": "ARN",
+      "avg": "2027-01-01T18:45",
+      "ank": "2027-01-01T20:05",
+      "byten": 0,
+      "pris": 659,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDT1NMcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Cochs Pensjonat",
+       "betyg": 8.3,
+       "antal": 3190,
+       "km": 1,
+       "omr": "Majorstua",
+       "pris": 1227,
+       "url": "https://www.booking.com/hotel/no/cochs-pensjonat.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/422620137.jpg?k=e55b329fd3dc494f48ffbb38b48a0963ca12fc7f7dc02bc43b2b2d98c4e0bbbc&o="
+      },
+      {
+       "namn": "Comfort Hotel Xpress Central Station",
+       "betyg": 8.4,
+       "antal": 5657,
+       "km": 0.6,
+       "omr": "Oslo City Centre",
+       "pris": 1471,
+       "url": "https://www.booking.com/hotel/no/comfort-xpress-central-station.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/748501059.jpg?k=4bf6f5b708daf9ab488829c6b6872fbcc0141fca40eb3dd5798c7b00d865eece&o="
+      }
+     ],
+     "pris": 3056
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-02",
+     "natter": 3,
+     "u": {
+      "bolag": "Ethiopian",
+      "fran": "ARN",
+      "till": "OSL",
+      "avg": "2026-12-30T06:40",
+      "ank": "2026-12-30T07:45",
+      "byten": 0,
+      "pris": 651,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQVJOcgcIARIDT1NMQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Norwegian",
+      "fran": "OSL",
+      "till": "ARN",
+      "avg": "2027-01-02T07:30",
+      "ank": "2027-01-02T08:40",
+      "byten": 0,
+      "pris": 899,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAyagcIARIDT1NMcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Cochs Pensjonat",
+       "betyg": 8.3,
+       "antal": 3190,
+       "km": 1,
+       "omr": "Majorstua",
+       "pris": 3681,
+       "url": "https://www.booking.com/hotel/no/cochs-pensjonat.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/422620137.jpg?k=e55b329fd3dc494f48ffbb38b48a0963ca12fc7f7dc02bc43b2b2d98c4e0bbbc&o="
+      },
+      {
+       "namn": "Citybox Oslo",
+       "betyg": 8.1,
+       "antal": 23934,
+       "km": 0.5,
+       "omr": "Oslo City Centre",
+       "pris": 3874,
+       "medlem": 3486,
+       "url": "https://www.booking.com/hotel/no/citybox-oslo.sv.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/388743441.jpg?k=254e4d71e1866ee634aeaca1a98aeed8cc1ae33e9720ec728c9471b5a44f9e00&o="
+      }
+     ],
+     "pris": 3391
+    }
+   ]
+  },
+  {
+   "id": "nyar-poznan",
+   "ordning": 10,
+   "namn": "Poznań",
+   "land": "Polen",
+   "betyg": 1,
+   "fyrverkeri": "nej",
+   "gratis": false,
+   "bekraftat": false,
+   "text": "Ingen stadsfest i år enligt lokala guider, så det blir restaurang, bar eller klubb. Tre nätter i fin gammal stad till lågt pris.",
+   "kalla": {
+    "namn": "sylwester.pl",
+    "url": "https://www.sylwester.pl/przewodnik/sylwester-w-poznaniu-2026/"
+   },
+   "bild": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Stary_Rynek_w_Poznaniu%2C_widok_z_drona_%28cropped%29.jpg/960px-Stary_Rynek_w_Poznaniu%2C_widok_z_drona_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "av": "Aneta Pawska",
+    "lic": "CC BY-SA 4.0",
+    "sida": "https://commons.wikimedia.org/wiki/File:Stary_Rynek_w_Poznaniu,_widok_z_drona_(cropped).jpg"
+   },
+   "resor": [
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-29",
+     "hem": "2027-01-01",
+     "natter": 3,
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "POZ",
+      "avg": "2026-12-29T07:00",
+      "ank": "2026-12-29T08:35",
+      "byten": 0,
+      "pris": 337,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI5agcIARIDQVJOcgcIARIDUE9aQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "POZ",
+      "till": "ARN",
+      "avg": "2027-01-01T14:45",
+      "ank": "2027-01-01T16:25",
+      "byten": 0,
+      "pris": 1002,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDUE9acgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Tumski Apartments 24h self check-in",
+       "betyg": 8,
+       "antal": 2887,
+       "km": 0.9,
+       "omr": "Nowe Miasto",
+       "pris": 2148,
+       "url": "https://www.booking.com/hotel/pl/tumski-apartments-24h-self-check-in.sv.html?checkin=2026-12-29&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/594569160.jpg?k=161444ff6dc81729dec29f28284a451f0e8e700f4e3aabe6d1b4c32f6364af0e&o="
+      },
+      {
+       "namn": "Hotel Altus Poznań Old Town - Destigo Hotels",
+       "betyg": 8.9,
+       "antal": 4885,
+       "km": 0.6,
+       "omr": "Stare Miasto District",
+       "pris": 3517,
+       "medlem": 3165,
+       "url": "https://www.booking.com/hotel/pl/altus.sv.html?checkin=2026-12-29&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/448050363.jpg?k=6a9d6f2c005c3ba2d71f6213eb93aedc8eb44a6945e65d3ad58bca82160262e3&o="
+      },
+      {
+       "namn": "Expo Śniadeckich",
+       "betyg": 8.6,
+       "antal": 230,
+       "km": 2.1,
+       "omr": "Grunwald",
+       "pris": 2856,
+       "medlem": 2570,
+       "url": "https://www.booking.com/hotel/pl/expo-sniadeckich.sv.html?checkin=2026-12-29&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/807192885.jpg?k=361f3aa3f1e388f4875d13b781d44116a5e503a37063bff1fed5c0dccc0a53dd&o="
+      }
+     ],
+     "pris": 2413
+    }
+   ]
+  },
+  {
+   "id": "nyar-milano",
+   "ordning": 11,
+   "namn": "Milano",
+   "land": "Italien",
+   "betyg": 4,
+   "fyrverkeri": "nej",
+   "gratis": true,
+   "bekraftat": true,
+   "text": "Gratiskonserten på Piazza del Duomo är tillbaka efter sju år, med bland andra Rkomi, Paola e Chiara och Rose Villain. Begränsat antal platser, måste förbokas.",
+   "kalla": {
+    "namn": "mentelocale",
+    "url": "https://www.mentelocale.it/milano/150697-capodanno-2027-in-piazza-duomo-a-milano-con-freshmula-paola-e-chiara-rkomi-e-rose-villain-come-prenotare.htm"
+   },
+   "bild": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Milan_Cathedral_from_Piazza_del_Duomo.jpg/960px-Milan_Cathedral_from_Piazza_del_Duomo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "av": "Jiuguang Wang",
+    "lic": "CC BY-SA 3.0",
+    "sida": "https://commons.wikimedia.org/wiki/File:Milan_Cathedral_from_Piazza_del_Duomo.jpg"
+   },
+   "resor": [
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-01",
+     "natter": 2,
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "BGY",
+      "avg": "2026-12-30T06:15",
+      "ank": "2026-12-30T09:00",
+      "byten": 0,
+      "pris": 915,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQVJOcgcIARIDQkdZQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "SWISS",
+      "fran": "MXP",
+      "till": "ARN",
+      "avg": "2027-01-01T19:20",
+      "ank": "2027-01-01T23:35",
+      "byten": 1,
+      "via": "ZRH",
+      "pris": 1775,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDTVhQcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Hotel Palladio",
+       "betyg": 8.2,
+       "antal": 2347,
+       "km": 2,
+       "omr": "Milano",
+       "pris": 2459,
+       "url": "https://www.booking.com/hotel/it/palladio-milano.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/14673066.jpg?k=0fa495db49a855d7f0785dc7a414ce9da9798300d197fe3426a3ce3dfdb28a90&o="
+      }
+     ],
+     "pris": 3920
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-31",
+     "hem": "2027-01-02",
+     "natter": 2,
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "BGY",
+      "avg": "2026-12-31T06:20",
+      "ank": "2026-12-31T09:05",
+      "byten": 0,
+      "pris": 925,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVJOcgcIARIDQkdZQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "BGY",
+      "till": "ARN",
+      "avg": "2027-01-02T21:00",
+      "ank": "2027-01-02T23:45",
+      "byten": 0,
+      "pris": 2285,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAyagcIARIDQkdZcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Hotel Palladio",
+       "betyg": 8.2,
+       "antal": 2347,
+       "km": 2,
+       "omr": "Milano",
+       "pris": 2459,
+       "url": "https://www.booking.com/hotel/it/palladio-milano.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/14673066.jpg?k=0fa495db49a855d7f0785dc7a414ce9da9798300d197fe3426a3ce3dfdb28a90&o="
+      },
+      {
+       "namn": "Hotel America",
+       "betyg": 8.6,
+       "antal": 1220,
+       "km": 2.3,
+       "omr": "P. Vittoria",
+       "pris": 2863,
+       "url": "https://www.booking.com/hotel/it/america-milano.sv.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/306161412.jpg?k=89504dcaff11503fb3ec3ec01bfebda5b28d3b3366759414eb88944431d4970e&o="
+      }
+     ],
+     "pris": 4440
+    }
+   ]
+  },
+  {
+   "id": "nyar-budapest",
+   "ordning": 12,
+   "namn": "Budapest",
+   "land": "Ungern",
+   "betyg": 2,
+   "fyrverkeri": "nej",
+   "gratis": false,
+   "bekraftat": false,
+   "text": "Ingen stor stadsfest eller officiellt fyrverkeri. Nyår firas på båtturer, i barer och med badfest (Sparty på Széchenyi är 30 december).",
+   "kalla": {
+    "namn": "Loudavým krokem: 15 städer nyår 2026",
+    "url": "https://loudavymkrokem.cz/en/new-years-eve-europe-cities/"
+   },
+   "bild": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Hungarian_Parliament_Building_from_across_the_Danube%2C_2025-01-11.jpg/960px-Hungarian_Parliament_Building_from_across_the_Danube%2C_2025-01-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "av": "Kilyann Le Hen",
+    "lic": "CC BY 4.0",
+    "sida": "https://commons.wikimedia.org/wiki/File:Hungarian_Parliament_Building_from_across_the_Danube,_2025-01-11.jpg"
+   },
+   "resor": [
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-31",
+     "hem": "2027-01-01",
+     "natter": 1,
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "BUD",
+      "avg": "2026-12-31T09:50",
+      "ank": "2026-12-31T12:10",
+      "byten": 0,
+      "pris": 1381,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVJOcgcIARIDQlVEQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "BUD",
+      "till": "ARN",
+      "avg": "2027-01-01T18:25",
+      "ank": "2027-01-01T20:50",
+      "byten": 0,
+      "pris": 1277,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDQlVEcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Villa Kristal Hotel",
+       "betyg": 8.4,
+       "antal": 353,
+       "km": 2.4,
+       "omr": "11. Újbuda",
+       "pris": 2626,
+       "url": "https://www.booking.com/hotel/hu/villa-kristal.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/881663015.jpg?k=1fc2ce69acae9c8f96aef5e2b273c448e8317c908b64e35f3cb82419e31b3a2c&o="
+      },
+      {
+       "namn": "BP Studio Apartments",
+       "betyg": 8.2,
+       "antal": 378,
+       "km": 1,
+       "omr": "08. Józsefváros",
+       "pris": 3496,
+       "url": "https://www.booking.com/hotel/hu/bp-studio-apartments-budapest.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/654216419.jpg?k=04b62b34cf08197d7857fee5842ac6cdcb70b81a61480e5c60314e9e9168a900&o="
+      },
+      {
+       "namn": "LuxyPano - Your Lucky Day",
+       "betyg": 9.8,
+       "antal": 65,
+       "km": 1.3,
+       "omr": "01. Budavár",
+       "pris": 3694,
+       "url": "https://www.booking.com/hotel/hu/luxypano-apartment-i-luxury-panorama.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/743453169.jpg?k=e35be767a6e9444c7681da43da8caed12d78c5bf7df744f7bde4764340fe7009&o="
+      }
+     ],
+     "pris": 3971
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-01",
+     "natter": 2,
+     "u": {
+      "bolag": "Wizz Air",
+      "fran": "ARN",
+      "till": "BUD",
+      "avg": "2026-12-30T20:30",
+      "ank": "2026-12-30T22:50",
+      "byten": 0,
+      "pris": 669,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQVJOcgcIARIDQlVEQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "BUD",
+      "till": "ARN",
+      "avg": "2027-01-01T18:25",
+      "ank": "2027-01-01T20:50",
+      "byten": 0,
+      "pris": 1277,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDQlVEcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "BP Studio Apartments",
+       "betyg": 8.2,
+       "antal": 378,
+       "km": 1,
+       "omr": "08. Józsefváros",
+       "pris": 5244,
+       "url": "https://www.booking.com/hotel/hu/bp-studio-apartments-budapest.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/654216419.jpg?k=04b62b34cf08197d7857fee5842ac6cdcb70b81a61480e5c60314e9e9168a900&o="
+      },
+      {
+       "namn": "Buda Studio Apartments",
+       "betyg": 8.8,
+       "antal": 175,
+       "km": 1.9,
+       "omr": "01. Budavár",
+       "pris": 5437,
+       "url": "https://www.booking.com/hotel/hu/buda-studio-apartments.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/705707153.jpg?k=c482c119175826596cf8c6f6e70707604b95b005714701b38b7033794349cea7&o="
+      }
+     ],
+     "pris": 4568
+    }
+   ]
+  },
+  {
+   "id": "nyar-london",
+   "ordning": 13,
+   "namn": "London",
+   "land": "Storbritannien",
+   "betyg": 5,
+   "fyrverkeri": "ja",
+   "gratis": false,
+   "bekraftat": true,
+   "text": "Det stora fyrverkeriet vid London Eye när Big Ben slår tolv. Kräver biljett, £40–55, och säljs bara via Ticketmaster. Kolla att biljetter finns kvar innan ni bokar resa.",
+   "kalla": {
+    "namn": "Loudavým krokem: 15 städer nyår 2026",
+    "url": "https://loudavymkrokem.cz/en/new-years-eve-europe-cities/"
+   },
+   "bild": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/London-Eye-2009.JPG/960px-London-Eye-2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "av": "Khamtran",
+    "lic": "CC BY-SA 3.0",
+    "sida": "https://commons.wikimedia.org/wiki/File:London-Eye-2009.JPG"
+   },
+   "resor": [
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-31",
+     "hem": "2027-01-01",
+     "natter": 1,
+     "u": {
+      "bolag": "British Airways",
+      "fran": "ARN",
+      "till": "LHR",
+      "avg": "2026-12-31T11:30",
+      "ank": "2026-12-31T13:20",
+      "byten": 0,
+      "pris": 2412,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVJOcgcIARIDTEhSQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "STN",
+      "till": "ARN",
+      "avg": "2027-01-01T20:50",
+      "ank": "2027-01-02T00:10",
+      "byten": 0,
+      "pris": 404,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDU1ROcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Citadines Barbican London",
+       "betyg": 8.5,
+       "antal": 2003,
+       "km": 2.6,
+       "omr": "Clerkenwell",
+       "pris": 2791,
+       "url": "https://www.booking.com/hotel/gb/citadinesbarbican.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/244952729.jpg?k=c1070f97b296dbed6ffbb348f0eff5e5361ffcdb769d6c222f82b073df664ca8&o="
+      }
+     ],
+     "pris": 4212
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-01",
+     "natter": 2,
+     "u": {
+      "bolag": "Norwegian",
+      "fran": "ARN",
+      "till": "LGW",
+      "avg": "2026-12-30T07:00",
+      "ank": "2026-12-30T08:35",
+      "byten": 0,
+      "pris": 2299,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQVJOcgcIARIDTEdXQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "STN",
+      "till": "ARN",
+      "avg": "2027-01-01T20:50",
+      "ank": "2027-01-02T00:10",
+      "byten": 0,
+      "pris": 404,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDU1ROcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "hub London Clerkenwell",
+       "betyg": 8.2,
+       "antal": 189,
+       "km": 2.3,
+       "omr": "Clerkenwell",
+       "pris": 5381,
+       "url": "https://www.booking.com/hotel/gb/hub-london-clerkenwell.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/774879446.jpg?k=6b04a2680247f8fb940af729f84bb0eb9dba5c2b3710c9ffd63de0a8356fbfee&o="
+      }
+     ],
+     "pris": 5394
+    }
+   ]
+  },
+  {
+   "id": "nyar-amsterdam",
+   "ordning": 14,
+   "namn": "Amsterdam",
+   "land": "Nederländerna",
+   "betyg": 4,
+   "fyrverkeri": "ja",
+   "gratis": true,
+   "bekraftat": true,
+   "text": "Fyrverkerishow på Museumplein kring midnatt. Första nyåret med förbud mot privata raketer.",
+   "kalla": {
+    "namn": "Loudavým krokem: 15 städer nyår 2026",
+    "url": "https://loudavymkrokem.cz/en/new-years-eve-europe-cities/"
+   },
+   "bild": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Imagen_de_los_canales_conc%C3%A9ntricos_en_%C3%81msterdam.png/960px-Imagen_de_los_canales_conc%C3%A9ntricos_en_%C3%81msterdam.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "av": "Andrés Barrios",
+    "lic": "CC BY-SA 4.0",
+    "sida": "https://commons.wikimedia.org/wiki/File:Imagen_de_los_canales_conc%C3%A9ntricos_en_%C3%81msterdam.png"
+   },
+   "resor": [
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-31",
+     "hem": "2027-01-01",
+     "natter": 1,
+     "u": {
+      "bolag": "Norwegian",
+      "fran": "ARN",
+      "till": "AMS",
+      "avg": "2026-12-31T08:50",
+      "ank": "2026-12-31T11:00",
+      "byten": 0,
+      "pris": 1399,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVJOcgcIARIDQU1TQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "SAS",
+      "fran": "AMS",
+      "till": "ARN",
+      "avg": "2027-01-01T19:00",
+      "ank": "2027-01-01T21:00",
+      "byten": 0,
+      "pris": 2565,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDQU1TcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Voyagers Amsterdam",
+       "betyg": 8.3,
+       "antal": 546,
+       "km": 0.7,
+       "omr": "Oude Centrum",
+       "pris": 2669,
+       "url": "https://www.booking.com/hotel/nl/voyagers-amsterdam.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/580409858.jpg?k=688a6a4884e370d0b73f453a86cce80b5260eedf72b7e11ebbe62ee6d257f8a6&o="
+      },
+      {
+       "namn": "Pension Homeland",
+       "betyg": 8.7,
+       "antal": 2831,
+       "km": 1.6,
+       "omr": "Amsterdams centrum",
+       "pris": 3203,
+       "medlem": 2883,
+       "url": "https://www.booking.com/hotel/nl/pension-homeland.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/931082271.jpg?k=84e07c4a1802ecbd380c90ff545c2483465a995837d1791e822b55f0e930da3b&o="
+      }
+     ],
+     "pris": 5299
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-31",
+     "hem": "2027-01-03",
+     "natter": 3,
+     "u": {
+      "bolag": "Norwegian",
+      "fran": "ARN",
+      "till": "AMS",
+      "avg": "2026-12-31T08:50",
+      "ank": "2026-12-31T11:00",
+      "byten": 0,
+      "pris": 1399,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVJOcgcIARIDQU1TQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Norwegian",
+      "fran": "AMS",
+      "till": "ARN",
+      "avg": "2027-01-03T18:30",
+      "ank": "2027-01-03T20:30",
+      "byten": 0,
+      "pris": 1665,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAzagcIARIDQU1TcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "WestCord Art Hotel Amsterdam 3 stars",
+       "betyg": 8.9,
+       "antal": 3170,
+       "km": 2.8,
+       "omr": "Westerpark",
+       "pris": 7381,
+       "url": "https://www.booking.com/hotel/nl/westcord-art-hotel-amsterdam-3-stars.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/710643152.jpg?k=3f92ad760654c03690e59120d8983e88518b497c87a89b91964c9a23108b5dff&o="
+      },
+      {
+       "namn": "Catalonia Vondel Amsterdam",
+       "betyg": 8.3,
+       "antal": 2423,
+       "km": 1.5,
+       "omr": "Museumplein",
+       "pris": 8809,
+       "medlem": 7928,
+       "url": "https://www.booking.com/hotel/nl/vondel.sv.html?checkin=2026-12-31&checkout=2027-01-03&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/521671384.jpg?k=510e7df5f8528caa6e572ec9a072b92b5d6a83fa19c0a39502d783992c32e34d&o="
+      }
+     ],
+     "pris": 6755
+    }
+   ]
+  },
+  {
+   "id": "nyar-rom",
+   "ordning": 15,
+   "namn": "Rom",
+   "land": "Italien",
+   "betyg": 4,
+   "fyrverkeri": "nej",
+   "gratis": true,
+   "bekraftat": true,
+   "text": "Gratis konsert på Circo Massimo från 21:00 med bland andra Gigi D’Agostino, Noemi och Fiorella Mannoia. Inget officiellt fyrverkeri.",
+   "kalla": {
+    "namn": "Turismo Roma",
+    "url": "https://turismoroma.it/en/node/181237"
+   },
+   "bild": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/960px-Colosseo_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "av": "FeaturedPics",
+    "lic": "CC BY-SA 4.0",
+    "sida": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
+   },
+   "resor": [
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-01",
+     "natter": 1,
+     "u": {
+      "bolag": "Air Serbia",
+      "fran": "ARN",
+      "till": "FCO",
+      "avg": "2026-12-30T20:45",
+      "ank": "2026-12-31T08:15",
+      "byten": 1,
+      "via": "BEG",
+      "pris": 1610,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQVJOcgcIARIDRkNPQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "FCO",
+      "till": "ARN",
+      "avg": "2027-01-01T21:00",
+      "ank": "2027-01-02T00:15",
+      "byten": 0,
+      "pris": 2264,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDRkNPcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "The river corner",
+       "betyg": 8.7,
+       "antal": 449,
+       "km": 2.3,
+       "omr": "Rom",
+       "pris": 1875,
+       "url": "https://www.booking.com/hotel/it/the-river-corner.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/373089780.jpg?k=3057c7cd9e3d9a62e7d914f7d4e9ec5dbed517135ffb8dccb15a3a2bce025ad3&o="
+      },
+      {
+       "namn": "Re Monti",
+       "betyg": 8.4,
+       "antal": 575,
+       "km": 1,
+       "omr": "Colosseo",
+       "pris": 2402,
+       "medlem": 2173,
+       "url": "https://www.booking.com/hotel/it/chocolat-inn.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/308754145.jpg?k=a46a9f2fca599297a7414f16bc35f7f0be4408cb3ea3f9e306ca9cfc7dab11ab&o="
+      },
+      {
+       "namn": "Appartamento Conte Vittorio",
+       "betyg": 9.3,
+       "antal": 36,
+       "km": 2.1,
+       "omr": "Termini tågstation",
+       "pris": 2369,
+       "medlem": 2145,
+       "url": "https://www.booking.com/hotel/it/conte-vittorio.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/21142153.jpg?k=688f7e29355d0ada6626fd24cf6a510725f69ddb26efd63e8fbe7a0c06f2e635&o="
+      }
+     ],
+     "pris": 4812,
+     "natt": true
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-01",
+     "natter": 2,
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "FCO",
+      "avg": "2026-12-30T07:30",
+      "ank": "2026-12-30T10:40",
+      "byten": 0,
+      "pris": 2127,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQVJOcgcIARIDRkNPQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "FCO",
+      "till": "ARN",
+      "avg": "2027-01-01T21:00",
+      "ank": "2027-01-02T00:15",
+      "byten": 0,
+      "pris": 2264,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDRkNPcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Ritmo Blues Guest House",
+       "betyg": 8.2,
+       "antal": 713,
+       "km": 2.1,
+       "omr": "Termini tågstation",
+       "pris": 2515,
+       "url": "https://www.booking.com/hotel/it/ritmo-blues-bed-and-breakfast.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/320162880.jpg?k=80b209ce4020fcf7580c3bbe4f166ac080b65d3243f5c259b7f291cb13009672&o="
+      },
+      {
+       "namn": "Giusi Rooms - Aetheria Esquilinus Guesthouse",
+       "betyg": 8,
+       "antal": 842,
+       "km": 1.5,
+       "omr": "Termini tågstation",
+       "pris": 3411,
+       "medlem": 3070,
+       "url": "https://www.booking.com/hotel/it/portafortuna-b-b.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/890479861.jpg?k=5f1168ac04eae203f46b9a79ae6c7ca17f8712dcc0f24dfb63ad79bd98d3ee4b&o="
+      },
+      {
+       "namn": "7miracles of Rome",
+       "betyg": 9.1,
+       "antal": 47,
+       "km": 2.3,
+       "omr": "Termini tågstation",
+       "pris": 2896,
+       "url": "https://www.booking.com/hotel/it/7miracles-of-rome.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/846152889.jpg?k=c574df2b09fa68c229e6869f684d3f1263d57b48d39a94f47c7b8cbd7ed64d6f&o="
+      }
+     ],
+     "pris": 5649
+    }
+   ]
+  },
+  {
+   "id": "nyar-paris",
+   "ordning": 16,
+   "namn": "Paris",
+   "land": "Frankrike",
+   "betyg": 4,
+   "fyrverkeri": "ja",
+   "gratis": true,
+   "bekraftat": false,
+   "text": "Gratis på Champs-Élysées. Förra året var det ljusshow på Triumfbågen 23:50 och fyrverkeri vid midnatt. Årets program är bara preliminärt.",
+   "kalla": {
+    "namn": "Loudavým krokem: 15 städer nyår 2026",
+    "url": "https://loudavymkrokem.cz/en/new-years-eve-europe-cities/"
+   },
+   "bild": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg/960px-Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "av": "ZeusUpsistos",
+    "lic": "CC BY-SA 4.0",
+    "sida": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg"
+   },
+   "resor": [
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-31",
+     "hem": "2027-01-01",
+     "natter": 1,
+     "u": {
+      "bolag": "Transavia",
+      "fran": "ARN",
+      "till": "ORY",
+      "avg": "2026-12-31T11:40",
+      "ank": "2026-12-31T14:35",
+      "byten": 0,
+      "pris": 2195,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVJOcgcIARIDT1JZQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Transavia",
+      "fran": "ORY",
+      "till": "ARN",
+      "avg": "2027-01-01T14:55",
+      "ank": "2027-01-01T17:40",
+      "byten": 0,
+      "pris": 1002,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDT1JZcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Hôtel De Venise",
+       "betyg": 8.5,
+       "antal": 2616,
+       "km": 2.7,
+       "omr": "12:e arr. - Gare de Lyon–Bercy",
+       "pris": 2195,
+       "url": "https://www.booking.com/hotel/fr/de-venise.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/831810307.jpg?k=5adec173db9536015068c0fe1f10882aa742dd5ad93907df8bdceac5f6e7032c&o="
+      },
+      {
+       "namn": "Hotel Alhambra",
+       "betyg": 8.1,
+       "antal": 3708,
+       "km": 1.5,
+       "omr": "11:e arr. - Bastille - République",
+       "pris": 2470,
+       "url": "https://www.booking.com/hotel/fr/alhambra-paris.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/20502505.jpg?k=ba567678b7c8b5a812bc2e885d52d77a92d0398ce43ff4be50295ac092a1f95a&o="
+      }
+     ],
+     "pris": 4295
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-01",
+     "natter": 2,
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "BVA",
+      "avg": "2026-12-30T17:20",
+      "ank": "2026-12-30T19:55",
+      "byten": 0,
+      "pris": 1819,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQVJOcgcIARIDQlZBQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Transavia",
+      "fran": "ORY",
+      "till": "ARN",
+      "avg": "2027-01-01T14:55",
+      "ank": "2027-01-01T17:40",
+      "byten": 0,
+      "pris": 1002,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDT1JZcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Avenir Hotel Montmartre",
+       "betyg": 8.2,
+       "antal": 4564,
+       "km": 2.9,
+       "omr": "Montmartre",
+       "pris": 3918,
+       "url": "https://www.booking.com/hotel/fr/avenir-montmartre.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/58904369.jpg?k=46df67c579b97833b00d4cbe4a97d3c06238e22dabd452d71bbda2a6de56e790&o="
+      }
+     ],
+     "pris": 4780
+    }
+   ]
+  },
+  {
+   "id": "nyar-edinburgh",
+   "ordning": 17,
+   "namn": "Edinburgh",
+   "land": "Skottland",
+   "betyg": 5,
+   "fyrverkeri": "ja",
+   "gratis": false,
+   "bekraftat": true,
+   "text": "Hogmanay, en av världens mest kända nyårsfester. Gatufest från 20:00 och fyrverkeri över slottet vid midnatt. Biljett till gatufesten kostar £39–45.",
+   "kalla": {
+    "namn": "Loudavým krokem: 15 städer nyår 2026",
+    "url": "https://loudavymkrokem.cz/en/new-years-eve-europe-cities/"
+   },
+   "bild": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Edinburgh%2C_UK_-_panoramio_%2840%29.jpg/960px-Edinburgh%2C_UK_-_panoramio_%2840%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "av": "Gyula Péter",
+    "lic": "CC BY 3.0",
+    "sida": "https://commons.wikimedia.org/wiki/File:Edinburgh,_UK_-_panoramio_(40).jpg"
+   },
+   "resor": [
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-31",
+     "hem": "2027-01-01",
+     "natter": 1,
+     "u": {
+      "bolag": "Norwegian",
+      "fran": "ARN",
+      "till": "EDI",
+      "avg": "2026-12-31T12:00",
+      "ank": "2026-12-31T13:15",
+      "byten": 0,
+      "pris": 1599,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVJOcgcIARIDRURJQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Norwegian",
+      "fran": "EDI",
+      "till": "ARN",
+      "avg": "2027-01-01T17:55",
+      "ank": "2027-01-01T21:10",
+      "byten": 0,
+      "pris": 1747,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDRURJcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Hotel Ceilidh-Donia",
+       "betyg": 9.3,
+       "antal": 2017,
+       "km": 2.1,
+       "omr": "Newington",
+       "pris": 3672,
+       "medlem": 3304,
+       "frukost": true,
+       "url": "https://www.booking.com/hotel/gb/ceilidh-donia.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/349769038.jpg?k=4502a43caee823046675a88524a720d131771108a9855339444e220472f2bb76&o="
+      },
+      {
+       "namn": "Hampton By Hilton Edinburgh West End",
+       "betyg": 8.3,
+       "antal": 5891,
+       "km": 1.4,
+       "omr": "Haymarket",
+       "pris": 6105,
+       "frukost": true,
+       "url": "https://www.booking.com/hotel/gb/hampton-by-hilton-edinburgh-west-end.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/875583695.jpg?k=d712ba9370adf91826c120d4e6c958273a75de716268c2c029ca9e890109af6a&o="
+      }
+     ],
+     "pris": 5182
+    }
+   ]
+  },
+  {
+   "id": "nyar-prag",
+   "ordning": 18,
+   "namn": "Prag",
+   "land": "Tjeckien",
+   "betyg": 3,
+   "fyrverkeri": "nej",
+   "gratis": true,
+   "bekraftat": true,
+   "text": "Folkfest på Gamla stans torg och Václavplatsen, gratis. Inget stadsfyrverkeri, och större raketer är förbjudna i centrum.",
+   "kalla": {
+    "namn": "Loudavým krokem: 15 städer nyår 2026",
+    "url": "https://loudavymkrokem.cz/en/new-years-eve-europe-cities/"
+   },
+   "bild": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg/960px-Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "av": "A.Savin",
+    "lic": "FAL",
+    "sida": "https://commons.wikimedia.org/wiki/File:Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg"
+   },
+   "resor": [
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-01",
+     "natter": 1,
+     "u": {
+      "bolag": "Air Serbia",
+      "fran": "ARN",
+      "till": "PRG",
+      "avg": "2026-12-30T20:45",
+      "ank": "2026-12-31T08:05",
+      "byten": 1,
+      "via": "BEG",
+      "pris": 1137,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQVJOcgcIARIDUFJHQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "KLM",
+      "fran": "PRG",
+      "till": "ARN",
+      "avg": "2027-01-01T18:30",
+      "ank": "2027-01-01T23:00",
+      "byten": 1,
+      "via": "AMS",
+      "pris": 1823,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDUFJHcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "HONEST Smichov",
+       "betyg": 8.9,
+       "antal": 2222,
+       "km": 2.7,
+       "omr": "Prag 05",
+       "pris": 2880,
+       "url": "https://www.booking.com/hotel/cz/honest-apartments.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/930180246.jpg?k=405a7ecc434ff402194ac3e60b6381efb19303865e57ad6ff5578fa068ef0781&o="
+      },
+      {
+       "namn": "Old Town Square Apartments",
+       "betyg": 8,
+       "antal": 13448,
+       "km": 0.45,
+       "omr": "Prag 01",
+       "pris": 3801,
+       "medlem": 3444,
+       "url": "https://www.booking.com/hotel/cz/old-town-square-apartments.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/242710752.jpg?k=11f43404aba1d4d2c69ec7d94bf08c2d4c12f20d11d01ef0ea7af0669383099a&o="
+      },
+      {
+       "namn": "Lengo Apartment Smichov",
+       "betyg": 9.2,
+       "antal": 34,
+       "km": 2.3,
+       "omr": "Prag 05",
+       "pris": 2975,
+       "url": "https://www.booking.com/hotel/cz/lengo-apartment-smichov.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/700186209.jpg?k=e2db506d20aee8ed851876a2fa6ebb0ad6463f65691a9d311d86fd082ff2282b&o="
+      }
+     ],
+     "pris": 4400,
+     "natt": true
+    },
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-31",
+     "hem": "2027-01-01",
+     "natter": 1,
+     "u": {
+      "bolag": "LOT",
+      "fran": "ARN",
+      "till": "PRG",
+      "avg": "2026-12-31T07:45",
+      "ank": "2026-12-31T12:10",
+      "byten": 1,
+      "via": "WAW",
+      "pris": 1805,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVJOcgcIARIDUFJHQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "KLM",
+      "fran": "PRG",
+      "till": "ARN",
+      "avg": "2027-01-01T18:30",
+      "ank": "2027-01-01T23:00",
+      "byten": 1,
+      "via": "AMS",
+      "pris": 1823,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDUFJHcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "HONEST Smichov",
+       "betyg": 8.9,
+       "antal": 2222,
+       "km": 2.7,
+       "omr": "Prag 05",
+       "pris": 2880,
+       "url": "https://www.booking.com/hotel/cz/honest-apartments.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/930180246.jpg?k=405a7ecc434ff402194ac3e60b6381efb19303865e57ad6ff5578fa068ef0781&o="
+      },
+      {
+       "namn": "Old Town Square Apartments",
+       "betyg": 8,
+       "antal": 13448,
+       "km": 0.45,
+       "omr": "Prag 01",
+       "pris": 3801,
+       "medlem": 3444,
+       "url": "https://www.booking.com/hotel/cz/old-town-square-apartments.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/242710752.jpg?k=11f43404aba1d4d2c69ec7d94bf08c2d4c12f20d11d01ef0ea7af0669383099a&o="
+      },
+      {
+       "namn": "Lengo Apartment Smichov",
+       "betyg": 9.2,
+       "antal": 34,
+       "km": 2.3,
+       "omr": "Prag 05",
+       "pris": 2975,
+       "url": "https://www.booking.com/hotel/cz/lengo-apartment-smichov.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/700186209.jpg?k=e2db506d20aee8ed851876a2fa6ebb0ad6463f65691a9d311d86fd082ff2282b&o="
+      }
+     ],
+     "pris": 5068
+    }
+   ]
+  },
+  {
+   "id": "nyar-wien",
+   "ordning": 19,
+   "namn": "Wien",
+   "land": "Österrike",
+   "betyg": 4,
+   "fyrverkeri": "nej",
+   "gratis": true,
+   "bekraftat": true,
+   "text": "Silvesterpfad: gratis musik, mat och vals genom hela innerstaden kl. 14–02. Vid midnatt dansar man till An der schönen blauen Donau vid Stephansplatz.",
+   "kalla": {
+    "namn": "Loudavým krokem: 15 städer nyår 2026",
+    "url": "https://loudavymkrokem.cz/en/new-years-eve-europe-cities/"
+   },
+   "bild": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Wien_-_Stephansdom_%281%29.JPG/960px-Wien_-_Stephansdom_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "av": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "sida": "https://commons.wikimedia.org/wiki/File:Wien_-_Stephansdom_(1).JPG"
+   },
+   "resor": [
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-31",
+     "hem": "2027-01-01",
+     "natter": 1,
+     "u": {
+      "bolag": "Ryanair",
+      "fran": "ARN",
+      "till": "VIE",
+      "avg": "2026-12-31T10:15",
+      "ank": "2026-12-31T12:30",
+      "byten": 0,
+      "pris": 1752,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVJOcgcIARIDVklFQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Air Serbia",
+      "fran": "VIE",
+      "till": "ARN",
+      "avg": "2027-01-01T15:00",
+      "ank": "2027-01-01T20:00",
+      "byten": 1,
+      "via": "BEG",
+      "pris": 1285,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDVklFcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Miki Stays - 200m zum Prater",
+       "betyg": 8.3,
+       "antal": 601,
+       "km": 2,
+       "omr": "02. Leopoldstadt",
+       "pris": 3125,
+       "url": "https://www.booking.com/hotel/at/200mzumprater.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/896629735.jpg?k=5766005d5b5d37366212889472c3553c5725bd83c53a94b1b35b236958c6a263&o="
+      },
+      {
+       "namn": "URBANAUTS STUDIOS Fillgrader",
+       "betyg": 8.3,
+       "antal": 1113,
+       "km": 1.5,
+       "omr": "Mariahilfer Strasse",
+       "pris": 3823,
+       "medlem": 3441,
+       "url": "https://www.booking.com/hotel/at/urbanauts-studios-fillgrader.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/482233844.jpg?k=887a172f271456ff61fc2c7ca3813e74999786d2294a814ce6469715aaeac502&o="
+      },
+      {
+       "namn": "Hotel Daniel Vienna - Smart Lifestyle Near City Centre",
+       "betyg": 8.7,
+       "antal": 4324,
+       "km": 2.3,
+       "omr": "03. Landstraße",
+       "pris": 3790,
+       "url": "https://www.booking.com/hotel/at/daniel-vienna.sv.html?checkin=2026-12-31&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/316058302.jpg?k=346b73825e3ce11280876b7ac37629d01335a84954e453370050ec1e9c6303c0&o="
+      }
+     ],
+     "pris": 4600
+    }
+   ]
+  },
+  {
+   "id": "nyar-barcelona",
+   "ordning": 20,
+   "namn": "Barcelona",
+   "land": "Spanien",
+   "betyg": 4,
+   "fyrverkeri": "ja",
+   "gratis": true,
+   "bekraftat": false,
+   "text": "Stor gratisshow på Montjuïc vid midnatt, i år planerad till Anella Olímpica. Runt 10 grader.",
+   "kalla": {
+    "namn": "Loudavým krokem: 15 städer nyår 2026",
+    "url": "https://loudavymkrokem.cz/en/new-years-eve-europe-cities/"
+   },
+   "bild": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Barcelona_-_Font_M%C3%A0gica_-_2016.jpg/960px-Barcelona_-_Font_M%C3%A0gica_-_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "av": "Avda",
+    "lic": "CC BY-SA 3.0",
+    "sida": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Font_M%C3%A0gica_-_2016.jpg"
+   },
+   "resor": [
+    {
+     "typ": "flyg+hotell",
+     "ut": "2026-12-30",
+     "hem": "2027-01-01",
+     "natter": 2,
+     "u": {
+      "bolag": "Finnair",
+      "fran": "ARN",
+      "till": "BCN",
+      "avg": "2026-12-30T12:25",
+      "ank": "2026-12-30T19:55",
+      "byten": 1,
+      "via": "HEL",
+      "pris": 2779,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQVJOcgcIARIDQkNOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "h": {
+      "bolag": "Ryanair",
+      "fran": "BCN",
+      "till": "ARN",
+      "avg": "2027-01-01T20:35",
+      "ank": "2027-01-02T00:20",
+      "byten": 0,
+      "pris": 1711,
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDQkNOcgcIARIDQVJOQAFIAXABggELCP___________wGYAQI&curr=SEK&hl=sv&gl=se"
+     },
+     "hotell": [
+      {
+       "namn": "Hostal Europa",
+       "betyg": 8,
+       "antal": 7186,
+       "km": 0.7,
+       "omr": "Ramblas",
+       "pris": 3074,
+       "url": "https://www.booking.com/hotel/es/hostal-europa.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/238509706.jpg?k=0d7379edcbafb26db9f6c570a98c26288f50b5cce6c04881ca0486aca5746d0d&o="
+      },
+      {
+       "namn": "Praktik Bakery",
+       "betyg": 8.6,
+       "antal": 1898,
+       "km": 1.2,
+       "omr": "Eixample",
+       "pris": 4028,
+       "url": "https://www.booking.com/hotel/es/praktik-bakery.sv.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&group_children=0&selected_currency=SEK",
+       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/138557661.jpg?k=d8d0d764c25097b7c6d10323a530371151485d9a5db299accfb4b63bb080d57f&o="
+      }
+     ],
+     "pris": 6027
+    }
+   ]
+  }
+ ]
+}

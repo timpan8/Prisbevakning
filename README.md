@@ -14,6 +14,12 @@ Prisbevakning av inköpslistan (Todoist): bästa pris per vara, bästa butikspak
 - `local/` – insamlingen som körs på Tims dator utan AI (07:45, 11:45, 19:45) via den gemensamma jobbköraren i `C:\Users\TimLi\Dev\Automation` (jobbfil `jobs\prisbevakning.json`). Hämtar Prisjakt och Blocket med paus mellan förfrågningarna, kontrollerar resultatet, uppdaterar databasen och pushar. Kontrollfilen `senaste-kontroll.json` hamnar i `Automation\output\prisbevakning\`.
 - Claude-rutinen "Prisbevakning – inköpslistan" (08:15 och 20:15) synkar varor från Todoist, granskar datan, hämtar Tradera (har botspärr mot annat än webbläsare) och butikerna utanför Prisjakt enligt butiksregistret, och skickar notiser. Rutinen pushar aldrig själv: den lägger sina resultat i `inbox/` (ignoreras av git) och jobbet `prisbevakning-inkorg` på datorn tillämpar och publicerar dem inom 15 minuter. Se `RUTIN.md`.
 
+## Nyår (fliken Nyår, öppen utan kod)
+Nyårsresor 2026/27 från Arlanda till 20 städer i Europa, med omröstning. Dela https://timpan8.github.io/Prisbevakning/#/nyar.
+- `data/nyar.json` – städer, årets nyårsprogram med källa, flyg, hotell och paket. Priser per person när två delar rum. Insamlat för hand 2026-12-27 (Google Flights, Booking, SAS Holidays); **inget jobb uppdaterar filen**. Resor vars utresa har gått döljs, och när alla har gått försvinner fliken ur menyn.
+- Villkor vid urvalet: framme senast kl. 15 på nyårsafton, ingen hemresa före kl. 12 den 1 januari, hem senast 3 januari. Hotell: eget badrum, betyg minst 8, minst 20 recensioner, högst 3 km från centrum. Hotellpriset är det utan inloggning; Bookings medlemspris visas bredvid.
+- `nyar/sida.js` och `nyar/sida.css` – fliken. Rösterna använder stugornas ntfy-ämne med `hus = "nyar-<stad>"` och sparas därför av samma jobb i `data/stugor-roster.json`.
+
 ## Resor (fliken Resor)
 Letar riktigt billiga resor för två från Stockholm: weekend, vecka i värmen, långresa och billigaste Malaga-flyg.
 - `resor/installningar.json` – mål och maxpriser per kategori (totalt för två; Malaga per person).
@@ -40,4 +46,4 @@ Letar bostadsrätt åt Tim: helst 3 rum, utropspris högst 4 mkr, högst 40 min 
 - `boende/berika.mjs` – startas av merge i bakgrunden när något saknas: restid med SL:s öppna reseplanerare (`boende/sl.mjs`, tunnelbanestationerna i `boende/tbana.json`) och annonstext från mäklarens sida, samtidigt. Sparas löpande i cacher i `Automationstate` (restid per läge ≈ 100 m, text per URL), så ett avbrott tappar inget; när den är klar lägger den en tom `boende-berika-*.json` i inkorgen så att resultatet läggs in och publiceras.
 - `data/boende.enc.json` – databasen, krypterad med koden. `data/boende-val.enc.json` – gillningar/ogillningar, skrivs av sidan via GitHub (samma nyckel som arkivet).
 
-Koden är ett enkelt lås, inte stark säkerhet – en kort kod går att gissa. `data/resor.json` och `data/stugor.json` är inte krypterade (bara offentliga erbjudanden).
+Koden är ett enkelt lås, inte stark säkerhet – en kort kod går att gissa. `data/resor.json`, `data/stugor.json` och `data/nyar.json` är inte krypterade (bara offentliga erbjudanden).
