@@ -2,7 +2,7 @@
  "om": "Nyårsresor 2026/27 från Stockholm (fliken Nyår). Priser per person när två delar rum. Insamlat för hand 2026-12-27 från Google Flights, Booking, Ryanair, Skåne Aviation, SJ, FlixBus, Tallink Silja, Viking Line, Airbnb, Reseguiden (TripX), SAS Holidays, Norwegian Holidays, Ticket, Solfaktor, Expedia med flera; poängen räknas ut i nyar/poang.js; priserna på flyg och hotell kan läsas om med collector/nyar.js och nyar/uppdatera.mjs.",
  "hamtat": "2026-12-27T03:41:00+01:00",
  "mal": 1500,
- "paketHamtat": "2026-12-27T04:21:00+01:00",
+ "paketHamtat": "2026-12-27T04:35:00+01:00",
  "max": 3000,
  "paketMax": 6500,
  "stader": [
@@ -4025,8 +4025,7 @@
        "st": 4,
        "km": 4.6,
        "kmf": 4.1,
-       "pp": 3757,
-       "frukost": true,
+       "pp": 3730,
        "url": "https://se.trip.com/packages/list?adult=2&child=0&infants=0&aCityCode=HEL&dCityCode=STO&tripWay=round-trip&classType=ys&dDate=2026-12-30&rDate=2027-01-02&hCity=277&iDate=2026-12-30&oDate=2027-01-02&room=1&destinationName=Helsingfors&isOversea=true&locale=sv-SE&curr=SEK"
       },
       {
@@ -6026,15 +6025,6 @@
      },
      "hotell": [
       {
-       "namn": "CityHub Copenhagen",
-       "betyg": 9.4,
-       "st": 2,
-       "km": 2.2,
-       "kmf": 1.5,
-       "pp": 3066,
-       "url": "https://se.trip.com/packages/list?adult=2&child=0&infants=0&aCityCode=CPH&dCityCode=STO&tripWay=round-trip&classType=ys&dDate=2026-12-31&rDate=2027-01-03&hCity=260&iDate=2026-12-31&oDate=2027-01-03&room=1&destinationName=K%C3%B6penhamn&isOversea=true&locale=sv-SE&curr=SEK"
-      },
-      {
        "namn": "Go Hotel City",
        "betyg": 7.9,
        "antal": 6015,
@@ -6057,7 +6047,7 @@
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/944824911.jpg?k=8cefd4f57c2ab3b13d84f1c0e8ba2c891f9b2346a3fe3cd2b589d0b2286fd946&o="
       }
      ],
-     "pris": 3066
+     "pris": 3152
     },
     {
      "typ": "flyg+hotell",
@@ -6249,15 +6239,6 @@
        "pp": 3656,
        "url": "https://se.trip.com/packages/list?adult=2&child=0&infants=0&aCityCode=CPH&dCityCode=STO&tripWay=round-trip&classType=ys&dDate=2026-12-30&rDate=2027-01-03&hCity=260&iDate=2026-12-30&oDate=2027-01-03&room=1&destinationName=K%C3%B6penhamn&isOversea=true&locale=sv-SE&curr=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/259263076.jpg?k=98bc9491b9d1a8d8349d322d6f7bd3ba61b0b4ea13e6a9d67701b169ee0641b1&o="
-      },
-      {
-       "namn": "CityHub Copenhagen",
-       "betyg": 9.4,
-       "st": 2,
-       "km": 2.2,
-       "kmf": 1.5,
-       "pp": 3666,
-       "url": "https://se.trip.com/packages/list?adult=2&child=0&infants=0&aCityCode=CPH&dCityCode=STO&tripWay=round-trip&classType=ys&dDate=2026-12-30&rDate=2027-01-03&hCity=260&iDate=2026-12-30&oDate=2027-01-03&room=1&destinationName=K%C3%B6penhamn&isOversea=true&locale=sv-SE&curr=SEK"
       },
       {
        "namn": "Wakeup Copenhagen – Carsten Niebuhrs Gade",
@@ -9808,27 +9789,6 @@
        "pp": 3063,
        "url": "https://se.trip.com/packages/list?adult=2&child=0&infants=0&aCityCode=OSL&dCityCode=STO&tripWay=round-trip&classType=ys&dDate=2026-12-30&rDate=2027-01-02&hCity=827&iDate=2026-12-30&oDate=2027-01-02&room=1&destinationName=Oslo&isOversea=true&locale=sv-SE&curr=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/951414507.jpg?k=75ba2b0909f64ac1e02b71e59958e016c2febc888d81512400db304ec706fee1&o="
-      },
-      {
-       "namn": "Quality Hotel Hasle Linie",
-       "betyg": 9.1,
-       "st": 4,
-       "km": 3.6,
-       "kmf": 4,
-       "pp": 3134,
-       "url": "https://se.trip.com/packages/list?adult=2&child=0&infants=0&aCityCode=OSL&dCityCode=STO&tripWay=round-trip&classType=ys&dDate=2026-12-30&rDate=2027-01-02&hCity=827&iDate=2026-12-30&oDate=2027-01-02&room=1&destinationName=Oslo&isOversea=true&locale=sv-SE&curr=SEK"
-      },
-      {
-       "namn": "Anker Hotel",
-       "betyg": 8.1,
-       "antal": 16315,
-       "st": 3,
-       "km": 1.2,
-       "kmf": 1.6,
-       "pp": 3158,
-       "frukost": true,
-       "url": "https://se.trip.com/packages/list?adult=2&child=0&infants=0&aCityCode=OSL&dCityCode=STO&tripWay=round-trip&classType=ys&dDate=2026-12-30&rDate=2027-01-02&hCity=827&iDate=2026-12-30&oDate=2027-01-02&room=1&destinationName=Oslo&isOversea=true&locale=sv-SE&curr=SEK",
-       "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/443994853.jpg?k=7853a83253590558fd2fc4c497d3594e08f89a83762d7d4a98a3cc2df778c437&o="
       }
      ],
      "pris": 2792
@@ -10069,7 +10029,7 @@
        "st": 3,
        "km": 1.2,
        "kmf": 1.6,
-       "pp": 3601,
+       "pp": 3668,
        "frukost": true,
        "url": "https://se.trip.com/packages/list?adult=2&child=0&infants=0&aCityCode=OSL&dCityCode=STO&tripWay=round-trip&classType=ys&dDate=2026-12-30&rDate=2027-01-03&hCity=827&iDate=2026-12-30&oDate=2027-01-03&room=1&destinationName=Oslo&isOversea=true&locale=sv-SE&curr=SEK",
        "bild": "https://cf.bstatic.com/xdata/images/hotel/max500/443994853.jpg?k=7853a83253590558fd2fc4c497d3594e08f89a83762d7d4a98a3cc2df778c437&o="
@@ -17009,7 +16969,6 @@
        "km": 0.7,
        "kmf": 2.5,
        "pp": 5380,
-       "frukost": true,
        "url": "https://se.trip.com/packages/list?adult=2&child=0&infants=0&aCityCode=WAW&dCityCode=STO&tripWay=round-trip&classType=ys&dDate=2026-12-30&rDate=2027-01-03&hCity=293&iDate=2026-12-30&oDate=2027-01-03&room=1&destinationName=Warszawa&isOversea=true&locale=sv-SE&curr=SEK"
       }
      ],
