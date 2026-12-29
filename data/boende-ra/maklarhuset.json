@@ -7509,7 +7509,7 @@
  },
  "685633": {
   "forst": "2026-12-29T08:00:48.924Z",
-  "senast": "2026-12-29T08:00:48.924Z",
+  "senast": "2026-12-29T08:45:06.308Z",
   "falt": {
    "kalla": "maklarhuset",
    "kod": "685633",
@@ -7525,7 +7525,22 @@
    "lat": 59.33408,
    "lon": 17.98379,
    "kommande": true,
-   "maklare": "Mäklarhuset"
+   "maklare": "Mäklarhuset",
+   "maklarText": {
+    "url": "https://www.maklarhuset.se/bostad/sverige/stockholm/bromma/tranebergsvagen/685633",
+    "beskrivning": "Med stolthet kan jag nu presentera detta fantastiska hem i ett av Tranebergs mest eftertraktade lägen! Högst upp i huset, i gavel, finner vi denna unika och genomtänkta etagelägenhet med en imponerande totalyta om 158 kvm (102 + 56 kvm). Här kombineras generösa ytor, charmiga originaldetaljer och en flexibel planlösning med härligt ljusinsläpp.\n\n- Ett sällsynt tillfälle att förvärva ert framtida hem i ett av Tranebergs mest attraktiva lägen\n- Radhuskänsla\n- Genomtänkt och anpassningsbar planlösning som kan disponeras som antingen 4 eller 5 rum och kök, utifrån familjens behov\n- Möjlighet till tre eller fyra sovrum\n- Två badrum med dusch\n- Rymligt vardagsrum på entréplanet med gott om plats för både umgänge och avkoppling\n- Generös balkong som sträcker sig runt hela vardagsrummet. Belägen i eftertraktat söderläge, där solen kan avnjutas från förmiddagen ända fram mot kvällen.\n-Social planlösning med en naturlig matplats med utrymme för ett större matbord med flera sittande\n- Tidstypisk funkischarm med flera bevarade originaldetaljer, däribland fiskbensparkett, plankgolv, generös takhöjd om cirka 2,7 meter och vackra fönsternischer i sten\n- Möjlighet till egen permanent parkeringsplats till en förmånlig kostnad om endast 665 kr per månad\n- Stabil och lågt belånad bostadsrättsförening med flera av de större underhållsarbetena genomförda\n- Utmärkt läge med tunnelbanan och Alviks Torg på bekvämt gångavstånd, där ett brett utbud av kommunikationer, butiker och service finns tillgängligt\n- Natur och friluftsliv med vackra promenadvägar i närområdet samt närhet till Mälarens badplatser och båtliv\n\nDenna bostaden vill ni inte missa- varmt välkommen på visning!\n\nHälsningar, Jenny på Mäklarhuset",
+    "kallaText": "ld",
+    "rubrik": "Tranebergsvägen 38, 3+4tr- Etage, Bromma",
+    "avgift": 9187,
+    "rum": 4,
+    "vaning": "3",
+    "hiss": true,
+    "kvm": 102,
+    "byggar": 1934,
+    "balkong": true,
+    "langd": 1713,
+    "datum": "2026-12-29"
+   }
   }
  },
  "685958": {
