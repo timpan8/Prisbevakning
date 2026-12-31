@@ -2891,7 +2891,7 @@
  },
  "654475": {
   "forst": "2026-12-31T07:45:34.391Z",
-  "senast": "2026-12-31T07:45:34.391Z",
+  "senast": "2026-12-31T08:30:05.273Z",
   "falt": {
    "kalla": "maklarhuset",
    "kod": "654475",
@@ -2907,7 +2907,19 @@
    "lat": 59.29377,
    "lon": 18.10914,
    "kommande": true,
-   "maklare": "Mäklarhuset"
+   "maklare": "Mäklarhuset",
+   "maklarText": {
+    "url": "https://www.maklarhuset.se/bostad/sverige/stockholm/johanneshov/malmovagen/654475",
+    "beskrivning": "Nu ges en sällsynt möjlighet att förvärva en helt nyproducerad tvåa om cirka 36 kvm i attraktiva Hammarbyhöjden. Bostaden kommer att uppföras i ett eftertraktat gavelläge och erbjuder en unik chans att flytta in i ett helt nytt hem!\n\nHär kombineras fördelarna med nyproduktion och modern standard med tryggheten i en äldre och stabil bostadsrättsförening. Resultatet blir ett bekvämt och långsiktigt boende där du får ett helt nytt hem i en etablerad och välskött förening.\n\nDen kommande bostaden kommer att ligga på en lugn gata i omtyckta Hammarbyhöjden – ett område som uppskattas för sin perfekta balans mellan stad och natur. På några minuters promenad når du tunnelbanan som tar dig till Södermalm och city på kort tid. I närområdet finns även Hammarbyhöjdens centrum med caféer, restauranger, matbutiker och service.\n\nFör den som uppskattar natur och friluftsliv ligger Nackareservatet runt hörnet med löpspår, badsjöar och stora grönområden.\n\nDetta är en unik chans att skapa ett helt nytt hem i ett av söderorts mest eftertraktade områden.\n\nVarmt välkommen att anmäla ditt intresse redan idag.",
+    "kallaText": "ld",
+    "rubrik": "Malmövägen 28, Johanneshov",
+    "kvm": 36.1,
+    "avgift": 2962,
+    "rum": 2,
+    "hiss": true,
+    "langd": 1102,
+    "datum": "2026-12-31"
+   }
   }
  },
  "654515": {
