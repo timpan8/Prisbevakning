@@ -26689,7 +26689,7 @@
  },
  "5299422": {
   "forst": "2026-11-29T08:45:10.247Z",
-  "senast": "2026-12-22T19:30:05.579Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "5299422",
@@ -26704,7 +26704,7 @@
    "vaning": "1",
    "avgift": 4386,
    "utrop": 2295000,
-   "publicerad": "2026-11-22",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/31575559_1440x0.jpg",
     "https://bcdn.se/images/cache/40433969_1440x0.jpg",
@@ -36570,7 +36570,7 @@
  },
  "5483242": {
   "forst": "2026-12-05T19:45:05.456Z",
-  "senast": "2026-12-26T08:00:11.531Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "5483242",
@@ -36585,7 +36585,7 @@
    "vaning": "5",
    "avgift": 4443,
    "utrop": 3250000,
-   "publicerad": "2025-12-26",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/43551772_1440x0.jpg",
     "https://bcdn.se/images/cache/43551775_1440x0.jpg",
@@ -47307,7 +47307,7 @@
  },
  "5619989": {
   "forst": "2026-12-05T19:45:05.456Z",
-  "senast": "2026-12-26T19:45:05.409Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "5619989",
@@ -47320,12 +47320,12 @@
    "rum": 2,
    "kvm": 65,
    "avgift": 5760,
-   "publicerad": "2025-12-26",
+   "publicerad": "2027-01-01",
    "bilder": [
+    "https://bcdn.se/images/cache/58218069_1440x0.jpg",
     "https://bcdn.se/images/cache/58218031_1440x0.jpg",
     "https://bcdn.se/images/cache/58218119_1440x0.jpg",
     "https://bcdn.se/images/cache/58218033_1440x0.jpg",
-    "https://bcdn.se/images/cache/58218069_1440x0.jpg",
     "https://bcdn.se/images/cache/58218035_1440x0.jpg"
    ],
    "balkong": true,
@@ -47335,7 +47335,11 @@
    "kommande": true,
    "typ": "Lägenhet",
    "nyproduktion": false,
-   "vaning": "BV"
+   "vaning": "BV",
+   "utrop": 3195000,
+   "visningar": [
+    "2027-01-10T14:40:00.000Z"
+   ]
   }
  },
  "5620070": {
@@ -47807,7 +47811,7 @@
  },
  "5625684": {
   "forst": "2026-12-05T19:45:05.456Z",
-  "senast": "2026-12-26T19:45:05.409Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "5625684",
@@ -47821,7 +47825,7 @@
    "kvm": 61,
    "vaning": "1",
    "avgift": 4993,
-   "publicerad": "2025-12-26",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/57914043_1440x0.jpg",
     "https://bcdn.se/images/cache/57914045_1440x0.jpg",
@@ -47835,7 +47839,11 @@
    "maklare": "LF Fastighetsförmedling",
    "kommande": true,
    "typ": "Lägenhet",
-   "nyproduktion": false
+   "nyproduktion": false,
+   "utrop": 1795000,
+   "visningar": [
+    "2027-01-10T11:00:00.000Z"
+   ]
   }
  },
  "5625823": {
@@ -49600,7 +49608,7 @@
  },
  "5644196": {
   "forst": "2026-12-03T19:45:03.908Z",
-  "senast": "2026-12-03T19:45:03.908Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "5644196",
@@ -49627,7 +49635,9 @@
    "budgivning": false,
    "maklare": "HusmanHagberg",
    "typ": "Lägenhet",
-   "nyproduktion": false
+   "nyproduktion": false,
+   "status": "borttagen",
+   "borta": true
   }
  },
  "5644316": {
@@ -51814,7 +51824,7 @@
  },
  "5667462": {
   "forst": "2026-12-05T19:45:05.456Z",
-  "senast": "2026-12-05T19:45:05.456Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "5667462",
@@ -51842,7 +51852,9 @@
    "maklare": "Fastighetsbyrån",
    "kommande": true,
    "typ": "Lägenhet",
-   "nyproduktion": false
+   "nyproduktion": false,
+   "status": "borttagen",
+   "borta": true
   }
  },
  "5667533": {
@@ -55314,7 +55326,7 @@
  },
  "5699322": {
   "forst": "2026-12-05T19:45:05.456Z",
-  "senast": "2026-12-26T19:45:05.409Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "5699322",
@@ -55329,7 +55341,7 @@
    "vaning": "-1",
    "avgift": 3931,
    "utrop": 2625000,
-   "publicerad": "2025-12-26",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/52759280_1440x0.jpg",
     "https://bcdn.se/images/cache/52759296_1440x0.jpg",
@@ -55344,7 +55356,10 @@
    "maklare": "Mäklarhuset",
    "kommande": true,
    "typ": "Lägenhet",
-   "nyproduktion": false
+   "nyproduktion": false,
+   "visningar": [
+    "2027-01-10T14:15:00.000Z"
+   ]
   }
  },
  "5699470": {
@@ -62942,7 +62957,7 @@
  },
  "5787305": {
   "forst": "2026-11-28T17:45:04.796Z",
-  "senast": "2026-12-22T08:00:08.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "5787305",
@@ -62957,9 +62972,9 @@
    "vaning": "3",
    "avgift": 5570,
    "utrop": 3595000,
-   "publicerad": "2026-11-22",
+   "publicerad": "2027-01-01",
    "visningar": [
-    "2026-11-30T16:30:00.000Z"
+    "2027-01-10T12:15:00.000Z"
    ],
    "bilder": [
     "https://bcdn.se/images/cache/48153683_1440x0.jpg",
@@ -64856,7 +64871,7 @@
  },
  "5808326": {
   "forst": "2026-12-05T19:45:05.456Z",
-  "senast": "2026-12-05T19:45:05.456Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "5808326",
@@ -64884,7 +64899,9 @@
    "maklare": "Mäklarringen",
    "kommande": true,
    "typ": "Lägenhet",
-   "nyproduktion": false
+   "nyproduktion": false,
+   "status": "borttagen",
+   "borta": true
   }
  },
  "5808434": {
@@ -67379,7 +67396,7 @@
  },
  "5833942": {
   "forst": "2026-12-05T07:45:07.382Z",
-  "senast": "2026-12-05T07:45:07.382Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "5833942",
@@ -67408,7 +67425,9 @@
    "maklare": "Tomas Mäklarbyrå",
    "kommande": true,
    "typ": "Lägenhet",
-   "nyproduktion": false
+   "nyproduktion": false,
+   "status": "borttagen",
+   "borta": true
   }
  },
  "5833957": {
@@ -74907,7 +74926,7 @@
  },
  "5895836": {
   "forst": "2026-12-02T19:45:05.367Z",
-  "senast": "2026-12-23T19:45:10.441Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "5895836",
@@ -74922,7 +74941,7 @@
    "vaning": "2",
    "avgift": 6064,
    "utrop": 2695000,
-   "publicerad": "2026-10-24",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/49875982_1440x0.jpg",
     "https://bcdn.se/images/cache/49875983_1440x0.jpg",
@@ -94973,7 +94992,7 @@
  },
  "5999981": {
   "forst": "2026-12-05T07:45:07.382Z",
-  "senast": "2026-12-05T07:45:07.382Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "5999981",
@@ -94991,7 +95010,9 @@
    "budgivning": false,
    "kommande": true,
    "typ": "Lägenhet",
-   "nyproduktion": false
+   "nyproduktion": false,
+   "status": "borttagen",
+   "borta": true
   }
  },
  "6000091": {
@@ -114922,7 +114943,7 @@
  },
  "6108228": {
   "forst": "2026-11-28T17:45:04.796Z",
-  "senast": "2026-12-22T08:00:08.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6108228",
@@ -114937,13 +114958,13 @@
    "vaning": "8",
    "avgift": 3840,
    "utrop": 3350000,
-   "publicerad": "2026-11-22",
+   "publicerad": "2027-01-01",
    "bilder": [
-    "https://bcdn.se/images/cache/53278422_1440x0.jpg",
+    "https://bcdn.se/images/cache/53278322_1440x0.jpg",
     "https://bcdn.se/images/cache/53278424_1440x0.jpg",
-    "https://bcdn.se/images/cache/53278324_1440x0.jpg",
     "https://bcdn.se/images/cache/53278328_1440x0.jpg",
-    "https://bcdn.se/images/cache/53278322_1440x0.jpg"
+    "https://bcdn.se/images/cache/53278326_1440x0.jpg",
+    "https://bcdn.se/images/cache/53278422_1440x0.jpg"
    ],
    "balkong": true,
    "hiss": true,
@@ -117585,7 +117606,7 @@
  },
  "6118611": {
   "forst": "2026-12-04T20:30:07.198Z",
-  "senast": "2026-12-04T20:30:07.198Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6118611",
@@ -117624,7 +117645,11 @@
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://www.svenskfast.se/bostadsratt/stockholm/ekero/ekero/ekero-tatort/ekero-ekbacken/clas-horns-vag-7b/460304/",
    "bostadId": "4193187",
-   "detaljHamtad": "2026-12-04"
+   "detaljHamtad": "2026-12-04",
+   "status": "sald",
+   "slutpris": 3995000,
+   "datum": "2026-12-22",
+   "borta": true
   }
  },
  "6119070": {
@@ -137016,7 +137041,7 @@
  },
  "6190577": {
   "forst": "2026-12-03T19:45:03.908Z",
-  "senast": "2026-12-03T19:45:03.908Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6190577",
@@ -137028,16 +137053,19 @@
    "lon": 18.19448229,
    "rum": 2,
    "kvm": 51,
-   "vaning": "1",
+   "vaning": "1 av 3",
    "avgift": 3355,
    "utrop": 1595000,
-   "publicerad": "2026-09-04",
+   "publicerad": "2026-08-31",
    "bilder": [
-    "https://bcdn.se/images/cache/54633621_1440x0.jpg",
+    "https://bcdn.se/images/cache/54633622_1440x0.jpg",
     "https://bcdn.se/images/cache/54633623_1440x0.jpg",
     "https://bcdn.se/images/cache/54633620_1440x0.jpg",
-    "https://bcdn.se/images/cache/54633622_1440x0.jpg",
-    "https://bcdn.se/images/cache/54633619_1440x0.jpg"
+    "https://bcdn.se/images/cache/54633619_1440x0.jpg",
+    "https://bcdn.se/images/cache/54633624_1440x0.jpg",
+    "https://bcdn.se/images/cache/54633625_1440x0.jpg",
+    "https://bcdn.se/images/cache/54633626_1440x0.jpg",
+    "https://bcdn.se/images/cache/54633627_1440x0.jpg"
    ],
    "balkong": true,
    "hiss": true,
@@ -137045,7 +137073,18 @@
    "prisAndrad": true,
    "maklare": "Notar",
    "typ": "Lägenhet",
-   "nyproduktion": false
+   "nyproduktion": false,
+   "drift": 417,
+   "byggar": 1974,
+   "brf": "BRF Sågenvägen",
+   "visningar": [
+    "2027-01-09T23:00:00.000Z"
+   ],
+   "visad": 584,
+   "upplatelse": "Bostadsrätt",
+   "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/S13494/OBJ5PLF7ZK2M7X9KP64BK/Booli",
+   "bostadId": "759502",
+   "detaljHamtad": "2027-01-01"
   }
  },
  "6190696": {
@@ -137444,7 +137483,7 @@
  },
  "6191790": {
   "forst": "2026-12-04T08:45:06.953Z",
-  "senast": "2026-12-04T08:45:06.953Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6191790",
@@ -137456,10 +137495,10 @@
    "lon": 18.19737155,
    "rum": 3,
    "kvm": 74,
-   "vaning": "5",
-   "avgift": 6143,
-   "utrop": 2650000,
-   "publicerad": "2026-08-06",
+   "vaning": "5 av 8",
+   "avgift": 6389,
+   "utrop": 2600000,
+   "publicerad": "2026-07-07",
    "visningar": [
     "2026-12-06T13:00:00.000Z"
    ],
@@ -137472,11 +137511,17 @@
    ],
    "balkong": true,
    "hiss": true,
-   "budgivning": false,
+   "budgivning": true,
    "prisAndrad": true,
    "maklare": "Widerlöv",
    "typ": "Lägenhet",
-   "nyproduktion": false
+   "nyproduktion": false,
+   "drift": 685,
+   "byggar": 1961,
+   "prisAndring": -95000,
+   "upplatelse": "Bostadsrätt",
+   "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/S13959/OBJ5PLXRG62MSKMPWB4B8/Booli",
+   "detaljHamtad": "2027-01-01"
   }
  },
  "6191887": {
@@ -138457,7 +138502,7 @@
  },
  "6195055": {
   "forst": "2026-12-03T19:45:03.908Z",
-  "senast": "2026-12-03T19:45:03.908Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6195055",
@@ -138468,10 +138513,10 @@
    "lat": 59.44477192,
    "lon": 18.09056832,
    "rum": 2,
-   "kvm": 41,
-   "vaning": "1",
+   "kvm": 29,
+   "vaning": "1 av 6",
    "utrop": 2695000,
-   "publicerad": "2026-09-04",
+   "publicerad": "2026-08-07",
    "bilder": [
     "https://bcdn.se/images/cache/54707517_1440x0.jpg",
     "https://bcdn.se/images/cache/54707518_1440x0.jpg",
@@ -138484,7 +138529,12 @@
    "prisAndrad": true,
    "maklare": "Mäklarringen",
    "typ": "Lägenhet",
-   "nyproduktion": false
+   "nyproduktion": false,
+   "drift": 1320,
+   "byggar": 2024,
+   "prisAndring": -300000,
+   "maklarUrl": "https://www.maklarringen.se/extern/OBJ5PLWXNL3822L6X5WAD",
+   "detaljHamtad": "2027-01-01"
   }
  },
  "6195271": {
@@ -139370,7 +139420,7 @@
  },
  "6198698": {
   "forst": "2026-11-29T08:45:10.247Z",
-  "senast": "2026-12-22T19:30:05.579Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6198698",
@@ -139385,7 +139435,7 @@
    "vaning": "4",
    "avgift": 4980,
    "utrop": 1550000,
-   "publicerad": "2026-11-22",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/54829651_1440x0.jpg",
     "https://bcdn.se/images/cache/54829656_1440x0.jpg",
@@ -144747,7 +144797,7 @@
  },
  "6212469": {
   "forst": "2026-11-30T20:00:05.936Z",
-  "senast": "2026-12-22T19:30:05.579Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6212469",
@@ -144761,14 +144811,14 @@
    "kvm": 59,
    "vaning": "2",
    "avgift": 3833,
-   "utrop": 3850000,
-   "publicerad": "2026-11-22",
+   "utrop": 3695000,
+   "publicerad": "2027-01-01",
    "bilder": [
-    "https://bcdn.se/images/cache/55020568_1440x0.jpg",
-    "https://bcdn.se/images/cache/55020571_1440x0.jpg",
     "https://bcdn.se/images/cache/55020573_1440x0.jpg",
-    "https://bcdn.se/images/cache/55020576_1440x0.jpg",
-    "https://bcdn.se/images/cache/55020580_1440x0.jpg"
+    "https://bcdn.se/images/cache/55020580_1440x0.jpg",
+    "https://bcdn.se/images/cache/55020571_1440x0.jpg",
+    "https://bcdn.se/images/cache/55020586_1440x0.jpg",
+    "https://bcdn.se/images/cache/55020576_1440x0.jpg"
    ],
    "balkong": true,
    "budgivning": false,
@@ -144784,7 +144834,10 @@
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan/stockholms-stad/objekt/?objektID=3495453",
    "bostadId": "636124",
-   "detaljHamtad": "2026-12-21"
+   "detaljHamtad": "2026-12-21",
+   "visningar": [
+    "2027-01-07T17:00:00.000Z"
+   ]
   }
  },
  "6212480": {
@@ -147637,7 +147690,7 @@
  },
  "6219453": {
   "forst": "2026-11-29T08:45:10.247Z",
-  "senast": "2026-12-22T19:30:05.579Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6219453",
@@ -147652,7 +147705,7 @@
    "vaning": "2",
    "avgift": 7010,
    "utrop": 2295000,
-   "publicerad": "2026-11-22",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/55169774_1440x0.jpg",
     "https://bcdn.se/images/cache/55169775_1440x0.jpg",
@@ -150401,7 +150454,7 @@
  },
  "6226465": {
   "forst": "2026-11-29T08:45:10.247Z",
-  "senast": "2026-12-22T19:30:05.579Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6226465",
@@ -150415,11 +150468,11 @@
    "kvm": 85,
    "vaning": "7",
    "avgift": 7198,
-   "utrop": 2195000,
-   "publicerad": "2026-11-22",
+   "utrop": 2095000,
+   "publicerad": "2027-01-01",
    "bilder": [
-    "https://bcdn.se/images/cache/55322453_1440x0.jpg",
     "https://bcdn.se/images/cache/55322431_1440x0.jpg",
+    "https://bcdn.se/images/cache/55322453_1440x0.jpg",
     "https://bcdn.se/images/cache/55322455_1440x0.jpg",
     "https://bcdn.se/images/cache/55322432_1440x0.jpg",
     "https://bcdn.se/images/cache/55322435_1440x0.jpg"
@@ -150430,7 +150483,10 @@
    "prisAndrad": true,
    "maklare": "LF Fastighetsförmedling",
    "typ": "Lägenhet",
-   "nyproduktion": false
+   "nyproduktion": false,
+   "visningar": [
+    "2027-01-10T13:45:00.000Z"
+   ]
   }
  },
  "6226549": {
@@ -151501,7 +151557,7 @@
  },
  "6229125": {
   "forst": "2026-12-03T19:45:03.908Z",
-  "senast": "2026-12-03T19:45:03.908Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6229125",
@@ -151529,7 +151585,9 @@
    "maklare": "Notar",
    "kommande": true,
    "typ": "Lägenhet",
-   "nyproduktion": false
+   "nyproduktion": false,
+   "status": "borttagen",
+   "borta": true
   }
  },
  "6229203": {
@@ -159277,7 +159335,7 @@
  },
  "6243655": {
   "forst": "2026-11-28T17:45:04.796Z",
-  "senast": "2027-01-01T07:30:03.925Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6243655",
@@ -165755,7 +165813,7 @@
  },
  "6256353": {
   "forst": "2026-12-02T19:45:05.367Z",
-  "senast": "2026-12-23T19:45:10.441Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6256353",
@@ -165770,9 +165828,9 @@
    "vaning": "3",
    "avgift": 5844,
    "utrop": 1895000,
-   "publicerad": "2026-10-24",
+   "publicerad": "2027-01-01",
    "visningar": [
-    "2026-12-06T12:00:00.000Z"
+    "2027-01-10T10:00:00.000Z"
    ],
    "bilder": [
     "https://bcdn.se/images/cache/57019957_1440x0.jpg",
@@ -168436,7 +168494,7 @@
  },
  "6260873": {
   "forst": "2026-12-02T19:45:05.367Z",
-  "senast": "2026-12-23T19:45:10.441Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6260873",
@@ -168450,9 +168508,9 @@
    "kvm": 63,
    "vaning": "2",
    "avgift": 5079,
-   "publicerad": "2026-10-24",
+   "publicerad": "2027-01-01",
    "visningar": [
-    "2026-12-04T11:00:00.000Z"
+    "2027-01-10T11:00:00.000Z"
    ],
    "bilder": [
     "https://bcdn.se/images/cache/56067482_1440x0.jpg",
@@ -168466,7 +168524,9 @@
    "maklare": "LF Fastighetsförmedling",
    "kommande": true,
    "typ": "Lägenhet",
-   "nyproduktion": false
+   "nyproduktion": false,
+   "utrop": 2395000,
+   "prisAndrad": true
   }
  },
  "6260986": {
@@ -168999,7 +169059,7 @@
  },
  "6262221": {
   "forst": "2026-12-03T09:00:07.766Z",
-  "senast": "2026-12-03T09:00:07.766Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6262221",
@@ -169026,7 +169086,9 @@
    "maklare": "LF Fastighetsförmedling",
    "kommande": true,
    "typ": "Lägenhet",
-   "nyproduktion": false
+   "nyproduktion": false,
+   "status": "borttagen",
+   "borta": true
   }
  },
  "6262443": {
@@ -171772,7 +171834,7 @@
  },
  "6268244": {
   "forst": "2026-11-29T08:45:10.247Z",
-  "senast": "2026-12-22T19:30:05.579Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6268244",
@@ -171785,11 +171847,11 @@
    "rum": 2,
    "kvm": 58,
    "vaning": "2",
-   "avgift": 5003,
+   "avgift": 5753,
    "utrop": 1495000,
-   "publicerad": "2026-11-22",
+   "publicerad": "2027-01-01",
    "visningar": [
-    "2026-12-06T10:30:00.000Z"
+    "2027-01-03T09:30:00.000Z"
    ],
    "bilder": [
     "https://bcdn.se/images/cache/56290587_1440x0.jpg",
@@ -173640,7 +173702,7 @@
  },
  "6271260": {
   "forst": "2026-11-29T08:45:10.247Z",
-  "senast": "2026-12-22T19:30:05.579Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6271260",
@@ -173655,7 +173717,7 @@
    "vaning": "2",
    "avgift": 5170,
    "utrop": 1595000,
-   "publicerad": "2026-11-22",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/56245540_1440x0.jpg",
     "https://bcdn.se/images/cache/56245539_1440x0.jpg",
@@ -173668,7 +173730,10 @@
    "prisAndrad": true,
    "maklare": "LF Fastighetsförmedling",
    "typ": "Lägenhet",
-   "nyproduktion": false
+   "nyproduktion": false,
+   "visningar": [
+    "2027-01-10T12:00:00.000Z"
+   ]
   }
  },
  "6271275": {
@@ -175454,7 +175519,7 @@
  },
  "6274117": {
   "forst": "2026-12-03T09:00:07.766Z",
-  "senast": "2027-01-01T07:30:03.925Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6274117",
@@ -175474,7 +175539,7 @@
     "https://bcdn.se/images/cache/41812194_1440x0.jpg",
     "https://bcdn.se/images/cache/56304929_1440x0.jpg",
     "https://bcdn.se/images/cache/56304931_1440x0.jpg",
-    "https://bcdn.se/images/cache/56304934_1440x0.jpg"
+    "https://bcdn.se/images/cache/56427749_1440x0.jpg"
    ],
    "balkong": true,
    "budgivning": false,
@@ -184830,7 +184895,7 @@
  },
  "6289413": {
   "forst": "2026-12-03T09:00:07.766Z",
-  "senast": "2026-12-24T07:45:06.838Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6289413",
@@ -184843,9 +184908,9 @@
    "rum": 2,
    "kvm": 45,
    "vaning": "4",
-   "avgift": 4233,
-   "utrop": 3095000,
-   "publicerad": "2026-10-25",
+   "avgift": 4318,
+   "utrop": 2900000,
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/52142752_1440x0.jpg",
     "https://bcdn.se/images/cache/52142737_1440x0.jpg",
@@ -184859,7 +184924,10 @@
    "maklare": "Bjurfors",
    "kommande": true,
    "typ": "Lägenhet",
-   "nyproduktion": false
+   "nyproduktion": false,
+   "visningar": [
+    "2027-01-10T12:00:00.000Z"
+   ]
   }
  },
  "6289427": {
@@ -187846,7 +187914,7 @@
  },
  "6291982": {
   "forst": "2026-12-03T09:00:07.766Z",
-  "senast": "2026-12-24T07:45:06.838Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6291982",
@@ -187861,7 +187929,7 @@
    "vaning": "1",
    "avgift": 6219,
    "utrop": 2750000,
-   "publicerad": "2026-10-25",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/57407036_1440x0.jpg",
     "https://bcdn.se/images/cache/57407037_1440x0.jpg",
@@ -187893,7 +187961,10 @@
     "kvm": 71,
     "langd": 143,
     "datum": "2026-12-03"
-   }
+   },
+   "visningar": [
+    "2027-01-10T11:00:00.000Z"
+   ]
   }
  },
  "6292002": {
@@ -195116,7 +195187,7 @@
  },
  "6301489": {
   "forst": "2026-12-02T19:45:05.367Z",
-  "senast": "2026-12-23T19:45:10.441Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6301489",
@@ -195130,8 +195201,8 @@
    "kvm": 60,
    "vaning": "1",
    "avgift": 4233,
-   "utrop": 2095000,
-   "publicerad": "2026-10-24",
+   "utrop": 1995000,
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/56811312_1440x0.jpg",
     "https://bcdn.se/images/cache/56811313_1440x0.jpg",
@@ -195144,7 +195215,11 @@
    "budgivning": false,
    "maklare": "Erik Olsson",
    "typ": "Lägenhet",
-   "nyproduktion": false
+   "nyproduktion": false,
+   "visningar": [
+    "2027-01-10T11:45:00.000Z"
+   ],
+   "prisAndrad": true
   }
  },
  "6301516": {
@@ -195713,7 +195788,7 @@
  },
  "6302114": {
   "forst": "2026-12-02T19:45:05.367Z",
-  "senast": "2026-12-23T19:45:10.441Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6302114",
@@ -195728,13 +195803,13 @@
    "vaning": "3",
    "avgift": 6154,
    "utrop": 3750000,
-   "publicerad": "2026-10-24",
+   "publicerad": "2027-01-01",
    "bilder": [
-    "https://bcdn.se/images/cache/56821969_1440x0.jpg",
-    "https://bcdn.se/images/cache/56821972_1440x0.jpg",
-    "https://bcdn.se/images/cache/56821975_1440x0.jpg",
-    "https://bcdn.se/images/cache/56821977_1440x0.jpg",
-    "https://bcdn.se/images/cache/56821980_1440x0.jpg"
+    "https://bcdn.se/images/cache/58346373_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346374_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346375_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346376_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346377_1440x0.jpg"
    ],
    "budgivning": false,
    "maklare": "BOSTHLM",
@@ -195760,7 +195835,10 @@
     "avgift": 6154,
     "langd": 143,
     "datum": "2026-12-03"
-   }
+   },
+   "visningar": [
+    "2027-01-10T10:30:00.000Z"
+   ]
   }
  },
  "6302153": {
@@ -197733,7 +197811,7 @@
  },
  "6304551": {
   "forst": "2026-12-02T07:45:05.545Z",
-  "senast": "2026-12-23T07:45:06.466Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6304551",
@@ -197748,7 +197826,7 @@
    "vaning": "1",
    "avgift": 4606,
    "utrop": 1895000,
-   "publicerad": "2026-10-24",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/57166019_1440x0.jpg",
     "https://bcdn.se/images/cache/57166030_1440x0.jpg",
@@ -199189,7 +199267,7 @@
  },
  "6306375": {
   "forst": "2026-12-02T19:45:05.367Z",
-  "senast": "2026-12-23T19:45:10.441Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6306375",
@@ -199203,7 +199281,7 @@
    "kvm": 77,
    "vaning": "4",
    "avgift": 6260,
-   "publicerad": "2026-10-24",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/56918164_1440x0.jpg",
     "https://bcdn.se/images/cache/56918165_1440x0.jpg",
@@ -199217,7 +199295,11 @@
    "maklare": "LF Fastighetsförmedling",
    "kommande": true,
    "typ": "Lägenhet",
-   "nyproduktion": false
+   "nyproduktion": false,
+   "utrop": 3295000,
+   "visningar": [
+    "2027-01-10T11:30:00.000Z"
+   ]
   }
  },
  "6306448": {
@@ -209345,7 +209427,7 @@
  },
  "6317551": {
   "forst": "2026-12-02T07:45:05.545Z",
-  "senast": "2026-12-23T19:45:10.441Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6317551",
@@ -209360,7 +209442,7 @@
    "vaning": "3",
    "avgift": 4232,
    "utrop": 3495000,
-   "publicerad": "2026-10-24",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/57102538_1440x0.jpg",
     "https://bcdn.se/images/cache/57102540_1440x0.jpg",
@@ -209388,7 +209470,10 @@
     "langd": 1316,
     "slutUrl": "https://www.notar.se/kopa-bostad/objekt/OBJ5PZC28P2GS3BRL59B7",
     "datum": "2026-12-15"
-   }
+   },
+   "visningar": [
+    "2027-01-10T13:00:00.000Z"
+   ]
   }
  },
  "6317569": {
@@ -213490,7 +213575,7 @@
  },
  "6322221": {
   "forst": "2026-12-02T07:45:05.545Z",
-  "senast": "2026-12-23T07:45:06.466Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6322221",
@@ -213505,7 +213590,7 @@
    "vaning": "2",
    "avgift": 4006,
    "utrop": 2295000,
-   "publicerad": "2026-10-24",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/57176551_1440x0.jpg",
     "https://bcdn.se/images/cache/57176552_1440x0.jpg",
@@ -213520,7 +213605,10 @@
    "maklare": "SkandiaMäklarna",
    "kommande": true,
    "typ": "Lägenhet",
-   "nyproduktion": false
+   "nyproduktion": false,
+   "visningar": [
+    "2027-01-10T11:00:00.000Z"
+   ]
   }
  },
  "6322283": {
@@ -215120,7 +215208,7 @@
  },
  "6324023": {
   "forst": "2026-12-02T07:45:05.545Z",
-  "senast": "2026-12-23T07:45:06.466Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6324023",
@@ -215135,9 +215223,9 @@
    "vaning": "7",
    "avgift": 6311,
    "utrop": 2295000,
-   "publicerad": "2026-11-23",
+   "publicerad": "2027-01-01",
    "visningar": [
-    "2026-12-06T11:00:00.000Z"
+    "2027-01-10T12:15:00.000Z"
    ],
    "bilder": [
     "https://bcdn.se/images/cache/57206431_1440x0.jpg",
@@ -224137,7 +224225,7 @@
  },
  "6333251": {
   "forst": "2026-11-30T20:00:05.936Z",
-  "senast": "2026-12-23T07:45:06.466Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6333251",
@@ -224150,8 +224238,8 @@
    "rum": 2,
    "kvm": 42,
    "vaning": "1",
-   "avgift": 2863,
-   "publicerad": "2026-11-23",
+   "avgift": 3006,
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/57344821_1440x0.jpg",
     "https://bcdn.se/images/cache/57344823_1440x0.jpg",
@@ -224186,7 +224274,11 @@
     "balkong": true,
     "langd": 3335,
     "datum": "2026-12-13"
-   }
+   },
+   "utrop": 2895000,
+   "visningar": [
+    "2027-01-10T10:00:00.000Z"
+   ]
   }
  },
  "6333281": {
@@ -224859,7 +224951,7 @@
  },
  "6333898": {
   "forst": "2026-11-30T20:00:05.936Z",
-  "senast": "2026-12-23T07:45:06.466Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6333898",
@@ -224873,13 +224965,13 @@
    "kvm": 52,
    "vaning": "7",
    "avgift": 3075,
-   "publicerad": "2026-11-23",
+   "publicerad": "2027-01-01",
    "bilder": [
-    "https://bcdn.se/images/cache/57352172_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346692_1440x0.jpg",
     "https://bcdn.se/images/cache/57352173_1440x0.jpg",
     "https://bcdn.se/images/cache/57352174_1440x0.jpg",
-    "https://bcdn.se/images/cache/57352175_1440x0.jpg",
-    "https://bcdn.se/images/cache/57352176_1440x0.jpg"
+    "https://bcdn.se/images/cache/58346693_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346694_1440x0.jpg"
    ],
    "balkong": true,
    "hiss": true,
@@ -224895,7 +224987,11 @@
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://www.bosthlm.se/objekt/1976225",
    "bostadId": "733890",
-   "detaljHamtad": "2026-12-19"
+   "detaljHamtad": "2026-12-19",
+   "utrop": 2995000,
+   "visningar": [
+    "2027-01-10T10:15:00.000Z"
+   ]
   }
  },
  "6333942": {
@@ -225121,7 +225217,7 @@
  },
  "6334201": {
   "forst": "2026-11-30T20:00:05.936Z",
-  "senast": "2026-12-23T07:45:06.466Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6334201",
@@ -225135,7 +225231,7 @@
    "kvm": 95,
    "vaning": "4",
    "avgift": 6835,
-   "publicerad": "2026-11-23",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/57356920_1440x0.jpg",
     "https://bcdn.se/images/cache/57356921_1440x0.jpg",
@@ -225149,7 +225245,11 @@
    "maklare": "LF Fastighetsförmedling",
    "kommande": true,
    "typ": "Lägenhet",
-   "nyproduktion": false
+   "nyproduktion": false,
+   "utrop": 3795000,
+   "visningar": [
+    "2027-01-10T10:40:00.000Z"
+   ]
   }
  },
  "6334204": {
@@ -229776,7 +229876,7 @@
  },
  "6339948": {
   "forst": "2026-11-30T20:00:05.936Z",
-  "senast": "2026-12-22T19:30:05.579Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6339948",
@@ -229791,7 +229891,7 @@
    "vaning": "1",
    "avgift": 2978,
    "utrop": 2395000,
-   "publicerad": "2026-11-22",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/57435609_1440x0.jpg",
     "https://bcdn.se/images/cache/57435612_1440x0.jpg",
@@ -229808,7 +229908,7 @@
    "byggar": 1942,
    "brf": "BRF Brickbandet",
    "visningar": [
-    "2027-01-10T11:00:00.000Z"
+    "2027-01-10T11:30:00.000Z"
    ],
    "visad": 408,
    "upplatelse": "Bostadsrätt",
@@ -230713,7 +230813,7 @@
  },
  "6340387": {
   "forst": "2026-11-30T20:00:05.936Z",
-  "senast": "2026-12-22T19:30:05.579Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6340387",
@@ -230727,7 +230827,7 @@
    "kvm": 73,
    "vaning": "3",
    "avgift": 6277,
-   "publicerad": "2026-11-22",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/57446779_1440x0.jpg",
     "https://bcdn.se/images/cache/57446780_1440x0.jpg",
@@ -236719,7 +236819,7 @@
  },
  "6346170": {
   "forst": "2026-12-22T08:00:08.815Z",
-  "senast": "2026-12-22T08:00:08.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6346170",
@@ -236733,7 +236833,7 @@
    "kvm": 112,
    "vaning": "2",
    "avgift": 8008,
-   "publicerad": "2026-11-22",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/57635165_1440x0.jpg",
     "https://bcdn.se/images/cache/57635161_1440x0.jpg",
@@ -236747,7 +236847,11 @@
    "maklare": "LF Fastighetsförmedling",
    "kommande": true,
    "typ": "Lägenhet",
-   "nyproduktion": false
+   "nyproduktion": false,
+   "utrop": 3495000,
+   "visningar": [
+    "2027-01-10T13:30:00.000Z"
+   ]
   }
  },
  "6346203": {
@@ -236892,7 +236996,7 @@
  },
  "6346428": {
   "forst": "2026-11-29T08:45:10.247Z",
-  "senast": "2026-12-22T19:30:05.579Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6346428",
@@ -236906,7 +237010,7 @@
    "kvm": 70,
    "vaning": "2",
    "avgift": 5974,
-   "publicerad": "2026-11-22",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/57643778_1440x0.jpg",
     "https://bcdn.se/images/cache/57643779_1440x0.jpg",
@@ -236942,7 +237046,11 @@
     "balkong": true,
     "langd": 351,
     "datum": "2026-11-30"
-   }
+   },
+   "utrop": 2095000,
+   "visningar": [
+    "2027-01-10T11:00:00.000Z"
+   ]
   }
  },
  "6346443": {
@@ -238208,7 +238316,7 @@
  },
  "6347633": {
   "forst": "2026-11-29T08:45:10.247Z",
-  "senast": "2026-12-22T08:00:08.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6347633",
@@ -238222,7 +238330,7 @@
    "kvm": 94,
    "vaning": "1",
    "avgift": 6067,
-   "publicerad": "2026-11-22",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/57664186_1440x0.jpg",
     "https://bcdn.se/images/cache/57664187_1440x0.jpg",
@@ -239088,7 +239196,7 @@
  },
  "6348204": {
   "forst": "2026-11-28T17:45:04.796Z",
-  "senast": "2026-12-22T08:00:08.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6348204",
@@ -239101,9 +239209,9 @@
    "rum": 4,
    "kvm": 86.4,
    "vaning": "3",
-   "avgift": 7630,
+   "avgift": 8011,
    "utrop": 2395000,
-   "publicerad": "2026-11-22",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/57677407_1440x0.jpg",
     "https://bcdn.se/images/cache/57677408_1440x0.jpg",
@@ -239116,7 +239224,10 @@
    "typ": "Lägenhet",
    "nyproduktion": false,
    "maklare": "LF Fastighetsförmedling",
-   "kommande": true
+   "kommande": true,
+   "visningar": [
+    "2027-01-10T10:30:00.000Z"
+   ]
   }
  },
  "6348232": {
@@ -241733,6 +241844,53 @@
    "maklare": "Svensk Fastighetsförmedling"
   }
  },
+ "6349847": {
+  "forst": "2027-01-01T19:30:04.716Z",
+  "senast": "2027-01-01T19:30:04.716Z",
+  "falt": {
+   "kalla": "booli",
+   "kod": "6349847",
+   "url": "https://www.booli.se/bostad/331300",
+   "adress": "Järnvägsgatan 50",
+   "omrade": "Centrala",
+   "kommun": "Sundbyberg",
+   "lat": 59.3636,
+   "lon": 17.9637,
+   "rum": 2,
+   "kvm": 52,
+   "vaning": "4 av 4",
+   "avgift": 2932,
+   "utrop": 3995000,
+   "publicerad": "2027-01-01",
+   "visningar": [
+    "2027-01-10T12:00:00.000Z",
+    "2027-01-11T16:30:00.000Z"
+   ],
+   "bilder": [
+    "https://bcdn.se/images/cache/57712403_1440x0.jpg",
+    "https://bcdn.se/images/cache/57712404_1440x0.jpg",
+    "https://bcdn.se/images/cache/57712405_1440x0.jpg",
+    "https://bcdn.se/images/cache/57712406_1440x0.jpg",
+    "https://bcdn.se/images/cache/57712407_1440x0.jpg",
+    "https://bcdn.se/images/cache/57789231_1440x0.jpg",
+    "https://bcdn.se/images/cache/57789238_1440x0.jpg",
+    "https://bcdn.se/images/cache/57789242_1440x0.jpg"
+   ],
+   "balkong": true,
+   "budgivning": false,
+   "maklare": "Bjurfors",
+   "typ": "Lägenhet",
+   "nyproduktion": false,
+   "drift": 467,
+   "byggar": 1912,
+   "brf": "BRF Duvnäs",
+   "visad": 1294,
+   "upplatelse": "Bostadsrätt",
+   "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/S14060/OBJ5PTFLWH2MX69QDGSB5/Booli",
+   "bostadId": "331300",
+   "detaljHamtad": "2027-01-01"
+  }
+ },
  "6349859": {
   "forst": "2026-11-28T17:45:04.796Z",
   "senast": "2026-12-22T08:00:08.815Z",
@@ -244062,7 +244220,7 @@
  },
  "6351488": {
   "forst": "2026-11-28T17:45:04.796Z",
-  "senast": "2026-12-22T08:00:08.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6351488",
@@ -244074,8 +244232,8 @@
    "rum": 3,
    "kvm": 93,
    "vaning": "1",
-   "avgift": 7924,
-   "publicerad": "2026-11-22",
+   "avgift": 8399,
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/57746566_1440x0.jpg",
     "https://bcdn.se/images/cache/57746567_1440x0.jpg",
@@ -244088,7 +244246,11 @@
    "kommande": true,
    "typ": "Lägenhet",
    "nyproduktion": false,
-   "maklare": "Svensk Fastighetsförmedling"
+   "maklare": "Svensk Fastighetsförmedling",
+   "utrop": 2295000,
+   "visningar": [
+    "2027-01-10T12:45:00.000Z"
+   ]
   }
  },
  "6351515": {
@@ -244416,7 +244578,7 @@
  },
  "6351632": {
   "forst": "2026-11-28T17:45:04.796Z",
-  "senast": "2026-12-22T08:00:08.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6351632",
@@ -244431,7 +244593,7 @@
    "vaning": "2",
    "avgift": 5942,
    "utrop": 2295000,
-   "publicerad": "2026-11-22",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/57749731_1440x0.jpg",
     "https://bcdn.se/images/cache/57749732_1440x0.jpg",
@@ -244453,7 +244615,10 @@
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://www.husmanhagberg.se/objekt/annons/OBJ5Q47W9L338Q6892KBC",
    "bostadId": "677848",
-   "detaljHamtad": "2026-12-20"
+   "detaljHamtad": "2026-12-20",
+   "visningar": [
+    "2027-01-10T11:30:00.000Z"
+   ]
   }
  },
  "6351656": {
@@ -252266,7 +252431,7 @@
  },
  "6357607": {
   "forst": "2026-11-28T16:46:51.601Z",
-  "senast": "2026-12-21T19:45:04.340Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6357607",
@@ -252280,7 +252445,7 @@
    "kvm": 64.6,
    "vaning": "1",
    "avgift": 5176,
-   "publicerad": "2026-11-23",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/57873553_1440x0.jpg",
     "https://bcdn.se/images/cache/57873554_1440x0.jpg",
@@ -252302,7 +252467,11 @@
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/S13086/OBJ5Q87XW32ZNMJKC7WB6/Booli",
    "bostadId": "128202",
-   "detaljHamtad": "2026-12-17"
+   "detaljHamtad": "2026-12-17",
+   "utrop": 2495000,
+   "visningar": [
+    "2027-01-10T11:00:00.000Z"
+   ]
   }
  },
  "6357650": {
@@ -255567,6 +255736,50 @@
    "maklare": "More Fastighetsförmedling"
   }
  },
+ "6360195": {
+  "forst": "2027-01-01T19:30:04.716Z",
+  "senast": "2027-01-01T19:30:04.716Z",
+  "falt": {
+   "kalla": "booli",
+   "kod": "6360195",
+   "url": "https://www.booli.se/bostad/161875",
+   "adress": "Björnbärsstigen 16",
+   "omrade": "Ekhammar",
+   "kommun": "Upplands-Bro",
+   "lat": 59.483887,
+   "lon": 17.731344,
+   "rum": 2,
+   "kvm": 67,
+   "vaning": "1 av 3",
+   "avgift": 5964,
+   "utrop": 1650000,
+   "publicerad": "2027-01-01",
+   "visningar": [
+    "2027-01-10T12:45:00.000Z"
+   ],
+   "bilder": [
+    "https://bcdn.se/images/cache/57924776_1440x0.jpg",
+    "https://bcdn.se/images/cache/57924777_1440x0.jpg",
+    "https://bcdn.se/images/cache/57924778_1440x0.jpg",
+    "https://bcdn.se/images/cache/57924779_1440x0.jpg",
+    "https://bcdn.se/images/cache/57924780_1440x0.jpg",
+    "https://bcdn.se/images/cache/57924781_1440x0.jpg",
+    "https://bcdn.se/images/cache/57924782_1440x0.jpg",
+    "https://bcdn.se/images/cache/57924783_1440x0.jpg"
+   ],
+   "budgivning": false,
+   "maklare": "Wingenblixt Mäklarbyrå",
+   "typ": "Lägenhet",
+   "nyproduktion": false,
+   "drift": 350,
+   "byggar": 1971,
+   "visad": 50,
+   "upplatelse": "Bostadsrätt",
+   "maklarUrl": "https://www.wingenblixtmaklarbyra.se/wp-admin/admin-ajax.php?action=mspecsapi&api=dealPage&deal=MDY3OXwwMDAwMDAwMDUyNnw1OA..",
+   "bostadId": "161875",
+   "detaljHamtad": "2027-01-01"
+  }
+ },
  "6360274": {
   "forst": "2026-11-28T16:46:51.601Z",
   "senast": "2026-12-21T19:45:04.340Z",
@@ -256245,7 +256458,7 @@
  },
  "6360561": {
   "forst": "2026-11-28T16:46:51.601Z",
-  "senast": "2026-12-21T19:45:04.340Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6360561",
@@ -256259,7 +256472,7 @@
    "kvm": 85.5,
    "vaning": "2",
    "avgift": 6838,
-   "publicerad": "2026-11-25",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/58034406_1440x0.jpg",
     "https://bcdn.se/images/cache/58034405_1440x0.jpg",
@@ -256278,7 +256491,10 @@
    "visad": 91,
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/S12761/OBJ5QB8CKH3DSF5ZXGLBJ/Booli",
-   "detaljHamtad": "2026-12-17"
+   "detaljHamtad": "2026-12-17",
+   "visningar": [
+    "2027-01-10T10:00:00.000Z"
+   ]
   }
  },
  "6360677": {
@@ -258105,7 +258321,7 @@
  },
  "6362098": {
   "forst": "2026-12-21T19:45:04.340Z",
-  "senast": "2026-12-21T19:45:04.340Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6362098",
@@ -258117,18 +258333,15 @@
    "lon": 18.06014824,
    "rum": 2,
    "kvm": 58,
-   "vaning": "6 av 8",
+   "vaning": "6",
    "avgift": 4182,
-   "publicerad": "2026-11-27",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/57949624_1440x0.jpg",
     "https://bcdn.se/images/cache/57949625_1440x0.jpg",
     "https://bcdn.se/images/cache/57949626_1440x0.jpg",
     "https://bcdn.se/images/cache/57949627_1440x0.jpg",
-    "https://bcdn.se/images/cache/57949628_1440x0.jpg",
-    "https://bcdn.se/images/cache/57949629_1440x0.jpg",
-    "https://bcdn.se/images/cache/57949630_1440x0.jpg",
-    "https://bcdn.se/images/cache/57949631_1440x0.jpg"
+    "https://bcdn.se/images/cache/57949628_1440x0.jpg"
    ],
    "balkong": true,
    "hiss": true,
@@ -258144,7 +258357,11 @@
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/S12883/OBJ5Q9HNRT2XZFFX9QPBQ/Booli",
    "bostadId": "422660",
-   "detaljHamtad": "2026-12-21"
+   "detaljHamtad": "2026-12-21",
+   "utrop": 2250000,
+   "visningar": [
+    "2027-01-10T12:20:00.000Z"
+   ]
   }
  },
  "6362116": {
@@ -258770,11 +258987,11 @@
  },
  "6362464": {
   "forst": "2026-11-28T16:46:51.601Z",
-  "senast": "2026-12-21T19:45:04.340Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6362464",
-   "url": "https://www.booli.se/annons/6362464",
+   "url": "https://www.booli.se/bostad/321744",
    "adress": "Grindtorpsvägen 17",
    "omrade": "Grindtorp",
    "kommun": "Täby",
@@ -258784,7 +259001,7 @@
    "kvm": 80,
    "vaning": "5",
    "avgift": 5902,
-   "publicerad": "2026-11-27",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/57956125_1440x0.jpg",
     "https://bcdn.se/images/cache/57956127_1440x0.jpg",
@@ -258800,7 +259017,11 @@
    "maklare": "LF Fastighetsförmedling",
    "status": "borttagen",
    "borta": true,
-   "balkong": true
+   "balkong": true,
+   "utrop": 3595000,
+   "visningar": [
+    "2027-01-10T10:00:00.000Z"
+   ]
   }
  },
  "6362478": {
@@ -260082,7 +260303,7 @@
  },
  "6363229": {
   "forst": "2026-11-28T16:46:51.601Z",
-  "senast": "2026-12-21T19:45:04.340Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6363229",
@@ -260097,7 +260318,7 @@
    "vaning": "4",
    "avgift": 7141,
    "utrop": 3595000,
-   "publicerad": "2026-11-27",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/57969479_1440x0.jpg",
     "https://bcdn.se/images/cache/57969480_1440x0.jpg",
@@ -260133,7 +260354,10 @@
     "balkong": true,
     "langd": 1951,
     "datum": "2026-11-28"
-   }
+   },
+   "visningar": [
+    "2027-01-10T11:00:00.000Z"
+   ]
   }
  },
  "6363245": {
@@ -264757,7 +264981,7 @@
  },
  "6366533": {
   "forst": "2026-12-02T19:45:05.367Z",
-  "senast": "2026-12-21T19:45:04.340Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6366533",
@@ -264770,8 +264994,8 @@
    "rum": 5,
    "kvm": 112,
    "vaning": "3",
-   "avgift": 8780,
-   "publicerad": "2026-12-02",
+   "avgift": 9394,
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/58019309_1440x0.jpg",
     "https://bcdn.se/images/cache/58019317_1440x0.jpg",
@@ -264793,8 +265017,9 @@
    "maklarUrl": "https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan/stockholms-stad/objekt/?objektID=3524992",
    "detaljHamtad": "2026-12-02",
    "visningar": [
-    "2027-01-10T11:00:00.000Z"
-   ]
+    "2027-01-10T11:30:00.000Z"
+   ],
+   "utrop": 2995000
   }
  },
  "6366544": {
@@ -264981,7 +265206,7 @@
  },
  "6366627": {
   "forst": "2026-12-02T19:45:05.367Z",
-  "senast": "2026-12-21T08:00:07.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6366627",
@@ -264995,7 +265220,7 @@
    "kvm": 100,
    "vaning": "4",
    "utrop": 2895000,
-   "publicerad": "2026-12-02",
+   "publicerad": "2027-01-01",
    "visningar": [
     "2027-01-10T11:00:00.000Z"
    ],
@@ -267393,6 +267618,54 @@
    "detaljHamtad": "2027-01-01"
   }
  },
+ "6368316": {
+  "forst": "2027-01-01T19:30:04.716Z",
+  "senast": "2027-01-01T19:30:04.716Z",
+  "falt": {
+   "kalla": "booli",
+   "kod": "6368316",
+   "url": "https://www.booli.se/bostad/4034387",
+   "adress": "Gubbkärrsvägen 19B",
+   "omrade": "Bromma",
+   "kommun": "Stockholm",
+   "lat": 59.33062939,
+   "lon": 17.91700194,
+   "rum": 2,
+   "kvm": 63,
+   "vaning": "4 av 6",
+   "avgift": 5388,
+   "utrop": 3895000,
+   "publicerad": "2027-01-01",
+   "visningar": [
+    "2027-01-10T10:30:00.000Z",
+    "2027-01-11T16:00:00.000Z"
+   ],
+   "bilder": [
+    "https://bcdn.se/images/cache/58161792_1440x0.jpg",
+    "https://bcdn.se/images/cache/58161789_1440x0.jpg",
+    "https://bcdn.se/images/cache/58161781_1440x0.jpg",
+    "https://bcdn.se/images/cache/58161784_1440x0.jpg",
+    "https://bcdn.se/images/cache/58161783_1440x0.jpg",
+    "https://bcdn.se/images/cache/58161782_1440x0.jpg",
+    "https://bcdn.se/images/cache/58161785_1440x0.jpg",
+    "https://bcdn.se/images/cache/27213157_1440x0.jpg"
+   ],
+   "balkong": true,
+   "hiss": true,
+   "budgivning": false,
+   "maklare": "Svenska Mäklarhuset",
+   "typ": "Lägenhet",
+   "nyproduktion": false,
+   "drift": 725,
+   "byggar": 2016,
+   "brf": "BRF Nockebylunden",
+   "visad": 318,
+   "upplatelse": "Bostadsrätt",
+   "maklarUrl": "https://svenskamaklarhuset.se/objekt/OBJ5QB3S2R2J9NL9S42BG",
+   "bostadId": "4034387",
+   "detaljHamtad": "2027-01-01"
+  }
+ },
  "6368317": {
   "forst": "2026-12-03T19:45:03.908Z",
   "senast": "2026-12-29T08:00:12.549Z",
@@ -267562,7 +267835,7 @@
  },
  "6368524": {
   "forst": "2026-12-03T19:45:03.908Z",
-  "senast": "2026-12-21T08:00:07.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6368524",
@@ -267577,7 +267850,7 @@
    "vaning": "3",
    "avgift": 4889,
    "utrop": 2275000,
-   "publicerad": "2026-12-03",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/58045029_1440x0.jpg",
     "https://bcdn.se/images/cache/58045031_1440x0.jpg",
@@ -267591,7 +267864,10 @@
    "maklare": "SkandiaMäklarna",
    "kommande": true,
    "typ": "Lägenhet",
-   "nyproduktion": false
+   "nyproduktion": false,
+   "visningar": [
+    "2027-01-10T11:00:00.000Z"
+   ]
   }
  },
  "6368547": {
@@ -267743,7 +268019,7 @@
  },
  "6368703": {
   "forst": "2026-12-04T20:30:07.198Z",
-  "senast": "2026-12-21T08:00:07.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6368703",
@@ -267758,7 +268034,7 @@
    "vaning": "3",
    "avgift": 6226,
    "utrop": 3095000,
-   "publicerad": "2026-12-04",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/58047731_1440x0.jpg",
     "https://bcdn.se/images/cache/58047732_1440x0.jpg",
@@ -267779,7 +268055,10 @@
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan/taby-kommun/objekt/?objektID=3499146",
    "bostadId": "761926",
-   "detaljHamtad": "2026-12-04"
+   "detaljHamtad": "2026-12-04",
+   "visningar": [
+    "2027-01-10T10:30:00.000Z"
+   ]
   }
  },
  "6368731": {
@@ -268040,7 +268319,7 @@
  },
  "6368868": {
   "forst": "2026-12-04T20:30:07.198Z",
-  "senast": "2026-12-05T07:45:07.382Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6368868",
@@ -268073,7 +268352,9 @@
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://www.svenskfast.se/bostadsratt/stockholm/tyreso/tyreso/sikvagen-40/446993/",
    "bostadId": "727438",
-   "detaljHamtad": "2026-12-04"
+   "detaljHamtad": "2026-12-04",
+   "status": "borttagen",
+   "borta": true
   }
  },
  "6368878": {
@@ -268145,7 +268426,7 @@
  },
  "6368909": {
   "forst": "2026-12-04T20:30:07.198Z",
-  "senast": "2026-12-21T08:00:07.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6368909",
@@ -268160,7 +268441,7 @@
    "vaning": "3",
    "avgift": 3196,
    "utrop": 1895000,
-   "publicerad": "2026-12-04",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/58051441_1440x0.jpg",
     "https://bcdn.se/images/cache/58051444_1440x0.jpg",
@@ -268197,7 +268478,10 @@
     "langd": 3089,
     "datum": "2026-12-16"
    },
-   "prisAndrad": true
+   "prisAndrad": true,
+   "visningar": [
+    "2027-01-10T11:00:00.000Z"
+   ]
   }
  },
  "6368975": {
@@ -268483,7 +268767,7 @@
  },
  "6369080": {
   "forst": "2026-12-04T20:30:07.198Z",
-  "senast": "2026-12-05T07:45:07.382Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6369080",
@@ -268516,7 +268800,11 @@
    "visad": 17,
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/S12660/OBJ5Q93JJZ2QV4CJ2Z2B7/Booli",
-   "detaljHamtad": "2026-12-04"
+   "detaljHamtad": "2026-12-04",
+   "status": "sald",
+   "slutpris": 2600000,
+   "datum": "2026-12-19",
+   "borta": true
   }
  },
  "6369081": {
@@ -268728,7 +269016,7 @@
  },
  "6369136": {
   "forst": "2026-12-04T20:30:07.198Z",
-  "senast": "2026-12-21T08:00:07.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6369136",
@@ -268743,7 +269031,7 @@
    "vaning": "3",
    "avgift": 3661,
    "utrop": 1495000,
-   "publicerad": "2026-12-04",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/58055806_1440x0.jpg",
     "https://bcdn.se/images/cache/58055807_1440x0.jpg",
@@ -268777,7 +269065,10 @@
     "langd": 1413,
     "datum": "2026-12-17"
    },
-   "prisAndrad": true
+   "prisAndrad": true,
+   "visningar": [
+    "2027-01-10T11:00:00.000Z"
+   ]
   }
  },
  "6369189": {
@@ -272377,7 +272668,7 @@
  },
  "6370924": {
   "forst": "2026-12-07T19:45:04.296Z",
-  "senast": "2026-12-21T08:00:07.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6370924",
@@ -272392,7 +272683,7 @@
    "vaning": "2",
    "avgift": 4810,
    "utrop": 2490000,
-   "publicerad": "2026-12-07",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/41825912_1440x0.jpg",
     "https://bcdn.se/images/cache/41825914_1440x0.jpg",
@@ -272412,7 +272703,10 @@
    "visad": 8,
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan/jarfalla-kommun/objekt/?objektID=3614785",
-   "detaljHamtad": "2026-12-07"
+   "detaljHamtad": "2026-12-07",
+   "visningar": [
+    "2027-01-10T12:10:00.000Z"
+   ]
   }
  },
  "6370934": {
@@ -273869,7 +274163,7 @@
  },
  "6371638": {
   "forst": "2026-12-08T19:45:04.307Z",
-  "senast": "2027-01-01T07:30:03.925Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6371638",
@@ -275022,7 +275316,7 @@
  },
  "6372247": {
   "forst": "2026-12-09T19:45:04.987Z",
-  "senast": "2026-12-21T08:00:07.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6372247",
@@ -275036,7 +275330,7 @@
    "kvm": 80,
    "vaning": "3",
    "avgift": 5678,
-   "publicerad": "2026-12-09",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/58103024_1440x0.jpg",
     "https://bcdn.se/images/cache/58103025_1440x0.jpg",
@@ -275055,12 +275349,16 @@
    "visad": 60,
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/S13208/OBJ5QBCJF339ZTT2Q4SBZ/Booli",
-   "detaljHamtad": "2026-12-09"
+   "detaljHamtad": "2026-12-09",
+   "utrop": 2450000,
+   "visningar": [
+    "2027-01-10T12:30:00.000Z"
+   ]
   }
  },
  "6372255": {
   "forst": "2026-12-09T19:45:04.987Z",
-  "senast": "2026-12-21T08:00:07.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6372255",
@@ -275074,13 +275372,13 @@
    "kvm": 65.9,
    "vaning": "3",
    "avgift": 4361,
-   "publicerad": "2026-12-09",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/58103065_1440x0.jpg",
     "https://bcdn.se/images/cache/58103080_1440x0.jpg",
     "https://bcdn.se/images/cache/58103069_1440x0.jpg",
     "https://bcdn.se/images/cache/58103067_1440x0.jpg",
-    "https://bcdn.se/images/cache/58103085_1440x0.jpg"
+    "https://bcdn.se/images/cache/58103068_1440x0.jpg"
    ],
    "balkong": true,
    "hiss": true,
@@ -275098,7 +275396,7 @@
    "detaljHamtad": "2026-12-09",
    "utrop": 2350000,
    "visningar": [
-    "2027-01-03T11:00:00.000Z"
+    "2027-01-10T10:45:00.000Z"
    ]
   }
  },
@@ -276484,7 +276782,7 @@
  },
  "6373382": {
   "forst": "2026-12-10T19:45:04.468Z",
-  "senast": "2026-12-21T08:00:07.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6373382",
@@ -276497,11 +276795,11 @@
    "rum": 2,
    "kvm": 43,
    "avgift": 2939,
-   "publicerad": "2026-12-10",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/58121432_1440x0.jpg",
-    "https://bcdn.se/images/cache/58121434_1440x0.jpg",
     "https://bcdn.se/images/cache/58121435_1440x0.jpg",
+    "https://bcdn.se/images/cache/58121441_1440x0.jpg",
     "https://bcdn.se/images/cache/58121437_1440x0.jpg",
     "https://bcdn.se/images/cache/58121438_1440x0.jpg"
    ],
@@ -276515,7 +276813,13 @@
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://www.bosthlm.se/objekt/1981097",
    "bostadId": "4378568",
-   "detaljHamtad": "2026-12-10"
+   "detaljHamtad": "2026-12-10",
+   "vaning": "2",
+   "utrop": 2995000,
+   "visningar": [
+    "2027-01-10T14:15:00.000Z"
+   ],
+   "hiss": true
   }
  },
  "6373388": {
@@ -277280,7 +277584,7 @@
  },
  "6373956": {
   "forst": "2026-12-11T19:45:04.680Z",
-  "senast": "2026-12-21T08:00:07.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6373956",
@@ -277295,7 +277599,7 @@
    "vaning": "2",
    "avgift": 6087,
    "utrop": 1750000,
-   "publicerad": "2026-12-11",
+   "publicerad": "2027-01-01",
    "visningar": [
     "2027-01-03T11:00:00.000Z"
    ],
@@ -278672,7 +278976,7 @@
  },
  "6374752": {
   "forst": "2026-12-11T19:45:04.680Z",
-  "senast": "2026-12-21T08:00:07.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6374752",
@@ -278685,9 +278989,9 @@
    "rum": 2,
    "kvm": 53,
    "vaning": "1",
-   "avgift": 3855,
+   "avgift": 3932,
    "utrop": 2195000,
-   "publicerad": "2026-12-11",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/58141227_1440x0.jpg",
     "https://bcdn.se/images/cache/58141228_1440x0.jpg",
@@ -278707,7 +279011,10 @@
    "visad": 0,
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://www.skandiamaklarna.se/api/redirect/estate/MDMwM3wwMDAwMDQ3NDM1MHw1OA../",
-   "detaljHamtad": "2026-12-11"
+   "detaljHamtad": "2026-12-11",
+   "visningar": [
+    "2027-01-10T11:00:00.000Z"
+   ]
   }
  },
  "6374754": {
@@ -280355,7 +280662,7 @@
  },
  "6376223": {
   "forst": "2026-12-15T07:30:05.109Z",
-  "senast": "2026-12-21T08:00:07.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6376223",
@@ -280369,17 +280676,17 @@
    "kvm": 85,
    "vaning": "2",
    "avgift": 6013,
-   "utrop": 3995000,
-   "publicerad": "2026-12-14",
+   "utrop": 3695000,
+   "publicerad": "2027-01-01",
    "visningar": [
     "2027-01-10T11:00:00.000Z"
    ],
    "bilder": [
-    "https://bcdn.se/images/cache/58159367_1440x0.jpg",
-    "https://bcdn.se/images/cache/58159368_1440x0.jpg",
-    "https://bcdn.se/images/cache/58159369_1440x0.jpg",
-    "https://bcdn.se/images/cache/58159370_1440x0.jpg",
-    "https://bcdn.se/images/cache/58159372_1440x0.jpg"
+    "https://bcdn.se/images/cache/58346128_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346129_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346130_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346131_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346132_1440x0.jpg"
    ],
    "balkong": true,
    "hiss": true,
@@ -280519,7 +280826,7 @@
  },
  "6376299": {
   "forst": "2026-12-15T20:00:05.842Z",
-  "senast": "2026-12-21T08:00:07.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6376299",
@@ -280533,7 +280840,7 @@
    "kvm": 35,
    "vaning": "9",
    "avgift": 2410,
-   "publicerad": "2026-12-15",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/58160501_1440x0.jpg",
     "https://bcdn.se/images/cache/58160502_1440x0.jpg",
@@ -280553,12 +280860,16 @@
    "visad": 57,
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://svenskamaklarhuset.se/objekt/OBJ22213_2078928174",
-   "detaljHamtad": "2026-12-15"
+   "detaljHamtad": "2026-12-15",
+   "utrop": 2795000,
+   "visningar": [
+    "2027-01-10T12:00:00.000Z"
+   ]
   }
  },
  "6376333": {
   "forst": "2026-12-15T20:00:05.842Z",
-  "senast": "2026-12-21T08:00:07.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6376333",
@@ -280571,8 +280882,8 @@
    "rum": 2,
    "kvm": 41,
    "vaning": "2",
-   "avgift": 3164,
-   "publicerad": "2026-12-15",
+   "avgift": 3639,
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/58160783_1440x0.jpg",
     "https://bcdn.se/images/cache/58160785_1440x0.jpg",
@@ -280609,7 +280920,11 @@
     "brf": "BRF Hornlampetten",
     "langd": 2488,
     "datum": "2026-12-15"
-   }
+   },
+   "utrop": 2995000,
+   "visningar": [
+    "2027-01-10T11:15:00.000Z"
+   ]
   }
  },
  "6376354": {
@@ -280960,7 +281275,7 @@
  },
  "6376592": {
   "forst": "2026-12-15T20:00:05.842Z",
-  "senast": "2026-12-21T08:00:07.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6376592",
@@ -280974,7 +281289,7 @@
    "kvm": 50,
    "vaning": "4",
    "avgift": 4323,
-   "publicerad": "2026-12-15",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/58163369_1440x0.jpg",
     "https://bcdn.se/images/cache/58163371_1440x0.jpg",
@@ -280995,7 +281310,11 @@
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/S12765/OBJ5QDZVKS3DKH929DLBB/Booli",
    "bostadId": "4192494",
-   "detaljHamtad": "2026-12-15"
+   "detaljHamtad": "2026-12-15",
+   "utrop": 2295000,
+   "visningar": [
+    "2027-01-10T10:00:00.000Z"
+   ]
   }
  },
  "6376640": {
@@ -281372,7 +281691,7 @@
  },
  "6377336": {
   "forst": "2026-12-16T08:15:08.833Z",
-  "senast": "2026-12-21T08:00:07.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6377336",
@@ -281386,7 +281705,7 @@
    "kvm": 58,
    "vaning": "1",
    "avgift": 3822,
-   "publicerad": "2026-12-15",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/58206110_1440x0.jpg",
     "https://bcdn.se/images/cache/58206112_1440x0.jpg",
@@ -281406,7 +281725,11 @@
    "visad": 26,
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://widerlov.se/bostader/puckgrand-8/",
-   "detaljHamtad": "2026-12-16"
+   "detaljHamtad": "2026-12-16",
+   "utrop": 2695000,
+   "visningar": [
+    "2027-01-10T10:45:00.000Z"
+   ]
   }
  },
  "6377338": {
@@ -282495,7 +282818,7 @@
  },
  "6377913": {
   "forst": "2026-12-16T19:45:03.834Z",
-  "senast": "2026-12-21T08:00:07.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6377913",
@@ -282510,13 +282833,13 @@
    "vaning": "2",
    "avgift": 8277,
    "utrop": 2495000,
-   "publicerad": "2026-12-16",
+   "publicerad": "2027-01-01",
    "bilder": [
-    "https://bcdn.se/images/cache/58181844_1440x0.jpg",
-    "https://bcdn.se/images/cache/58181845_1440x0.jpg",
-    "https://bcdn.se/images/cache/58181846_1440x0.jpg",
-    "https://bcdn.se/images/cache/58181847_1440x0.jpg",
-    "https://bcdn.se/images/cache/58181848_1440x0.jpg"
+    "https://bcdn.se/images/cache/58332526_1440x0.jpg",
+    "https://bcdn.se/images/cache/58332527_1440x0.jpg",
+    "https://bcdn.se/images/cache/58332528_1440x0.jpg",
+    "https://bcdn.se/images/cache/58332529_1440x0.jpg",
+    "https://bcdn.se/images/cache/58332530_1440x0.jpg"
    ],
    "hiss": true,
    "budgivning": false,
@@ -282530,7 +282853,10 @@
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://www.wingenblixtmaklarbyra.se/wp-admin/admin-ajax.php?action=mspecsapi&api=dealPage&deal=MDY3OXwwMDAwMDAwMDUzOXw1OA..",
    "bostadId": "641681",
-   "detaljHamtad": "2026-12-16"
+   "detaljHamtad": "2026-12-16",
+   "visningar": [
+    "2027-01-10T13:30:00.000Z"
+   ]
   }
  },
  "6377984": {
@@ -283176,7 +283502,7 @@
  },
  "6378553": {
   "forst": "2026-12-17T19:45:05.279Z",
-  "senast": "2026-12-21T08:00:07.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6378553",
@@ -283190,7 +283516,7 @@
    "kvm": 46,
    "vaning": "4",
    "avgift": 3410,
-   "publicerad": "2026-12-17",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/58189606_1440x0.jpg",
     "https://bcdn.se/images/cache/58189607_1440x0.jpg",
@@ -283212,7 +283538,11 @@
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/S12765/OBJ5QD3FX43DKHBC7B7B7/Booli",
    "bostadId": "3988273",
-   "detaljHamtad": "2026-12-17"
+   "detaljHamtad": "2026-12-17",
+   "utrop": 1695000,
+   "visningar": [
+    "2027-01-10T10:00:00.000Z"
+   ]
   }
  },
  "6378586": {
@@ -283640,7 +283970,7 @@
  },
  "6378824": {
   "forst": "2026-12-17T19:45:05.279Z",
-  "senast": "2026-12-21T08:00:07.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6378824",
@@ -283655,7 +283985,7 @@
    "vaning": "-1",
    "avgift": 4002,
    "utrop": 1795000,
-   "publicerad": "2026-12-17",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/58193625_1440x0.jpg",
     "https://bcdn.se/images/cache/58193626_1440x0.jpg",
@@ -283675,7 +284005,10 @@
    "visad": 19,
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://svenskamaklarhuset.se/objekt/OBJ5QD6FDT372Z3KZDLBG",
-   "detaljHamtad": "2026-12-17"
+   "detaljHamtad": "2026-12-17",
+   "visningar": [
+    "2027-01-10T13:15:00.000Z"
+   ]
   }
  },
  "6378847": {
@@ -285151,6 +285484,52 @@
    "detaljHamtad": "2026-12-18"
   }
  },
+ "6379888": {
+  "forst": "2027-01-01T19:30:04.716Z",
+  "senast": "2027-01-01T19:30:04.716Z",
+  "falt": {
+   "kalla": "booli",
+   "kod": "6379888",
+   "url": "https://www.booli.se/bostad/795121",
+   "adress": "Wiboms väg 9",
+   "omrade": "Västra Skogen",
+   "kommun": "Solna",
+   "lat": 59.347637,
+   "lon": 17.9969,
+   "rum": 3,
+   "kvm": 87,
+   "vaning": "4",
+   "avgift": 7106,
+   "utrop": 3995000,
+   "publicerad": "2027-01-01",
+   "visningar": [
+    "2027-01-10T11:00:00.000Z"
+   ],
+   "bilder": [
+    "https://bcdn.se/images/cache/52384405_1440x0.jpg",
+    "https://bcdn.se/images/cache/52384409_1440x0.jpg",
+    "https://bcdn.se/images/cache/52384406_1440x0.jpg",
+    "https://bcdn.se/images/cache/52384407_1440x0.jpg",
+    "https://bcdn.se/images/cache/52384408_1440x0.jpg",
+    "https://bcdn.se/images/cache/52384413_1440x0.jpg",
+    "https://bcdn.se/images/cache/52384412_1440x0.jpg",
+    "https://bcdn.se/images/cache/52384425_1440x0.jpg"
+   ],
+   "balkong": true,
+   "hiss": true,
+   "budgivning": false,
+   "maklare": "Svenska Mäklarhuset",
+   "typ": "Lägenhet",
+   "nyproduktion": false,
+   "drift": 400,
+   "byggar": 1967,
+   "visad": 260,
+   "upplatelse": "Bostadsrätt",
+   "maklarUrl": "https://svenskamaklarhuset.se/objekt/OBJ5NBF7G732CC4ZB5BBD",
+   "bostadId": "795121",
+   "detaljHamtad": "2027-01-01"
+  }
+ },
  "6379894": {
   "forst": "2026-12-18T19:45:04.981Z",
   "senast": "2026-12-21T08:00:07.815Z",
@@ -285550,7 +285929,7 @@
  },
  "6380199": {
   "forst": "2026-12-18T19:45:04.981Z",
-  "senast": "2026-12-22T08:00:08.815Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6380199",
@@ -285564,7 +285943,7 @@
    "kvm": 59.5,
    "vaning": "1",
    "avgift": 3834,
-   "publicerad": "2026-12-18",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/58213780_1440x0.jpg",
     "https://bcdn.se/images/cache/58213781_1440x0.jpg",
@@ -285585,7 +285964,11 @@
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/S20182/OBJ5QF2C232WQSKPVRMBB/Booli",
    "bostadId": "578752",
-   "detaljHamtad": "2026-12-18"
+   "detaljHamtad": "2026-12-18",
+   "utrop": 2295000,
+   "visningar": [
+    "2027-01-10T12:15:00.000Z"
+   ]
   }
  },
  "6380214": {
@@ -286588,6 +286971,51 @@
    "maklarUrl": "https://www.svenskfast.se/bostadsratt/stockholm/sundbyberg/sundbyberg/rosengatan-13/476208/",
    "bostadId": "710864",
    "detaljHamtad": "2026-12-20"
+  }
+ },
+ "6380822": {
+  "forst": "2027-01-01T19:30:04.716Z",
+  "senast": "2027-01-01T19:30:04.716Z",
+  "falt": {
+   "kalla": "booli",
+   "kod": "6380822",
+   "url": "https://www.booli.se/annons/6380822",
+   "adress": "Ringvägen 141A",
+   "omrade": "Södermalm Sofia",
+   "kommun": "Stockholm",
+   "lat": 59.3088647,
+   "lon": 18.08143396,
+   "rum": 2,
+   "kvm": 37,
+   "vaning": "4 av 5",
+   "avgift": 2137,
+   "utrop": 3850000,
+   "publicerad": "2027-01-01",
+   "visningar": [
+    "2027-01-10T10:00:00.000Z",
+    "2027-01-11T17:00:00.000Z"
+   ],
+   "bilder": [
+    "https://bcdn.se/images/cache/58339569_1440x0.jpg",
+    "https://bcdn.se/images/cache/58339571_1440x0.jpg",
+    "https://bcdn.se/images/cache/58339575_1440x0.jpg",
+    "https://bcdn.se/images/cache/58339578_1440x0.jpg",
+    "https://bcdn.se/images/cache/58339581_1440x0.jpg",
+    "https://bcdn.se/images/cache/58339583_1440x0.jpg",
+    "https://bcdn.se/images/cache/58339584_1440x0.jpg",
+    "https://bcdn.se/images/cache/58339585_1440x0.jpg"
+   ],
+   "hiss": true,
+   "budgivning": false,
+   "maklare": "Bjurfors",
+   "typ": "Lägenhet",
+   "nyproduktion": false,
+   "byggar": 1928,
+   "brf": "BRF Harven 49",
+   "visad": 1198,
+   "upplatelse": "Bostadsrätt",
+   "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/S12038/OBJ5PBRPMD2GTSXNGR5BS/Booli",
+   "detaljHamtad": "2027-01-01"
   }
  },
  "6380836": {
@@ -289383,13 +289811,13 @@
  },
  "6382288": {
   "forst": "2026-12-22T19:30:05.579Z",
-  "senast": "2026-12-23T19:45:10.441Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6382288",
    "url": "https://www.booli.se/bostad/4010161",
    "adress": "Ornövägen 26",
-   "omrade": "Orminge",
+   "omrade": "Västra Orminge",
    "kommun": "Nacka",
    "lat": 59.33105369,
    "lon": 18.25748598,
@@ -289397,7 +289825,7 @@
    "kvm": 61,
    "vaning": "3",
    "avgift": 5405,
-   "publicerad": "2026-12-22",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/58248220_1440x0.jpg",
     "https://bcdn.se/images/cache/58248221_1440x0.jpg",
@@ -289410,7 +289838,11 @@
    "maklare": "BOSTHLM",
    "kommande": true,
    "typ": "Lägenhet",
-   "nyproduktion": false
+   "nyproduktion": false,
+   "utrop": 1895000,
+   "visningar": [
+    "2027-01-10T11:00:00.000Z"
+   ]
   }
  },
  "6382309": {
@@ -290714,7 +291146,7 @@
  },
  "6383429": {
   "forst": "2026-12-23T19:30:05.559Z",
-  "senast": "2026-12-26T08:00:11.531Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6383429",
@@ -290728,11 +291160,11 @@
    "kvm": 56.5,
    "vaning": "7",
    "avgift": 4054,
-   "publicerad": "2026-12-23",
+   "publicerad": "2027-01-01",
    "bilder": [
-    "https://bcdn.se/images/cache/58268977_1440x0.jpg",
-    "https://bcdn.se/images/cache/58268979_1440x0.jpg",
     "https://bcdn.se/images/cache/58268980_1440x0.jpg",
+    "https://bcdn.se/images/cache/58268979_1440x0.jpg",
+    "https://bcdn.se/images/cache/58268977_1440x0.jpg",
     "https://bcdn.se/images/cache/58268982_1440x0.jpg",
     "https://bcdn.se/images/cache/58268983_1440x0.jpg"
    ],
@@ -290747,7 +291179,11 @@
    "visad": 44,
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://svenskamaklarhuset.se/objekt/OBJ5QGKQRH32CC6599ZBN",
-   "detaljHamtad": "2026-12-24"
+   "detaljHamtad": "2026-12-24",
+   "utrop": 2995000,
+   "visningar": [
+    "2027-01-10T12:00:00.000Z"
+   ]
   }
  },
  "6383446": {
@@ -293482,7 +293918,7 @@
  },
  "6384962": {
   "forst": "2026-12-28T19:30:05.455Z",
-  "senast": "2026-12-30T20:15:05.016Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6384962",
@@ -293496,16 +293932,13 @@
    "kvm": 43,
    "avgift": 3814,
    "utrop": 2895000,
-   "publicerad": "2026-12-28",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/58303684_1440x0.jpg",
     "https://bcdn.se/images/cache/58303685_1440x0.jpg",
     "https://bcdn.se/images/cache/58303686_1440x0.jpg",
     "https://bcdn.se/images/cache/58303687_1440x0.jpg",
-    "https://bcdn.se/images/cache/58303688_1440x0.jpg",
-    "https://bcdn.se/images/cache/58303689_1440x0.jpg",
-    "https://bcdn.se/images/cache/58303693_1440x0.jpg",
-    "https://bcdn.se/images/cache/58303694_1440x0.jpg"
+    "https://bcdn.se/images/cache/58303688_1440x0.jpg"
    ],
    "uteplats": true,
    "budgivning": false,
@@ -293533,12 +293966,15 @@
     "uteplats": true,
     "langd": 1951,
     "datum": "2026-12-30"
-   }
+   },
+   "visningar": [
+    "2027-01-10T12:15:00.000Z"
+   ]
   }
  },
  "6384963": {
   "forst": "2026-12-28T19:30:05.455Z",
-  "senast": "2026-12-30T20:15:05.016Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6384963",
@@ -293553,16 +293989,13 @@
    "vaning": "5",
    "avgift": 4506,
    "utrop": 2695000,
-   "publicerad": "2026-12-28",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/58303691_1440x0.jpg",
     "https://bcdn.se/images/cache/58303696_1440x0.jpg",
     "https://bcdn.se/images/cache/58303699_1440x0.jpg",
     "https://bcdn.se/images/cache/58303703_1440x0.jpg",
-    "https://bcdn.se/images/cache/58303712_1440x0.jpg",
-    "https://bcdn.se/images/cache/58303715_1440x0.jpg",
-    "https://bcdn.se/images/cache/58303721_1440x0.jpg",
-    "https://bcdn.se/images/cache/58303725_1440x0.jpg"
+    "https://bcdn.se/images/cache/58303712_1440x0.jpg"
    ],
    "uteplats": true,
    "hiss": true,
@@ -293590,16 +294023,19 @@
     "uteplats": true,
     "langd": 1105,
     "datum": "2026-12-30"
-   }
+   },
+   "visningar": [
+    "2027-01-10T11:00:00.000Z"
+   ]
   }
  },
  "6384975": {
   "forst": "2026-12-28T19:30:05.455Z",
-  "senast": "2026-12-29T08:00:12.549Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6384975",
-   "url": "https://www.booli.se/annons/6384975",
+   "url": "https://www.booli.se/bostad/437888",
    "adress": "Horisontvägen 63",
    "omrade": "Skarpnäck",
    "kommun": "Stockholm",
@@ -293609,13 +294045,13 @@
    "kvm": 80,
    "vaning": "2",
    "avgift": 7259,
-   "publicerad": "2026-12-28",
+   "publicerad": "2027-01-01",
    "bilder": [
-    "https://bcdn.se/images/cache/58303890_1440x0.jpg",
-    "https://bcdn.se/images/cache/58303891_1440x0.jpg",
-    "https://bcdn.se/images/cache/58303892_1440x0.jpg",
-    "https://bcdn.se/images/cache/58303893_1440x0.jpg",
-    "https://bcdn.se/images/cache/58303894_1440x0.jpg"
+    "https://bcdn.se/images/cache/58345739_1440x0.jpg",
+    "https://bcdn.se/images/cache/58345740_1440x0.jpg",
+    "https://bcdn.se/images/cache/58345741_1440x0.jpg",
+    "https://bcdn.se/images/cache/58345742_1440x0.jpg",
+    "https://bcdn.se/images/cache/58345743_1440x0.jpg"
    ],
    "balkong": true,
    "hiss": true,
@@ -293627,7 +294063,11 @@
    "visad": 27,
    "upplatelse": "Bostadsrätt",
    "maklarUrl": "https://www.bosthlm.se/1982189/horisontvagen-63-1982189",
-   "detaljHamtad": "2026-12-28"
+   "detaljHamtad": "2026-12-28",
+   "utrop": 2350000,
+   "visningar": [
+    "2027-01-10T10:00:00.000Z"
+   ]
   }
  },
  "6384984": {
@@ -296268,7 +296708,7 @@
  },
  "6386827": {
   "forst": "2026-12-30T20:00:05.257Z",
-  "senast": "2027-01-01T07:30:03.925Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6386827",
@@ -296282,7 +296722,7 @@
    "kvm": 41,
    "vaning": "BV",
    "avgift": 2972,
-   "publicerad": "2026-12-30",
+   "publicerad": "2027-01-01",
    "bilder": [
     "https://bcdn.se/images/cache/58338022_1440x0.jpg",
     "https://bcdn.se/images/cache/58338023_1440x0.jpg",
@@ -296896,7 +297336,7 @@
  },
  "6387315": {
   "forst": "2026-12-31T19:30:04.983Z",
-  "senast": "2027-01-01T07:30:03.925Z",
+  "senast": "2027-01-01T19:30:04.716Z",
   "falt": {
    "kalla": "booli",
    "kod": "6387315",
@@ -296929,6 +297369,417 @@
    "visad": 0,
    "maklarUrl": "https://master.mspecsweb.se/sites/broker321/?post_type=page&p=6&type=deal&deal_id=MDMyMXwwMDAwMDAwMDU5MXw1OA..",
    "detaljHamtad": "2026-12-31"
+  }
+ },
+ "6387340": {
+  "forst": "2027-01-01T19:30:04.716Z",
+  "senast": "2027-01-01T19:30:04.716Z",
+  "falt": {
+   "kalla": "booli",
+   "kod": "6387340",
+   "url": "https://www.booli.se/bostad/744577",
+   "adress": "Spelvägen 3",
+   "omrade": "Trångsund",
+   "kommun": "Huddinge",
+   "lat": 59.23041739,
+   "lon": 18.13566998,
+   "rum": 2,
+   "kvm": 47,
+   "vaning": "5 av 8",
+   "avgift": 3237,
+   "utrop": 1695000,
+   "publicerad": "2027-01-01",
+   "visningar": [
+    "2027-01-05T23:00:00.000Z",
+    "2027-01-10T14:00:00.000Z"
+   ],
+   "bilder": [
+    "https://bcdn.se/images/cache/58343460_1440x0.jpg",
+    "https://bcdn.se/images/cache/58343461_1440x0.jpg",
+    "https://bcdn.se/images/cache/58343462_1440x0.jpg",
+    "https://bcdn.se/images/cache/58343463_1440x0.jpg",
+    "https://bcdn.se/images/cache/58343464_1440x0.jpg",
+    "https://bcdn.se/images/cache/58343465_1440x0.jpg",
+    "https://bcdn.se/images/cache/58343466_1440x0.jpg",
+    "https://bcdn.se/images/cache/58343467_1440x0.jpg"
+   ],
+   "hiss": true,
+   "budgivning": false,
+   "maklare": "Svensk Fastighetsförmedling",
+   "typ": "Lägenhet",
+   "nyproduktion": false,
+   "drift": 617,
+   "byggar": 1960,
+   "brf": "BRF Prinsessan",
+   "visad": 8,
+   "upplatelse": "Bostadsrätt",
+   "maklarUrl": "https://www.svenskfast.se/bostadsratt/stockholm/huddinge/trangsund/trangsund/spelvagen/476374/",
+   "bostadId": "744577",
+   "detaljHamtad": "2027-01-01"
+  }
+ },
+ "6387401": {
+  "forst": "2027-01-01T19:30:04.716Z",
+  "senast": "2027-01-01T19:30:04.716Z",
+  "falt": {
+   "kalla": "booli",
+   "kod": "6387401",
+   "url": "https://www.booli.se/bostad/569197",
+   "adress": "Fallskärmsgatan 9",
+   "omrade": "Skarpnäck",
+   "kommun": "Stockholm",
+   "lat": 59.26631249,
+   "lon": 18.13119949,
+   "rum": 3,
+   "kvm": 78.5,
+   "vaning": "1 av 3",
+   "avgift": 6702,
+   "publicerad": "2027-01-01",
+   "bilder": [
+    "https://bcdn.se/images/cache/58344910_1440x0.jpg",
+    "https://bcdn.se/images/cache/58344911_1440x0.jpg",
+    "https://bcdn.se/images/cache/58344912_1440x0.jpg",
+    "https://bcdn.se/images/cache/58344913_1440x0.jpg",
+    "https://bcdn.se/images/cache/58344914_1440x0.jpg",
+    "https://bcdn.se/images/cache/58344915_1440x0.jpg",
+    "https://bcdn.se/images/cache/58344916_1440x0.jpg",
+    "https://bcdn.se/images/cache/58344917_1440x0.jpg"
+   ],
+   "balkong": true,
+   "uteplats": true,
+   "hiss": true,
+   "budgivning": false,
+   "maklare": "Notar",
+   "kommande": true,
+   "typ": "Lägenhet",
+   "nyproduktion": false,
+   "drift": 508,
+   "byggar": 1985,
+   "visad": 43,
+   "upplatelse": "Bostadsrätt",
+   "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/S13494/OBJ5Q956772M7XDNN29BC/Booli",
+   "bostadId": "569197",
+   "detaljHamtad": "2027-01-01"
+  }
+ },
+ "6387433": {
+  "forst": "2027-01-01T19:30:04.716Z",
+  "senast": "2027-01-01T19:30:04.716Z",
+  "falt": {
+   "kalla": "booli",
+   "kod": "6387433",
+   "url": "https://www.booli.se/annons/6387433",
+   "adress": "Värsta Allé 6",
+   "omrade": "Spånga",
+   "kommun": "Stockholm",
+   "lat": 59.38180982,
+   "lon": 17.89691949,
+   "rum": 3,
+   "kvm": 76,
+   "vaning": "3 av 4",
+   "avgift": 5894,
+   "utrop": 2895000,
+   "publicerad": "2027-01-01",
+   "visningar": [
+    "2027-01-10T13:30:00.000Z"
+   ],
+   "bilder": [
+    "https://bcdn.se/images/cache/58345611_1440x0.jpg",
+    "https://bcdn.se/images/cache/58345612_1440x0.jpg",
+    "https://bcdn.se/images/cache/58345613_1440x0.jpg",
+    "https://bcdn.se/images/cache/58345614_1440x0.jpg",
+    "https://bcdn.se/images/cache/58345615_1440x0.jpg",
+    "https://bcdn.se/images/cache/58345616_1440x0.jpg",
+    "https://bcdn.se/images/cache/58345617_1440x0.jpg",
+    "https://bcdn.se/images/cache/58345618_1440x0.jpg"
+   ],
+   "balkong": true,
+   "hiss": true,
+   "budgivning": false,
+   "maklare": "Erik Olsson",
+   "typ": "Lägenhet",
+   "nyproduktion": false,
+   "drift": 300,
+   "byggar": 1994,
+   "brf": "BRF Solitären",
+   "visad": 27,
+   "upplatelse": "Bostadsrätt",
+   "maklarUrl": "https://www.erikolsson.se/bostader-till-salu/OBJ5QBMH3F2JK6T3MNBB8",
+   "detaljHamtad": "2027-01-01"
+  }
+ },
+ "6387434": {
+  "forst": "2027-01-01T19:30:04.716Z",
+  "senast": "2027-01-01T19:30:04.716Z",
+  "falt": {
+   "kalla": "booli",
+   "kod": "6387434",
+   "url": "https://www.booli.se/bostad/679034",
+   "adress": "Månstorpsvägen 3",
+   "omrade": "Tullinge",
+   "kommun": "Botkyrka",
+   "lat": 59.2106733,
+   "lon": 17.90186019,
+   "rum": 3,
+   "kvm": 66,
+   "vaning": "1 av 3",
+   "avgift": 4696,
+   "utrop": 1650000,
+   "publicerad": "2027-01-01",
+   "visningar": [
+    "2027-01-10T10:30:00.000Z"
+   ],
+   "bilder": [
+    "https://bcdn.se/images/cache/58345634_1440x0.jpg",
+    "https://bcdn.se/images/cache/58345635_1440x0.jpg",
+    "https://bcdn.se/images/cache/58345636_1440x0.jpg",
+    "https://bcdn.se/images/cache/58345637_1440x0.jpg",
+    "https://bcdn.se/images/cache/58345638_1440x0.jpg",
+    "https://bcdn.se/images/cache/58345639_1440x0.jpg",
+    "https://bcdn.se/images/cache/58345640_1440x0.jpg",
+    "https://bcdn.se/images/cache/58345641_1440x0.jpg"
+   ],
+   "balkong": true,
+   "budgivning": false,
+   "maklare": "Fastighetsbyrån",
+   "typ": "Lägenhet",
+   "nyproduktion": false,
+   "drift": 1019,
+   "visad": 7,
+   "upplatelse": "Bostadsrätt",
+   "maklarUrl": "https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan/botkyrka-kommun/objekt/?objektID=3623519",
+   "bostadId": "679034",
+   "detaljHamtad": "2027-01-01"
+  }
+ },
+ "6387444": {
+  "forst": "2027-01-01T19:30:04.716Z",
+  "senast": "2027-01-01T19:30:04.716Z",
+  "falt": {
+   "kalla": "booli",
+   "kod": "6387444",
+   "url": "https://www.booli.se/bostad/129275",
+   "adress": "Hökmossevägen 9",
+   "omrade": "Telefonplan",
+   "kommun": "Stockholm",
+   "lat": 59.2925237,
+   "lon": 17.9969029,
+   "rum": 2.5,
+   "kvm": 53.5,
+   "vaning": "3",
+   "avgift": 4680,
+   "utrop": 2595000,
+   "publicerad": "2027-01-01",
+   "visningar": [
+    "2027-01-06T11:00:00.000Z",
+    "2027-01-10T12:00:00.000Z"
+   ],
+   "bilder": [
+    "https://bcdn.se/images/cache/58345859_1440x0.jpg",
+    "https://bcdn.se/images/cache/58345860_1440x0.jpg",
+    "https://bcdn.se/images/cache/58345861_1440x0.jpg",
+    "https://bcdn.se/images/cache/58345862_1440x0.jpg",
+    "https://bcdn.se/images/cache/58345863_1440x0.jpg",
+    "https://bcdn.se/images/cache/58345864_1440x0.jpg",
+    "https://bcdn.se/images/cache/58345865_1440x0.jpg",
+    "https://bcdn.se/images/cache/58345866_1440x0.jpg"
+   ],
+   "budgivning": false,
+   "prisAndrad": true,
+   "maklare": "BOSTHLM",
+   "typ": "Lägenhet",
+   "nyproduktion": false,
+   "drift": 1480,
+   "prisAndring": 100000,
+   "visad": 44,
+   "upplatelse": "Bostadsrätt",
+   "maklarUrl": "https://www.bosthlm.se/objekt/1979311",
+   "bostadId": "129275",
+   "detaljHamtad": "2027-01-01"
+  }
+ },
+ "6387482": {
+  "forst": "2027-01-01T19:30:04.716Z",
+  "senast": "2027-01-01T19:30:04.716Z",
+  "falt": {
+   "kalla": "booli",
+   "kod": "6387482",
+   "url": "https://www.booli.se/bostad/696099",
+   "adress": "Oxelvägen 43",
+   "omrade": "Älta",
+   "kommun": "Nacka",
+   "lat": 59.2570212,
+   "lon": 18.1742726,
+   "rum": 2,
+   "kvm": 49,
+   "vaning": "4",
+   "avgift": 4795,
+   "utrop": 1995000,
+   "publicerad": "2027-01-01",
+   "visningar": [
+    "2027-01-10T12:30:00.000Z",
+    "2027-01-11T15:00:00.000Z"
+   ],
+   "bilder": [
+    "https://bcdn.se/images/cache/58346671_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346672_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346673_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346674_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346675_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346676_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346677_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346678_1440x0.jpg"
+   ],
+   "balkong": true,
+   "hiss": true,
+   "budgivning": false,
+   "maklare": "Widerlöv",
+   "typ": "Lägenhet",
+   "nyproduktion": false,
+   "drift": 292,
+   "byggar": 1967,
+   "visad": 0,
+   "upplatelse": "Bostadsrätt",
+   "maklarUrl": "https://connect-resolve.maklare.vitec.net/Description/S13959/OBJ5Q8NLZJ2MSK8XCPRBP/Booli",
+   "bostadId": "696099",
+   "detaljHamtad": "2027-01-01"
+  }
+ },
+ "6387494": {
+  "forst": "2027-01-01T19:30:04.716Z",
+  "senast": "2027-01-01T19:30:04.716Z",
+  "falt": {
+   "kalla": "booli",
+   "kod": "6387494",
+   "url": "https://www.booli.se/annons/6387494",
+   "adress": "Flottiljvägen 89D",
+   "omrade": "Rikstens Friluftsstad",
+   "kommun": "Botkyrka",
+   "lat": 59.18780919,
+   "lon": 17.91725207,
+   "rum": 5,
+   "kvm": 114,
+   "vaning": "2 av 2",
+   "avgift": 8020,
+   "utrop": 3195000,
+   "publicerad": "2027-01-01",
+   "visningar": [
+    "2027-01-10T12:00:00.000Z"
+   ],
+   "bilder": [
+    "https://bcdn.se/images/cache/58346838_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346839_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346840_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346841_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346842_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346843_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346844_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346845_1440x0.jpg"
+   ],
+   "balkong": true,
+   "budgivning": false,
+   "maklare": "Fastighetsbyrån",
+   "typ": "Lägenhet",
+   "nyproduktion": false,
+   "drift": 670,
+   "byggar": 2008,
+   "brf": "BRF Flottiljen 1",
+   "visad": 0,
+   "upplatelse": "Bostadsrätt",
+   "maklarUrl": "https://www.fastighetsbyran.com/sv/sverige/till-salu/stockholms-lan/botkyrka-kommun/objekt/?objektID=3624081",
+   "detaljHamtad": "2027-01-01"
+  }
+ },
+ "6387495": {
+  "forst": "2027-01-01T19:30:04.716Z",
+  "senast": "2027-01-01T19:30:04.716Z",
+  "falt": {
+   "kalla": "booli",
+   "kod": "6387495",
+   "url": "https://www.booli.se/annons/6387495",
+   "adress": "Forsskålsgatan 12",
+   "omrade": "Hammarbyhöjden",
+   "kommun": "Stockholm",
+   "lat": 59.2991966,
+   "lon": 18.0888309,
+   "rum": 2,
+   "kvm": 46,
+   "vaning": "1 av 3",
+   "avgift": 3894,
+   "utrop": 2995000,
+   "publicerad": "2027-01-01",
+   "visningar": [
+    "2027-01-10T13:00:00.000Z",
+    "2027-01-10T13:10:00.000Z",
+    "2027-01-10T13:20:00.000Z",
+    "2027-01-11T16:00:00.000Z",
+    "2027-01-11T16:10:00.000Z",
+    "2027-01-11T16:20:00.000Z"
+   ],
+   "bilder": [
+    "https://bcdn.se/images/cache/58346862_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346863_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346864_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346865_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346866_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346867_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346868_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346869_1440x0.jpg"
+   ],
+   "balkong": true,
+   "budgivning": false,
+   "maklare": "BOSTHLM",
+   "typ": "Lägenhet",
+   "nyproduktion": false,
+   "drift": 673,
+   "brf": "BRF Bidrottningen 3",
+   "visad": 0,
+   "upplatelse": "Bostadsrätt",
+   "maklarUrl": "https://www.bosthlm.se/1981725/forsskalsgatan-12-1981725",
+   "detaljHamtad": "2027-01-01"
+  }
+ },
+ "6387502": {
+  "forst": "2027-01-01T19:30:04.716Z",
+  "senast": "2027-01-01T19:30:04.716Z",
+  "falt": {
+   "kalla": "booli",
+   "kod": "6387502",
+   "url": "https://www.booli.se/annons/6387502",
+   "adress": "Essingetorget 46",
+   "omrade": "Essingeöarna",
+   "kommun": "Stockholm",
+   "lat": 59.32030718,
+   "lon": 17.98766711,
+   "rum": 2,
+   "kvm": 44,
+   "avgift": 4711,
+   "utrop": 2895000,
+   "publicerad": "2027-01-01",
+   "visningar": [
+    "2027-01-09T23:00:00.000Z"
+   ],
+   "bilder": [
+    "https://bcdn.se/images/cache/58346963_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346964_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346965_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346966_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346967_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346968_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346969_1440x0.jpg",
+    "https://bcdn.se/images/cache/58346970_1440x0.jpg"
+   ],
+   "budgivning": false,
+   "maklare": "Mäklarhuset",
+   "kommande": true,
+   "typ": "Lägenhet",
+   "nyproduktion": false,
+   "drift": 400,
+   "brf": "BRF Essingeslätten 9",
+   "visad": 0,
+   "upplatelse": "Bostadsrätt",
+   "maklarUrl": "https://www.maklarhuset.se/bostad/sverige/stockholm/stockholm/essingetorget/685664",
+   "detaljHamtad": "2027-01-01"
   }
  }
 }
